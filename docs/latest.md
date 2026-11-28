@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-11-23
 
-최근 8일 누적 806건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 679건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. This dietary supplement may have an unexpected benefit for the brain
 - 점수 11 · SCALE · ScienceDaily 전체 · 2026-11-27
@@ -165,68 +165,68 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A drug already used to improve blood circulation and prevent certain types of stroke could have an unexpected new role in promoting recovery after bleeding in the brain. In a study published in Stroke, a team led by researchers at National Taiwan University found that cilostazol helped mice recover 
 
-## 18. When's a new organ not really new? Two anatomists explain
-- 점수 6 · CUT · MedicalXpress · 2026-11-20
-- https://medicalxpress.com/news/2026-11-anatomists.html
+## 18. Snapping shrimp without their 'helmets' show signs of disorientation after a blast from a nearby neighbor
+- 점수 7 · PRESS · Phys.org · 2026-11-29
+- https://phys.org/news/2026-11-snapping-shrimp-helmets-disorientation-blast.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: People have been dissecting the human body for more than 2,500 years. In recent times, we've been over every nanometer with high-resolution medical imaging. So you'd think we know all there is to know about human anatomy. Surely, there are no new organs left to discover.
+- 요약: Snapping shrimp wield weapons powerful enough to endanger their own nervous systems. By quickly closing an oversized claw, they create a bubble whose collapse releases a shock wave. During fights, rivals can fire these blasts within a centimeter (0.4 inches) of each other's eyes and brains.
 
-## 19. The child development 'sweet spot' that affects adult taste preference
-- 점수 6 · SCALE · MedicalXpress · 2026-11-20
-- https://medicalxpress.com/news/2026-11-child-sweet-affects-adult.html
-- 주의: 동물 실험
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: A baby's transition from breast milk or formula to a range of solid foods is the likely "sweet spot" for introducing nutritional variety that influences lifelong taste preferences by rewiring circuits in the brain, new research in mice suggests.
-
-## 20. Adolescent and teen depression linked to heavier substance use
-- 점수 6 · DOSE · MedicalXpress · 2026-11-20
-- https://medicalxpress.com/news/2026-11-adolescent-teen-depression-linked-heavier.html
-- 주의: 상관관계
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Adolescents and teenagers who drink more alcohol or use multiple forms of marijuana are much more likely to experience major depression. In addition, girls, older teens and multiracial teens are more likely to experience major depression, regardless of drug or alcohol use.
-
-## 21. Resistance training could help boost brain health and confidence in older adults
+## 19. Resistance training could help boost brain health and confidence in older adults
 - 점수 6 · WEIGH · MedicalXpress · 2026-11-21
 - https://medicalxpress.com/news/2026-11-resistance-boost-brain-health-confidence.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Think about the last time you stood up from a chair or lifted a heavy shopping bag from the floor. These movements might feel automatic, but they take a surprising amount of coordination between your brain and your muscles.
 
-## 22. New liver model for studying alpha-1-antitrypsin deficiency
+## 20. New liver model for studying alpha-1-antitrypsin deficiency
 - 점수 6 · CUT · MedicalXpress · 2026-11-21
 - https://medicalxpress.com/news/2026-11-liver-alpha-antitrypsin-deficiency.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: AATD is a rare genetic metabolic disorder that affects the liver and lungs. A mutation causes liver cells (hepatocytes) to form misfolded alpha-1-antitrypsin (AAT). This misfolding results in reduced secretion of AAT into the blood plasma. AAT plays an important role in controlling inflammatory proc
 
-## 23. A protein in the brain's immune cells may accelerate damage in Alzheimer's disease
-- 점수 6 · CUT · MedicalXpress · 2026-11-20
-- https://medicalxpress.com/news/2026-11-protein-brain-immune-cells-alzheimer.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Researchers at Lund University in Sweden have identified a key role for the protein galectin-3 in Alzheimer's disease. The study shows that galectin-3 not only influences how the brain's immune cells, known as microglia, react to the disease's characteristic amyloid plaques but also shapes the plaqu
-
-## 24. Despite soaring demand for GLP-1s, many eligible patients are unable to access these drugs for weight loss
+## 21. Despite soaring demand for GLP-1s, many eligible patients are unable to access these drugs for weight loss
 - 점수 6 · DOSE · MedicalXpress · 2026-11-21
 - https://medicalxpress.com/news/2026-11-soaring-demand-glp-1s-eligible.html
 - 주의: 과장 의심 단어
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: In just a few short years, glucagon-like peptide-1 (GLP-1) receptor agonists have surged in popularity across the United States, transforming from specialized treatments for type 2 diabetes into revolutionary therapeutics for weight management, cardiovascular health and other emerging uses. But not 
 
-## 25. Some people claim to speak many languages. But what does it really mean to be a polyglot?
+## 22. Some people claim to speak many languages. But what does it really mean to be a polyglot?
 - 점수 6 · PRESS · Phys.org / The Conversation · 2026-11-23
 - https://phys.org/news/2026-11-people-languages-polyglot.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Roughly half of the world's population speaks more than one language. But speaking two or three languages is very different from claiming proficiency in five, 10 or more.
 
-## 26. A fungus that can survive in Chernobyl could help create materials that trap and break down nerve agents and pesticides
+## 23. A fungus that can survive in Chernobyl could help create materials that trap and break down nerve agents and pesticides
 - 점수 6 · CUT · Phys.org / The Conversation · 2026-11-23
 - https://phys.org/news/2026-11-fungus-survive-chernobyl-materials-nerve.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Deep inside the Chernobyl exclusion zone, where radiation levels have remained unsafe for people for the past 40 years, black molds climb the walls of the damaged former nuclear plant in Ukraine. They're entirely undeterred by the radiation—in fact, some fungi even grow toward it.
 
-## 27. California raised minimum wages for fast‑food workers—here's how it played out 2 years later
+## 24. Childhood diet high in fruit and fish linked to lower Crohn's disease risk
+- 점수 6 · CUT · MedicalXpress · 2026-11-24
+- https://medicalxpress.com/news/2026-11-childhood-diet-high-fruit-fish.html
+- 주의: 동물 실험, 상관관계
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: A high intake of salty snacks during the teenage years is linked to a heightened risk of inflammatory bowel disease (IBD)—Crohn's disease, ulcerative colitis or a mix of both—in young adulthood, finds a large long-term study published online in the journal Gut.
+
+## 25. California raised minimum wages for fast‑food workers—here's how it played out 2 years later
 - 점수 6 · SCALE · Phys.org / The Conversation · 2026-11-24
 - https://phys.org/news/2026-11-california-minimum-wages-fastfood-workers.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Even before the 2026 midterm elections delivered a clear message about cost-of-living concerns, many states had been raising their minimum wage on their own as one way to increase workers' purchasing power. And some have taken a more targeted approach, setting wage floors for specific industries.
+
+## 26. The DRC's Ebola crisis revives an old ethical question: What do health workers owe patients?
+- 점수 6 · CUT · MedicalXpress / The Conversation · 2026-11-24
+- https://medicalxpress.com/news/2026-11-drc-ebola-crisis-revives-ethical.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: The World Health Organization declared the Bundibugyo Ebola outbreak on May 15, 2026. As of Nov. 18, there have been 11,712 cases and 5,720 deaths, nearly all in the Democratic Republic of Congo, or DRC.
+
+## 27. Flu vaccine might help stave off early signs of Alzheimer's
+- 점수 6 · DOSE · MedicalXpress · 2026-11-25
+- https://medicalxpress.com/news/2026-11-flu-vaccine-stave-early-alzheimer.html
+- 주의: 상관관계
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Brain health is a concern for many older adults because it's tied to their longevity and independence. A new study published in the Annals of Geriatric Medicine and Research finds that getting the flu shot might help people stay sharp, as vaccinated adults were less likely to experience signs of dem
 
 ## 28. Self-assembling nanocarriers show promise for delivering CRISPR to tumors and slowing growth
 - 점수 6 · CUT · Phys.org · 2026-11-25
@@ -253,49 +253,49 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: More than 800 years ago, a combination of environmental and societal challenges led some Mississippian people to leave Cahokia, a massive archaeological site that was once home to 20,000 people near modern-day St. Louis. Just south of Cahokia, another archaeological site is taking shape at Centrevil
 
-## 31. Artificial photosynthesis uses waste CO₂ to grow protein-rich edible fungus in seven days
+## 31. Alzheimer's drug targets tau protein in promising clinical trial
+- 점수 6 · DOSE · MedicalXpress · 2026-11-26
+- https://medicalxpress.com/news/2026-11-alzheimer-drug-tau-protein-clinical.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: An experimental Alzheimer's drug that reduces the production of a protein called tau has slowed the decline in memory and thinking skills by up to 54% in a clinical trial.
+
+## 32. Artificial photosynthesis uses waste CO₂ to grow protein-rich edible fungus in seven days
 - 점수 6 · SCALE · Phys.org · 2026-11-26
 - https://phys.org/news/2026-11-artificial-photosynthesis-protein-rich-edible.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: While many people think first of meat when they think about dietary protein, most protein ultimately depends on plants, since livestock feed on grass, hay and other plants. Meeting the demand for protein is taxing on the environment, requiring massive amounts of land and water while creating greenho
 
-## 32. Certain fungi turn specialized plant cells into water-carrying cells using one protein
+## 33. Certain fungi turn specialized plant cells into water-carrying cells using one protein
 - 점수 6 · WEIGH · Phys.org · 2026-11-26
 - https://phys.org/news/2026-11-fungi-specialized-cells-protein.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Can a pathogen that causes damage to a plant also make that plant more resilient to drought? An international research team led by the University of Göttingen has investigated this apparent paradox. The researchers discovered how certain fungi promote the formation of new water-conducting cells in p
 
-## 33. The dark matter puzzle deepens: Nearby galaxies challenge cosmic simulations
+## 34. The dark matter puzzle deepens: Nearby galaxies challenge cosmic simulations
 - 점수 6 · PRESS · Phys.org · 2026-11-28
 - https://phys.org/news/2026-11-dark-puzzle-deepens-nearby-galaxies.html
 - 주의: 모델·시뮬레이션
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Galaxies appear to hold a surprise beneath their visible stars: Their inner regions contain less dark matter than some of our most advanced simulations predict. Dark matter is invisible, but its gravitational pull helps govern the motions of stars and gas. By measuring these movements, astronomers c
 
-## 34. 3D modeling questions Viking 'fast fashion'
+## 35. 3D modeling questions Viking 'fast fashion'
 - 점수 6 · WEIGH · Phys.org · 2026-11-28
 - https://phys.org/news/2026-11-3d-viking-fast-fashion.html
 - 주의: 모델·시뮬레이션
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: High-resolution 3D modeling of Viking brooches and the molds used to make them identifies surprisingly few matches between them, indicating the brooches were not mass-produced, as previously thought, but instead made by individual, creative artisans.
 
-## 35. New technologies help Natural History Museum uncover 92 species in its transformed gardens
+## 36. New technologies help Natural History Museum uncover 92 species in its transformed gardens
 - 점수 6 · PRESS · Phys.org · 2026-11-28
 - https://phys.org/news/2026-11-technologies-natural-history-museum-uncover.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The Natural History Museum's transformed gardens in South Kensington are revealing new insights into London's urban wildlife. Among the 92 species recorded at the site for the first time between its reopening in July 2024 and the end of 2025 are the striking emperor moth and small red-eyed damselfly
 
-## 36. Climate communication that resonates must be based on empathy
-- 점수 5 · SCALE · Phys.org · 2026-11-20
-- https://phys.org/news/2026-11-climate-communication-resonates-based-empathy.html
+## 37. How learning on the land is bringing back traditional food knowledge and healing
+- 점수 6 · SCALE · Phys.org · 2026-11-29
+- https://phys.org/news/2026-11-traditional-food-knowledge.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Climate change is a global reality, but people often encounter it through different local realities. For some, it enters everyday life through social media feeds, news reports, scientific findings and public discussion. For others, it is through water scarcity, food insecurity, floods, heat waves, w
-
-## 37. Putting Google's AI hurricane model to the test
-- 점수 5 · PRESS · Phys.org · 2026-11-20
-- https://phys.org/news/2026-11-google-ai-hurricane.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: A week before Hurricane Melissa slammed into Jamaica last fall, the forecast models couldn't agree on where it was headed or how strong it would get. One got it right—an AI model from Google DeepMind, which called both the storm's path and its Category 5 strength.
+- 요약: A viral 2017 poll claimed that 7% of American adults believe chocolate milk comes from brown cows. The results drew a lot of laughs, along with criticism of the poll's accuracy. But nearly a decade later, the results still raise an important question: How much do people really know about where their
 
 ## 38. Whether it’s ‘Sister’ or your own sister, the burden that caring for aging parents puts on women is no joke
 - 점수 5 · WEIGH · The Conversation · 2026-11-21
@@ -320,15 +320,13 @@
   - "But I can explain how the default model that most 401(k) plans use works, where it protects you, and what you might consider changing."
   - "Most 401(k) savers hold a target-date fund , which is named for the year of your “target” retirement and is often chosen as a default option by the employer."
 
-## 40. A doctor’s guide to surviving — and enjoying — holiday feasting while on GLP-1 medication
-- 점수 3 · DOSE · The Conversation / MedicalXpress · 2026-11-20
-- https://theconversation.com/a-doctors-guide-to-surviving-and-enjoying-holiday-feasting-while-on-glp-1-medication-295301
-- 대상: 10 adults
+## 40. Prepaid electricity can make bills more predictable, but not necessarily more affordable
+- 점수 3 · PRESS · The Conversation · 2026-11-24
+- https://theconversation.com/prepaid-electricity-can-make-bills-more-predictable-but-not-necessarily-more-affordable-296551
 - 주의: DOI 못 찾음
-- 이미 본 소재: 2026-11-16 보드에 있었음
-- 요약: By minding your body’s fullness cues you can indulge in your favorite holiday foods and traditions while maintaining your progress with these drugs.
-  - "For people taking GLP-1 medications for diabetes management, weight loss or other medical reasons, these celebrations can present unique challenges."
-  - "As a physician specializing in obesity medicine , I encourage my patients to view GLP-1 medications as an advantage during the holidays."
-  - "In fact, patients who previously experienced little or no nausea due to GLP-1s may suddenly develop significant nausea or even vomiting after eating beyond their new comfort level."
-  - "Whether taken by injection or orally, GLP-1 medications have become increasingly popular worldwide for managing Type 2 diabetes , obesity and other chronic conditions."
-  - "In the United States, approximately 1 in 10 adults used these drugs in 2025, and prescribing rates continue to climb."
+- 요약: Helping households manage their electricity bills is different from making sure they can afford to use enough energy in their home to keep themselves safe.
+  - "The last house I rented in Massachusetts had an oil heating tank that cost US$800 each time my roommates and I wanted to refill it."
+  - "A full tank of oil could last up to a month and a half – but only if we kept the heat at 55 degrees Fahrenheit (13 degrees Celsius) when we were home and cut it off when we went to work."
+  - "It amounts to $200 to $400 monthly – and lets us keep our heat around 70 F (21 C)."
+  - "This is still a concern for many: As winter 2026 approached, some families in Maine that have oil heat had their kids sleep in snowsuits to use less fuel and keep costs down."
+  - "BGE, which serves approximately 1.3 million electric customers, asked Maryland Public Service Commission members to approve a prepaid program for customers in July 2026."
