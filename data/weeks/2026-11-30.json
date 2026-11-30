@@ -14,7 +14,7 @@
    "url": "https://www.sciencedaily.com/rss/strange_offbeat.xml",
    "ok": true,
    "items": 60,
-   "span_days": 31
+   "span_days": 32
   },
   {
    "feed": "ScienceDaily 뇌·마음",
@@ -28,7 +28,7 @@
    "url": "https://www.sciencedaily.com/rss/plants_animals.xml",
    "ok": true,
    "items": 60,
-   "span_days": 38
+   "span_days": 39
   },
   {
    "feed": "ScienceDaily 건강",
@@ -42,7 +42,7 @@
    "url": "https://phys.org/rss-feed/",
    "ok": true,
    "items": 30,
-   "span_days": 2
+   "span_days": 3
   },
   {
    "feed": "MedicalXpress",
@@ -68,6 +68,21 @@
    "date": "2026-11-29",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-11-30",
+   "text": "Psychedelic drugs have emerged as promising candidates for treating depression, anxiety, addiction, and other mental health conditions. Although they are frequently grouped together, new research from the University of Southern Denmark suggests that their effects on the brain may be considerably more diverse than previously thought. Using brain scans in rats, researchers discovered that different psychedelic drugs produce distinct patterns of brain activity. These differences were apparent not only while the substances were active but also a week after their immediate effects had faded. Earlier research has largely focused on individual psychedelic substances rather than comparing them directly. To better understand how their effects differ, the research team examined three drugs: LSD, psilocybin, and 2C-B, a synthetic substance with psychedelic properties. The scientists monitored changes in brain activity during the immediate effects of each drug and again seven days later. Each substance produced a characteristic pattern of activity, with relatively few changes occurring across all three drugs. \"Psychedelic drugs are often discussed as if they work in the same way. But when we look at the brain, the differences are clear. Each drug appears to affect its own networks, and that is new knowledge,\" says Mikael Palner, an associate professor in the Department of Clinical Research at the University of Southern Denmark and senior author of the study. LSD and 2C-B produced the greatest number of changes in brain activity while the substances were active. However, the researchers also detected distinct effects after the immediate drug effects had subsided. \"What is interesting is that the differences do not only appear while the drugs are active. We can also see different traces in the brain afterwards. 2C-B mainly affected areas linked to reward, LSD affected areas linked to habits and motivation, while psilocybin stood out by primarily affecting areas involved in emotions,\" says Frederik Gudmundsen, first author of the study. Gudmundsen earned his PhD at the University of Southern Denmark and is now a postdoctoral researcher in the Translational Neuropsychiatry Unit within the Department of Clinical Medicine at Aarhus University. The results do not establish that any of the three substances is superior to the others. Instead, they suggest that treating psychedelics as a single category may overlook important biological differences when developing these drugs for medical use. \"If the drugs affect the brain differently, it is also possible that they may eventually prove better suited to different disorders. We do not know that yet, but our study provides a biological starting point for investigating it,\" explains Mikael Palner. Medical interest in psychedelics has expanded substantially in recent years, with several substances now undergoing clinical trials for depression, PTSD, addiction, and other conditions. Although the new research does not establish whether these drugs are effective in patients, it provides a clearer picture of how the brain responds to individual psychedelic substances. Understanding these differences could help researchers develop future treatments tailored more precisely to specific psychiatric disorders. The researchers caution, however, that the experiments were conducted in rats. Further studies involving humans will be necessary to determine whether comparable differences occur in people and whether they have implications for patient care. We examined whether three psychedelic substances produce similar responses in the brain or whether each has its own characteristic effects. Despite their shared psychedelic properties, LSD, psilocybin, and 2C-B produce different effects on the brain. The results could guide the development of more targeted psychedelic medicines and help researchers determine whether particular substances are better suited to treating specific mental health conditions. The scientists used PET scans to compare the effects of LSD, psilocybin, and 2C-B in rats. They measured brain activity and connectivity between different brain regions, collecting data both while the drugs were active and one week later. Funding for the research came from the Independent Research Fund Denmark, the Novo Nordisk Foundation, the Lundbeck Foundation, Neuroscience Academy Denmark, and the US National Institutes of Health (NIH). The authors also disclosed potential conflicts of interest. Mikael Palner owns shares in Compass Pathways and AtaiBeckley. His previous research collaborations have involved Compass Pathways, A7imuth, TetraKit, Arla, Cymap, and Bright Minds Bio. He also serves as an adviser to BrandarisTx. None of these companies or professional relationships influenced the study. Materials provided by University of Southern Denmark Faculty of Health Sciences . Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
+   "facts": [
+    "To better understand how their effects differ, the research team examined three drugs: LSD, psilocybin, and 2C-B, a synthetic substance with psychedelic properties.",
+    "LSD and 2C-B produced the greatest number of changes in brain activity while the substances were active.",
+    "We can also see different traces in the brain afterwards. 2C-B mainly affected areas linked to reward, LSD affected areas linked to habits and motivation, while psilocybin stood out by primarily affecting areas involved in emotions,\" says Frederik Gudmundsen, first author of the study.",
+    "Despite their shared psychedelic properties, LSD, psilocybin, and 2C-B produce different effects on the brain.",
+    "The scientists used PET scans to compare the effects of LSD, psilocybin, and 2C-B in rats.",
+    "His previous research collaborations have involved Compass Pathways, A7imuth, TetraKit, Arla, Cymap, and Bright Minds Bio."
+   ],
+   "doi": [
+    "10.1038/s41467-026-75890-0"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Frederik Gudmundsen, Julia Czurylo, Daniel R. Rijsketic, Camilla Trang Vo, Janika Fortunato, Naja S. Jessen, Sophie Woodruff, Christina Baun, Matthias M. Herth, Vladimir Shalgunov, Boris D. Heifets, Patrick M. Fisher, Mikael Palner. Serotonergic psychedelics induce distinct patterns of metabolic activity and covariance within biologically informed rat brain networks . Nature Co",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -83,21 +98,7 @@
     "형식 DOSE",
     "훅: surpris",
     "생활소재: brain"
-   ],
-   "text": "Psychedelic drugs have emerged as promising candidates for treating depression, anxiety, addiction, and other mental health conditions. Although they are frequently grouped together, new research from the University of Southern Denmark suggests that their effects on the brain may be considerably more diverse than previously thought. Using brain scans in rats, researchers discovered that different psychedelic drugs produce distinct patterns of brain activity. These differences were apparent not only while the substances were active but also a week after their immediate effects had faded. Earlier research has largely focused on individual psychedelic substances rather than comparing them directly. To better understand how their effects differ, the research team examined three drugs: LSD, psilocybin, and 2C-B, a synthetic substance with psychedelic properties. The scientists monitored changes in brain activity during the immediate effects of each drug and again seven days later. Each substance produced a characteristic pattern of activity, with relatively few changes occurring across all three drugs. \"Psychedelic drugs are often discussed as if they work in the same way. But when we look at the brain, the differences are clear. Each drug appears to affect its own networks, and that is new knowledge,\" says Mikael Palner, an associate professor in the Department of Clinical Research at the University of Southern Denmark and senior author of the study. LSD and 2C-B produced the greatest number of changes in brain activity while the substances were active. However, the researchers also detected distinct effects after the immediate drug effects had subsided. \"What is interesting is that the differences do not only appear while the drugs are active. We can also see different traces in the brain afterwards. 2C-B mainly affected areas linked to reward, LSD affected areas linked to habits and motivation, while psilocybin stood out by primarily affecting areas involved in emotions,\" says Frederik Gudmundsen, first author of the study. Gudmundsen earned his PhD at the University of Southern Denmark and is now a postdoctoral researcher in the Translational Neuropsychiatry Unit within the Department of Clinical Medicine at Aarhus University. The results do not establish that any of the three substances is superior to the others. Instead, they suggest that treating psychedelics as a single category may overlook important biological differences when developing these drugs for medical use. \"If the drugs affect the brain differently, it is also possible that they may eventually prove better suited to different disorders. We do not know that yet, but our study provides a biological starting point for investigating it,\" explains Mikael Palner. Medical interest in psychedelics has expanded substantially in recent years, with several substances now undergoing clinical trials for depression, PTSD, addiction, and other conditions. Although the new research does not establish whether these drugs are effective in patients, it provides a clearer picture of how the brain responds to individual psychedelic substances. Understanding these differences could help researchers develop future treatments tailored more precisely to specific psychiatric disorders. The researchers caution, however, that the experiments were conducted in rats. Further studies involving humans will be necessary to determine whether comparable differences occur in people and whether they have implications for patient care. We examined whether three psychedelic substances produce similar responses in the brain or whether each has its own characteristic effects. Despite their shared psychedelic properties, LSD, psilocybin, and 2C-B produce different effects on the brain. The results could guide the development of more targeted psychedelic medicines and help researchers determine whether particular substances are better suited to treating specific mental health conditions. The scientists used PET scans to compare the effects of LSD, psilocybin, and 2C-B in rats. They measured brain activity and connectivity between different brain regions, collecting data both while the drugs were active and one week later. Funding for the research came from the Independent Research Fund Denmark, the Novo Nordisk Foundation, the Lundbeck Foundation, Neuroscience Academy Denmark, and the US National Institutes of Health (NIH). The authors also disclosed potential conflicts of interest. Mikael Palner owns shares in Compass Pathways and AtaiBeckley. His previous research collaborations have involved Compass Pathways, A7imuth, TetraKit, Arla, Cymap, and Bright Minds Bio. He also serves as an adviser to BrandarisTx. None of these companies or professional relationships influenced the study. Materials provided by University of Southern Denmark Faculty of Health Sciences . Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
-   "doi": [
-    "10.1038/s41467-026-75890-0"
-   ],
-   "journal_ref": "Journal Reference : Frederik Gudmundsen, Julia Czurylo, Daniel R. Rijsketic, Camilla Trang Vo, Janika Fortunato, Naja S. Jessen, Sophie Woodruff, Christina Baun, Matthias M. Herth, Vladimir Shalgunov, Boris D. Heifets, Patrick M. Fisher, Mikael Palner. Serotonergic psychedelics induce distinct patterns of metabolic activity and covariance within biologically informed rat brain networks . Nature Co",
-   "facts": [
-    "To better understand how their effects differ, the research team examined three drugs: LSD, psilocybin, and 2C-B, a synthetic substance with psychedelic properties.",
-    "LSD and 2C-B produced the greatest number of changes in brain activity while the substances were active.",
-    "We can also see different traces in the brain afterwards. 2C-B mainly affected areas linked to reward, LSD affected areas linked to habits and motivation, while psilocybin stood out by primarily affecting areas involved in emotions,\" says Frederik Gudmundsen, first author of the study.",
-    "Despite their shared psychedelic properties, LSD, psilocybin, and 2C-B produce different effects on the brain.",
-    "The scientists used PET scans to compare the effects of LSD, psilocybin, and 2C-B in rats.",
-    "His previous research collaborations have involved Compass Pathways, A7imuth, TetraKit, Arla, Cymap, and Bright Minds Bio."
-   ],
-   "sample": []
+   ]
   },
   {
    "title": "Scientists discover mysterious lakes more than a mile beneath the Red Sea",
@@ -107,6 +108,19 @@
    "date": "2026-11-26",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-11-26",
+   "text": "More than a mile below the surface of the Red Sea, researchers from the University of Miami (UM) Rosenstiel School of Marine and Atmospheric Science discovered rare deep-sea brine pools in the Gulf of Aqaba, a northern extension of the Red Sea. These unusually salty underwater lakes could provide clues to how Earth's oceans formed millions of years ago and help guide the search for life on other planets. The discovery was made by Sam Purkis, professor and chair of the UM Department of Marine Geosciences, and his colleagues in collaboration with OceanX. The researchers located the pools at a depth of more than one mile (1,770 meters) using a remotely operated underwater vehicle (ROV) deployed from the OceanXplorer, an advanced research vessel equipped to investigate some of the least accessible environments on Earth. \"Until we understand the limits of life on Earth, it will be difficult to determine if alien planets can host any living beings,\" said Purkis. \"Our discovery of a rich community of microbes that survive in extreme environments can help trace the limits of life on Earth and can be applied to the search for life elsewhere in our solar system and beyond.\" Brine pools rank among the harshest environments on our planet. Their waters contain exceptionally high concentrations of salt, feature unusual chemical conditions, and are completely devoid of oxygen. Despite these seemingly inhospitable conditions, the pools support abundant microbial life. Previous research on microbes inhabiting Red Sea brine pools has even identified biologically active molecules with potential anticancer properties. The findings, published in Communications Earth & Environment , mark the first documented discovery of brine pools in the Gulf of Aqaba. Remarkably, the researchers nearly missed them. \"We were very lucky,\" said Purkis. \"The discovery came in the last five minutes of the ten-hour ROV dive that we could dedicate to this project.\" Beyond their biological significance, the pools serve as natural archives of the region's geological history. Situated relatively close to the coastline, their extremely salty waters and absence of oxygen help preserve evidence of tsunamis, flash floods, and earthquakes that occurred in the Gulf of Aqaba thousands of years ago. Regional tectonic activity has produced numerous faults and fractures across the seabed in this part of the gulf. Earlier in 2022, Purkis and his colleagues uncovered evidence of a 500-year-old underwater landslide that likely generated a substantial tsunami. Understanding the region's history of such events could have important implications for coastal development in Egypt and Saudi Arabia. The study, titled \"Discovery of the deep-sea NEOM Brine Pools in the Gulf of Aqaba, Red Sea,\" was published on June 27, 2022, in Communications Earth & Environment . The research team included Sam J. Purkis, Hannah Shernisky, Peter K. Swart, Arash Sharifi, Amanda Oehlert, Gaëlle Duchâtellier, James Klaus, Gregor P. Eberli, Larry Peterson, and Graham Kolodziej from the UM Rosenstiel School; Fabio Marchese and Francesca Benzoni from King Abdullah University of Science and Technology's Red Sea Research Center; Giovanni Chimienti from the University of Bari Aldo Moro in Italy; Andrew Craig and Mattie Rodrigue from OceanX; Jürgen Titschack from MARUM -- Center for Marine Environmental Sciences in Germany; and Ameer Abdulla from NEOM. NEOM, a company developing the Saudi Arabian coastline, provided funding for the four-week research expedition aboard the OceanXplorer. Watch the NEOM OceanX documentary about the discovery: https://youtu.be/bWNftnYDx9c Materials provided by University of Miami Rosenstiel School of Marine, Atmospheric, and Earth Science . Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
+   "facts": [
+    "The researchers located the pools at a depth of more than one mile (1,770 meters) using a remotely operated underwater vehicle (ROV) deployed from the OceanXplorer, an advanced research vessel equipped to investigate some of the least accessible environments on Earth.",
+    "Earlier in 2022, Purkis and his colleagues uncovered evidence of a 500-year-old underwater landslide that likely generated a substantial tsunami.",
+    "The study, titled \"Discovery of the deep-sea NEOM Brine Pools in the Gulf of Aqaba, Red Sea,\" was published on June 27, 2022, in Communications Earth & Environment .",
+    "Watch the NEOM OceanX documentary about the discovery: https://youtu.be/bWNftnYDx9c Materials provided by University of Miami Rosenstiel School of Marine, Atmospheric, and Earth Science ."
+   ],
+   "doi": [
+    "10.1038/s43247-022-00482-x"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Sam J. Purkis, Hannah Shernisky, Peter K. Swart, Arash Sharifi, Amanda Oehlert, Fabio Marchese, Francesca Benzoni, Giovanni Chimienti, Gaëlle Duchâtellier, James Klaus, Gregor P. Eberli, Larry Peterson, Andrew Craig, Mattie Rodrigue, Jürgen Titschack, Graham Kolodziej, Ameer Abdulla. Discovery of the deep-sea NEOM Brine Pools in the Gulf of Aqaba, Red Sea . Communications Earth",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -119,19 +133,7 @@
    "why": [
     "형식 CUT",
     "훅: surpris, secret"
-   ],
-   "text": "More than a mile below the surface of the Red Sea, researchers from the University of Miami (UM) Rosenstiel School of Marine and Atmospheric Science discovered rare deep-sea brine pools in the Gulf of Aqaba, a northern extension of the Red Sea. These unusually salty underwater lakes could provide clues to how Earth's oceans formed millions of years ago and help guide the search for life on other planets. The discovery was made by Sam Purkis, professor and chair of the UM Department of Marine Geosciences, and his colleagues in collaboration with OceanX. The researchers located the pools at a depth of more than one mile (1,770 meters) using a remotely operated underwater vehicle (ROV) deployed from the OceanXplorer, an advanced research vessel equipped to investigate some of the least accessible environments on Earth. \"Until we understand the limits of life on Earth, it will be difficult to determine if alien planets can host any living beings,\" said Purkis. \"Our discovery of a rich community of microbes that survive in extreme environments can help trace the limits of life on Earth and can be applied to the search for life elsewhere in our solar system and beyond.\" Brine pools rank among the harshest environments on our planet. Their waters contain exceptionally high concentrations of salt, feature unusual chemical conditions, and are completely devoid of oxygen. Despite these seemingly inhospitable conditions, the pools support abundant microbial life. Previous research on microbes inhabiting Red Sea brine pools has even identified biologically active molecules with potential anticancer properties. The findings, published in Communications Earth & Environment , mark the first documented discovery of brine pools in the Gulf of Aqaba. Remarkably, the researchers nearly missed them. \"We were very lucky,\" said Purkis. \"The discovery came in the last five minutes of the ten-hour ROV dive that we could dedicate to this project.\" Beyond their biological significance, the pools serve as natural archives of the region's geological history. Situated relatively close to the coastline, their extremely salty waters and absence of oxygen help preserve evidence of tsunamis, flash floods, and earthquakes that occurred in the Gulf of Aqaba thousands of years ago. Regional tectonic activity has produced numerous faults and fractures across the seabed in this part of the gulf. Earlier in 2022, Purkis and his colleagues uncovered evidence of a 500-year-old underwater landslide that likely generated a substantial tsunami. Understanding the region's history of such events could have important implications for coastal development in Egypt and Saudi Arabia. The study, titled \"Discovery of the deep-sea NEOM Brine Pools in the Gulf of Aqaba, Red Sea,\" was published on June 27, 2022, in Communications Earth & Environment . The research team included Sam J. Purkis, Hannah Shernisky, Peter K. Swart, Arash Sharifi, Amanda Oehlert, Gaëlle Duchâtellier, James Klaus, Gregor P. Eberli, Larry Peterson, and Graham Kolodziej from the UM Rosenstiel School; Fabio Marchese and Francesca Benzoni from King Abdullah University of Science and Technology's Red Sea Research Center; Giovanni Chimienti from the University of Bari Aldo Moro in Italy; Andrew Craig and Mattie Rodrigue from OceanX; Jürgen Titschack from MARUM -- Center for Marine Environmental Sciences in Germany; and Ameer Abdulla from NEOM. NEOM, a company developing the Saudi Arabian coastline, provided funding for the four-week research expedition aboard the OceanXplorer. Watch the NEOM OceanX documentary about the discovery: https://youtu.be/bWNftnYDx9c Materials provided by University of Miami Rosenstiel School of Marine, Atmospheric, and Earth Science . Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
-   "doi": [
-    "10.1038/s43247-022-00482-x"
-   ],
-   "journal_ref": "Journal Reference : Sam J. Purkis, Hannah Shernisky, Peter K. Swart, Arash Sharifi, Amanda Oehlert, Fabio Marchese, Francesca Benzoni, Giovanni Chimienti, Gaëlle Duchâtellier, James Klaus, Gregor P. Eberli, Larry Peterson, Andrew Craig, Mattie Rodrigue, Jürgen Titschack, Graham Kolodziej, Ameer Abdulla. Discovery of the deep-sea NEOM Brine Pools in the Gulf of Aqaba, Red Sea . Communications Earth",
-   "facts": [
-    "The researchers located the pools at a depth of more than one mile (1,770 meters) using a remotely operated underwater vehicle (ROV) deployed from the OceanXplorer, an advanced research vessel equipped to investigate some of the least accessible environments on Earth.",
-    "Earlier in 2022, Purkis and his colleagues uncovered evidence of a 500-year-old underwater landslide that likely generated a substantial tsunami.",
-    "The study, titled \"Discovery of the deep-sea NEOM Brine Pools in the Gulf of Aqaba, Red Sea,\" was published on June 27, 2022, in Communications Earth & Environment .",
-    "Watch the NEOM OceanX documentary about the discovery: https://youtu.be/bWNftnYDx9c Materials provided by University of Miami Rosenstiel School of Marine, Atmospheric, and Earth Science ."
-   ],
-   "sample": []
+   ]
   },
   {
    "title": "Scientists discover a surprising twist in how the body burns calories",
@@ -141,6 +143,20 @@
    "date": "2026-11-26",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-11-26",
+   "text": "Unlike ordinary body fat, brown fat burns calories to generate heat, making it an attractive target for future obesity treatments. Researchers at the University of Basel and University Hospital Basel have now investigated whether medication can switch on this energy-burning tissue in humans. Their surprising findings suggest that harnessing brown fat with drugs may be more challenging than anticipated. While white fat primarily serves as an energy reserve, brown adipose tissue uses energy to keep the body warm. People with more active brown fat also tend to be leaner and have better metabolic health. Exposure to cold naturally activates brown fat, prompting scientists to search for medications that could mimic this response. A research team led by Professor Matthias Betz at the University of Basel and University Hospital Basel examined whether activating a specific receptor, known as the beta2 adrenergic receptor, could stimulate brown fat in humans. Their findings were published in the journal Cell Metabolism . Drug Boosts Calorie Burning Without Clear Brown Fat Activation To investigate, the researchers conducted two experiments involving 11 healthy volunteers. They compared the effects of mild cold exposure with those of fenoterol, a medication that stimulates beta2 adrenergic receptors. The scientists measured how much energy the participants expended and used PET/CT scans to monitor brown fat activity. Both interventions caused the body to burn more energy. However, the scans revealed an important difference. Only cold exposure produced clear evidence of brown fat activation, with the tissue absorbing considerably more glucose than it did following fenoterol administration. \"We were surprised that energy expenditure increased strongly with fenoterol even though we could not detect a comparable activation of brown fat,\" says Betz. \"Our study shows that an increase in energy expenditure does not automatically mean that brown fat has been activated.\" Exactly where the additional energy is being consumed remains a mystery. The researchers suspect that fenoterol may increase energy consumption in other tissues, potentially including skeletal muscle or white fat. The findings also suggest that the biological mechanisms controlling brown fat in humans are more complex than previously thought. Analysis of human tissue indicates that fully activating brown fat may require the combined action of multiple receptors or biological signals rather than stimulating a single receptor. Understanding these mechanisms could open new possibilities for treating obesity. Current weight loss medications work by reducing appetite. However, as people shed pounds, their bodies often compensate by burning fewer calories. A treatment that simultaneously reduces appetite and increases calorie burning could help counteract this metabolic adaptation. \"Ideally, we could combine a reduction in appetite with an increase in energy expenditure,\" says Betz. \"But first we need a better understanding of how brown adipose tissue is regulated.\" Materials provided by University of Basel . Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
+   "facts": [
+    "A research team led by Professor Matthias Betz at the University of Basel and University Hospital Basel examined whether activating a specific receptor, known as the beta2 adrenergic receptor, could stimulate brown fat in humans.",
+    "Drug Boosts Calorie Burning Without Clear Brown Fat Activation To investigate, the researchers conducted two experiments involving 11 healthy volunteers.",
+    "They compared the effects of mild cold exposure with those of fenoterol, a medication that stimulates beta2 adrenergic receptors."
+   ],
+   "doi": [
+    "10.1016/j.cmet.2026.07.012"
+   ],
+   "sample": [
+    "11 volunteers"
+   ],
+   "journal_ref": "Journal Reference : Laila Maria Füchtbauer, Jaël Rut Senn, Carole Stéphanie Baumann, Anninja Lea Isenrich, Taylah Lea Gaynor, Rahel Schläfli, Anand Kumar Sharma, Carla Horvath, Claudia Irene Maushart, Adhideb Ghosh, Kirsi A. Virtanen, Tobias Fromme, Alin Chirindel, Damian Wild, Søren Nielsen, Christian Wolfrum, Matthias Johannes Betz. Beta2-adrenergic stimulation by fenoterol increases energy expe",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -153,19 +169,6 @@
    "why": [
     "형식 WEIGH",
     "훅: surpris, unexpected"
-   ],
-   "text": "Unlike ordinary body fat, brown fat burns calories to generate heat, making it an attractive target for future obesity treatments. Researchers at the University of Basel and University Hospital Basel have now investigated whether medication can switch on this energy-burning tissue in humans. Their surprising findings suggest that harnessing brown fat with drugs may be more challenging than anticipated. While white fat primarily serves as an energy reserve, brown adipose tissue uses energy to keep the body warm. People with more active brown fat also tend to be leaner and have better metabolic health. Exposure to cold naturally activates brown fat, prompting scientists to search for medications that could mimic this response. A research team led by Professor Matthias Betz at the University of Basel and University Hospital Basel examined whether activating a specific receptor, known as the beta2 adrenergic receptor, could stimulate brown fat in humans. Their findings were published in the journal Cell Metabolism . Drug Boosts Calorie Burning Without Clear Brown Fat Activation To investigate, the researchers conducted two experiments involving 11 healthy volunteers. They compared the effects of mild cold exposure with those of fenoterol, a medication that stimulates beta2 adrenergic receptors. The scientists measured how much energy the participants expended and used PET/CT scans to monitor brown fat activity. Both interventions caused the body to burn more energy. However, the scans revealed an important difference. Only cold exposure produced clear evidence of brown fat activation, with the tissue absorbing considerably more glucose than it did following fenoterol administration. \"We were surprised that energy expenditure increased strongly with fenoterol even though we could not detect a comparable activation of brown fat,\" says Betz. \"Our study shows that an increase in energy expenditure does not automatically mean that brown fat has been activated.\" Exactly where the additional energy is being consumed remains a mystery. The researchers suspect that fenoterol may increase energy consumption in other tissues, potentially including skeletal muscle or white fat. The findings also suggest that the biological mechanisms controlling brown fat in humans are more complex than previously thought. Analysis of human tissue indicates that fully activating brown fat may require the combined action of multiple receptors or biological signals rather than stimulating a single receptor. Understanding these mechanisms could open new possibilities for treating obesity. Current weight loss medications work by reducing appetite. However, as people shed pounds, their bodies often compensate by burning fewer calories. A treatment that simultaneously reduces appetite and increases calorie burning could help counteract this metabolic adaptation. \"Ideally, we could combine a reduction in appetite with an increase in energy expenditure,\" says Betz. \"But first we need a better understanding of how brown adipose tissue is regulated.\" Materials provided by University of Basel . Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
-   "doi": [
-    "10.1016/j.cmet.2026.07.012"
-   ],
-   "journal_ref": "Journal Reference : Laila Maria Füchtbauer, Jaël Rut Senn, Carole Stéphanie Baumann, Anninja Lea Isenrich, Taylah Lea Gaynor, Rahel Schläfli, Anand Kumar Sharma, Carla Horvath, Claudia Irene Maushart, Adhideb Ghosh, Kirsi A. Virtanen, Tobias Fromme, Alin Chirindel, Damian Wild, Søren Nielsen, Christian Wolfrum, Matthias Johannes Betz. Beta2-adrenergic stimulation by fenoterol increases energy expe",
-   "facts": [
-    "A research team led by Professor Matthias Betz at the University of Basel and University Hospital Basel examined whether activating a specific receptor, known as the beta2 adrenergic receptor, could stimulate brown fat in humans.",
-    "Drug Boosts Calorie Burning Without Clear Brown Fat Activation To investigate, the researchers conducted two experiments involving 11 healthy volunteers.",
-    "They compared the effects of mild cold exposure with those of fenoterol, a medication that stimulates beta2 adrenergic receptors."
-   ],
-   "sample": [
-    "11 volunteers"
    ]
   },
   {
@@ -215,6 +218,17 @@
    "date": "2026-11-29",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-11-30",
+   "text": "Unusual stones, fossils, and ancient flint tools unearthed at prehistoric sites in Israel may hold clues to the evolution of the human mind. Researchers propose that early humans collected these objects as personal keepsakes, using them to recall meaningful experiences and potentially influencing the development of personal memory and our sense of identity. Picking up a colorful seashell during a trip to the beach or bringing home an unusual stone from a hike is a familiar human impulse. Although such objects may have little practical or monetary value, they can evoke vivid memories of people, places, and experiences. But how far back does this behavior stretch in human history? New research from Tel Aviv University suggests that humans may have been collecting souvenirs as early as 500,000 years ago, and that this habit could have played an important role in the evolution of memory. The research was led by Dr. Yoav Ram of the School of Zoology, Wise Faculty of Life Science, Prof. Ran Barkai, and Dr. Ella Assaf of the Department of Archaeology, Entin Faculty of Humanities, at Tel Aviv University. They collaborated with Prof. Liad Mudrik of the School of Psychological Sciences, Gordon Faculty of Social Sciences, and Dr. Bar Efrati of Oxford University. Their findings were published in the journal Evolutionary Anthropology . Drawing on evidence from archaeology, evolutionary theory, psychology, and neuroscience, the researchers examined a curious aspect of prehistoric human behavior. Early humans sometimes went to the trouble of gathering, transporting, and retaining objects that appeared to serve no practical function. The team suggests that these items may instead have held personal significance, acting as tangible reminders of past experiences or places their owners had visited. Evidence for this behavior comes from several archaeological sites across Israel that date back hundreds of thousands of years. At Qesem Cave, archaeologists uncovered small, colorful pebbles that had been brought there from different locations, despite having no identifiable practical use. Discoveries in the Sakhnin Valley offer another intriguing example. Early humans crafted handaxes from flint containing fossils or distinctive geological features. In some instances, the tools were shaped in ways that left these unusual features intact at their center, allowing them to remain visible and accessible to touch. Archaeologists also found much older flint tools at Revadim, Jaljulia, and Qesem Cave that prehistoric humans had retrieved after their surfaces had already been altered by age. Although some of the tools had been sharpened again, much of their original surface and evidence of earlier craftsmanship remained intact. The researchers propose that these signs of age may have been part of what made the objects valuable to their collectors. Their appearance effectively preserved a record of their past. The researchers suggest that bringing an object home from a particular location could have provided early humans with a physical cue for recalling a personal experience. Sensory details, such as the object's color, shape, and texture, might also have helped people recognize whether a memory came from something they had personally experienced, something another person had told them, or something they had imagined. Unlike many everyday objects, a keepsake can hold meaning that is unique to its owner. It is also portable and can be shared with others. Showing someone an object associated with a past experience may have lent additional credibility to the owner's account of what happened. The ability to accurately recall personal experiences has considerable social value. Remembering previous encounters, alliances, exchanges of gifts, shared responsibilities, and rights to particular locations can help people navigate complex social relationships. Dependable personal memories can also promote cooperation, sustain relationships, and build trust among members of a community. Across many generations, the researchers propose, the practice of collecting and using keepsakes may have created evolutionary pressures favoring brain mechanisms that help people identify where their memories came from and assess how reliable they are. This interaction between the physical objects humans collected and the biological processes occurring in their brains may have contributed to the development of autobiographical memory. This form of memory allows us to recall events from our own lives and connect them into an ongoing personal narrative. It is a fundamental part of how we understand who we are and how our identities develop over time. Why might humans have begun collecting meaningful objects during this particular period? Prof. Barkai suggests that the behavior could have developed in response to major environmental changes that forced early humans to adapt their hunting strategies and explore different landscapes. \"The disappearance of large animals, particularly elephants, required early humans to develop new hunting methods and become familiar with hunting grounds inhabited by animals such as fallow deer and wild cattle. Objects taken from these places may have helped them maintain a personal connection with the places that would henceforth provide their livelihood.\" Under this hypothesis, objects gathered from important hunting locations may have helped early humans preserve memories of places that were increasingly essential to their survival. The authors caution that their proposed explanation remains a hypothesis. The archaeological discoveries do not establish that every unusual pebble, fossil, or ancient tool was deliberately kept as a souvenir. However, the archaeological record points to a remarkably long history of humans collecting and retaining objects that may have been associated with personal memories, extending from roughly half a million years ago to the present day. Given the persistence of this behavior, the researchers argue that collecting meaningful objects may have been more than a simple pastime. It could have played a part in shaping human cognition over the course of our evolution. Dr. Ram concludes: \"When early humans brought a colorful stone or an old tool they had found in the landscape back to their cave, that object may have helped them remember a significant event or encounter for the rest of their lives. In this way, keepsakes may have become a kind of 'external memory device,' supporting the evolution of brain mechanisms responsible for autobiographical memory, which is so characteristic of us as humans and so important in shaping our identity.\" Materials provided by Tel-Aviv University . Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
+   "facts": [
+    "New research from Tel Aviv University suggests that humans may have been collecting souvenirs as early as 500,000 years ago, and that this habit could have played an important role in the evolution of memory.",
+    "However, the archaeological record points to a remarkably long history of humans collecting and retaining objects that may have been associated with personal memories, extending from roughly half a million years ago to the present day."
+   ],
+   "doi": [
+    "10.1002/evan.70051"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Ran Barkai, Ella Assaf, Bar Efrati, Tal Simon, Liad Mudrik, Yoav Ram. Homo Memorabiliaxis: Souvenirs and the Evolution of Autobiographical Memory and Self . Evolutionary Anthropology: Issues, News, and Reviews , 2026; 35 (4) DOI: 10.1002/evan.70051",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -228,17 +242,7 @@
     "형식 CUT",
     "훅: strange",
     "생활소재: memory"
-   ],
-   "text": "Unusual stones, fossils, and ancient flint tools unearthed at prehistoric sites in Israel may hold clues to the evolution of the human mind. Researchers propose that early humans collected these objects as personal keepsakes, using them to recall meaningful experiences and potentially influencing the development of personal memory and our sense of identity. Picking up a colorful seashell during a trip to the beach or bringing home an unusual stone from a hike is a familiar human impulse. Although such objects may have little practical or monetary value, they can evoke vivid memories of people, places, and experiences. But how far back does this behavior stretch in human history? New research from Tel Aviv University suggests that humans may have been collecting souvenirs as early as 500,000 years ago, and that this habit could have played an important role in the evolution of memory. The research was led by Dr. Yoav Ram of the School of Zoology, Wise Faculty of Life Science, Prof. Ran Barkai, and Dr. Ella Assaf of the Department of Archaeology, Entin Faculty of Humanities, at Tel Aviv University. They collaborated with Prof. Liad Mudrik of the School of Psychological Sciences, Gordon Faculty of Social Sciences, and Dr. Bar Efrati of Oxford University. Their findings were published in the journal Evolutionary Anthropology . Drawing on evidence from archaeology, evolutionary theory, psychology, and neuroscience, the researchers examined a curious aspect of prehistoric human behavior. Early humans sometimes went to the trouble of gathering, transporting, and retaining objects that appeared to serve no practical function. The team suggests that these items may instead have held personal significance, acting as tangible reminders of past experiences or places their owners had visited. Evidence for this behavior comes from several archaeological sites across Israel that date back hundreds of thousands of years. At Qesem Cave, archaeologists uncovered small, colorful pebbles that had been brought there from different locations, despite having no identifiable practical use. Discoveries in the Sakhnin Valley offer another intriguing example. Early humans crafted handaxes from flint containing fossils or distinctive geological features. In some instances, the tools were shaped in ways that left these unusual features intact at their center, allowing them to remain visible and accessible to touch. Archaeologists also found much older flint tools at Revadim, Jaljulia, and Qesem Cave that prehistoric humans had retrieved after their surfaces had already been altered by age. Although some of the tools had been sharpened again, much of their original surface and evidence of earlier craftsmanship remained intact. The researchers propose that these signs of age may have been part of what made the objects valuable to their collectors. Their appearance effectively preserved a record of their past. The researchers suggest that bringing an object home from a particular location could have provided early humans with a physical cue for recalling a personal experience. Sensory details, such as the object's color, shape, and texture, might also have helped people recognize whether a memory came from something they had personally experienced, something another person had told them, or something they had imagined. Unlike many everyday objects, a keepsake can hold meaning that is unique to its owner. It is also portable and can be shared with others. Showing someone an object associated with a past experience may have lent additional credibility to the owner's account of what happened. The ability to accurately recall personal experiences has considerable social value. Remembering previous encounters, alliances, exchanges of gifts, shared responsibilities, and rights to particular locations can help people navigate complex social relationships. Dependable personal memories can also promote cooperation, sustain relationships, and build trust among members of a community. Across many generations, the researchers propose, the practice of collecting and using keepsakes may have created evolutionary pressures favoring brain mechanisms that help people identify where their memories came from and assess how reliable they are. This interaction between the physical objects humans collected and the biological processes occurring in their brains may have contributed to the development of autobiographical memory. This form of memory allows us to recall events from our own lives and connect them into an ongoing personal narrative. It is a fundamental part of how we understand who we are and how our identities develop over time. Why might humans have begun collecting meaningful objects during this particular period? Prof. Barkai suggests that the behavior could have developed in response to major environmental changes that forced early humans to adapt their hunting strategies and explore different landscapes. \"The disappearance of large animals, particularly elephants, required early humans to develop new hunting methods and become familiar with hunting grounds inhabited by animals such as fallow deer and wild cattle. Objects taken from these places may have helped them maintain a personal connection with the places that would henceforth provide their livelihood.\" Under this hypothesis, objects gathered from important hunting locations may have helped early humans preserve memories of places that were increasingly essential to their survival. The authors caution that their proposed explanation remains a hypothesis. The archaeological discoveries do not establish that every unusual pebble, fossil, or ancient tool was deliberately kept as a souvenir. However, the archaeological record points to a remarkably long history of humans collecting and retaining objects that may have been associated with personal memories, extending from roughly half a million years ago to the present day. Given the persistence of this behavior, the researchers argue that collecting meaningful objects may have been more than a simple pastime. It could have played a part in shaping human cognition over the course of our evolution. Dr. Ram concludes: \"When early humans brought a colorful stone or an old tool they had found in the landscape back to their cave, that object may have helped them remember a significant event or encounter for the rest of their lives. In this way, keepsakes may have become a kind of 'external memory device,' supporting the evolution of brain mechanisms responsible for autobiographical memory, which is so characteristic of us as humans and so important in shaping our identity.\" Materials provided by Tel-Aviv University . Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
-   "doi": [
-    "10.1002/evan.70051"
-   ],
-   "journal_ref": "Journal Reference : Ran Barkai, Ella Assaf, Bar Efrati, Tal Simon, Liad Mudrik, Yoav Ram. Homo Memorabiliaxis: Souvenirs and the Evolution of Autobiographical Memory and Self . Evolutionary Anthropology: Issues, News, and Reviews , 2026; 35 (4) DOI: 10.1002/evan.70051",
-   "facts": [
-    "New research from Tel Aviv University suggests that humans may have been collecting souvenirs as early as 500,000 years ago, and that this habit could have played an important role in the evolution of memory.",
-    "However, the archaeological record points to a remarkably long history of humans collecting and retaining objects that may have been associated with personal memories, extending from roughly half a million years ago to the present day."
-   ],
-   "sample": []
+   ]
   },
   {
    "title": "DNA’s secret sunscreen may have helped life survive on early Earth",
@@ -248,6 +252,14 @@
    "date": "2026-11-22",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-11-23",
+   "text": "How did life emerge and survive on Earth when the planet was exposed to extreme conditions? Scientists have spent decades trying to answer this fundamental question, including how the earliest biological systems endured an environment that would have been dangerous to many living organisms today. Researchers at Texas A&M University are now using advanced techniques that study how molecules interact with light to investigate a surprising clue about the evolution of DNA. Their findings could help explain how early genetic material survived intense ultraviolet radiation from the Sun. The research was led by Dr. Peter Rentzepis, a professor in the university's Department of Electrical and Computer Engineering, along with research assistants Keyvan Khosh Abady and Negar Karpourazar. Their study, published in the Proceedings of the National Academy of Sciences (PNAS) , provides new insight into a longstanding mystery surrounding molecular evolution and the origins of life. One of the major changes in the evolution of genetic systems involved the transition from RNA, which is typically a single-stranded molecule, to DNA as the primary means of storing genetic information. An important difference between the two molecules is that DNA uses a chemical building block called thymine in place of uracil, which is found in RNA. This substitution has puzzled researchers for decades. Thymine is more susceptible to certain forms of ultraviolet (UV) damage, making its adoption seem like an evolutionary disadvantage. The problem would have been especially significant on early Earth, before a protective ozone layer developed and shielded the planet's surface from much of the Sun's harmful radiation. Why would evolution favor a component that appeared to make genetic material more vulnerable under such harsh conditions? Rentzepis and his colleagues set out to investigate whether thymine might offer an advantage that had previously been overlooked. To explore this possibility, the researchers exposed thymine and uracil to carefully controlled UV radiation intended to reproduce conditions on primordial Earth. They analyzed the molecules using biophotonics, a field that examines biological materials through their interactions with light. Their experiments employed several techniques, including absorption, fluorescence, and Raman spectroscopy. The results revealed an unexpected possibility. Although thymine can be vulnerable to UV radiation, it appears to favor types of molecular damage that are more readily reversed. This suggests that an important advantage of thymine may lie not in preventing damage, but in limiting its consequences and making recovery easier. \"We found that thymine tends to direct UV damage into a more reversible form, suggesting that early genetic molecules may have survived intense sunlight not by avoiding damage, but by controlling it and making it easier to self-repair,\" said Khosh Abady. \"In that sense, thymine may have acted as a molecular sunscreen, absorbing harmful UV energy and keeping the damage confined to the genetic bases rather than allowing it to harm more vulnerable parts of the molecule.\" This finding offers a possible explanation for why thymine became a fundamental component of DNA despite its apparent weakness. By concentrating UV damage in parts of the molecule where it could be more easily reversed, thymine may have helped protect the integrity of early genetic systems. The discovery also suggests that surviving the extreme conditions of early Earth may have depended on more than simply resisting environmental threats. The ability to manage and recover from damage could have played an important role in the evolution of the molecular systems that eventually supported life. Beyond its implications for understanding life's beginnings, the research could have practical applications in several scientific and technological fields. The team established a new set of reference measurements describing how these molecules respond to light. These measurements could eventually help researchers identify harmful microorganisms more efficiently and assess the effectiveness of systems that use UV radiation to disinfect water and other materials. \"The distinct spectral signatures we measured could support applications in faster, more sensitive pathogen detection and in monitoring whether UV disinfection has effectively inactivated microorganisms, particularly in water-treatment systems,\" said Khosh Abady. These potential applications demonstrate how investigating fundamental questions about molecular evolution can also provide tools for addressing modern challenges in health and environmental safety. With these findings in hand, Rentzepis and his team plan to investigate an even earlier chapter in life's history. Their next goal is to understand the forces and chemical processes that brought thymine, uracil, and other essential components of primitive genetic systems together. A central question is whether these ingredients originated entirely on Earth or whether some arrived from beyond our planet. Meteorites may have delivered organic compounds that later became incorporated into the chemical systems from which life developed. \"We hope to explore whether life's chemical building blocks formed and assembled entirely on Earth or whether some were delivered to our planet from elsewhere by meteorites and later incorporated into early genetic systems,\" said Khosh Abady. \"We are grateful to Texas A&M University and our research sponsors for supporting this work and enabling us to explore fundamental questions about life's origins.\" By examining how DNA's molecular components respond to radiation and how those components may have first assembled, the researchers hope to uncover more of the chemical history that made life on Earth possible. Materials provided by Texas A&M University . Original written by Amy Leifeste. Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
+   "facts": [],
+   "doi": [
+    "10.1073/pnas.2615278123"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Keyvan Khosh Abady, Negar Karpourazar, Peter M. Rentzepis. UV photodamage pathways and the evolutionary selection of thymine over uracil in early genetic systems . Proceedings of the National Academy of Sciences , 2026; 123 (33) DOI: 10.1073/pnas.2615278123",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -259,14 +271,7 @@
    "score": 6,
    "why": [
     "훅: surpris, mystery, secret"
-   ],
-   "text": "How did life emerge and survive on Earth when the planet was exposed to extreme conditions? Scientists have spent decades trying to answer this fundamental question, including how the earliest biological systems endured an environment that would have been dangerous to many living organisms today. Researchers at Texas A&M University are now using advanced techniques that study how molecules interact with light to investigate a surprising clue about the evolution of DNA. Their findings could help explain how early genetic material survived intense ultraviolet radiation from the Sun. The research was led by Dr. Peter Rentzepis, a professor in the university's Department of Electrical and Computer Engineering, along with research assistants Keyvan Khosh Abady and Negar Karpourazar. Their study, published in the Proceedings of the National Academy of Sciences (PNAS) , provides new insight into a longstanding mystery surrounding molecular evolution and the origins of life. One of the major changes in the evolution of genetic systems involved the transition from RNA, which is typically a single-stranded molecule, to DNA as the primary means of storing genetic information. An important difference between the two molecules is that DNA uses a chemical building block called thymine in place of uracil, which is found in RNA. This substitution has puzzled researchers for decades. Thymine is more susceptible to certain forms of ultraviolet (UV) damage, making its adoption seem like an evolutionary disadvantage. The problem would have been especially significant on early Earth, before a protective ozone layer developed and shielded the planet's surface from much of the Sun's harmful radiation. Why would evolution favor a component that appeared to make genetic material more vulnerable under such harsh conditions? Rentzepis and his colleagues set out to investigate whether thymine might offer an advantage that had previously been overlooked. To explore this possibility, the researchers exposed thymine and uracil to carefully controlled UV radiation intended to reproduce conditions on primordial Earth. They analyzed the molecules using biophotonics, a field that examines biological materials through their interactions with light. Their experiments employed several techniques, including absorption, fluorescence, and Raman spectroscopy. The results revealed an unexpected possibility. Although thymine can be vulnerable to UV radiation, it appears to favor types of molecular damage that are more readily reversed. This suggests that an important advantage of thymine may lie not in preventing damage, but in limiting its consequences and making recovery easier. \"We found that thymine tends to direct UV damage into a more reversible form, suggesting that early genetic molecules may have survived intense sunlight not by avoiding damage, but by controlling it and making it easier to self-repair,\" said Khosh Abady. \"In that sense, thymine may have acted as a molecular sunscreen, absorbing harmful UV energy and keeping the damage confined to the genetic bases rather than allowing it to harm more vulnerable parts of the molecule.\" This finding offers a possible explanation for why thymine became a fundamental component of DNA despite its apparent weakness. By concentrating UV damage in parts of the molecule where it could be more easily reversed, thymine may have helped protect the integrity of early genetic systems. The discovery also suggests that surviving the extreme conditions of early Earth may have depended on more than simply resisting environmental threats. The ability to manage and recover from damage could have played an important role in the evolution of the molecular systems that eventually supported life. Beyond its implications for understanding life's beginnings, the research could have practical applications in several scientific and technological fields. The team established a new set of reference measurements describing how these molecules respond to light. These measurements could eventually help researchers identify harmful microorganisms more efficiently and assess the effectiveness of systems that use UV radiation to disinfect water and other materials. \"The distinct spectral signatures we measured could support applications in faster, more sensitive pathogen detection and in monitoring whether UV disinfection has effectively inactivated microorganisms, particularly in water-treatment systems,\" said Khosh Abady. These potential applications demonstrate how investigating fundamental questions about molecular evolution can also provide tools for addressing modern challenges in health and environmental safety. With these findings in hand, Rentzepis and his team plan to investigate an even earlier chapter in life's history. Their next goal is to understand the forces and chemical processes that brought thymine, uracil, and other essential components of primitive genetic systems together. A central question is whether these ingredients originated entirely on Earth or whether some arrived from beyond our planet. Meteorites may have delivered organic compounds that later became incorporated into the chemical systems from which life developed. \"We hope to explore whether life's chemical building blocks formed and assembled entirely on Earth or whether some were delivered to our planet from elsewhere by meteorites and later incorporated into early genetic systems,\" said Khosh Abady. \"We are grateful to Texas A&M University and our research sponsors for supporting this work and enabling us to explore fundamental questions about life's origins.\" By examining how DNA's molecular components respond to radiation and how those components may have first assembled, the researchers hope to uncover more of the chemical history that made life on Earth possible. Materials provided by Texas A&M University . Original written by Amy Leifeste. Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
-   "doi": [
-    "10.1073/pnas.2615278123"
-   ],
-   "journal_ref": "Journal Reference : Keyvan Khosh Abady, Negar Karpourazar, Peter M. Rentzepis. UV photodamage pathways and the evolutionary selection of thymine over uracil in early genetic systems . Proceedings of the National Academy of Sciences , 2026; 123 (33) DOI: 10.1073/pnas.2615278123",
-   "facts": [],
-   "sample": []
+   ]
   },
   {
    "title": "A mysterious gap hints at black holes born from stars that never exploded",
@@ -276,24 +281,7 @@
    "date": "2026-11-22",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-11-23",
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261121221126.htm"
-   ],
-   "format": "PRESS",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 PRESS",
-    "훅: surpris"
-   ],
    "text": "The biggest stars in the universe often end their lives in spectacular explosions called supernovae, hurling enormous amounts of material into space. Their remaining cores collapse under gravity, forming neutron stars or, in some cases, black holes. But scientists have long suspected that some massive stars meet a very different fate. Instead of exploding, they may collapse directly into neutron stars or black holes, effectively disappearing without a bang. New research led by Caltech has uncovered intriguing evidence that this quieter form of stellar death may help explain the origins of many black holes. Using gravitational wave observations from the LIGO, Virgo, and KAGRA detector network, researchers identified patterns suggesting that a distinct population of black holes could have formed from stars that never went supernova. Although the findings do not directly confirm the existence of these failed supernovae, they closely match theoretical predictions about how such black holes should be distributed. The discoveries build on a decade of gravitational wave astronomy. LIGO, the Laser Interferometer Gravitational-wave Observatory, is funded by the National Science Foundation (NSF) and operates detectors in Louisiana and Washington. In 2015, the observatory made history by directly detecting gravitational waves for the first time. These tiny disturbances in spacetime were generated by two black holes colliding. Since then, LIGO has teamed up with the Virgo observatory in Italy and the Kamioka Gravitational-wave Detector (KAGRA) in Japan. Together, the network has recorded more than 300 black hole collisions. \"A vast majority of the merging black holes in the universe are about 10 times the mass of our Sun,\" says LIGO team member Katerina Chatziioannou, a Caltech physics professor and William H. Hurt Scholar. \"Our data are showing that this group of black holes may have a common origin -- they may be a distinct subpopulation that failed to go supernova. These results represent a connection between the gravitational-wave data and underlying astrophysics we are trying to extract.\" Chatziioannou led the study, which was published in Physical Review D . The lead author, Isaac Legred (PhD '25), is now a postdoctoral researcher at the University of Illinois Urbana-Champaign and completed the work while at Caltech. Jacob Golomb (PhD '25), a former member of Chatziioannou's research group who now works at Asari AI, also contributed to the research. Despite decades of investigation, astronomers have yet to confirm a specific case of a failed supernova. The theory, however, has a strong scientific foundation. Researchers have proposed that many merging black holes weighing approximately 10 times as much as the Sun may have originated from stars that collapsed without exploding. In these mergers, either the heavier black hole or both black holes could have formed through this process. The Caltech team set out to determine whether existing gravitational wave observations supported that possibility. To investigate, the scientists examined the masses of black holes involved in 257 mergers detected by the LIGO, Virgo, and KAGRA network during the past decade. A striking pattern emerged. Black holes weighing roughly 10 times the mass of the Sun were exceptionally common, appearing in about three-quarters of the merger sample. Even more surprisingly, the researchers identified a noticeable shortage of black holes weighing between 12 and 16 solar masses. This was the first time such a distinct gap had been found in the mass distribution, raising new questions about what determines the sizes of black holes when they form. \"We see 10 solar-mass black holes merging all the time,\" Legred says. \"But why are, say, 14 solar-mass black holes so rare? The gap we see in the distribution of masses indicates there may be a special cocktail of internal physics that goes into forming the abundance of 10 solar-mass black holes.\" The researchers also examined how quickly the black holes rotate, since their spin rates can preserve clues about the conditions under which they formed. They found that black holes near 10 solar masses tended to have spin rates concentrated within a smaller range than those of the broader black hole population (the spins are also influenced by how the black holes formed). Taken together, the unusual concentration of black hole masses, the scarcity of objects in the 12 to 16 solar mass range, and the similarities in their rotation suggest that these black holes may belong to a distinct population with a shared formation history. One possible explanation is that many originated when massive stars collapsed directly into black holes without producing supernova explosions. Finding stars that disappear without exploding presents a major challenge for astronomers. Ordinary supernovae produce brilliant flashes that can be detected across enormous cosmic distances. Failed supernovae, by contrast, may leave little visible evidence of what happened, making it difficult to identify them through conventional observations. \"We can look up at the sky and try to study historical records of massive stars that failed to explode, but it's challenging because they just vanish without exploding, leaving a dark patch of sky,\" Legred says. \"With this study, we show the gravitational-wave data are consistent with most binary black holes forming from a very special kind of failed supernova, but more research is needed. Black holes are born in some of the most extreme environments in the universe, so the prospect of better understanding their formation is very exciting.\" By studying the gravitational waves released when black holes merge, scientists can investigate the origins of objects whose formation may have produced little or no visible explosion. The new findings provide another piece of evidence that massive stars can follow different paths at the ends of their lives, potentially revealing how a substantial fraction of the universe's black holes came into existence. The research, titled \"Low-mass failed supernovae and the 10 solar-mass peak in the merging black hole mass distribution,\" received funding from the National Science Foundation, the U.S. Department of Energy, and the Simons Foundation. LIGO is operated by Caltech and MIT. Materials provided by California Institute of Technology . Original written by Whitney Clavin. Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
-   "doi": [
-    "10.1103/mnzq-w1b5"
-   ],
-   "journal_ref": "Journal Reference : Isaac Legred, Jacob Golomb, Katerina Chatziioannou. Low-mass failed supernovae and the 10M⊙ peak in the merging black hole mass distribution . Physical Review D , 2026; 114 (10) DOI: 10.1103/mnzq-w1b5",
    "facts": [
     "In 2015, the observatory made history by directly detecting gravitational waves for the first time.",
     "Together, the network has recorded more than 300 black hole collisions.",
@@ -306,7 +294,25 @@
     "Even more surprisingly, the researchers identified a noticeable shortage of black holes weighing between 12 and 16 solar masses.",
     "\"We see 10 solar-mass black holes merging all the time,\" Legred says."
    ],
-   "sample": []
+   "doi": [
+    "10.1103/mnzq-w1b5"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Isaac Legred, Jacob Golomb, Katerina Chatziioannou. Low-mass failed supernovae and the 10M⊙ peak in the merging black hole mass distribution . Physical Review D , 2026; 114 (10) DOI: 10.1103/mnzq-w1b5",
+   "catch_extra": [],
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261121221126.htm"
+   ],
+   "format": "PRESS",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 PRESS",
+    "훅: surpris"
+   ]
   },
   {
    "title": "Alzheimer’s breakthrough exposes a hidden flaw in the brain’s cleanup system",
@@ -316,6 +322,25 @@
    "date": "2026-11-22",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-11-23",
+   "text": "A gene that helps the brain contain harmful protein buildup may play a crucial role in Alzheimer's disease. Researchers at UVA Health have discovered that when this gene stops functioning properly, the brain's natural defenses become less effective, allowing toxic plaques to accumulate more rapidly. The findings could point toward new ways to detect, treat, or potentially prevent the disease. The research, led by John Lukens, PhD, focused on a gene called CASS4 , which previous studies had repeatedly linked to an increased risk of Alzheimer's. Until now, however, scientists knew little about what the gene actually does. The team discovered that CASS4 helps regulate microglia, specialized immune cells that act as the brain's cleanup and defense system. When the gene's activity was disrupted, these cells struggled to respond to harmful plaques. They also became much less effective at containing and compacting the toxic material, allowing the plaques to expand and spread more aggressively. \"These findings break new ground in our understanding of how this genetic risk factor contributes to Alzheimer's disease,\" said Lukens, director of UVA's Harrison Family Translational Research Center in Alzheimer's and Neurodegenerative Diseases. \"Our work further suggests that defective CASS4 activity may serve as an early-onset biomarker to detect Alzheimer's and that therapeutic strategies which boost its function may offer a much-needed approach to treat this devastating brain disease.\" More than 6 million Americans are living with Alzheimer's, a progressive disease that gradually damages memory and thinking abilities. As the condition advances, people can lose the ability to recognize even their closest family members, including their own children. Alzheimer's is the sixth-leading cause of death in the United States, according to the figures cited by the researchers. Two major changes in the brain are associated with the disease. One is the accumulation of amyloid-beta plaques, sticky deposits of protein that collect between nerve cells. The other is the formation of twisted tangles of a protein called tau. Both are hallmarks of Alzheimer's, but growing evidence suggests that the brain's immune system, particularly its microglia, also plays an important role in how the disease develops. Microglia normally help protect the brain by responding to threats and managing harmful material. When amyloid-beta plaques appear, these immune cells can surround them with protective barriers and compress the deposits into smaller, more tightly packed structures. This containment process helps limit the damage the plaques can cause to surrounding brain tissue. The UVA researchers found that CASS4 is important for maintaining this protective response. When the gene was disrupted in laboratory mice, microglia became less capable of controlling amyloid-beta plaques. As a result, the plaques accumulated more rapidly, nearby nerve cells called neurons suffered damage, and the animals experienced worsening cognitive function. \"Despite CASS4 being an Alzheimer's risk gene, really nothing is known about what this gene does or how it affects the brain during disease. Our lab sought to address this major knowledge gap with this paper,\" said Addie Walsh, UVA physiology graduate student and first author of the paper. \"These are important findings because they give us new insight into how this understudied AD risk gene functions in the brain and suggest that CASS4 may normally help microglia respond to amyloid pathology.\" The researchers also discovered that losing CASS4 set off a series of changes in the activity of other genes. These widespread effects could have implications beyond Alzheimer's, potentially helping explain biological processes involved in other neurodegenerative diseases, which progressively damage nerve cells. One of the most significant findings was where CASS4 appears to exert its influence. Scientists had previously suspected that the gene contributed to Alzheimer's primarily through its effects on neurons, the cells responsible for transmitting information throughout the brain. Instead, the new research indicates that its main role is in the immune system. That distinction could be important for developing future treatments. Rather than focusing exclusively on neurons or the proteins that accumulate in Alzheimer's, researchers may be able to strengthen the immune cells that help protect the brain from those deposits. The UVA team believes that increasing CASS4 activity or improving microglial function could eventually offer ways to slow or prevent the disease. \"We are now actively exploring potential roles for CASS4 in multiple other neurodegenerative disorders and developing novel strategies to therapeutically target it,\" said Lukens, of the Department of Neuroscience at the University of Virginia School of Medicine. \"Many in the field initially presumed that CASS4 was likely functioning in neurons to influence Alzheimer's. Our findings shift this paradigm by proving that CASS4 predominantly acts through the immune system. This is particularly exciting, as it has only been in recent years that immune-targeting strategies have been considered for the treatment of neurodegenerative diseases, and this remains an untapped therapeutic avenue with tremendous potential.\" The findings suggest that the brain's immune defenses may offer an important opportunity for future Alzheimer's therapies. They also raise the possibility that defective CASS4 activity could eventually serve as an early warning sign of the disease, potentially helping doctors identify people at risk before more serious symptoms develop. However, these possibilities remain to be tested. The experiments showing increased plaque buildup, neuronal damage, and cognitive decline were conducted in mice. Further research will be needed to determine whether targeting CASS4 can produce similar protective effects in humans. The work is part of a broader effort at UVA to translate laboratory discoveries into treatments for serious diseases. Lukens leads the Harrison Family Translational Research Center in Alzheimer's and Neurodegenerative Diseases, which operates within UVA's newly established Paul and Diane Manning Institute of Biotechnology. The institute was created to accelerate the development of medicines and other therapies for complex medical conditions using advances from UVA's biomedical research programs. Lukens is also a member of UVA's Center for Brain Immunology and Glia (BIG Center), which studies the roles of immune cells and other supporting cells in brain health and disease. Walsh, meanwhile, is preparing to continue her research into the brain's immune system in a new position. \"I will be heading to Boston at the end of the year to start my postdoctoral research with the Neurodegeneration Team at the pharmaceutical company Novartis,\" she said. \"I am looking forward to continuing to study microglia in neurodegeneration.\" The research was published in the Journal of Experimental Medicine . The authors are Adeline E. Walsh, Benjamin A. Davis, Joshua D. Samuels, William A. Mills III, Jessica M. Thanos, Alexis M. Johnson, Katelyn A. Moore, Michael A. Puchalski, Eric J. Steacy, Benjamin W. Wendell, Amélie Daugherty-Lopès, Adrian A. Shimpi, Ukpong B. Eyo and Lukens. The researchers reported having no financial interest in the work. Among the contributors is Davis, a fourth-year biology student at UVA, who says participating in scientific research has helped shape his approach to problem-solving and his plans for a career in medicine. \"I think that undergraduate research develops a kind of critical thinking that is difficult to cultivate inside a classroom,\" he said. \"My experience with research has taught me to approach questions systematically and never assume there will be a clear answer. As I prepare to apply to medical school, I know these experiences will shape how I approach clinical care and the br",
+   "facts": [
+    "The research, led by John Lukens, PhD, focused on a gene called CASS4 , which previous studies had repeatedly linked to an increased risk of Alzheimer's.",
+    "The team discovered that CASS4 helps regulate microglia, specialized immune cells that act as the brain's cleanup and defense system.",
+    "\"Our work further suggests that defective CASS4 activity may serve as an early-onset biomarker to detect Alzheimer's and that therapeutic strategies which boost its function may offer a much-needed approach to treat this devastating brain disease.\" More than 6 million Americans are living with Alzheimer's, a progressive disease that gradually damages memory and thinking abilities.",
+    "The UVA researchers found that CASS4 is important for maintaining this protective response.",
+    "\"Despite CASS4 being an Alzheimer's risk gene, really nothing is known about what this gene does or how it affects the brain during disease.",
+    "\"These are important findings because they give us new insight into how this understudied AD risk gene functions in the brain and suggest that CASS4 may normally help microglia respond to amyloid pathology.\" The researchers also discovered that losing CASS4 set off a series of changes in the activity of other genes.",
+    "One of the most significant findings was where CASS4 appears to exert its influence.",
+    "The UVA team believes that increasing CASS4 activity or improving microglial function could eventually offer ways to slow or prevent the disease.",
+    "\"We are now actively exploring potential roles for CASS4 in multiple other neurodegenerative disorders and developing novel strategies to therapeutically target it,\" said Lukens, of the Department of Neuroscience at the University of Virginia School of Medicine.",
+    "\"Many in the field initially presumed that CASS4 was likely functioning in neurons to influence Alzheimer's."
+   ],
+   "doi": [
+    "10.1084/jem.20260104"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Adeline E. Walsh, Benjamin A. Davis, Joshua D. Samuels, William A. Mills, Jessica M. Thanos, Alexis M. Johnson, Katelyn A. Moore, Michael A. Puchalski, Eric J. Steacy, Benjamin W. Wendell, Amélie Daugherty-Lopès, Adrian A. Shimpi, Ukpong B. Eyo, John R. Lukens. Alzheimer’s genetic risk factor CASS4 controls microglial focal adhesion biology and amyloidosis . Journal of Experime",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -332,25 +357,7 @@
    "why": [
     "형식 CUT",
     "생활소재: alzheimer, brain, mice"
-   ],
-   "text": "A gene that helps the brain contain harmful protein buildup may play a crucial role in Alzheimer's disease. Researchers at UVA Health have discovered that when this gene stops functioning properly, the brain's natural defenses become less effective, allowing toxic plaques to accumulate more rapidly. The findings could point toward new ways to detect, treat, or potentially prevent the disease. The research, led by John Lukens, PhD, focused on a gene called CASS4 , which previous studies had repeatedly linked to an increased risk of Alzheimer's. Until now, however, scientists knew little about what the gene actually does. The team discovered that CASS4 helps regulate microglia, specialized immune cells that act as the brain's cleanup and defense system. When the gene's activity was disrupted, these cells struggled to respond to harmful plaques. They also became much less effective at containing and compacting the toxic material, allowing the plaques to expand and spread more aggressively. \"These findings break new ground in our understanding of how this genetic risk factor contributes to Alzheimer's disease,\" said Lukens, director of UVA's Harrison Family Translational Research Center in Alzheimer's and Neurodegenerative Diseases. \"Our work further suggests that defective CASS4 activity may serve as an early-onset biomarker to detect Alzheimer's and that therapeutic strategies which boost its function may offer a much-needed approach to treat this devastating brain disease.\" More than 6 million Americans are living with Alzheimer's, a progressive disease that gradually damages memory and thinking abilities. As the condition advances, people can lose the ability to recognize even their closest family members, including their own children. Alzheimer's is the sixth-leading cause of death in the United States, according to the figures cited by the researchers. Two major changes in the brain are associated with the disease. One is the accumulation of amyloid-beta plaques, sticky deposits of protein that collect between nerve cells. The other is the formation of twisted tangles of a protein called tau. Both are hallmarks of Alzheimer's, but growing evidence suggests that the brain's immune system, particularly its microglia, also plays an important role in how the disease develops. Microglia normally help protect the brain by responding to threats and managing harmful material. When amyloid-beta plaques appear, these immune cells can surround them with protective barriers and compress the deposits into smaller, more tightly packed structures. This containment process helps limit the damage the plaques can cause to surrounding brain tissue. The UVA researchers found that CASS4 is important for maintaining this protective response. When the gene was disrupted in laboratory mice, microglia became less capable of controlling amyloid-beta plaques. As a result, the plaques accumulated more rapidly, nearby nerve cells called neurons suffered damage, and the animals experienced worsening cognitive function. \"Despite CASS4 being an Alzheimer's risk gene, really nothing is known about what this gene does or how it affects the brain during disease. Our lab sought to address this major knowledge gap with this paper,\" said Addie Walsh, UVA physiology graduate student and first author of the paper. \"These are important findings because they give us new insight into how this understudied AD risk gene functions in the brain and suggest that CASS4 may normally help microglia respond to amyloid pathology.\" The researchers also discovered that losing CASS4 set off a series of changes in the activity of other genes. These widespread effects could have implications beyond Alzheimer's, potentially helping explain biological processes involved in other neurodegenerative diseases, which progressively damage nerve cells. One of the most significant findings was where CASS4 appears to exert its influence. Scientists had previously suspected that the gene contributed to Alzheimer's primarily through its effects on neurons, the cells responsible for transmitting information throughout the brain. Instead, the new research indicates that its main role is in the immune system. That distinction could be important for developing future treatments. Rather than focusing exclusively on neurons or the proteins that accumulate in Alzheimer's, researchers may be able to strengthen the immune cells that help protect the brain from those deposits. The UVA team believes that increasing CASS4 activity or improving microglial function could eventually offer ways to slow or prevent the disease. \"We are now actively exploring potential roles for CASS4 in multiple other neurodegenerative disorders and developing novel strategies to therapeutically target it,\" said Lukens, of the Department of Neuroscience at the University of Virginia School of Medicine. \"Many in the field initially presumed that CASS4 was likely functioning in neurons to influence Alzheimer's. Our findings shift this paradigm by proving that CASS4 predominantly acts through the immune system. This is particularly exciting, as it has only been in recent years that immune-targeting strategies have been considered for the treatment of neurodegenerative diseases, and this remains an untapped therapeutic avenue with tremendous potential.\" The findings suggest that the brain's immune defenses may offer an important opportunity for future Alzheimer's therapies. They also raise the possibility that defective CASS4 activity could eventually serve as an early warning sign of the disease, potentially helping doctors identify people at risk before more serious symptoms develop. However, these possibilities remain to be tested. The experiments showing increased plaque buildup, neuronal damage, and cognitive decline were conducted in mice. Further research will be needed to determine whether targeting CASS4 can produce similar protective effects in humans. The work is part of a broader effort at UVA to translate laboratory discoveries into treatments for serious diseases. Lukens leads the Harrison Family Translational Research Center in Alzheimer's and Neurodegenerative Diseases, which operates within UVA's newly established Paul and Diane Manning Institute of Biotechnology. The institute was created to accelerate the development of medicines and other therapies for complex medical conditions using advances from UVA's biomedical research programs. Lukens is also a member of UVA's Center for Brain Immunology and Glia (BIG Center), which studies the roles of immune cells and other supporting cells in brain health and disease. Walsh, meanwhile, is preparing to continue her research into the brain's immune system in a new position. \"I will be heading to Boston at the end of the year to start my postdoctoral research with the Neurodegeneration Team at the pharmaceutical company Novartis,\" she said. \"I am looking forward to continuing to study microglia in neurodegeneration.\" The research was published in the Journal of Experimental Medicine . The authors are Adeline E. Walsh, Benjamin A. Davis, Joshua D. Samuels, William A. Mills III, Jessica M. Thanos, Alexis M. Johnson, Katelyn A. Moore, Michael A. Puchalski, Eric J. Steacy, Benjamin W. Wendell, Amélie Daugherty-Lopès, Adrian A. Shimpi, Ukpong B. Eyo and Lukens. The researchers reported having no financial interest in the work. Among the contributors is Davis, a fourth-year biology student at UVA, who says participating in scientific research has helped shape his approach to problem-solving and his plans for a career in medicine. \"I think that undergraduate research develops a kind of critical thinking that is difficult to cultivate inside a classroom,\" he said. \"My experience with research has taught me to approach questions systematically and never assume there will be a clear answer. As I prepare to apply to medical school, I know these experiences will shape how I approach clinical care and the br",
-   "doi": [
-    "10.1084/jem.20260104"
-   ],
-   "journal_ref": "Journal Reference : Adeline E. Walsh, Benjamin A. Davis, Joshua D. Samuels, William A. Mills, Jessica M. Thanos, Alexis M. Johnson, Katelyn A. Moore, Michael A. Puchalski, Eric J. Steacy, Benjamin W. Wendell, Amélie Daugherty-Lopès, Adrian A. Shimpi, Ukpong B. Eyo, John R. Lukens. Alzheimer’s genetic risk factor CASS4 controls microglial focal adhesion biology and amyloidosis . Journal of Experime",
-   "facts": [
-    "The research, led by John Lukens, PhD, focused on a gene called CASS4 , which previous studies had repeatedly linked to an increased risk of Alzheimer's.",
-    "The team discovered that CASS4 helps regulate microglia, specialized immune cells that act as the brain's cleanup and defense system.",
-    "\"Our work further suggests that defective CASS4 activity may serve as an early-onset biomarker to detect Alzheimer's and that therapeutic strategies which boost its function may offer a much-needed approach to treat this devastating brain disease.\" More than 6 million Americans are living with Alzheimer's, a progressive disease that gradually damages memory and thinking abilities.",
-    "The UVA researchers found that CASS4 is important for maintaining this protective response.",
-    "\"Despite CASS4 being an Alzheimer's risk gene, really nothing is known about what this gene does or how it affects the brain during disease.",
-    "\"These are important findings because they give us new insight into how this understudied AD risk gene functions in the brain and suggest that CASS4 may normally help microglia respond to amyloid pathology.\" The researchers also discovered that losing CASS4 set off a series of changes in the activity of other genes.",
-    "One of the most significant findings was where CASS4 appears to exert its influence.",
-    "The UVA team believes that increasing CASS4 activity or improving microglial function could eventually offer ways to slow or prevent the disease.",
-    "\"We are now actively exploring potential roles for CASS4 in multiple other neurodegenerative disorders and developing novel strategies to therapeutically target it,\" said Lukens, of the Department of Neuroscience at the University of Virginia School of Medicine.",
-    "\"Many in the field initially presumed that CASS4 was likely functioning in neurons to influence Alzheimer's."
-   ],
-   "sample": []
+   ]
   },
   {
    "title": "Common medications may secretly rewire your gut, with effects lasting for years",
@@ -443,24 +450,7 @@
    "date": "2026-11-23",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-11-24",
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261121221122.htm"
-   ],
-   "format": "PRESS",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 PRESS",
-    "훅: surpris"
-   ],
    "text": "A deadly form of blood cancer may begin taking shape more than 50 years before a person is diagnosed, according to new research revealing the surprisingly long and predictable path to leukemia. Scientists have reconstructed how acute myeloid leukemia (AML) develops over a lifetime, discovering that in two-thirds of the cases studied, the first genetic mutation that helped drive the cancer appeared before age 20. These early changes could remain largely unnoticed for decades before eventually contributing to the disease. The findings suggest that doctors may one day be able to identify people at risk of developing leukemia years or even decades before symptoms appear. They also raise the possibility of preventing the cancer by slowing the growth of abnormal blood cells long before the disease takes hold. Published in Nature , the study was conducted by researchers at the University of Cambridge and University College London (UCL). By examining blood samples collected over many years, including some obtained as long as 15 years before diagnosis, the team pieced together a detailed history of how leukemia develops. The scientists treated these stored samples as a kind of genetic fossil record. Using highly sensitive DNA sequencing and mathematical models, they worked backward to estimate when cancer-related mutations first appeared, how quickly the affected cells multiplied, and how they competed with other blood cells as the disease approached. AML is an aggressive blood cancer that affects approximately 2,700 people in the UK annually. Its outlook is often poor, with only about one in six patients surviving at least five years after diagnosis. Scientists have long known that many otherwise healthy older adults carry blood cells with mutations associated with leukemia. This condition, called clonal hematopoiesis, does not necessarily lead to cancer. In fact, most people with these mutations never develop AML. Until now, researchers have struggled to understand why some individuals progress to leukemia while others do not, partly because they lacked a detailed record of the genetic changes occurring in the years before diagnosis. To investigate, the team turned to samples from the UK Collaborative Trial of Ovarian Cancer Screening (UKCTOCS). That project involved approximately 50,000 women who provided blood samples annually for as long as 11 years. For the new analysis, researchers examined samples from 47 women who eventually developed AML, with an average age at diagnosis of 72. They compared these findings with samples from 46 similar women who remained free of blood cancer. The results revealed an extraordinary timeline. In two-thirds of the women who developed AML, the earliest mutation contributing to the disease was estimated to have occurred before their 20th birthday. At first, the altered blood cells multiplied extremely slowly, sometimes taking several years just to double in number. But as additional cancer-driving mutations accumulated, their growth accelerated dramatically. Each new mutation typically increased the rate of growth by roughly two to three times. By the time cells had acquired four mutations capable of driving cancer, their populations could double within weeks instead of years. Perhaps even more surprising was how consistently these populations behaved. Researchers found that groups of genetically related blood cells, known as clones, generally expanded at predictable rates once they became established. Their growth tended to slow only when they faced limited space or competition from another clone that was multiplying more quickly. This consistency could have important medical implications. By measuring the growth of a particular clone using just a few blood samples, scientists may be able to estimate how large that population will become many years into the future, potentially even decades later. The researchers also identified a striking pattern that appeared in some patients well before leukemia was diagnosed. In at least one-third of AML cases, a single population of mutated blood cells had grown so extensively that it dominated the blood years before diagnosis. Scientists call this process a \"somatic sweep.\" None of the women in the comparison group who remained free of blood cancer showed the same pattern. The researchers then examined data from the UK Biobank and confirmed that people showing evidence of these sweeps faced a substantially greater risk of developing AML. This finding suggests that somatic sweeps could serve as an important early warning sign. However, conventional genetic testing can miss them because the mutations involved are sometimes incorrectly classified as inherited genetic variations. Professor Jamie Blundell, who led the research at the University of Cambridge's Early Cancer Institute, explained how the team reconstructed the disease's history. \"Serial blood samples are a fossil record of the blood's evolution. They let us go back in time and reconstruct when each mutation arose and how fast it grew. What surprised us most is how predictable the growth of these clones is. Once a clone is established, its growth rate today tells you where it will be years, even decades, from now.\" He added: \"Because the growth is exponential, even modestly slowing a high-risk clone over the decade or more before diagnosis could substantially reduce the chance it becomes leukemia. This opens up strategies we can exploit to prevent these clones ever becoming leukemia.\" The discovery could change how doctors approach a disease that often appears to develop with little warning. Dr. Caroline Watson, the study's first author and a researcher at the Early Cancer Institute, emphasized the contrast between the sudden impact of a leukemia diagnosis and the decades of biological changes that may precede it. \"As a hematologist, I've seen how suddenly AML can change someone's life. This study shows that the changes leading to AML can build over decades, with the affected cells growing in surprisingly predictable ways.\" Watson is also an Honorary Consultant Haematologist who treats patients at the Cambridge Clonal Haematopoiesis Clinic at Addenbrooke's Hospital. The clinic is the first in Europe dedicated to leukemia prevention and already monitors people whose blood cell mutations place them at increased risk of developing the disease. She added: \"At our clinic, we already assess and monitor people who carry blood-cell mutations that increase their risk of leukemia. Today's findings give us real hope of improving how we identify which of them are at greatest risk and point to a window in which prevention could one day be possible.\" A major reason the researchers could reconstruct leukemia's development was the availability of blood samples collected repeatedly from the same individuals over many years. Professor Usha Menon of the UCL Institute of Clinical Trials and Methodology, who led the original UKCTOCS project, highlighted the unexpected scientific value of those samples. \"While UKCTOCS was designed to assess ovarian cancer screening, a key outcome was the establishment of a unique bioresource of serial serum samples. This resource has provided unprecedented opportunities to study how cancers develop over time and to discover and validate biomarkers for earlier detection. We owe an enormous debt of gratitude to the participants whose willingness to contribute their samples and data over many years made this possible. Their generosity is the foundation of this achievement.\" The women who developed AML received their diagnoses between ages 53 and 83. Because the researchers did not have blood samples taken at the time of diagnosis, they could not directly examine the final stage of the disease's development in those patients. The findings also showed that not every case followed the same extended timeline of detectable changes. In approximately one in five cases, growing populations of mutated blood cells became dete",
-   "doi": [
-    "10.1038/s41586-026-11269-x"
-   ],
-   "journal_ref": "Journal Reference : Caroline J. Watson, Gladys Y. P. Poon, Hamish A. J. MacGregor, Adriana V. A. Fonseca, Sophia Apostolidou, Aristi Damaskou, Christopher Boniface, Samuel Hackett, Aleksandra Gentry-Maharaj, Usha Menon, Jamie R. Blundell. Evolutionary dynamics in the years preceding acute myeloid leukaemia . Nature , 2026; DOI: 10.1038/s41586-026-11269-x",
    "facts": [
     "A deadly form of blood cancer may begin taking shape more than 50 years before a person is diagnosed, according to new research revealing the surprisingly long and predictable path to leukemia.",
     "Scientists have reconstructed how acute myeloid leukemia (AML) develops over a lifetime, discovering that in two-thirds of the cases studied, the first genetic mutation that helped drive the cancer appeared before age 20.",
@@ -473,10 +463,28 @@
     "At first, the altered blood cells multiplied extremely slowly, sometimes taking several years just to double in number.",
     "Each new mutation typically increased the rate of growth by roughly two to three times."
    ],
+   "doi": [
+    "10.1038/s41586-026-11269-x"
+   ],
    "sample": [
     "2,700 people",
     "47 women",
     "50,000 women"
+   ],
+   "journal_ref": "Journal Reference : Caroline J. Watson, Gladys Y. P. Poon, Hamish A. J. MacGregor, Adriana V. A. Fonseca, Sophia Apostolidou, Aristi Damaskou, Christopher Boniface, Samuel Hackett, Aleksandra Gentry-Maharaj, Usha Menon, Jamie R. Blundell. Evolutionary dynamics in the years preceding acute myeloid leukaemia . Nature , 2026; DOI: 10.1038/s41586-026-11269-x",
+   "catch_extra": [],
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261121221122.htm"
+   ],
+   "format": "PRESS",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 PRESS",
+    "훅: surpris"
    ]
   },
   {
@@ -487,24 +495,7 @@
    "date": "2026-11-24",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-11-25",
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261123005350.htm"
-   ],
-   "format": "WEIGH",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 WEIGH",
-    "훅: surpris"
-   ],
    "text": "About 2,000 years ago, the remnants of a massive ice sheet in the Canadian Arctic began expanding once again. According to new research, this slow buildup of ice may have marked the beginning of Earth's next glacial period, commonly called an ice age. But something unexpected happened. By the 1960s, rising summer temperatures had reversed the trend, causing the ice to retreat instead of grow. The findings suggest that global warming may have interrupted a new ice age that was already getting underway, fundamentally altering a natural climate cycle that has shaped Earth for millions of years. \"It was just getting started, everything was normal, the next glaciation was about to happen -- and yet it stopped,\" says Nicolás Young, a geochemist at Columbia Climate School's Lamont-Doherty Earth Observatory. \"It's a very powerful example of how we have jolted the system.\" In a study published in Science , Young and fellow Lamont geochemist Joerg Schaefer, along with their colleagues, investigated the history of the Laurentide Ice Sheet. This enormous mass of ice covered much of Canada and the northern United States between approximately 95,000 and 20,000 years ago. At its greatest extent, the Laurentide stretched from north of the Arctic Circle all the way south to Illinois. In some locations, its ice was more than two miles thick. Although most of this enormous ice sheet disappeared as the climate warmed, one surviving piece remains. Known as the Barnes Ice Cap, this ancient remnant sits on central Baffin Island in Nunavut, Canada, and covers an area roughly the size of Delaware. \"People always say that it disappeared, but that's not true,\" says Young. Scientists already knew that the Laurentide Ice Sheet had repeatedly grown and retreated during the roughly 2.6 million years since extensive continental glaciation began in North America. What remained uncertain was whether the ice sheet had ever become smaller than it is today before expanding again. Answering that question could reveal whether a new cycle of glaciation had begun much more recently than scientists previously believed. (A note on terminology: Technically, we are still living in an ice age-the Late Cenozoic Ice Age-which started about 34 million years ago. Within it, colder glacial periods alternate with warmer interglacial ones, including the one we live in now. What people casually call an \"ice age\" is usually a glacial period. The last glacial period ended about 11,700 years ago.) Piecing together the history of an ice sheet is particularly challenging when researchers are looking for evidence of its smallest extent and earliest stages of regrowth. As glaciers advance, they frequently scrape across the land, destroying the geological traces that could reveal where and when the ice first began spreading. The Barnes Ice Cap, however, offers an unusual opportunity to investigate this history. Unlike most glaciers, it is frozen directly to the bedrock beneath it and does not slide across the landscape. As a result, plants that once grew in areas later covered by expanding ice can remain preserved in place for thousands of years. Since the Barnes Ice Cap began retreating in 1960, previously buried vegetation has gradually emerged from beneath the melting ice. Researchers can collect these ancient plant remains and determine when they were alive using radiocarbon dating. This technique measures carbon-14, a harmlessly radioactive form of carbon that living organisms absorb from the atmosphere. Once an organism dies, its carbon-14 begins breaking down at a predictable rate. By measuring how much remains, scientists can estimate when the plant stopped growing and became buried beneath the ice. These dates provide a record of when the advancing glacier covered different parts of the landscape. \"If you do this enough times, you can actually develop a timeline of that ice margin systematically advancing over plants. You're actually tracking the expansion of that ice margin,\" says Young. The research team examined ancient vegetation uncovered by the retreating Barnes Ice Cap, along with plant remains exposed beneath smaller ice caps that have recently melted in the surrounding region. Together, these samples allowed the scientists to reconstruct thousands of years of glacial change. Their results indicate that the Laurentide Ice Sheet reached its smallest extent approximately 3,000 years ago. Then, around 2,000 years ago, temperatures became cold enough for the remaining ice to begin expanding again. Young and his colleagues argue that this renewed growth should be recognized as the start of Earth's next glacial period. That interpretation differs from previous research based on climate models, which has generally suggested that the next glaciation would not begin for thousands or even tens of thousands of years. The disagreement partly comes down to how scientists define the beginning of a glacial period. Rather than waiting until enormous ice sheets have spread across continents, Young's team proposes that the first sustained expansion of an existing ice sheet should mark the starting point. Under that definition, the next glaciation had already begun long before modern scientists recognized it. The discovery also casts new light on a controversial scientific debate from the 1970s, when some climate researchers suggested that another ice age might be approaching. \"It actually was happening,\" Young says. \"They couldn't quite prove it, but now we sort of have the evidence.\" However, this early expansion would not have produced an immediate or dramatic transformation of the planet. According to Young, it would have taken thousands of years for the cooling to become noticeable and roughly 30,000 years for the Laurentide Ice Sheet to regain its enormous continental dimensions. The process was only in its earliest stages when the warming climate brought it to a halt. By the 1960s, conditions had changed enough that the Barnes Ice Cap was losing more ice during the summer than it could replace through winter snowfall. Instead of continuing to expand, the ancient ice began shrinking. According to the researchers' interpretation, this reversal effectively ended the developing glacial period before it could progress into a full-scale ice age. The consequences may extend far beyond the present day. Models projecting the future of the Barnes Ice Cap indicate that it could disappear entirely within the next few centuries. \"That will be the true very last remains of the Laurentide, disappearing for good,\" Young says. The disappearance of the Barnes Ice Cap could also have implications for how future glacial periods develop. In the past, the Laurentide Ice Sheet provided a starting point for renewed glaciation whenever Earth's climate cooled sufficiently. Because a large existing mass of ice helps create conditions favorable for further ice accumulation, it can trigger reinforcing processes that allow glaciers to expand. Scientists describe this kind of process as a positive feedback. In this case, existing ice helps promote the growth of additional ice, allowing an ice sheet to become increasingly extensive as temperatures remain cold. Without the Laurentide's last surviving remnant, a future glacial period might unfold differently. Researchers cannot yet determine when another glaciation could begin under atmospheric conditions influenced by elevated greenhouse gas concentrations. If enormous continental ice sheets eventually start forming again, they may have to develop without the ancient ice that previously helped initiate their growth. The findings suggest that global warming has done more than melt glaciers and shrink existing ice sheets. It may have interrupted a glacial cycle that was already beginning, while also removing a feature that helped sustain ice age cycles across North America for millions of years. \"What has been an extremely natural and predictable phenomenon is now gone,\" says Young. Mater",
-   "doi": [
-    "10.1126/science.aed3379"
-   ],
-   "journal_ref": "Journal Reference : Nicolás E. Young, Gifford H. Miller, Martha Raynolds, Helga Bueltmann, Scott J. Lehman, Jonathan H. Raberg, Kylie Seward, Simon L. Pendleton, John T. Andrews, Patrick J. Webber, Joerg M. Schaefer. Late Holocene reexpansion of the Laurentide Ice Sheet . Science , 2026; 394 (6822): 455 DOI: 10.1126/science.aed3379",
    "facts": [
     "About 2,000 years ago, the remnants of a massive ice sheet in the Canadian Arctic began expanding once again.",
     "By the 1960s, rising summer temperatures had reversed the trend, causing the ice to retreat instead of grow.",
@@ -517,7 +508,25 @@
     "Once an organism dies, its carbon-14 begins breaking down at a predictable rate.",
     "\"If you do this enough times, you can actually develop a timeline of that ice margin systematically advancing over plants."
    ],
-   "sample": []
+   "doi": [
+    "10.1126/science.aed3379"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Nicolás E. Young, Gifford H. Miller, Martha Raynolds, Helga Bueltmann, Scott J. Lehman, Jonathan H. Raberg, Kylie Seward, Simon L. Pendleton, John T. Andrews, Patrick J. Webber, Joerg M. Schaefer. Late Holocene reexpansion of the Laurentide Ice Sheet . Science , 2026; 394 (6822): 455 DOI: 10.1126/science.aed3379",
+   "catch_extra": [],
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261123005350.htm"
+   ],
+   "format": "WEIGH",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 WEIGH",
+    "훅: surpris"
+   ]
   },
   {
    "title": "Brain organoids in space reveal new clues to Alzheimer's disease",
@@ -527,6 +536,8 @@
    "date": "2026-11-26",
    "source": "MedicalXpress",
    "first_seen": "2026-11-26",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-brain-organoids-space-reveal-clues.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -542,8 +553,7 @@
    "why": [
     "형식 CUT",
     "생활소재: alzheimer, brain"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-brain-organoids-space-reveal-clues.html"
+   ]
   },
   {
    "title": "Gut microbiome may shape blood sugar benefits of whole grains",
@@ -553,6 +563,8 @@
    "date": "2026-11-26",
    "source": "MedicalXpress",
    "first_seen": "2026-11-26",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-gut-microbiome-blood-sugar-benefits.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -565,8 +577,7 @@
    "why": [
     "형식 SCALE",
     "생활소재: diet"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-gut-microbiome-blood-sugar-benefits.html"
+   ]
   },
   {
    "title": "Study suggests BMI alone may miss obesity-related dementia risk",
@@ -576,6 +587,8 @@
    "date": "2026-11-26",
    "source": "MedicalXpress",
    "first_seen": "2026-11-26",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-bmi-obesity-dementia.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -588,8 +601,7 @@
    "why": [
     "형식 WEIGH",
     "생활소재: dementia"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-bmi-obesity-dementia.html"
+   ]
   },
   {
    "title": "New evidence suggests heart cells transmit electrical signals through more than direct connections",
@@ -599,6 +611,8 @@
    "date": "2026-11-27",
    "source": "MedicalXpress",
    "first_seen": "2026-11-27",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-evidence-heart-cells-transmit-electrical.htm",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -611,8 +625,7 @@
    "why": [
     "형식 CUT",
     "생활소재: sleep, exercise"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-evidence-heart-cells-transmit-electrical.htm"
+   ]
   },
   {
    "title": "Babies in ancient Greek colony started solid food at 3 months but nursed for nearly 4 years, chemical signatures suggest",
@@ -622,6 +635,8 @@
    "date": "2026-11-22",
    "source": "Phys.org",
    "first_seen": "2026-11-22",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-babies-ancient-greek-colony-solid.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -634,8 +649,7 @@
    "why": [
     "형식 SCALE",
     "생활소재: babies"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-babies-ancient-greek-colony-solid.html"
+   ]
   },
   {
    "title": "Newly identified transport pathway reveals how caveolin-1 helps cells store fat",
@@ -645,6 +659,8 @@
    "date": "2026-11-23",
    "source": "MedicalXpress",
    "first_seen": "2026-11-23",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-newly-pathway-reveals-caveolin-cells.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -656,8 +672,7 @@
    "score": 5,
    "why": [
     "형식 CUT"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-newly-pathway-reveals-caveolin-cells.html"
+   ]
   },
   {
    "title": "T cells gone viral: New study finds host genetics shape the brain's immune response to chronic herpesvirus infection",
@@ -667,6 +682,8 @@
    "date": "2026-11-24",
    "source": "MedicalXpress",
    "first_seen": "2026-11-24",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-cells-viral-host-genetics-brain.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -679,8 +696,7 @@
    "why": [
     "형식 PRESS",
     "생활소재: brain, mice"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-cells-viral-host-genetics-brain.html"
+   ]
   },
   {
    "title": "Intermittent fasting can reverse diabetes in mice, study finds",
@@ -690,6 +706,8 @@
    "date": "2026-11-24",
    "source": "MedicalXpress",
    "first_seen": "2026-11-24",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-intermittent-fasting-reverse-diabetes-mice.h",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -702,8 +720,7 @@
    "why": [
     "형식 DOSE",
     "생활소재: mice"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-intermittent-fasting-reverse-diabetes-mice.h"
+   ]
   },
   {
    "title": "Use of NSAIDs may be safe in certain IBD cases, say new findings",
@@ -713,6 +730,8 @@
    "date": "2026-11-24",
    "source": "MedicalXpress",
    "first_seen": "2026-11-24",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-nsaids-safe-ibd-cases.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -725,8 +744,7 @@
    "why": [
     "형식 DOSE",
     "훅: actually"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-nsaids-safe-ibd-cases.html"
+   ]
   },
   {
    "title": "Autism-related repetitive behavior may support child's self-regulation",
@@ -736,6 +754,8 @@
    "date": "2026-11-24",
    "source": "MedicalXpress",
    "first_seen": "2026-11-24",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-autism-repetitive-behavior-child.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -750,8 +770,7 @@
    "why": [
     "형식 CUT",
     "생활소재: children"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-autism-repetitive-behavior-child.html"
+   ]
   },
   {
    "title": "A nearly 100-million-year-old hairy snail pays tribute to the Prodigy's lead singer",
@@ -761,6 +780,8 @@
    "date": "2026-11-24",
    "source": "Phys.org",
    "first_seen": "2026-11-24",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-million-year-hairy-snail-pays.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -773,8 +794,7 @@
    "why": [
     "형식 CUT",
     "생활소재: dinosaur"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-million-year-hairy-snail-pays.html"
+   ]
   },
   {
    "title": "Researchers report Wolbachia-based (wMel) mosquito intervention reduces arboviral infections in Brazil",
@@ -784,6 +804,8 @@
    "date": "2026-11-24",
    "source": "MedicalXpress",
    "first_seen": "2026-11-24",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-wolbachia-based-wmel-mosquito-intervention.h",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -796,8 +818,7 @@
    "why": [
     "형식 SCALE",
     "생활소재: children"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-wolbachia-based-wmel-mosquito-intervention.h"
+   ]
   },
   {
    "title": "Music before and during coronary angiography linked to lower blood pressure",
@@ -807,6 +828,8 @@
    "date": "2026-11-24",
    "source": "MedicalXpress",
    "first_seen": "2026-11-24",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-music-coronary-angiography-linked-blood.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -821,8 +844,7 @@
    "why": [
     "형식 CUT",
     "생활소재: music, stress"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-music-coronary-angiography-linked-blood.html"
+   ]
   },
   {
    "title": "Vaporized rock reveals titanium oxide around massive young star for first time",
@@ -832,6 +854,8 @@
    "date": "2026-11-25",
    "source": "Phys.org",
    "first_seen": "2026-11-25",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-vaporized-reveals-titanium-oxide-massive.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -844,8 +868,7 @@
    "why": [
     "형식 WEIGH",
     "훅: first time"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-vaporized-reveals-titanium-oxide-massive.html"
+   ]
   },
   {
    "title": "Highly sociable Indo-Pacific bottlenose dolphins with predictable group size preferences may live longer",
@@ -855,6 +878,8 @@
    "date": "2026-11-25",
    "source": "Phys.org",
    "first_seen": "2026-11-25",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-highly-sociable-indo-pacific-bottlenose.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -867,8 +892,7 @@
    "why": [
     "형식 PRESS",
     "생활소재: aging"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-highly-sociable-indo-pacific-bottlenose.html"
+   ]
   },
   {
    "title": "Getting blood out of bone",
@@ -878,6 +902,8 @@
    "date": "2026-11-25",
    "source": "Phys.org",
    "first_seen": "2026-11-25",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-blood-bone.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -890,8 +916,7 @@
    "why": [
     "형식 CUT",
     "생활소재: dinosaur"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-blood-bone.html"
+   ]
   },
   {
    "title": "Sleeping 9 or more hours linked to a higher risk of death in people with heart disease",
@@ -901,6 +926,8 @@
    "date": "2026-11-25",
    "source": "MedicalXpress",
    "first_seen": "2026-11-25",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-hours-linked-higher-death-people.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -915,8 +942,7 @@
    "why": [
     "형식 CUT",
     "생활소재: sleep"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-hours-linked-higher-death-people.html"
+   ]
   },
   {
    "title": "Evolution's balancing act—keeping genes in sync after genome duplication",
@@ -926,6 +952,8 @@
    "date": "2026-11-26",
    "source": "Phys.org",
    "first_seen": "2026-11-26",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-evolution-genes-sync-genome-duplication.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -938,8 +966,7 @@
    "why": [
     "형식 SCALE",
     "생활소재: diet"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-evolution-genes-sync-genome-duplication.html"
+   ]
   },
   {
    "title": "Narwhals may be most vulnerable in Arctic food fight over changing marine ecosystem",
@@ -949,6 +976,8 @@
    "date": "2026-11-26",
    "source": "Phys.org",
    "first_seen": "2026-11-26",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-narwhals-vulnerable-arctic-food-marine.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -961,8 +990,7 @@
    "why": [
     "형식 SCALE",
     "생활소재: diet"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-narwhals-vulnerable-arctic-food-marine.html"
+   ]
   },
   {
    "title": "Dinosaurs likely tore meat like birds of prey",
@@ -972,6 +1000,8 @@
    "date": "2026-11-26",
    "source": "Phys.org",
    "first_seen": "2026-11-26",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-dinosaurs-tore-meat-birds-prey.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -986,8 +1016,7 @@
    "why": [
     "형식 SCALE",
     "생활소재: bird, dinosaur"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-dinosaurs-tore-meat-birds-prey.html"
+   ]
   },
   {
    "title": "European oil and gas firms likely downplayed energy crisis profits, study finds",
@@ -997,6 +1026,8 @@
    "date": "2026-11-28",
    "source": "Phys.org",
    "first_seen": "2026-11-28",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-european-oil-gas-firms-downplayed.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -1008,8 +1039,7 @@
    "score": 5,
    "why": [
     "형식 WEIGH"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-european-oil-gas-firms-downplayed.html"
+   ]
   },
   {
    "title": "Could a hidden planet twice Earth's mass explain strange orbits beyond Neptune?",
@@ -1019,6 +1049,8 @@
    "date": "2026-11-28",
    "source": "Phys.org",
    "first_seen": "2026-11-28",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-hidden-planet-earth-mass-strange.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -1033,8 +1065,7 @@
    "why": [
     "형식 PRESS",
     "훅: strange"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-hidden-planet-earth-mass-strange.html"
+   ]
   },
   {
    "title": "COP31 fails to agree on climate deal in chaotic finale",
@@ -1044,6 +1075,8 @@
    "date": "2026-11-23",
    "source": "Phys.org",
    "first_seen": "2026-11-23",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-cop31-climate-chaotic.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -1055,8 +1088,7 @@
    "score": 4,
    "why": [
     "형식 CUT"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-cop31-climate-chaotic.html"
+   ]
   },
   {
    "title": "Overlooked symmetry group offers new geometric blueprint for the Standard Model and topologically protected vacuums",
@@ -1066,6 +1098,8 @@
    "date": "2026-11-24",
    "source": "Phys.org",
    "first_seen": "2026-11-24",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-overlooked-symmetry-group-geometric-blueprint.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -1077,8 +1111,7 @@
    "score": 4,
    "why": [
     "형식 WEIGH"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-overlooked-symmetry-group-geometric-blueprint.html"
+   ]
   },
   {
    "title": "Bloody, brutal and growing: More states are adopting the firing squad as an execution method",
@@ -1088,6 +1121,24 @@
    "date": "2026-11-24",
    "source": "The Conversation",
    "first_seen": "2026-11-25",
+   "text": "The U.S. Army is scheduled to execute Nidal Hasan on Dec. 3, 2026, after Hasan killed 12 soldiers and one civilian at Fort Hood , Texas, in 2009. Secretary of Defense Pete Hegseth got President Donald Trump’s approval to use the firing squad to put Hasan to death . However, the U.S. military hasn’t used the firing squad since 1945 . And the execution method has been minimally used outside the military, accounting for only six of 1,664 executions in the U.S. in the past 50 years. Since 1976, the firing squad has been used in only two states : South Carolina and Utah. The infrequency of its use might seem surprising to many Americans. After all, the firing squad is the least complicated execution method ever used in the U.S. All that is needed are guns, bullets and marksmen. Still, it has not caught on throughout America’s history. And as a scholar of execution methods , I know why. Firing squad executions are bloody and brutal, and the U.S. has been more comfortable using methods that appear more humane. The first use of a firing squad in what eventually became the U.S. occurred in 1608 in the English settlement of Jamestown. George Kendal, a British naval officer, was tried, convicted and sentenced to death for mutiny and treason . He was shot rather than hanged because of his high social standing. It was thought of as a more honorable way to die. In 1996, a group of archaeologists found the skeleton of a young man in the walls of the original Jamestown fort, in what is modern-day Virginia. The skeleton showed signs of several gunshot wounds, and the archaeologists suspected it was Kendall’s remains. The firing squad was used in the American Revolution to punish desertion. During the Civil War, both sides used it to create a “public spectacle, a vision of terror” to discourage desertion. The U.S. Supreme Court in 1878 upheld the constitutionality of firing squad executions . Firing squads, the court decided, would not bring the sort of “terror, pain and disgrace” that would violate the Eighth Amendment’s ban on cruel and unusual punishment . Nonetheless, after the Civil War and into the early 20th century, the firing squad was used only in Utah and Nevada . In 1913, Nevada built a device that fired three guns by pulling strings. The move came after the state had trouble finding volunteers to serve on firing squads. In 1915, labor activist Joe Hill was put to death in Utah by firing squad after being convicted of murdering three people. Hill had been a very vocal critic of capitalism and what he called the “greedy master class.” Some of his sympathizers claimed he was murdered as much for his activism as for his crimes. As The Salt Lake Tribune noted in 2015, “Joe Hill was tied to a chair. Blindfolded. A small target was pinned to his chest. ‘Let it go, fire,’ he yelled. Rifles protruding from the blacksmith shop at Utah’s state prison obliged. Three of the bullets pierced his heart. The fourth went a little wide.” In 1951, a firing squad execution in Utah went awry when the state put Eliseo J. Mares to death. He had been sentenced for the 1946 murder of an Ohio sailor who was killed while traveling to California for his marriage. Two of the four bullets missed Mares’s heart . They hit his hip and abdomen. He did not die quickly. In January 1977, Utah also killed Gary Gilmore by firing squad . Utah law allowed prisoners to choose hanging or firing squad as execution methods. Gilmore elected the latter, saying it would allow him to “die with dignity.” Gilmore was the first person executed in the U.S. after the Supreme Court‘s 1976 ruling that the death penalty was not a cruel and unusual punishment . As Time magazine reported , “His neck, waist, wrists and feet were loosely bound to the chair. Twenty-six feet away hung a sailcloth partition with five slits. Hidden behind the curtain stood five riflemen armed with .30-.30 deer rifles, four loaded with steel-jacketed shells, the fifth with a blank.” I believe the firing squad has not played a large role in America’s death penalty history because it’s offensive to this country’s evolving standards of decency. As an anesthesiologist told The Associated Press in March 2023 , “Inmates could remain conscious for up to 10 seconds after being shot depending on where bullets strike … and those seconds could be ‘severely painful, especially related to shattering of bone and damage to the spinal cord.’” States abandoned the firing squad because it was thought to mimic the violence to which executions were responding . But Hasan’s execution comes at a time of revived interest in firing squads as an execution method, aided by continuing problems with lethal injection . They are now legal in five states : Idaho, Mississippi, Oklahoma, South Carolina and Utah. Idaho is the only state that designates the firing squad as its primary execution method. Idaho state Rep. Bruce Skaug has called the method “certain” and “quick.” Others agree. In a 2017 opinion, Supreme Court Justice Sonia Sotomayor wrote , “In addition to being near instant, death by shooting may also be comparatively painless.” And in October 2026, former federal appellate judge Alex Kozinski applauded Hegseth’s decision to execute Hasan by firing squad. He was reiterating a view he expressed in a 2014 dissenting opinion: “Eight or ten large-caliber rifle bullets fired at close range can inflict massive damage, causing instant death every time.” “Sure,” Kozinski added, “firing squads can be messy, but if we are willing to carry out executions, we should not shield ourselves from the reality that we are shedding human blood. If we, as a society, cannot stomach the splatter from an execution carried out by firing squad, then we shouldn’t be carrying out executions at all.” On Dec. 3, Americans will again have a chance to consider whether they can stomach an execution by firing squad or whether they should be carrying out executions at all.",
+   "facts": [
+    "Army is scheduled to execute Nidal Hasan on Dec. 3, 2026, after Hasan killed 12 soldiers and one civilian at Fort Hood , Texas, in 2009.",
+    "However, the U.S. military hasn’t used the firing squad since 1945 .",
+    "And the execution method has been minimally used outside the military, accounting for only six of 1,664 executions in the U.S. in the past 50 years.",
+    "Since 1976, the firing squad has been used in only two states : South Carolina and Utah.",
+    "The first use of a firing squad in what eventually became the U.S. occurred in 1608 in the English settlement of Jamestown.",
+    "In 1996, a group of archaeologists found the skeleton of a young man in the walls of the original Jamestown fort, in what is modern-day Virginia.",
+    "Supreme Court in 1878 upheld the constitutionality of firing squad executions .",
+    "Nonetheless, after the Civil War and into the early 20th century, the firing squad was used only in Utah and Nevada .",
+    "In 1913, Nevada built a device that fired three guns by pulling strings.",
+    "In 1915, labor activist Joe Hill was put to death in Utah by firing squad after being convicted of murdering three people."
+   ],
+   "doi": [],
+   "sample": [],
+   "catch_extra": [
+    "DOI 못 찾음"
+   ],
    "sources": [
     "The Conversation"
    ],
@@ -1101,22 +1152,7 @@
    "score": 3,
    "why": [
     "형식 WEIGH"
-   ],
-   "text": "The U.S. Army is scheduled to execute Nidal Hasan on Dec. 3, 2026, after Hasan killed 12 soldiers and one civilian at Fort Hood , Texas, in 2009. Secretary of Defense Pete Hegseth got President Donald Trump’s approval to use the firing squad to put Hasan to death . However, the U.S. military hasn’t used the firing squad since 1945 . And the execution method has been minimally used outside the military, accounting for only six of 1,664 executions in the U.S. in the past 50 years. Since 1976, the firing squad has been used in only two states : South Carolina and Utah. The infrequency of its use might seem surprising to many Americans. After all, the firing squad is the least complicated execution method ever used in the U.S. All that is needed are guns, bullets and marksmen. Still, it has not caught on throughout America’s history. And as a scholar of execution methods , I know why. Firing squad executions are bloody and brutal, and the U.S. has been more comfortable using methods that appear more humane. The first use of a firing squad in what eventually became the U.S. occurred in 1608 in the English settlement of Jamestown. George Kendal, a British naval officer, was tried, convicted and sentenced to death for mutiny and treason . He was shot rather than hanged because of his high social standing. It was thought of as a more honorable way to die. In 1996, a group of archaeologists found the skeleton of a young man in the walls of the original Jamestown fort, in what is modern-day Virginia. The skeleton showed signs of several gunshot wounds, and the archaeologists suspected it was Kendall’s remains. The firing squad was used in the American Revolution to punish desertion. During the Civil War, both sides used it to create a “public spectacle, a vision of terror” to discourage desertion. The U.S. Supreme Court in 1878 upheld the constitutionality of firing squad executions . Firing squads, the court decided, would not bring the sort of “terror, pain and disgrace” that would violate the Eighth Amendment’s ban on cruel and unusual punishment . Nonetheless, after the Civil War and into the early 20th century, the firing squad was used only in Utah and Nevada . In 1913, Nevada built a device that fired three guns by pulling strings. The move came after the state had trouble finding volunteers to serve on firing squads. In 1915, labor activist Joe Hill was put to death in Utah by firing squad after being convicted of murdering three people. Hill had been a very vocal critic of capitalism and what he called the “greedy master class.” Some of his sympathizers claimed he was murdered as much for his activism as for his crimes. As The Salt Lake Tribune noted in 2015, “Joe Hill was tied to a chair. Blindfolded. A small target was pinned to his chest. ‘Let it go, fire,’ he yelled. Rifles protruding from the blacksmith shop at Utah’s state prison obliged. Three of the bullets pierced his heart. The fourth went a little wide.” In 1951, a firing squad execution in Utah went awry when the state put Eliseo J. Mares to death. He had been sentenced for the 1946 murder of an Ohio sailor who was killed while traveling to California for his marriage. Two of the four bullets missed Mares’s heart . They hit his hip and abdomen. He did not die quickly. In January 1977, Utah also killed Gary Gilmore by firing squad . Utah law allowed prisoners to choose hanging or firing squad as execution methods. Gilmore elected the latter, saying it would allow him to “die with dignity.” Gilmore was the first person executed in the U.S. after the Supreme Court‘s 1976 ruling that the death penalty was not a cruel and unusual punishment . As Time magazine reported , “His neck, waist, wrists and feet were loosely bound to the chair. Twenty-six feet away hung a sailcloth partition with five slits. Hidden behind the curtain stood five riflemen armed with .30-.30 deer rifles, four loaded with steel-jacketed shells, the fifth with a blank.” I believe the firing squad has not played a large role in America’s death penalty history because it’s offensive to this country’s evolving standards of decency. As an anesthesiologist told The Associated Press in March 2023 , “Inmates could remain conscious for up to 10 seconds after being shot depending on where bullets strike … and those seconds could be ‘severely painful, especially related to shattering of bone and damage to the spinal cord.’” States abandoned the firing squad because it was thought to mimic the violence to which executions were responding . But Hasan’s execution comes at a time of revived interest in firing squads as an execution method, aided by continuing problems with lethal injection . They are now legal in five states : Idaho, Mississippi, Oklahoma, South Carolina and Utah. Idaho is the only state that designates the firing squad as its primary execution method. Idaho state Rep. Bruce Skaug has called the method “certain” and “quick.” Others agree. In a 2017 opinion, Supreme Court Justice Sonia Sotomayor wrote , “In addition to being near instant, death by shooting may also be comparatively painless.” And in October 2026, former federal appellate judge Alex Kozinski applauded Hegseth’s decision to execute Hasan by firing squad. He was reiterating a view he expressed in a 2014 dissenting opinion: “Eight or ten large-caliber rifle bullets fired at close range can inflict massive damage, causing instant death every time.” “Sure,” Kozinski added, “firing squads can be messy, but if we are willing to carry out executions, we should not shield ourselves from the reality that we are shedding human blood. If we, as a society, cannot stomach the splatter from an execution carried out by firing squad, then we shouldn’t be carrying out executions at all.” On Dec. 3, Americans will again have a chance to consider whether they can stomach an execution by firing squad or whether they should be carrying out executions at all.",
-   "doi": [],
-   "facts": [
-    "Army is scheduled to execute Nidal Hasan on Dec. 3, 2026, after Hasan killed 12 soldiers and one civilian at Fort Hood , Texas, in 2009.",
-    "However, the U.S. military hasn’t used the firing squad since 1945 .",
-    "And the execution method has been minimally used outside the military, accounting for only six of 1,664 executions in the U.S. in the past 50 years.",
-    "Since 1976, the firing squad has been used in only two states : South Carolina and Utah.",
-    "The first use of a firing squad in what eventually became the U.S. occurred in 1608 in the English settlement of Jamestown.",
-    "In 1996, a group of archaeologists found the skeleton of a young man in the walls of the original Jamestown fort, in what is modern-day Virginia.",
-    "Supreme Court in 1878 upheld the constitutionality of firing squad executions .",
-    "Nonetheless, after the Civil War and into the early 20th century, the firing squad was used only in Utah and Nevada .",
-    "In 1913, Nevada built a device that fired three guns by pulling strings.",
-    "In 1915, labor activist Joe Hill was put to death in Utah by firing squad after being convicted of murdering three people."
-   ],
-   "sample": []
+   ]
   },
   {
    "title": "From solving to ‘digesting’: How mathematicians can adapt to the dramatic changes AI has brought to their field",
@@ -1126,6 +1162,22 @@
    "date": "2026-11-24",
    "source": "The Conversation",
    "first_seen": "2026-11-25",
+   "text": "On Nov. 20, 2026, a mathematician at the AI company Anthropic claimed that while working with the model Claude, he had solved the generalized Riemann hypothesis , the most famous problem in mathematics. This problem has stood unsolved for 167 years , and solving it could easily warrant a Fields Medal – considered equivalent to a Nobel Prize, but for mathematics. In its current state, however, the solution is roughly 250,000 pages long, so it will take a while before human mathematicians can be satisfied that it is correct. This proof emerged a month after OpenAI released 722 mathematics research papers that contained results generated by an internal AI model. While they have already retracted some of the papers due to mistakes, others, assuming they are correct, would also be impressive enough to earn a Fields Medal. If AI can generate papers that would take a human mathematician years to research and write, does that mean mathematics is dead? Many headlines have been asking this question – and some school-age children may be rejoicing. But it’s not that simple. I’ve been a mathematician for 45 years , and my work has taught me that mathematics is not just about solving problems or proving theorems. It is about understanding why the solutions and proofs work and then extending that mathematics to new contexts. Fueling this existential crisis is the fact that over the past century, mathematicians have come to attach greater prestige to the solution and the proof than the understanding. Now that an AI can come up with a solution and a proof, the underlying understanding could vanish. Mathematicians are being forced to rethink what they value. If you’re not a mathematician, this crisis might seem inconsequential. But math isn’t all abstract problems. It’s used to design and optimize technology that’s essential to modern society. One example is MRI, or magnetic resonance imaging . MRI is a very useful tool in medical diagnosis. X-rays see only your bones, but MRI machines allow a physician to see the soft tissue inside a person in a noninvasive manner. MRI scans used to require a patient to lie still inside a metal tube for up to half an hour or more while a loud machine made images by scanning back and forth. At the end, it combined the images. This process was difficult for many adults and virtually impossible for children without sedation. Modern MRI machines require many fewer scans in a shorter period, and they get better resolution. Now, more patients find the procedure no big deal. The key to this vast improvement was the mathematics of compressed sensing , a relatively recent invention. Compressed sensing allows the machine to construct an image from fewer scans. At first, doing so didn’t seem possible. But in the mid 2000s, a mathematician, statisticians and an electrical engineer figured out how to use the fact that many of the scans are very similar to develop the mathematics that made compressed sensing possible. They showed that images can be reconstructed from far fewer samples than previously thought necessary. This solution required a deep understanding of many different areas of mathematics, and even the development of new mathematics. Moreover, it involved asking the right questions – something I believe current AI models would not have known how to do. Today’s iterations of AI may have been able to speed up the invention of compressed sensing, with humans in the loop. But coming up with the mathematics behind compressed sensing most likely would have been beyond the current capabilities of AI by itself. AI-led research still requires the involvement of human mathematicians. But mathematicians are now asking each other what they have to change about their approach and the field’s norms. Many problems that would have been given to Ph.D. students to solve for their dissertation can now be done by AI. But most of Open AI’s 722 mathematics research papers are not understandable to a human mathematician, and this is certainly the case for the claimed proof of the generalized Riemann hypothesis. Even the outputs from these papers that have gone through the proof-checking software Lean , which can verify a proof, are often incomprehensible to a human. AI’s current mathematical writing ability is quite primitive. In other words, the mathematics will be known to be true by the mathematicians, but they won’t have a clue in most cases as to why it is true. And if there is no understanding as to why, then the mathematics loses its value. If you don’t know why it works, then you can’t apply the math. As Terrence Tao, the mathematician who solved the MRI problem, has said, mathematicians will now have to place value on the digestion of the proofs . By digestion he means absorbing, simplifying and contextualizing the proof. Once digested, researchers gain understanding, and then the ability to apply the results in new realms. Many mathematicians are now arguing that Ph.D. programs should change their emphasis from solving a problem to solving, digesting and then showing understanding by explaining the solution to other mathematicians and colleagues in other scientific fields. Mathematicians will also have to change how they teach their classes. AI can now easily solve any standard math homework problem. To get around this, instructors might try to design their classes around understanding, rather than reaching solutions. They might accomplish this shift using oral exams or class presentations. Many mathematicians – me included – view this shift in the field as an opportunity to emphasize understanding. The invention of the calculator freed students from computation. AI may do the same at another level. AI is not just changing mathematics. It will affect other disciplines, too. It is already speeding up the development of new materials and chemicals. In these fields, human scientists will still want to verify that the model yields what they desire. Four years ago, ChatGPT was incapable of basic arithmetic. These models have progressed very quickly, so it’s hard to say where mathematics will be in the future. But regardless, learning math teaches students important problem-solving and critical-thinking skills that AI cannot, at least at this point in time, entirely replace.",
+   "facts": [
+    "On Nov. 20, 2026, a mathematician at the AI company Anthropic claimed that while working with the model Claude, he had solved the generalized Riemann hypothesis , the most famous problem in mathematics.",
+    "This problem has stood unsolved for 167 years , and solving it could easily warrant a Fields Medal – considered equivalent to a Nobel Prize, but for mathematics.",
+    "In its current state, however, the solution is roughly 250,000 pages long, so it will take a while before human mathematicians can be satisfied that it is correct.",
+    "This proof emerged a month after OpenAI released 722 mathematics research papers that contained results generated by an internal AI model.",
+    "I’ve been a mathematician for 45 years , and my work has taught me that mathematics is not just about solving problems or proving theorems.",
+    "MRI scans used to require a patient to lie still inside a metal tube for up to half an hour or more while a loud machine made images by scanning back and forth.",
+    "But in the mid 2000s, a mathematician, statisticians and an electrical engineer figured out how to use the fact that many of the scans are very similar to develop the mathematics that made compressed sensing possible.",
+    "But most of Open AI’s 722 mathematics research papers are not understandable to a human mathematician, and this is certainly the case for the claimed proof of the generalized Riemann hypothesis."
+   ],
+   "doi": [],
+   "sample": [],
+   "catch_extra": [
+    "DOI 못 찾음"
+   ],
    "sources": [
     "The Conversation",
     "Phys.org"
@@ -1141,20 +1193,7 @@
    "score": 3,
    "why": [
     "2곳 보도"
-   ],
-   "text": "On Nov. 20, 2026, a mathematician at the AI company Anthropic claimed that while working with the model Claude, he had solved the generalized Riemann hypothesis , the most famous problem in mathematics. This problem has stood unsolved for 167 years , and solving it could easily warrant a Fields Medal – considered equivalent to a Nobel Prize, but for mathematics. In its current state, however, the solution is roughly 250,000 pages long, so it will take a while before human mathematicians can be satisfied that it is correct. This proof emerged a month after OpenAI released 722 mathematics research papers that contained results generated by an internal AI model. While they have already retracted some of the papers due to mistakes, others, assuming they are correct, would also be impressive enough to earn a Fields Medal. If AI can generate papers that would take a human mathematician years to research and write, does that mean mathematics is dead? Many headlines have been asking this question – and some school-age children may be rejoicing. But it’s not that simple. I’ve been a mathematician for 45 years , and my work has taught me that mathematics is not just about solving problems or proving theorems. It is about understanding why the solutions and proofs work and then extending that mathematics to new contexts. Fueling this existential crisis is the fact that over the past century, mathematicians have come to attach greater prestige to the solution and the proof than the understanding. Now that an AI can come up with a solution and a proof, the underlying understanding could vanish. Mathematicians are being forced to rethink what they value. If you’re not a mathematician, this crisis might seem inconsequential. But math isn’t all abstract problems. It’s used to design and optimize technology that’s essential to modern society. One example is MRI, or magnetic resonance imaging . MRI is a very useful tool in medical diagnosis. X-rays see only your bones, but MRI machines allow a physician to see the soft tissue inside a person in a noninvasive manner. MRI scans used to require a patient to lie still inside a metal tube for up to half an hour or more while a loud machine made images by scanning back and forth. At the end, it combined the images. This process was difficult for many adults and virtually impossible for children without sedation. Modern MRI machines require many fewer scans in a shorter period, and they get better resolution. Now, more patients find the procedure no big deal. The key to this vast improvement was the mathematics of compressed sensing , a relatively recent invention. Compressed sensing allows the machine to construct an image from fewer scans. At first, doing so didn’t seem possible. But in the mid 2000s, a mathematician, statisticians and an electrical engineer figured out how to use the fact that many of the scans are very similar to develop the mathematics that made compressed sensing possible. They showed that images can be reconstructed from far fewer samples than previously thought necessary. This solution required a deep understanding of many different areas of mathematics, and even the development of new mathematics. Moreover, it involved asking the right questions – something I believe current AI models would not have known how to do. Today’s iterations of AI may have been able to speed up the invention of compressed sensing, with humans in the loop. But coming up with the mathematics behind compressed sensing most likely would have been beyond the current capabilities of AI by itself. AI-led research still requires the involvement of human mathematicians. But mathematicians are now asking each other what they have to change about their approach and the field’s norms. Many problems that would have been given to Ph.D. students to solve for their dissertation can now be done by AI. But most of Open AI’s 722 mathematics research papers are not understandable to a human mathematician, and this is certainly the case for the claimed proof of the generalized Riemann hypothesis. Even the outputs from these papers that have gone through the proof-checking software Lean , which can verify a proof, are often incomprehensible to a human. AI’s current mathematical writing ability is quite primitive. In other words, the mathematics will be known to be true by the mathematicians, but they won’t have a clue in most cases as to why it is true. And if there is no understanding as to why, then the mathematics loses its value. If you don’t know why it works, then you can’t apply the math. As Terrence Tao, the mathematician who solved the MRI problem, has said, mathematicians will now have to place value on the digestion of the proofs . By digestion he means absorbing, simplifying and contextualizing the proof. Once digested, researchers gain understanding, and then the ability to apply the results in new realms. Many mathematicians are now arguing that Ph.D. programs should change their emphasis from solving a problem to solving, digesting and then showing understanding by explaining the solution to other mathematicians and colleagues in other scientific fields. Mathematicians will also have to change how they teach their classes. AI can now easily solve any standard math homework problem. To get around this, instructors might try to design their classes around understanding, rather than reaching solutions. They might accomplish this shift using oral exams or class presentations. Many mathematicians – me included – view this shift in the field as an opportunity to emphasize understanding. The invention of the calculator freed students from computation. AI may do the same at another level. AI is not just changing mathematics. It will affect other disciplines, too. It is already speeding up the development of new materials and chemicals. In these fields, human scientists will still want to verify that the model yields what they desire. Four years ago, ChatGPT was incapable of basic arithmetic. These models have progressed very quickly, so it’s hard to say where mathematics will be in the future. But regardless, learning math teaches students important problem-solving and critical-thinking skills that AI cannot, at least at this point in time, entirely replace.",
-   "doi": [],
-   "facts": [
-    "On Nov. 20, 2026, a mathematician at the AI company Anthropic claimed that while working with the model Claude, he had solved the generalized Riemann hypothesis , the most famous problem in mathematics.",
-    "This problem has stood unsolved for 167 years , and solving it could easily warrant a Fields Medal – considered equivalent to a Nobel Prize, but for mathematics.",
-    "In its current state, however, the solution is roughly 250,000 pages long, so it will take a while before human mathematicians can be satisfied that it is correct.",
-    "This proof emerged a month after OpenAI released 722 mathematics research papers that contained results generated by an internal AI model.",
-    "I’ve been a mathematician for 45 years , and my work has taught me that mathematics is not just about solving problems or proving theorems.",
-    "MRI scans used to require a patient to lie still inside a metal tube for up to half an hour or more while a loud machine made images by scanning back and forth.",
-    "But in the mid 2000s, a mathematician, statisticians and an electrical engineer figured out how to use the fact that many of the scans are very similar to develop the mathematics that made compressed sensing possible.",
-    "But most of Open AI’s 722 mathematics research papers are not understandable to a human mathematician, and this is certainly the case for the claimed proof of the generalized Riemann hypothesis."
-   ],
-   "sample": []
+   ]
   },
   {
    "title": "Stevie Wonder’s ‘Songs in the Key of Life’ – which spread an audacious message of love – turns 50 as the Motown legend goes on tour",
@@ -1164,6 +1203,24 @@
    "date": "2026-11-23",
    "source": "The Conversation",
    "first_seen": "2026-11-24",
+   "text": "Stevie Wonder aimed to answer a lofty question in his 18th studio album, “Songs in the Key of Life”: Can we solve the world’s problems with love? Released on Sept. 28, 1976, Wonder’s long-anticipated, 21-track double album dazzled listeners and influenced generations of artists. The album bridged the socially conscious R&B, funk, jazz and rock of the early 1970s with 1980s pop music. As a cultural historian , I view Wonder’s record not just as a touchstone in the history of U.S. popular culture, but as a reflection of the artist’s Detroit upbringing. Wonder is celebrating the 50th anniversary of “Songs in the Key of Life” by touring over a dozen cities in Europe and the U.S. . He will perform the entire album. Wonder was born Stevland Judkins in Saginaw, Michigan, on May 13, 1950, to Lula Mae Hardaway and Calvin Judkins. The elder Judkins mostly found himself unemployed, hustling in the early 1950s and forcing Hardaway into sex work. Born prematurely, Wonder developed retinopathy after receiving too much air while incubated. This left him blind. According to “Signed, Sealed, Delivered,” a biography of Wonder published in 2010 , Wonder’s mother divorced Judkins after she and her family moved to Detroit in 1954, when Wonder was 4 years old. Left to raise six kids, Hardaway found steady work at a fish market. From an early age, Wonder attracted attention from his mother, siblings and friends for his musical gifts. He learned to play the piano, harmonica and drums by the time he was 10. And like many aspiring Black musicians, Wonder began his life of performance by singing in a church choir, at the New Corinthian Church on the West Side of the city. “After the first service of the day, he’d hang around and come in between services and ask to play the piano … that boy could play!” recalled Kim Weston , a Motown singer. Motown Records Founder and CEO, Berry Gordy, Jr. signed Wonder in 1961 when the artist was 11. At the time, Gordy compared Wonder to Ray Charles . The young prodigy recorded 13 albums and 35 singles in the decade that followed. Wonder eventually wanted to produce his own music without Motown’s direction. Wonder’s childhood contract with Motown expired when he turned 21 . This led to turbulent negotiations for a new record deal with Motown, as Wonder fought for more creative control . Meanwhile, Wonder expanded his sound as the negotiations stalled. He experimented more with rock. He studied funk performers like Sly Stone. After signing a new contract with Motown, Wonder embarked on one of the most exceptional periods of album recording in the history of popular music. In collaboration with music producers Malcolm Cecil and Bob Margouleff , he released four classic albums — “Music of My Mind” and “Talking Book” in 1972, “Innervisions” in 1973 and “Fulfillingness’ First Finale” in 1974. During his tour for “Innervisions” in August 1973, Wonder got into a car accident that left him in a coma for four days . Five months after regaining consciousness, he started performing with his band Wonderlove again. Wonder then signed a seven-year, seven-album, US$13 million contract in 1975 and began writing “Songs in the Key of Life”. “Songs in the Key of Life” dropped in a tenuous moment not just for Motown Records, but for Detroit and the United States. Detroit struggled economically during the 1970s, as businesses and residents continued to move out. The unemployment rate in Detroit hovered near 14% in 1975 after layoffs from the auto industry and economic crisis shook the city. “Songs in the Key of Life” features a bevy of collaborators, from the Wonderlove band to keyboardist Greg Phillinganes, organist Ronnie Foster, harpist Dorothy Ashby and American jazz musician Herbie Hancock to the West Angeles Church of God Choir, Hare Krishna singers and members of Wonder’s family. The synthesis of musical genres, English, Spanish and Zulu languages, and themes like love, heartbreak, regret, spirituality and religion make Wonder’s album difficult to categorize. Wonder reminisces about his time as a “nappy-headed boy” growing up in Detroit on the cheerful and nostalgic “I Wish.” He sings about the high jinks that he and his “hoodlum friends” got into – sneaking outside, smoking cigarettes and getting into trouble at school. Wonder grew up in Detroit’s Brewster-Douglass projects, living at 2701 Hastings, although he later lived in homes on the city’s East and West sides before Gordy bought a home for Wonder and his family in the Bagley neighborhood in 1963. The tracks “Village Ghetto Land” and “Pastime Paradise” chronicle poor and working-class Black folks’ struggles to survive the economic crises and malaise during the 1970s in cities like Detroit. Wonder also celebrated Black history on the album. Dedicated to Duke Ellington, who died two years before the album’s release, “Sir Duke” also pays homage to other jazz giants like Count Basie, Louis Armstrong and Ella Fitzgerald. The song “Black Man” is a history lesson about the contributions of Black, brown, Asian and Native Americans over the country’s 200-year history – figures like abolitionist Harriet Tubman and World War I veteran Sing Kee. In “Ngiculela – Es Una Historia – I Am Singing,” Wonder sings in Zulu, Spanish and English, which speaks to the beauty of multiculturalism. However, I consider love the most prominent theme of “Songs in the Key of Life.” On the grand yet slow-burning opening track “Love’s in Need of Love Today,” Wonder sings about the need for people to nurture love. “The concept I had in mind was that for love to be effective, it has to be fed. Love by itself is hollow,” Wonder told The Wall Street Journal in 2015. While Wonder reflects on romance and heartbreak in songs like “Knocks Me Off of My Feet” and “Ordinary Pain,” he captures the joy of new life and fatherhood on “Isn’t She Lovely,” a song celebrating the birth of his daughter Aisha Morris in 1975. On “As,” Wonder asks whether we can describe the meaning of love through words alone. The 7-minute song shares a hopeful spiritual, cosmic and utopian message. Lyrics like “until the day the Earth start’s turnin’ right to left” and “until the day that eight times eight is four” show how love can be illogical but enduring. In a preacher’s tone, Wonder sings about his devotion to love, through pain and struggle and the passage of time on the last verse of “As.” The album was popular in Detroit, despite a mixed critical reception . Detroit Free Press staff writer Carl Arrington reported in October 1976 that “Songs in the Key of Life” sold 10,000 copies a day in the city in its first week in stores. “There are more hooks in the songs than there are at a fisherman’s convention,” he wrote . Two of popular music’s biggest stars in the 1980s, Michael Jackson and Prince, cited “Songs in the Key of Life” as an inspiration. Many R&B and rap artists have sampled it. Coolio and L.V.’s 1995 hit “Gangsta’s Paradise” , a reinterpretation of Wonder’s “Pastime Paradise,” became one of the biggest singles in the 1990s, selling more than 3 million copies in the U.S. On Sept. 28, 2026, Wonder dropped a four-track EP of songs recorded during those studio sessions for “Songs in the Key of Life.” “They were part of what I was feeling and discovering as we made it,” Wonder said in a statement about the previously unreleased songs. “They bring me back to that time in my life, and now they get to become part of yours.”",
+   "facts": [
+    "Stevie Wonder aimed to answer a lofty question in his 18th studio album, “Songs in the Key of Life”: Can we solve the world’s problems with love?",
+    "Released on Sept. 28, 1976, Wonder’s long-anticipated, 21-track double album dazzled listeners and influenced generations of artists.",
+    "The album bridged the socially conscious R&B, funk, jazz and rock of the early 1970s with 1980s pop music.",
+    "Wonder is celebrating the 50th anniversary of “Songs in the Key of Life” by touring over a dozen cities in Europe and the U.S. .",
+    "Wonder was born Stevland Judkins in Saginaw, Michigan, on May 13, 1950, to Lula Mae Hardaway and Calvin Judkins.",
+    "The elder Judkins mostly found himself unemployed, hustling in the early 1950s and forcing Hardaway into sex work.",
+    "According to “Signed, Sealed, Delivered,” a biography of Wonder published in 2010 , Wonder’s mother divorced Judkins after she and her family moved to Detroit in 1954, when Wonder was 4 years old.",
+    "He learned to play the piano, harmonica and drums by the time he was 10.",
+    "Motown Records Founder and CEO, Berry Gordy, Jr. signed Wonder in 1961 when the artist was 11.",
+    "The young prodigy recorded 13 albums and 35 singles in the decade that followed."
+   ],
+   "doi": [],
+   "sample": [],
+   "catch_extra": [
+    "DOI 못 찾음"
+   ],
    "sources": [
     "The Conversation"
    ],
@@ -1177,22 +1234,7 @@
    "score": 2,
    "why": [
     "생활소재: love"
-   ],
-   "text": "Stevie Wonder aimed to answer a lofty question in his 18th studio album, “Songs in the Key of Life”: Can we solve the world’s problems with love? Released on Sept. 28, 1976, Wonder’s long-anticipated, 21-track double album dazzled listeners and influenced generations of artists. The album bridged the socially conscious R&B, funk, jazz and rock of the early 1970s with 1980s pop music. As a cultural historian , I view Wonder’s record not just as a touchstone in the history of U.S. popular culture, but as a reflection of the artist’s Detroit upbringing. Wonder is celebrating the 50th anniversary of “Songs in the Key of Life” by touring over a dozen cities in Europe and the U.S. . He will perform the entire album. Wonder was born Stevland Judkins in Saginaw, Michigan, on May 13, 1950, to Lula Mae Hardaway and Calvin Judkins. The elder Judkins mostly found himself unemployed, hustling in the early 1950s and forcing Hardaway into sex work. Born prematurely, Wonder developed retinopathy after receiving too much air while incubated. This left him blind. According to “Signed, Sealed, Delivered,” a biography of Wonder published in 2010 , Wonder’s mother divorced Judkins after she and her family moved to Detroit in 1954, when Wonder was 4 years old. Left to raise six kids, Hardaway found steady work at a fish market. From an early age, Wonder attracted attention from his mother, siblings and friends for his musical gifts. He learned to play the piano, harmonica and drums by the time he was 10. And like many aspiring Black musicians, Wonder began his life of performance by singing in a church choir, at the New Corinthian Church on the West Side of the city. “After the first service of the day, he’d hang around and come in between services and ask to play the piano … that boy could play!” recalled Kim Weston , a Motown singer. Motown Records Founder and CEO, Berry Gordy, Jr. signed Wonder in 1961 when the artist was 11. At the time, Gordy compared Wonder to Ray Charles . The young prodigy recorded 13 albums and 35 singles in the decade that followed. Wonder eventually wanted to produce his own music without Motown’s direction. Wonder’s childhood contract with Motown expired when he turned 21 . This led to turbulent negotiations for a new record deal with Motown, as Wonder fought for more creative control . Meanwhile, Wonder expanded his sound as the negotiations stalled. He experimented more with rock. He studied funk performers like Sly Stone. After signing a new contract with Motown, Wonder embarked on one of the most exceptional periods of album recording in the history of popular music. In collaboration with music producers Malcolm Cecil and Bob Margouleff , he released four classic albums — “Music of My Mind” and “Talking Book” in 1972, “Innervisions” in 1973 and “Fulfillingness’ First Finale” in 1974. During his tour for “Innervisions” in August 1973, Wonder got into a car accident that left him in a coma for four days . Five months after regaining consciousness, he started performing with his band Wonderlove again. Wonder then signed a seven-year, seven-album, US$13 million contract in 1975 and began writing “Songs in the Key of Life”. “Songs in the Key of Life” dropped in a tenuous moment not just for Motown Records, but for Detroit and the United States. Detroit struggled economically during the 1970s, as businesses and residents continued to move out. The unemployment rate in Detroit hovered near 14% in 1975 after layoffs from the auto industry and economic crisis shook the city. “Songs in the Key of Life” features a bevy of collaborators, from the Wonderlove band to keyboardist Greg Phillinganes, organist Ronnie Foster, harpist Dorothy Ashby and American jazz musician Herbie Hancock to the West Angeles Church of God Choir, Hare Krishna singers and members of Wonder’s family. The synthesis of musical genres, English, Spanish and Zulu languages, and themes like love, heartbreak, regret, spirituality and religion make Wonder’s album difficult to categorize. Wonder reminisces about his time as a “nappy-headed boy” growing up in Detroit on the cheerful and nostalgic “I Wish.” He sings about the high jinks that he and his “hoodlum friends” got into – sneaking outside, smoking cigarettes and getting into trouble at school. Wonder grew up in Detroit’s Brewster-Douglass projects, living at 2701 Hastings, although he later lived in homes on the city’s East and West sides before Gordy bought a home for Wonder and his family in the Bagley neighborhood in 1963. The tracks “Village Ghetto Land” and “Pastime Paradise” chronicle poor and working-class Black folks’ struggles to survive the economic crises and malaise during the 1970s in cities like Detroit. Wonder also celebrated Black history on the album. Dedicated to Duke Ellington, who died two years before the album’s release, “Sir Duke” also pays homage to other jazz giants like Count Basie, Louis Armstrong and Ella Fitzgerald. The song “Black Man” is a history lesson about the contributions of Black, brown, Asian and Native Americans over the country’s 200-year history – figures like abolitionist Harriet Tubman and World War I veteran Sing Kee. In “Ngiculela – Es Una Historia – I Am Singing,” Wonder sings in Zulu, Spanish and English, which speaks to the beauty of multiculturalism. However, I consider love the most prominent theme of “Songs in the Key of Life.” On the grand yet slow-burning opening track “Love’s in Need of Love Today,” Wonder sings about the need for people to nurture love. “The concept I had in mind was that for love to be effective, it has to be fed. Love by itself is hollow,” Wonder told The Wall Street Journal in 2015. While Wonder reflects on romance and heartbreak in songs like “Knocks Me Off of My Feet” and “Ordinary Pain,” he captures the joy of new life and fatherhood on “Isn’t She Lovely,” a song celebrating the birth of his daughter Aisha Morris in 1975. On “As,” Wonder asks whether we can describe the meaning of love through words alone. The 7-minute song shares a hopeful spiritual, cosmic and utopian message. Lyrics like “until the day the Earth start’s turnin’ right to left” and “until the day that eight times eight is four” show how love can be illogical but enduring. In a preacher’s tone, Wonder sings about his devotion to love, through pain and struggle and the passage of time on the last verse of “As.” The album was popular in Detroit, despite a mixed critical reception . Detroit Free Press staff writer Carl Arrington reported in October 1976 that “Songs in the Key of Life” sold 10,000 copies a day in the city in its first week in stores. “There are more hooks in the songs than there are at a fisherman’s convention,” he wrote . Two of popular music’s biggest stars in the 1980s, Michael Jackson and Prince, cited “Songs in the Key of Life” as an inspiration. Many R&B and rap artists have sampled it. Coolio and L.V.’s 1995 hit “Gangsta’s Paradise” , a reinterpretation of Wonder’s “Pastime Paradise,” became one of the biggest singles in the 1990s, selling more than 3 million copies in the U.S. On Sept. 28, 2026, Wonder dropped a four-track EP of songs recorded during those studio sessions for “Songs in the Key of Life.” “They were part of what I was feeling and discovering as we made it,” Wonder said in a statement about the previously unreleased songs. “They bring me back to that time in my life, and now they get to become part of yours.”",
-   "doi": [],
-   "facts": [
-    "Stevie Wonder aimed to answer a lofty question in his 18th studio album, “Songs in the Key of Life”: Can we solve the world’s problems with love?",
-    "Released on Sept. 28, 1976, Wonder’s long-anticipated, 21-track double album dazzled listeners and influenced generations of artists.",
-    "The album bridged the socially conscious R&B, funk, jazz and rock of the early 1970s with 1980s pop music.",
-    "Wonder is celebrating the 50th anniversary of “Songs in the Key of Life” by touring over a dozen cities in Europe and the U.S. .",
-    "Wonder was born Stevland Judkins in Saginaw, Michigan, on May 13, 1950, to Lula Mae Hardaway and Calvin Judkins.",
-    "The elder Judkins mostly found himself unemployed, hustling in the early 1950s and forcing Hardaway into sex work.",
-    "According to “Signed, Sealed, Delivered,” a biography of Wonder published in 2010 , Wonder’s mother divorced Judkins after she and her family moved to Detroit in 1954, when Wonder was 4 years old.",
-    "He learned to play the piano, harmonica and drums by the time he was 10.",
-    "Motown Records Founder and CEO, Berry Gordy, Jr. signed Wonder in 1961 when the artist was 11.",
-    "The young prodigy recorded 13 albums and 35 singles in the decade that followed."
-   ],
-   "sample": []
+   ]
   },
   {
    "title": "Mpox cases are on the rise again in Brazil – just as an antiviral drug fails in trials",
