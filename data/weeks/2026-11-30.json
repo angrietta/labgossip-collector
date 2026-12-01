@@ -1,13 +1,13 @@
 {
  "week": "2026-11-30",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "status": [
   {
    "feed": "ScienceDaily 전체",
    "url": "https://www.sciencedaily.com/rss/all.xml",
    "ok": true,
    "items": 60,
-   "span_days": 7
+   "span_days": 6
   },
   {
    "feed": "ScienceDaily 별난연구",
@@ -21,7 +21,7 @@
    "url": "https://www.sciencedaily.com/rss/mind_brain.xml",
    "ok": true,
    "items": 60,
-   "span_days": 27
+   "span_days": 28
   },
   {
    "feed": "ScienceDaily 동식물",
@@ -35,28 +35,28 @@
    "url": "https://www.sciencedaily.com/rss/top/health.xml",
    "ok": true,
    "items": 60,
-   "span_days": 12
+   "span_days": 11
   },
   {
    "feed": "Phys.org",
    "url": "https://phys.org/rss-feed/",
    "ok": true,
    "items": 30,
-   "span_days": 3
+   "span_days": 1
   },
   {
    "feed": "MedicalXpress",
    "url": "https://medicalxpress.com/rss-feed/",
    "ok": true,
    "items": 30,
-   "span_days": 3
+   "span_days": 1
   },
   {
    "feed": "The Conversation",
    "url": "https://theconversation.com/us/articles.atom",
    "ok": true,
    "items": 50,
-   "span_days": 6
+   "span_days": 11
   }
  ],
  "top": [
@@ -99,6 +99,32 @@
     "훅: surpris",
     "생활소재: brain"
    ]
+  },
+  {
+   "title": "Weight-loss drugs linked to reduced risk of death and cancer recurrence in breast cancer survivors with obesity",
+   "link": "https://medicalxpress.com/news/2026-11-weight-loss-drugs-linked-death.html",
+   "key": "https://medicalxpress.com/news/2026-11-weight-loss-drugs-linked-death.html",
+   "summary": "Breast cancer survivors with obesity who took a weight-loss medication from a class including Ozempic, Wegovy and Mounjaro were less likely to die or have their cancer come back than those who did not take a drug, a new study shows.",
+   "date": "2026-12-01",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-01",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-11-weight-loss-drugs-linked-death.html"
+   ],
+   "format": "DOSE",
+   "catch": [
+    "상관관계"
+   ],
+   "score": 8,
+   "why": [
+    "형식 DOSE",
+    "훅: did not",
+    "생활소재: ozempic"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-weight-loss-drugs-linked-death.html"
   },
   {
    "title": "Scientists discover mysterious lakes more than a mile beneath the Red Sea",
@@ -245,119 +271,93 @@
    ]
   },
   {
-   "title": "DNA’s secret sunscreen may have helped life survive on early Earth",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261121221128.htm",
-   "key": "https://sciencedaily.com/releases/2026/11/261121221128.htm",
-   "summary": "Scientists have uncovered a surprising reason why early life may have survived Earth's intense ultraviolet radiation: a key component of DNA appears to turn potentially destructive damage into something easier to repair. The discovery could help solve a decades-old evolutionary mystery and reveal how life endured the harsh conditions of our planet's earliest days.",
-   "date": "2026-11-22",
+   "title": "Vitamin B12 may be far more important for healthy aging than we thought",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261130004236.htm",
+   "summary": "Scientists at Cornell University have uncovered previously unknown roles of vitamin B12 that could have significant implications for metabolism, muscle health, and aging. Their research reveals that B12 deficiency disrupts energy production in muscle cells, while supplementation improves this function in older mice. Even marginally low levels of the vitamin may have broader health consequences than previously thought.",
+   "date": "2026-11-30",
    "source": "ScienceDaily 전체",
-   "first_seen": "2026-11-23",
-   "text": "How did life emerge and survive on Earth when the planet was exposed to extreme conditions? Scientists have spent decades trying to answer this fundamental question, including how the earliest biological systems endured an environment that would have been dangerous to many living organisms today. Researchers at Texas A&M University are now using advanced techniques that study how molecules interact with light to investigate a surprising clue about the evolution of DNA. Their findings could help explain how early genetic material survived intense ultraviolet radiation from the Sun. The research was led by Dr. Peter Rentzepis, a professor in the university's Department of Electrical and Computer Engineering, along with research assistants Keyvan Khosh Abady and Negar Karpourazar. Their study, published in the Proceedings of the National Academy of Sciences (PNAS) , provides new insight into a longstanding mystery surrounding molecular evolution and the origins of life. One of the major changes in the evolution of genetic systems involved the transition from RNA, which is typically a single-stranded molecule, to DNA as the primary means of storing genetic information. An important difference between the two molecules is that DNA uses a chemical building block called thymine in place of uracil, which is found in RNA. This substitution has puzzled researchers for decades. Thymine is more susceptible to certain forms of ultraviolet (UV) damage, making its adoption seem like an evolutionary disadvantage. The problem would have been especially significant on early Earth, before a protective ozone layer developed and shielded the planet's surface from much of the Sun's harmful radiation. Why would evolution favor a component that appeared to make genetic material more vulnerable under such harsh conditions? Rentzepis and his colleagues set out to investigate whether thymine might offer an advantage that had previously been overlooked. To explore this possibility, the researchers exposed thymine and uracil to carefully controlled UV radiation intended to reproduce conditions on primordial Earth. They analyzed the molecules using biophotonics, a field that examines biological materials through their interactions with light. Their experiments employed several techniques, including absorption, fluorescence, and Raman spectroscopy. The results revealed an unexpected possibility. Although thymine can be vulnerable to UV radiation, it appears to favor types of molecular damage that are more readily reversed. This suggests that an important advantage of thymine may lie not in preventing damage, but in limiting its consequences and making recovery easier. \"We found that thymine tends to direct UV damage into a more reversible form, suggesting that early genetic molecules may have survived intense sunlight not by avoiding damage, but by controlling it and making it easier to self-repair,\" said Khosh Abady. \"In that sense, thymine may have acted as a molecular sunscreen, absorbing harmful UV energy and keeping the damage confined to the genetic bases rather than allowing it to harm more vulnerable parts of the molecule.\" This finding offers a possible explanation for why thymine became a fundamental component of DNA despite its apparent weakness. By concentrating UV damage in parts of the molecule where it could be more easily reversed, thymine may have helped protect the integrity of early genetic systems. The discovery also suggests that surviving the extreme conditions of early Earth may have depended on more than simply resisting environmental threats. The ability to manage and recover from damage could have played an important role in the evolution of the molecular systems that eventually supported life. Beyond its implications for understanding life's beginnings, the research could have practical applications in several scientific and technological fields. The team established a new set of reference measurements describing how these molecules respond to light. These measurements could eventually help researchers identify harmful microorganisms more efficiently and assess the effectiveness of systems that use UV radiation to disinfect water and other materials. \"The distinct spectral signatures we measured could support applications in faster, more sensitive pathogen detection and in monitoring whether UV disinfection has effectively inactivated microorganisms, particularly in water-treatment systems,\" said Khosh Abady. These potential applications demonstrate how investigating fundamental questions about molecular evolution can also provide tools for addressing modern challenges in health and environmental safety. With these findings in hand, Rentzepis and his team plan to investigate an even earlier chapter in life's history. Their next goal is to understand the forces and chemical processes that brought thymine, uracil, and other essential components of primitive genetic systems together. A central question is whether these ingredients originated entirely on Earth or whether some arrived from beyond our planet. Meteorites may have delivered organic compounds that later became incorporated into the chemical systems from which life developed. \"We hope to explore whether life's chemical building blocks formed and assembled entirely on Earth or whether some were delivered to our planet from elsewhere by meteorites and later incorporated into early genetic systems,\" said Khosh Abady. \"We are grateful to Texas A&M University and our research sponsors for supporting this work and enabling us to explore fundamental questions about life's origins.\" By examining how DNA's molecular components respond to radiation and how those components may have first assembled, the researchers hope to uncover more of the chemical history that made life on Earth possible. Materials provided by Texas A&M University . Original written by Amy Leifeste. Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
-   "facts": [],
-   "doi": [
-    "10.1073/pnas.2615278123"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Keyvan Khosh Abady, Negar Karpourazar, Peter M. Rentzepis. UV photodamage pathways and the evolutionary selection of thymine over uracil in early genetic systems . Proceedings of the National Academy of Sciences , 2026; 123 (33) DOI: 10.1073/pnas.2615278123",
-   "catch_extra": [],
+   "first_seen": "2026-12-01",
    "sources": [
     "ScienceDaily 전체"
    ],
    "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261121221128.htm"
+    "https://www.sciencedaily.com/releases/2026/11/261130004236.htm"
    ],
-   "format": "",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "훅: surpris, mystery, secret"
-   ]
-  },
-  {
-   "title": "A mysterious gap hints at black holes born from stars that never exploded",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261121221126.htm",
-   "key": "https://sciencedaily.com/releases/2026/11/261121221126.htm",
-   "summary": "Massive stars may be quietly collapsing into black holes without ever producing the spectacular supernova explosions scientists typically expect. A surprising pattern in 257 black hole mergers suggests these mysterious stellar disappearances could explain the origins of a large population of black holes throughout the universe.",
-   "date": "2026-11-22",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-11-23",
-   "text": "The biggest stars in the universe often end their lives in spectacular explosions called supernovae, hurling enormous amounts of material into space. Their remaining cores collapse under gravity, forming neutron stars or, in some cases, black holes. But scientists have long suspected that some massive stars meet a very different fate. Instead of exploding, they may collapse directly into neutron stars or black holes, effectively disappearing without a bang. New research led by Caltech has uncovered intriguing evidence that this quieter form of stellar death may help explain the origins of many black holes. Using gravitational wave observations from the LIGO, Virgo, and KAGRA detector network, researchers identified patterns suggesting that a distinct population of black holes could have formed from stars that never went supernova. Although the findings do not directly confirm the existence of these failed supernovae, they closely match theoretical predictions about how such black holes should be distributed. The discoveries build on a decade of gravitational wave astronomy. LIGO, the Laser Interferometer Gravitational-wave Observatory, is funded by the National Science Foundation (NSF) and operates detectors in Louisiana and Washington. In 2015, the observatory made history by directly detecting gravitational waves for the first time. These tiny disturbances in spacetime were generated by two black holes colliding. Since then, LIGO has teamed up with the Virgo observatory in Italy and the Kamioka Gravitational-wave Detector (KAGRA) in Japan. Together, the network has recorded more than 300 black hole collisions. \"A vast majority of the merging black holes in the universe are about 10 times the mass of our Sun,\" says LIGO team member Katerina Chatziioannou, a Caltech physics professor and William H. Hurt Scholar. \"Our data are showing that this group of black holes may have a common origin -- they may be a distinct subpopulation that failed to go supernova. These results represent a connection between the gravitational-wave data and underlying astrophysics we are trying to extract.\" Chatziioannou led the study, which was published in Physical Review D . The lead author, Isaac Legred (PhD '25), is now a postdoctoral researcher at the University of Illinois Urbana-Champaign and completed the work while at Caltech. Jacob Golomb (PhD '25), a former member of Chatziioannou's research group who now works at Asari AI, also contributed to the research. Despite decades of investigation, astronomers have yet to confirm a specific case of a failed supernova. The theory, however, has a strong scientific foundation. Researchers have proposed that many merging black holes weighing approximately 10 times as much as the Sun may have originated from stars that collapsed without exploding. In these mergers, either the heavier black hole or both black holes could have formed through this process. The Caltech team set out to determine whether existing gravitational wave observations supported that possibility. To investigate, the scientists examined the masses of black holes involved in 257 mergers detected by the LIGO, Virgo, and KAGRA network during the past decade. A striking pattern emerged. Black holes weighing roughly 10 times the mass of the Sun were exceptionally common, appearing in about three-quarters of the merger sample. Even more surprisingly, the researchers identified a noticeable shortage of black holes weighing between 12 and 16 solar masses. This was the first time such a distinct gap had been found in the mass distribution, raising new questions about what determines the sizes of black holes when they form. \"We see 10 solar-mass black holes merging all the time,\" Legred says. \"But why are, say, 14 solar-mass black holes so rare? The gap we see in the distribution of masses indicates there may be a special cocktail of internal physics that goes into forming the abundance of 10 solar-mass black holes.\" The researchers also examined how quickly the black holes rotate, since their spin rates can preserve clues about the conditions under which they formed. They found that black holes near 10 solar masses tended to have spin rates concentrated within a smaller range than those of the broader black hole population (the spins are also influenced by how the black holes formed). Taken together, the unusual concentration of black hole masses, the scarcity of objects in the 12 to 16 solar mass range, and the similarities in their rotation suggest that these black holes may belong to a distinct population with a shared formation history. One possible explanation is that many originated when massive stars collapsed directly into black holes without producing supernova explosions. Finding stars that disappear without exploding presents a major challenge for astronomers. Ordinary supernovae produce brilliant flashes that can be detected across enormous cosmic distances. Failed supernovae, by contrast, may leave little visible evidence of what happened, making it difficult to identify them through conventional observations. \"We can look up at the sky and try to study historical records of massive stars that failed to explode, but it's challenging because they just vanish without exploding, leaving a dark patch of sky,\" Legred says. \"With this study, we show the gravitational-wave data are consistent with most binary black holes forming from a very special kind of failed supernova, but more research is needed. Black holes are born in some of the most extreme environments in the universe, so the prospect of better understanding their formation is very exciting.\" By studying the gravitational waves released when black holes merge, scientists can investigate the origins of objects whose formation may have produced little or no visible explosion. The new findings provide another piece of evidence that massive stars can follow different paths at the ends of their lives, potentially revealing how a substantial fraction of the universe's black holes came into existence. The research, titled \"Low-mass failed supernovae and the 10 solar-mass peak in the merging black hole mass distribution,\" received funding from the National Science Foundation, the U.S. Department of Energy, and the Simons Foundation. LIGO is operated by Caltech and MIT. Materials provided by California Institute of Technology . Original written by Whitney Clavin. Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
-   "facts": [
-    "In 2015, the observatory made history by directly detecting gravitational waves for the first time.",
-    "Together, the network has recorded more than 300 black hole collisions.",
-    "\"A vast majority of the merging black holes in the universe are about 10 times the mass of our Sun,\" says LIGO team member Katerina Chatziioannou, a Caltech physics professor and William H.",
-    "The lead author, Isaac Legred (PhD '25), is now a postdoctoral researcher at the University of Illinois Urbana-Champaign and completed the work while at Caltech.",
-    "Jacob Golomb (PhD '25), a former member of Chatziioannou's research group who now works at Asari AI, also contributed to the research.",
-    "Researchers have proposed that many merging black holes weighing approximately 10 times as much as the Sun may have originated from stars that collapsed without exploding.",
-    "To investigate, the scientists examined the masses of black holes involved in 257 mergers detected by the LIGO, Virgo, and KAGRA network during the past decade.",
-    "Black holes weighing roughly 10 times the mass of the Sun were exceptionally common, appearing in about three-quarters of the merger sample.",
-    "Even more surprisingly, the researchers identified a noticeable shortage of black holes weighing between 12 and 16 solar masses.",
-    "\"We see 10 solar-mass black holes merging all the time,\" Legred says."
-   ],
-   "doi": [
-    "10.1103/mnzq-w1b5"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Isaac Legred, Jacob Golomb, Katerina Chatziioannou. Low-mass failed supernovae and the 10M⊙ peak in the merging black hole mass distribution . Physical Review D , 2026; 114 (10) DOI: 10.1103/mnzq-w1b5",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261121221126.htm"
-   ],
-   "format": "PRESS",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 PRESS",
-    "훅: surpris"
-   ]
-  },
-  {
-   "title": "Alzheimer’s breakthrough exposes a hidden flaw in the brain’s cleanup system",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261120075600.htm",
-   "key": "https://sciencedaily.com/releases/2026/11/261120075600.htm",
-   "summary": "Scientists have identified a gene that helps the brain’s immune cells contain harmful plaques linked to Alzheimer’s, potentially revealing a new way to fight the disease. When the gene malfunctioned in mice, toxic buildup accelerated and cognitive abilities declined, raising hopes that restoring its function could help protect the brain.",
-   "date": "2026-11-22",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-11-23",
-   "text": "A gene that helps the brain contain harmful protein buildup may play a crucial role in Alzheimer's disease. Researchers at UVA Health have discovered that when this gene stops functioning properly, the brain's natural defenses become less effective, allowing toxic plaques to accumulate more rapidly. The findings could point toward new ways to detect, treat, or potentially prevent the disease. The research, led by John Lukens, PhD, focused on a gene called CASS4 , which previous studies had repeatedly linked to an increased risk of Alzheimer's. Until now, however, scientists knew little about what the gene actually does. The team discovered that CASS4 helps regulate microglia, specialized immune cells that act as the brain's cleanup and defense system. When the gene's activity was disrupted, these cells struggled to respond to harmful plaques. They also became much less effective at containing and compacting the toxic material, allowing the plaques to expand and spread more aggressively. \"These findings break new ground in our understanding of how this genetic risk factor contributes to Alzheimer's disease,\" said Lukens, director of UVA's Harrison Family Translational Research Center in Alzheimer's and Neurodegenerative Diseases. \"Our work further suggests that defective CASS4 activity may serve as an early-onset biomarker to detect Alzheimer's and that therapeutic strategies which boost its function may offer a much-needed approach to treat this devastating brain disease.\" More than 6 million Americans are living with Alzheimer's, a progressive disease that gradually damages memory and thinking abilities. As the condition advances, people can lose the ability to recognize even their closest family members, including their own children. Alzheimer's is the sixth-leading cause of death in the United States, according to the figures cited by the researchers. Two major changes in the brain are associated with the disease. One is the accumulation of amyloid-beta plaques, sticky deposits of protein that collect between nerve cells. The other is the formation of twisted tangles of a protein called tau. Both are hallmarks of Alzheimer's, but growing evidence suggests that the brain's immune system, particularly its microglia, also plays an important role in how the disease develops. Microglia normally help protect the brain by responding to threats and managing harmful material. When amyloid-beta plaques appear, these immune cells can surround them with protective barriers and compress the deposits into smaller, more tightly packed structures. This containment process helps limit the damage the plaques can cause to surrounding brain tissue. The UVA researchers found that CASS4 is important for maintaining this protective response. When the gene was disrupted in laboratory mice, microglia became less capable of controlling amyloid-beta plaques. As a result, the plaques accumulated more rapidly, nearby nerve cells called neurons suffered damage, and the animals experienced worsening cognitive function. \"Despite CASS4 being an Alzheimer's risk gene, really nothing is known about what this gene does or how it affects the brain during disease. Our lab sought to address this major knowledge gap with this paper,\" said Addie Walsh, UVA physiology graduate student and first author of the paper. \"These are important findings because they give us new insight into how this understudied AD risk gene functions in the brain and suggest that CASS4 may normally help microglia respond to amyloid pathology.\" The researchers also discovered that losing CASS4 set off a series of changes in the activity of other genes. These widespread effects could have implications beyond Alzheimer's, potentially helping explain biological processes involved in other neurodegenerative diseases, which progressively damage nerve cells. One of the most significant findings was where CASS4 appears to exert its influence. Scientists had previously suspected that the gene contributed to Alzheimer's primarily through its effects on neurons, the cells responsible for transmitting information throughout the brain. Instead, the new research indicates that its main role is in the immune system. That distinction could be important for developing future treatments. Rather than focusing exclusively on neurons or the proteins that accumulate in Alzheimer's, researchers may be able to strengthen the immune cells that help protect the brain from those deposits. The UVA team believes that increasing CASS4 activity or improving microglial function could eventually offer ways to slow or prevent the disease. \"We are now actively exploring potential roles for CASS4 in multiple other neurodegenerative disorders and developing novel strategies to therapeutically target it,\" said Lukens, of the Department of Neuroscience at the University of Virginia School of Medicine. \"Many in the field initially presumed that CASS4 was likely functioning in neurons to influence Alzheimer's. Our findings shift this paradigm by proving that CASS4 predominantly acts through the immune system. This is particularly exciting, as it has only been in recent years that immune-targeting strategies have been considered for the treatment of neurodegenerative diseases, and this remains an untapped therapeutic avenue with tremendous potential.\" The findings suggest that the brain's immune defenses may offer an important opportunity for future Alzheimer's therapies. They also raise the possibility that defective CASS4 activity could eventually serve as an early warning sign of the disease, potentially helping doctors identify people at risk before more serious symptoms develop. However, these possibilities remain to be tested. The experiments showing increased plaque buildup, neuronal damage, and cognitive decline were conducted in mice. Further research will be needed to determine whether targeting CASS4 can produce similar protective effects in humans. The work is part of a broader effort at UVA to translate laboratory discoveries into treatments for serious diseases. Lukens leads the Harrison Family Translational Research Center in Alzheimer's and Neurodegenerative Diseases, which operates within UVA's newly established Paul and Diane Manning Institute of Biotechnology. The institute was created to accelerate the development of medicines and other therapies for complex medical conditions using advances from UVA's biomedical research programs. Lukens is also a member of UVA's Center for Brain Immunology and Glia (BIG Center), which studies the roles of immune cells and other supporting cells in brain health and disease. Walsh, meanwhile, is preparing to continue her research into the brain's immune system in a new position. \"I will be heading to Boston at the end of the year to start my postdoctoral research with the Neurodegeneration Team at the pharmaceutical company Novartis,\" she said. \"I am looking forward to continuing to study microglia in neurodegeneration.\" The research was published in the Journal of Experimental Medicine . The authors are Adeline E. Walsh, Benjamin A. Davis, Joshua D. Samuels, William A. Mills III, Jessica M. Thanos, Alexis M. Johnson, Katelyn A. Moore, Michael A. Puchalski, Eric J. Steacy, Benjamin W. Wendell, Amélie Daugherty-Lopès, Adrian A. Shimpi, Ukpong B. Eyo and Lukens. The researchers reported having no financial interest in the work. Among the contributors is Davis, a fourth-year biology student at UVA, who says participating in scientific research has helped shape his approach to problem-solving and his plans for a career in medicine. \"I think that undergraduate research develops a kind of critical thinking that is difficult to cultivate inside a classroom,\" he said. \"My experience with research has taught me to approach questions systematically and never assume there will be a clear answer. As I prepare to apply to medical school, I know these experiences will shape how I approach clinical care and the br",
-   "facts": [
-    "The research, led by John Lukens, PhD, focused on a gene called CASS4 , which previous studies had repeatedly linked to an increased risk of Alzheimer's.",
-    "The team discovered that CASS4 helps regulate microglia, specialized immune cells that act as the brain's cleanup and defense system.",
-    "\"Our work further suggests that defective CASS4 activity may serve as an early-onset biomarker to detect Alzheimer's and that therapeutic strategies which boost its function may offer a much-needed approach to treat this devastating brain disease.\" More than 6 million Americans are living with Alzheimer's, a progressive disease that gradually damages memory and thinking abilities.",
-    "The UVA researchers found that CASS4 is important for maintaining this protective response.",
-    "\"Despite CASS4 being an Alzheimer's risk gene, really nothing is known about what this gene does or how it affects the brain during disease.",
-    "\"These are important findings because they give us new insight into how this understudied AD risk gene functions in the brain and suggest that CASS4 may normally help microglia respond to amyloid pathology.\" The researchers also discovered that losing CASS4 set off a series of changes in the activity of other genes.",
-    "One of the most significant findings was where CASS4 appears to exert its influence.",
-    "The UVA team believes that increasing CASS4 activity or improving microglial function could eventually offer ways to slow or prevent the disease.",
-    "\"We are now actively exploring potential roles for CASS4 in multiple other neurodegenerative disorders and developing novel strategies to therapeutically target it,\" said Lukens, of the Department of Neuroscience at the University of Virginia School of Medicine.",
-    "\"Many in the field initially presumed that CASS4 was likely functioning in neurons to influence Alzheimer's."
-   ],
-   "doi": [
-    "10.1084/jem.20260104"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Adeline E. Walsh, Benjamin A. Davis, Joshua D. Samuels, William A. Mills, Jessica M. Thanos, Alexis M. Johnson, Katelyn A. Moore, Michael A. Puchalski, Eric J. Steacy, Benjamin W. Wendell, Amélie Daugherty-Lopès, Adrian A. Shimpi, Ukpong B. Eyo, John R. Lukens. Alzheimer’s genetic risk factor CASS4 controls microglial focal adhesion biology and amyloidosis . Journal of Experime",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261120075600.htm"
-   ],
-   "format": "CUT",
+   "format": "DOSE",
    "catch": [
-    "동물 실험",
-    "상관관계",
-    "과장 의심 단어"
+    "동물 실험"
    ],
-   "score": 6,
+   "score": 7,
    "why": [
-    "형식 CUT",
-    "생활소재: alzheimer, brain, mice"
-   ]
+    "형식 DOSE",
+    "생활소재: aging, supplement, mice"
+   ],
+   "text": "Vitamin B12 has long been recognized as an essential nutrient that helps the body produce red blood cells and maintain healthy nerves. However, new research from Cornell University suggests that the vitamin has a much broader influence on biological processes than previously understood, with potentially important implications for healthy aging, metabolism, and disease prevention. The study, published in the Journal of Nutrition , identifies previously unknown ways in which vitamin B12 regulates metabolism within cells. Researchers also discovered potential biomarkers, or measurable biological indicators, that could help detect nutritional stress long before the familiar symptoms of vitamin B12 deficiency develop. \"This is the first study that shows B12 deficiency affects skeletal muscle mitochondrial energy production,\" said corresponding author Martha Field, Ph.D. '07, associate professor in the Division of Nutritional Sciences and in the College of Human Ecology. \"It's highly relevant because muscles have high energy demands. More importantly, my co-author, Anna Thalacker-Mercer from the University of Alabama at Birmingham, wondered if B12 supplementation in aged mice would improve muscle mitochondrial function -- and it did.\" Previous research on vitamin B12 has largely concentrated on the medical consequences of deficiency, including megaloblastic anemia, a condition characterized by abnormally large and immature red blood cells, as well as nerve damage and cognitive decline. Comparatively little attention has been paid to the more complex biological mechanisms through which the vitamin supports cellular health. To investigate these mechanisms, Field worked with a Cornell research team that included two former members of her laboratory, first authors Luisa Castillo, Ph.D. '25, and Katarina Heyden, B.S. '18, Ph.D. '24. The researchers examined how vitamin B12 influences the way cells process fats, how structures within cells respond to stress, and how gene activity is regulated without altering the underlying DNA sequence. Their findings suggest that vitamin B12 helps regulate several interconnected biological pathways. Because these pathways influence numerous cellular functions, insufficient levels of the vitamin could have consequences extending well beyond the traditionally recognized symptoms of deficiency. Among the most notable findings was vitamin B12's influence on mitochondria, the tiny structures within cells responsible for producing most of the energy needed for cellular activities. Skeletal muscles depend heavily on mitochondria to meet their substantial energy requirements, making disruptions in mitochondrial function particularly relevant to muscle health. \"Another thing we observed in mice is that B12 deficiency seemed to inhibit growth or maintenance of muscle mass,\" Field said. \"It seems that low B12 status is associated with lower muscle mass and maybe muscle strength.\" Vitamin B12 deficiency continues to be a widespread nutritional concern around the world. Older adults are particularly vulnerable, as are people in low-income communities where access to meat (a major B12 source) may be limited. Some estimates suggest that as many as one in four older adults in developed countries may have less than optimal vitamin B12 levels. The new findings highlight the importance of identifying and addressing inadequate levels before more serious health problems emerge. The research also adds to mounting evidence that chronically insufficient levels of essential vitamins and minerals may contribute to chronic disease, even when they are not low enough to qualify as a clinical deficiency. Global public health data suggest that although outright vitamin B12 deficiency is relatively uncommon in many developed countries, inadequate levels remain widespread among older adults, vegans, vegetarians, and people whose bodies have difficulty absorbing nutrients. The study raises the possibility that even \"marginal\" B12 status could reduce the body's ability to withstand metabolic stress, respond to challenges involving the immune system, and resist some of the biological changes associated with accelerated aging. The researchers suggest that biological markers associated with vitamin B12 could eventually help clinicians develop more personalized nutritional recommendations. Rather than relying exclusively on universal supplementation guidelines, healthcare professionals might one day adjust vitamin B12 recommendations according to an individual's metabolism and lifestyle. This approach is known as precision nutrition. It aims to account for differences in how people absorb, process, and respond to nutrients. It also reflects a broader effort to combine nutritional science with systems biology, a field that examines how different biological processes interact to influence health and disease. Although the findings offer promising new directions for research, Field emphasized that the work is based on laboratory cell models and experiments in mice. Further studies are necessary to determine whether the same biological effects occur in humans. \"We want to understand the whole causal pathway -- understanding the molecules and mechanisms,\" Field said. \"This sets the stage for a future controlled human trial.\" Materials provided by Cornell University . Original written by Laura Reiley. Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
+   "doi": [
+    "10.1016/j.tjnut.2026.101367"
+   ],
+   "journal_ref": "Journal Reference : Luisa F Castillo, Katarina E Heyden, Abigail R Williamson, Wenxia Ma, Olga V Malysheva, Nathaniel M Vacanti, Anna E Thalacker-Mercer, Martha S Field. Vitamin B12 Supports Skeletal Muscle Oxidative Phosphorylation Capacity in Male Mice . The Journal of Nutrition , 2026; 156 (3): 101367 DOI: 10.1016/j.tjnut.2026.101367",
+   "facts": [
+    "Vitamin B12 has long been recognized as an essential nutrient that helps the body produce red blood cells and maintain healthy nerves.",
+    "The study, published in the Journal of Nutrition , identifies previously unknown ways in which vitamin B12 regulates metabolism within cells.",
+    "Researchers also discovered potential biomarkers, or measurable biological indicators, that could help detect nutritional stress long before the familiar symptoms of vitamin B12 deficiency develop.",
+    "\"This is the first study that shows B12 deficiency affects skeletal muscle mitochondrial energy production,\" said corresponding author Martha Field, Ph.D. '07, associate professor in the Division of Nutritional Sciences and in the College of Human Ecology.",
+    "To investigate these mechanisms, Field worked with a Cornell research team that included two former members of her laboratory, first authors Luisa Castillo, Ph.D. '25, and Katarina Heyden, B.S. '18, Ph.D. '24.",
+    "The researchers examined how vitamin B12 influences the way cells process fats, how structures within cells respond to stress, and how gene activity is regulated without altering the underlying DNA sequence.",
+    "Their findings suggest that vitamin B12 helps regulate several interconnected biological pathways.",
+    "Among the most notable findings was vitamin B12's influence on mitochondria, the tiny structures within cells responsible for producing most of the energy needed for cellular activities.",
+    "\"Another thing we observed in mice is that B12 deficiency seemed to inhibit growth or maintenance of muscle mass,\" Field said.",
+    "\"It seems that low B12 status is associated with lower muscle mass and maybe muscle strength.\" Vitamin B12 deficiency continues to be a widespread nutritional concern around the world."
+   ],
+   "sample": []
+  },
+  {
+   "title": "They aren't looking for diets—weight-loss content on TikTok reaches girls aged 9 to 12",
+   "link": "https://medicalxpress.com/news/2026-11-diets-weight-loss-content-tiktok.html",
+   "key": "https://medicalxpress.com/news/2026-11-diets-weight-loss-content-tiktok.html",
+   "summary": "Ask a 9- or 10-year-old girl if she watches diet or nutrition videos on TikTok, and she will likely say no. Ask her if she watches What I Eat in a Day vlogs, microwave mug-cake tutorials or competitive fast-food challenges, and the answer is an enthusiastic yes.",
+   "date": "2026-12-01",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-01",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-11-diets-weight-loss-content-tiktok.html"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 7,
+   "why": [
+    "형식 SCALE",
+    "생활소재: diet"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-diets-weight-loss-content-tiktok.html"
+  },
+  {
+   "title": "Gut acidity may explain how dietary fiber helps keep blood pressure down",
+   "link": "https://medicalxpress.com/news/2026-11-gut-acidity-dietary-fiber-blood.html",
+   "key": "https://medicalxpress.com/news/2026-11-gut-acidity-dietary-fiber-blood.html",
+   "summary": "High blood pressure is a leading risk factor for death. Eating more fiber helps reduce the risk. Now, new research has found a surprising reason why: how acidic the gut becomes and how the body listens to this.",
+   "date": "2026-12-01",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-01",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-11-gut-acidity-dietary-fiber-blood.html"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 7,
+   "why": [
+    "형식 SCALE",
+    "훅: surpris",
+    "생활소재: diet"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-gut-acidity-dietary-fiber-blood.html"
   },
   {
    "title": "Common medications may secretly rewire your gut, with effects lasting for years",
@@ -529,6 +529,43 @@
    ]
   },
   {
+   "title": "Peppermint oil significantly lowers blood pressure in just 20 days",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261123231553.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261123231553.htm",
+   "summary": "Peppermint oil may have a surprisingly powerful effect on blood pressure. In a randomized study of 40 adults, researchers found that taking small doses twice daily for 20 days lowered systolic blood pressure by an average of 8.5 mmHg. Those receiving a placebo experienced no significant improvement. The discovery points to a promising, low-cost natural approach to managing mildly elevated blood pressure.",
+   "date": "2026-11-25",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-11-26",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261123231553.htm"
+   ],
+   "format": "DOSE",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 DOSE",
+    "훅: surpris"
+   ],
+   "text": "Peppermint oil, best known for its refreshing flavor and soothing effects on digestion, may also offer a surprising benefit for people with mildly elevated blood pressure. Researchers at the University of Lancashire found that consuming a small amount of peppermint oil each day for just 20 days significantly reduced systolic blood pressure (the top number in a blood pressure reading). Participants who received peppermint oil had systolic readings that were an average of 8.5 mmHg lower than those who received a placebo after accounting for their starting blood pressure. The findings, published in the journal PLOS One , suggest that peppermint oil could provide a simple, inexpensive, and well-tolerated way to help manage mildly elevated blood pressure. Lead author Dr. Jonnie Sinclair, Reader in Sport and Health Sciences, said: \"High blood pressure is one of the biggest causes of heart disease and death worldwide, and it costs a huge amount of money to treat. Although medicines are commonly used to treat it, it's not always clear how well they work in the long-term, and they can cause unwanted side effects.\" Peppermint naturally contains several biologically active compounds, including menthol, which gives the plant its distinctive cooling sensation, and flavonoids, a group of plant compounds known for their antioxidant properties. Peppermint also has anti-inflammatory and vasodilatory properties, meaning it may help blood vessels relax and widen. When blood vessels widen, blood can flow more easily, potentially reducing the pressure exerted against artery walls. These properties may help explain peppermint oil's effects on blood pressure, although the precise mechanisms require further investigation. To examine these potential benefits, researchers recruited 40 adults between the ages of 18 and 65 with elevated blood pressure or stage 1 hypertension, an early stage of high blood pressure. Participants were randomly assigned to one of two groups. One group consumed a total of 100 microliters of food-grade peppermint oil each day, equivalent to one-tenth of a milliliter, divided into two doses diluted in water. The other group received a peppermint-flavored placebo that contained none of the active peppermint oil compounds. After 20 days, average systolic blood pressure among participants taking peppermint oil fell from approximately 130 to 122 mmHg. Meanwhile, blood pressure remained virtually unchanged in the placebo group. Systolic blood pressure measures the force of blood against artery walls when the heart contracts. Persistently elevated readings can damage blood vessels over time and increase the risk of serious health problems, including heart attacks, strokes, and heart failure. Although systolic blood pressure was the primary focus of the study, researchers also examined body measurements, blood test results, diastolic blood pressure (the bottom number in a blood pressure reading), resting heart rate, mental well-being, and sleep quality. Dr. Sinclair added: \"Our findings were very positive and they have significant clinical implications, especially given arterial hypertension is the most common preventable risk factor for cardiometabolic disease and the greatest single risk factor for global mortality. \"Peppermint oil is low in calories and price so it's proved to be a very simple and cost-effective solution to potentially treat millions of people around the world.\" While the results are encouraging, the study involved a relatively small number of participants and lasted less than three weeks. Larger and longer clinical trials will be needed to determine whether the benefits persist over time and whether peppermint oil could complement existing blood pressure treatments. The researchers used peppermint oil specifically intended for human consumption. The findings should not be interpreted as a reason to replace prescribed blood pressure medications or ingest essential oils that are not formulated for oral use. Materials provided by University of Lancashire . Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
+   "doi": [
+    "10.1371/journal.pone.0344538"
+   ],
+   "journal_ref": "Journal Reference : Jonathan Sinclair, Benjamin Sant, XuanYi Du, Gareth Shadwell, Stephanie Dillon, Bobbie Butters, Lindsay Bottoms. Effects of peppermint (Mentha x piperita L.) oil on cardiometabolic outcomes in patients with pre- and stage 1 hypertension: A placebo randomized controlled trial . PLOS One , 2026; 21 (4): e0344538 DOI: 10.1371/journal.pone.0344538",
+   "facts": [
+    "Researchers at the University of Lancashire found that consuming a small amount of peppermint oil each day for just 20 days significantly reduced systolic blood pressure (the top number in a blood pressure reading).",
+    "Participants who received peppermint oil had systolic readings that were an average of 8.5 mmHg lower than those who received a placebo after accounting for their starting blood pressure.",
+    "To examine these potential benefits, researchers recruited 40 adults between the ages of 18 and 65 with elevated blood pressure or stage 1 hypertension, an early stage of high blood pressure.",
+    "One group consumed a total of 100 microliters of food-grade peppermint oil each day, equivalent to one-tenth of a milliliter, divided into two doses diluted in water.",
+    "After 20 days, average systolic blood pressure among participants taking peppermint oil fell from approximately 130 to 122 mmHg."
+   ],
+   "sample": [
+    "40 adults"
+   ]
+  },
+  {
    "title": "Brain organoids in space reveal new clues to Alzheimer's disease",
    "link": "https://medicalxpress.com/news/2026-11-brain-organoids-space-reveal-clues.html",
    "key": "https://medicalxpress.com/news/2026-11-brain-organoids-space-reveal-clues.html",
@@ -553,6 +590,44 @@
    "why": [
     "형식 CUT",
     "생활소재: alzheimer, brain"
+   ]
+  },
+  {
+   "title": "World’s largest trial of robotic knee replacement reveals surprising results",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261124055904.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261124055904.htm",
+   "summary": "Robot-assisted knee replacement surgery offers greater surgical precision, but a landmark clinical trial has revealed a surprising limitation. Despite the advanced technology, patients experienced no meaningful improvements in pain, mobility, or recovery compared with conventional surgery after one year.",
+   "date": "2026-11-26",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-11-26",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261124055904.htm"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 SCALE",
+    "훅: surpris"
+   ],
+   "text": "Robotic technology can help surgeons perform knee replacement operations with greater precision, but that accuracy does not necessarily translate into better results for patients. The RACER-Knee trial, the world's largest clinical study of its kind, found that patients who underwent robot-assisted knee replacement experienced similar levels of pain, mobility, and recovery to those who received conventional surgery. The findings provide important evidence about the use of robotics in health care and highlight where future technological developments and research could make a difference. Coordinated by the University of Warwick and University Hospitals Coventry and Warwickshire (UHCW) NHS Trust, the trial was published in The Lancet , the world's oldest and one of its best-known general medical journals. Robotic technology is becoming increasingly common in knee replacement surgery around the world. It is now used in 6% of procedures in the UK, 16% in the US, and 42% in Australia. The technology is designed to help surgeons position artificial knee joints more accurately and customize procedures to suit each patient's anatomy. The UK-wide RACER-Knee trial was funded by the National Institute for Health and Care Research (NIHR) in partnership with Stryker, the manufacturer of the robotic equipment evaluated in the study. The Warwick Clinical Trials Unit, UHCW NHS Trust, and the Royal Orthopaedic Hospital in Birmingham led the research. It represents the world's largest double-blinded, randomized controlled trial comparing traditional total knee replacement with procedures performed using the Stryker Mako robotic system, the most widely used system of its kind worldwide. Twelve months after surgery, patients in both groups reported comparable recovery, mobility, and pain levels. Although the robotic system enabled surgeons to operate with greater precision, patients did not experience measurable improvements in their overall outcomes during the first year. The researchers also found no increased risk of serious adverse events associated with robotic assistance, suggesting that it was as safe as conventional surgery. The trial was jointly led by two chief investigators in the UK. Professor Andrew Metcalfe, of Warwick Medical School at the University of Warwick and a consultant orthopedic surgeon at UHCW NHS Trust, said: \"We are delighted to have completed this world-leading randomized trial of an exciting technology that is now being used globally and at scale. It is an important step in the process of innovation and will stimulate lots more high-quality studies. We are very grateful for the support of the many patients who took part which is so important, but also the NIHR and Stryker for working so well together to support this critical study. Technology such as this could really help the care we give for patients, but for robotic-assisted knee replacements, there is still work to do before we see benefits such as less pain or better movement.\" Professor Edward Davis, a consultant orthopedic surgeon at The Royal Orthopaedic Hospital NHS Foundation Trust and honorary professor at the University of Birmingham, said: \"The trial demonstrates robotic-arm-assistance allows for higher precision, and in theory the system should allow surgeons to customize the procedure according to a patient's anatomy. These results are by no means a condemnation of the robotic systems, but more understanding of the ideal position for a knee replacement and personalization for each patient is needed. We'll then be able to truly take advantage of the advanced precision of robotic systems.\" Professor Anthony Gordon, director of the NIHR Health Technology Assessment (HTA) Programme, said: \"Innovation in healthcare depends on evaluating promising technologies rigorously and at scale. While this study shows robotic-assisted knee replacement is not yet improving patient outcomes, it highlights opportunities to refine these technologies and harness their precision to deliver better care in the future. The NIHR continues to fund robust studies, such as RACER, ensuring we learn how to deliver the latest technologies most effectively within the NHS.\" Total knee replacement is among the most frequently performed elective surgical procedures worldwide for people with knee arthritis. During traditional surgery, orthopedic surgeons use standard surgical instruments and rely on their training and experience to position the artificial joint. Robotic technology offers an alternative approach in which the surgeon controls a robotic arm during the operation. The system helps position surgical instruments with exceptional accuracy and allows surgeons to adjust the angles and depths of their cuts with greater flexibility. These capabilities make it possible to customize procedures to individual anatomy in ways that are not achievable with conventional techniques. The study involved 339 patients treated by 33 surgeons at 10 hospitals across the UK. Despite the potential advantages of robotic technology, researchers found no meaningful difference between the two groups in the trial's primary outcome measure, the Forgotten Joint Score, one year after surgery. This assessment measures how conscious patients are of their artificial joint while carrying out everyday activities. Ideally, a successful knee replacement allows patients to go about their daily lives without frequently noticing the artificial joint. Patients achieved similar scores regardless of which surgical technique was used. Other measures also showed comparable results. These included walking ability, pain during hospitalization, pain during the first three months of recovery and at 12 months, and the likelihood of requiring another operation. Researchers plan to monitor participants for ten years to determine whether differences between the two surgical approaches emerge over a longer period. One particularly important question is whether robotic assistance reduces the number of patients who eventually need additional knee surgery. Operations performed with robotic assistance required additional time (on average 10.5 minutes) and cost approximately £950 more per procedure. Although the robotic system improved surgical precision, it was not associated with a higher risk of serious adverse events, indicating that the procedure appeared to be as safe as traditional knee replacement. However, when assessed against current NHS spending thresholds, the robotic technology evaluated in the trial was not considered cost-effective during the first year following surgery. The researchers believe that robotic technology could become more valuable if surgeons learn how to use its enhanced precision to better accommodate differences in individual patients' anatomy. Determining the ideal placement of an artificial knee joint for each patient could eventually allow surgeons to turn greater technical accuracy into meaningful improvements in recovery, pain relief, and mobility. Achieving those benefits will require further technological development and additional research, making personalized robotic surgery a promising area for future investigation. The findings of the RACER-Knee trial were published in The Lancet . The research was organized by University Hospitals Coventry and Warwickshire NHS Trust and the University of Warwick. Funding was provided by the UK NHS research organization, the National Institute for Health Research, through its Health Technology Assessment Programme (NIHR128768). Stryker, the company that manufactures the robotic system, covered the additional expenses associated with performing robotic surgery during the trial. The company did not participate in analyzing or interpreting the study results. Materials provided by University of Warwick . Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Uni",
+   "doi": [
+    "10.1016/S0140-6736"
+   ],
+   "journal_ref": "Journal Reference : Helen Parsons, Andrew Metcalfe, James Griffin, Chetan Khatri, Helen Bradley, Mark Blyth, Nicholas Clement, Nirvana Croft, David Deehan, David Ellard, Samual Frempong, Nicholas Grant, Fares Haddad, Charles Hutchinson, James Mason, Hema Mistry, Seyran Naghdi, Chloe Scott, Toby Smith, John Skinner, Andrew Toms, Sophie Rees, Bryan Riemer, Martin Underwood, Edward Davis, David Beard",
+   "facts": [
+    "It is now used in 6% of procedures in the UK, 16% in the US, and 42% in Australia.",
+    "It represents the world's largest double-blinded, randomized controlled trial comparing traditional total knee replacement with procedures performed using the Stryker Mako robotic system, the most widely used system of its kind worldwide.",
+    "The study involved 339 patients treated by 33 surgeons at 10 hospitals across the UK.",
+    "These included walking ability, pain during hospitalization, pain during the first three months of recovery and at 12 months, and the likelihood of requiring another operation.",
+    "Operations performed with robotic assistance required additional time (on average 10.5 minutes) and cost approximately £950 more per procedure.",
+    "Funding was provided by the UK NHS research organization, the National Institute for Health Research, through its Health Technology Assessment Programme (NIHR128768)."
+   ],
+   "sample": [
+    "339 patients"
    ]
   },
   {
@@ -628,28 +703,27 @@
    ]
   },
   {
-   "title": "Babies in ancient Greek colony started solid food at 3 months but nursed for nearly 4 years, chemical signatures suggest",
-   "link": "https://phys.org/news/2026-11-babies-ancient-greek-colony-solid.html",
-   "key": "https://phys.org/news/2026-11-babies-ancient-greek-colony-solid.html",
-   "summary": "Over 2,500 years ago, Himera was a Greek colony inhabited by local Sicilians, Phoenicians and Greeks. Despite their diverse cultural backgrounds, they all shared one thing: they began weaning their babies early and continued for a long time.",
-   "date": "2026-11-22",
-   "source": "Phys.org",
-   "first_seen": "2026-11-22",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-babies-ancient-greek-colony-solid.html",
-   "catch_extra": [],
+   "title": "Drug duo clears aging cells and cuts liver tumor rates in preclinical models",
+   "link": "https://medicalxpress.com/news/2026-11-drug-duo-aging-cells-liver.html",
+   "key": "https://medicalxpress.com/news/2026-11-drug-duo-aging-cells-liver.html",
+   "summary": "Worldwide, liver cancer is the third-leading cause of cancer death, claiming more than 730,000 lives each year. Because the disease is frequently diagnosed at an advanced stage when treatment options are limited, identifying ways to prevent it in high-risk aging adults is a major public health priority. To investigate this, a research team from the University of Minnesota focused on senescent cells, which are aging cells that can no longer divide to create healthy new tissue but continue to linger in the body rather than dying off.",
+   "date": "2026-12-01",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-01",
    "sources": [
-    "Phys.org"
+    "MedicalXpress"
    ],
    "links": [
-    "https://phys.org/news/2026-11-babies-ancient-greek-colony-solid.html"
+    "https://medicalxpress.com/news/2026-11-drug-duo-aging-cells-liver.html"
    ],
-   "format": "SCALE",
+   "format": "CUT",
    "catch": [],
-   "score": 5,
+   "score": 6,
    "why": [
-    "형식 SCALE",
-    "생활소재: babies"
-   ]
+    "형식 CUT",
+    "생활소재: aging"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-drug-duo-aging-cells-liver.html"
   },
   {
    "title": "Newly identified transport pathway reveals how caveolin-1 helps cells store fat",
@@ -747,32 +821,6 @@
    ]
   },
   {
-   "title": "Autism-related repetitive behavior may support child's self-regulation",
-   "link": "https://medicalxpress.com/news/2026-11-autism-repetitive-behavior-child.html",
-   "key": "https://medicalxpress.com/news/2026-11-autism-repetitive-behavior-child.html",
-   "summary": "The study followed 3- to 6-year-old autistic children and a comparison group of children with developmental delay without autism, as well as typically developing children. The researchers measured respiratory sinus arrhythmia (RSA), the natural variation in heart rate that occurs in synchrony with breathing and has been linked to self-regulation and social engagement, and followed the children over two years. The findings showed that autistic children had lower RSA than both comparison groups in early childhood, even when compared with children who had similar developmental delays but no autism.",
-   "date": "2026-11-24",
-   "source": "MedicalXpress",
-   "first_seen": "2026-11-24",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-autism-repetitive-behavior-child.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-11-autism-repetitive-behavior-child.html"
-   ],
-   "format": "CUT",
-   "catch": [
-    "상관관계"
-   ],
-   "score": 5,
-   "why": [
-    "형식 CUT",
-    "생활소재: children"
-   ]
-  },
-  {
    "title": "A nearly 100-million-year-old hairy snail pays tribute to the Prodigy's lead singer",
    "link": "https://phys.org/news/2026-11-million-year-hairy-snail-pays.html",
    "key": "https://phys.org/news/2026-11-million-year-hairy-snail-pays.html",
@@ -794,56 +842,6 @@
    "why": [
     "형식 CUT",
     "생활소재: dinosaur"
-   ]
-  },
-  {
-   "title": "Researchers report Wolbachia-based (wMel) mosquito intervention reduces arboviral infections in Brazil",
-   "link": "https://medicalxpress.com/news/2026-11-wolbachia-based-wmel-mosquito-intervention.html",
-   "key": "https://medicalxpress.com/news/2026-11-wolbachia-based-wmel-mosquito-intervention.html",
-   "summary": "A Wolbachia-based mosquito intervention designed to curb dengue, Zika and chikungunya—three arboviral diseases transmitted by Aedes aegypti mosquitoes—substantially reduces arboviral infections among school-aged children in Brazil. Findings from the EVITA dengue trial conducted in Belo Horizonte, Brazil, showed 68.6% efficacy in reducing arboviral infections among participating children.",
-   "date": "2026-11-24",
-   "source": "MedicalXpress",
-   "first_seen": "2026-11-24",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-wolbachia-based-wmel-mosquito-intervention.h",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-11-wolbachia-based-wmel-mosquito-intervention.html"
-   ],
-   "format": "SCALE",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 SCALE",
-    "생활소재: children"
-   ]
-  },
-  {
-   "title": "Music before and during coronary angiography linked to lower blood pressure",
-   "link": "https://medicalxpress.com/news/2026-11-music-coronary-angiography-linked-blood.html",
-   "key": "https://medicalxpress.com/news/2026-11-music-coronary-angiography-linked-blood.html",
-   "summary": "Music therapy before and during an often stressful procedure to visualize blood flow to coronary arteries (coronary angiography) is associated with lower systolic blood pressure—the higher number in a reading—according to the results of a comparative clinical trial published online in the journal Heart.",
-   "date": "2026-11-24",
-   "source": "MedicalXpress",
-   "first_seen": "2026-11-24",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-music-coronary-angiography-linked-blood.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-11-music-coronary-angiography-linked-blood.html"
-   ],
-   "format": "CUT",
-   "catch": [
-    "상관관계"
-   ],
-   "score": 5,
-   "why": [
-    "형식 CUT",
-    "생활소재: music, stress"
    ]
   },
   {
@@ -916,32 +914,6 @@
    "why": [
     "형식 CUT",
     "생활소재: dinosaur"
-   ]
-  },
-  {
-   "title": "Sleeping 9 or more hours linked to a higher risk of death in people with heart disease",
-   "link": "https://medicalxpress.com/news/2026-11-hours-linked-higher-death-people.html",
-   "key": "https://medicalxpress.com/news/2026-11-hours-linked-higher-death-people.html",
-   "summary": "Adults with heart disease who sleep nine or more hours a day may be at greater risk of dying prematurely. That's the conclusion of a study published in the journal PLOS One that examined the relationship between sleep duration and mortality in more than 3,000 adults from the U.S.",
-   "date": "2026-11-25",
-   "source": "MedicalXpress",
-   "first_seen": "2026-11-25",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-hours-linked-higher-death-people.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-11-hours-linked-higher-death-people.html"
-   ],
-   "format": "CUT",
-   "catch": [
-    "상관관계"
-   ],
-   "score": 5,
-   "why": [
-    "형식 CUT",
-    "생활소재: sleep"
    ]
   },
   {
@@ -1114,6 +1086,28 @@
    ]
   },
   {
+   "title": "Stellar pulses reveal hidden binary in JWST calibration star sample",
+   "link": "https://phys.org/news/2026-11-stellar-pulses-reveal-hidden-binary.html",
+   "key": "https://phys.org/news/2026-11-stellar-pulses-reveal-hidden-binary.html",
+   "summary": "Stars used to calibrate the James Webb Space Telescope (JWST) must have precisely characterized spectra so that their fluxes can be measured accurately. Yet some stars that appear single may in fact harbor unresolved companions that alter their predicted radiation. One such object, HD 158485—an A-type star in the JWST calibration program—has now been shown to be a binary system whose two stars both pulsate.",
+   "date": "2026-11-24",
+   "source": "Phys.org",
+   "first_seen": "2026-11-24",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-11-stellar-pulses-reveal-hidden-binary.html"
+   ],
+   "format": "PRESS",
+   "catch": [],
+   "score": 4,
+   "why": [
+    "형식 PRESS"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-stellar-pulses-reveal-hidden-binary.html"
+  },
+  {
    "title": "Bloody, brutal and growing: More states are adopting the firing squad as an execution method",
    "link": "https://theconversation.com/bloody-brutal-and-growing-more-states-are-adopting-the-firing-squad-as-an-execution-method-294307",
    "key": "https://theconversation.com/bloody-brutal-and-growing-more-states-are-adopting-the-firing-squad-as-an-execution-method-294307",
@@ -1196,96 +1190,79 @@
    ]
   },
   {
-   "title": "Stevie Wonder’s ‘Songs in the Key of Life’ – which spread an audacious message of love – turns 50 as the Motown legend goes on tour",
-   "link": "https://theconversation.com/stevie-wonders-songs-in-the-key-of-life-which-spread-an-audacious-message-of-love-turns-50-as-the-motown-legend-goes-on-tour-293078",
-   "key": "https://theconversation.com/stevie-wonders-songs-in-the-key-of-life-which-spread-an-audacious-message-of-love-turns-50-as-the-motown-legend-goes-on-tour-293078",
-   "summary": "Wonder is performing his ambitious concept album in its entirety as part of an international tour celebrating the album’s 50th anniversary.",
-   "date": "2026-11-23",
+   "title": "US churches are closing at record rates. Some congregations are choosing a ‘good death’",
+   "link": "https://theconversation.com/us-churches-are-closing-at-record-rates-some-congregations-are-choosing-a-good-death-293649",
+   "key": "https://theconversation.com/us-churches-are-closing-at-record-rates-some-congregations-are-choosing-a-good-death-293649",
+   "summary": "Churches, like people, go through a process of mourning and reflection near the end of their lives. Congregations are closing at historic rates in the United States.",
+   "date": "2026-11-30",
    "source": "The Conversation",
-   "first_seen": "2026-11-24",
-   "text": "Stevie Wonder aimed to answer a lofty question in his 18th studio album, “Songs in the Key of Life”: Can we solve the world’s problems with love? Released on Sept. 28, 1976, Wonder’s long-anticipated, 21-track double album dazzled listeners and influenced generations of artists. The album bridged the socially conscious R&B, funk, jazz and rock of the early 1970s with 1980s pop music. As a cultural historian , I view Wonder’s record not just as a touchstone in the history of U.S. popular culture, but as a reflection of the artist’s Detroit upbringing. Wonder is celebrating the 50th anniversary of “Songs in the Key of Life” by touring over a dozen cities in Europe and the U.S. . He will perform the entire album. Wonder was born Stevland Judkins in Saginaw, Michigan, on May 13, 1950, to Lula Mae Hardaway and Calvin Judkins. The elder Judkins mostly found himself unemployed, hustling in the early 1950s and forcing Hardaway into sex work. Born prematurely, Wonder developed retinopathy after receiving too much air while incubated. This left him blind. According to “Signed, Sealed, Delivered,” a biography of Wonder published in 2010 , Wonder’s mother divorced Judkins after she and her family moved to Detroit in 1954, when Wonder was 4 years old. Left to raise six kids, Hardaway found steady work at a fish market. From an early age, Wonder attracted attention from his mother, siblings and friends for his musical gifts. He learned to play the piano, harmonica and drums by the time he was 10. And like many aspiring Black musicians, Wonder began his life of performance by singing in a church choir, at the New Corinthian Church on the West Side of the city. “After the first service of the day, he’d hang around and come in between services and ask to play the piano … that boy could play!” recalled Kim Weston , a Motown singer. Motown Records Founder and CEO, Berry Gordy, Jr. signed Wonder in 1961 when the artist was 11. At the time, Gordy compared Wonder to Ray Charles . The young prodigy recorded 13 albums and 35 singles in the decade that followed. Wonder eventually wanted to produce his own music without Motown’s direction. Wonder’s childhood contract with Motown expired when he turned 21 . This led to turbulent negotiations for a new record deal with Motown, as Wonder fought for more creative control . Meanwhile, Wonder expanded his sound as the negotiations stalled. He experimented more with rock. He studied funk performers like Sly Stone. After signing a new contract with Motown, Wonder embarked on one of the most exceptional periods of album recording in the history of popular music. In collaboration with music producers Malcolm Cecil and Bob Margouleff , he released four classic albums — “Music of My Mind” and “Talking Book” in 1972, “Innervisions” in 1973 and “Fulfillingness’ First Finale” in 1974. During his tour for “Innervisions” in August 1973, Wonder got into a car accident that left him in a coma for four days . Five months after regaining consciousness, he started performing with his band Wonderlove again. Wonder then signed a seven-year, seven-album, US$13 million contract in 1975 and began writing “Songs in the Key of Life”. “Songs in the Key of Life” dropped in a tenuous moment not just for Motown Records, but for Detroit and the United States. Detroit struggled economically during the 1970s, as businesses and residents continued to move out. The unemployment rate in Detroit hovered near 14% in 1975 after layoffs from the auto industry and economic crisis shook the city. “Songs in the Key of Life” features a bevy of collaborators, from the Wonderlove band to keyboardist Greg Phillinganes, organist Ronnie Foster, harpist Dorothy Ashby and American jazz musician Herbie Hancock to the West Angeles Church of God Choir, Hare Krishna singers and members of Wonder’s family. The synthesis of musical genres, English, Spanish and Zulu languages, and themes like love, heartbreak, regret, spirituality and religion make Wonder’s album difficult to categorize. Wonder reminisces about his time as a “nappy-headed boy” growing up in Detroit on the cheerful and nostalgic “I Wish.” He sings about the high jinks that he and his “hoodlum friends” got into – sneaking outside, smoking cigarettes and getting into trouble at school. Wonder grew up in Detroit’s Brewster-Douglass projects, living at 2701 Hastings, although he later lived in homes on the city’s East and West sides before Gordy bought a home for Wonder and his family in the Bagley neighborhood in 1963. The tracks “Village Ghetto Land” and “Pastime Paradise” chronicle poor and working-class Black folks’ struggles to survive the economic crises and malaise during the 1970s in cities like Detroit. Wonder also celebrated Black history on the album. Dedicated to Duke Ellington, who died two years before the album’s release, “Sir Duke” also pays homage to other jazz giants like Count Basie, Louis Armstrong and Ella Fitzgerald. The song “Black Man” is a history lesson about the contributions of Black, brown, Asian and Native Americans over the country’s 200-year history – figures like abolitionist Harriet Tubman and World War I veteran Sing Kee. In “Ngiculela – Es Una Historia – I Am Singing,” Wonder sings in Zulu, Spanish and English, which speaks to the beauty of multiculturalism. However, I consider love the most prominent theme of “Songs in the Key of Life.” On the grand yet slow-burning opening track “Love’s in Need of Love Today,” Wonder sings about the need for people to nurture love. “The concept I had in mind was that for love to be effective, it has to be fed. Love by itself is hollow,” Wonder told The Wall Street Journal in 2015. While Wonder reflects on romance and heartbreak in songs like “Knocks Me Off of My Feet” and “Ordinary Pain,” he captures the joy of new life and fatherhood on “Isn’t She Lovely,” a song celebrating the birth of his daughter Aisha Morris in 1975. On “As,” Wonder asks whether we can describe the meaning of love through words alone. The 7-minute song shares a hopeful spiritual, cosmic and utopian message. Lyrics like “until the day the Earth start’s turnin’ right to left” and “until the day that eight times eight is four” show how love can be illogical but enduring. In a preacher’s tone, Wonder sings about his devotion to love, through pain and struggle and the passage of time on the last verse of “As.” The album was popular in Detroit, despite a mixed critical reception . Detroit Free Press staff writer Carl Arrington reported in October 1976 that “Songs in the Key of Life” sold 10,000 copies a day in the city in its first week in stores. “There are more hooks in the songs than there are at a fisherman’s convention,” he wrote . Two of popular music’s biggest stars in the 1980s, Michael Jackson and Prince, cited “Songs in the Key of Life” as an inspiration. Many R&B and rap artists have sampled it. Coolio and L.V.’s 1995 hit “Gangsta’s Paradise” , a reinterpretation of Wonder’s “Pastime Paradise,” became one of the biggest singles in the 1990s, selling more than 3 million copies in the U.S. On Sept. 28, 2026, Wonder dropped a four-track EP of songs recorded during those studio sessions for “Songs in the Key of Life.” “They were part of what I was feeling and discovering as we made it,” Wonder said in a statement about the previously unreleased songs. “They bring me back to that time in my life, and now they get to become part of yours.”",
-   "facts": [
-    "Stevie Wonder aimed to answer a lofty question in his 18th studio album, “Songs in the Key of Life”: Can we solve the world’s problems with love?",
-    "Released on Sept. 28, 1976, Wonder’s long-anticipated, 21-track double album dazzled listeners and influenced generations of artists.",
-    "The album bridged the socially conscious R&B, funk, jazz and rock of the early 1970s with 1980s pop music.",
-    "Wonder is celebrating the 50th anniversary of “Songs in the Key of Life” by touring over a dozen cities in Europe and the U.S. .",
-    "Wonder was born Stevland Judkins in Saginaw, Michigan, on May 13, 1950, to Lula Mae Hardaway and Calvin Judkins.",
-    "The elder Judkins mostly found himself unemployed, hustling in the early 1950s and forcing Hardaway into sex work.",
-    "According to “Signed, Sealed, Delivered,” a biography of Wonder published in 2010 , Wonder’s mother divorced Judkins after she and her family moved to Detroit in 1954, when Wonder was 4 years old.",
-    "He learned to play the piano, harmonica and drums by the time he was 10.",
-    "Motown Records Founder and CEO, Berry Gordy, Jr. signed Wonder in 1961 when the artist was 11.",
-    "The young prodigy recorded 13 albums and 35 singles in the decade that followed."
-   ],
-   "doi": [],
-   "sample": [],
-   "catch_extra": [
-    "DOI 못 찾음"
-   ],
+   "first_seen": "2026-12-01",
    "sources": [
     "The Conversation"
    ],
    "links": [
-    "https://theconversation.com/stevie-wonders-songs-in-the-key-of-life-which-spread-an-audacious-message-of-love-turns-50-as-the-motown-legend-goes-on-tour-293078"
+    "https://theconversation.com/us-churches-are-closing-at-record-rates-some-congregations-are-choosing-a-good-death-293649"
+   ],
+   "format": "PRESS",
+   "catch": [
+    "DOI 못 찾음"
+   ],
+   "score": 3,
+   "why": [
+    "형식 PRESS"
+   ],
+   "text": "Twenty years ago, I was living in Seattle, working on my Ph.D. and raising three young kids. For a while my family had attended a vibrant church that was growing and looking for more space. It got it – for free. Another congregation, where the typical member was much older, was struggling to keep the lights on. Even though the church probably had a couple of years left, its leaders decided to close down and give all its property and resources to the younger, up-and-coming congregation. As a sociologist of religion , I was absolutely fascinated. Everything I had learned about how organizations behave said that, like people, they try to survive for as long as possible. They don’t willingly die; they hold on until they can’t, find ways to reinvent themselves, or find new resources to sustain themselves – even if for just a little longer. But this church in Seattle intentionally chose not to do any of those things. They chose to die in a way that was life-giving for another congregation. That case lingered in the back of my mind for almost two decades. Recently, I came across a similar story that reawoke my interest. I am now studying congregations that choose to die in ways that serve needs in their communities. This matters even more today, when church closures are accelerating at historic rates . How a congregation chooses to end its existence can profoundly impact its members as well as its community. Americans are standing at the front edge of a coming wave of congregational closures . Lifeway, an evangelical research group, estimates that in 2014, 4,000 Protestant churches opened and 3,700 closed . By 2019, those numbers had flipped : 3,000 Protestant churches opened and 4,500 closed. Eileen Lindner, former director of research for the National Council of Churches, has estimated that between 2015 and 2030, 60,000 to 80,000 congregations may close . Once properties like church-owned camps and other buildings are added, the total number sold could be 100,000. This wave is the result of multiple converging forces, including competition. Over the past couple of decades, with the rise of megachurches, there has been a shift of worshippers moving to larger congregations . While churches with 250 or more weekly attendees make up about 10% of all Protestant congregations, they draw 60% of churchgoers . Megachurches with 2,000 or more attendees compose only 1% of all congregations but draw 17% of churchgoers. These large congregations can offer more programming, including youth groups, sports programs and professional quality worship music. There are the broader cultural forces, including an increase in religious “nones ” – people who identify as having no religious identity. Ryan Burge , a political scientist and Baptist pastor, estimates that “nones” have grown from just 5% of the U.S. population in the 1970s to 30% today . Finally, there are the demographic forces: birth rates and death rates. Many churches in America are aging, with fewer young Christians to take elderly members’ place. That has hit mainline Protestant denominations, which once dominated America’s religious landscape, especially hard . Twenty years ago, 18% of Americans were mainline Protestants ; today, only 11% are. Mainline Protestants are having fewer children than in the past , and fewer of those children stay . Today, about half of children raised in a mainline congregation leave. Now, as the older generation of adherents is dying, so is its congregations . Congregations, like people, do not want to die. Throughout history, cultures have developed guides to help people face mortality and experience a “good death.” During the Middle Ages, for example, texts called the “ Ars Moriendi ” were used to prepare Christians for death. These guidebooks, which were mainly pictures for a mostly illiterate population, instructed the faithful to “die gladly and willfully” and to resist fear and despair. The “Ars Moriendi” asked dying Christians a series of questions to reflect on their lives. These questions centered on making peace with decisions and people; giving and seeking forgiveness; fulfilling their responsibilities, or planning for others to fulfill them; and letting go of their material possessions. I have found that, like people, congregations struggle to accept their death. Most face similar challenges, both emotional and logistical. Yet congregations are often ill-prepared for their own ending. In some ways it is ironic, given that congregations help many religious people come to terms with their own death. In the 2020 book “ The Last Pastor ,” Episcopal priest and researcher Gail Cafferata documents the pain leaders and congregants face during church closures , which can leave them feeling let down, abandoned or even betrayed by a beloved institution. Many worshippers left behind are approaching their own mortality, and losing their congregation can feel like stripping away another important part of their personal identity and history. Dealing with the congregation’s assets is often done hurriedly at the close, or even after the fact, with sales to outsiders eyeing their real estate . The closure of neighborhood churches can contribute to gentrification , if their property becomes another luxury condo investment in a developer’s portfolio. Some congregations, however, like the one I discovered in grad school, are able to divest their resources in a way that feels consistent with their values . Despite grieving, these churches approach closure with acceptance, intentionality and imagination. One way that I have seen congregations do this is by giving their building and other surviving financial resources to another congregation , like that case in Seattle that first piqued my interest. Another way, increasingly common, is working with a nonprofit developer to turn church property into affordable housing . Some congregations sell or rent part of their land while they are still operating, subsidizing their shrinking budget while still fulfilling their mission to serve those in need. Other congregations do so to close in a way that benefits their community. For example, one congregation I am studying has decided to build low-income housing for teens and young adults, with affordable childcare for children with disabilities, on their lot. They have made arrangements for their denomination’s governing body to continue the process if the congregation has to shutter. A third way, which can take a little more imagination and time, is to partner with local nonprofits to invest the congregation’s remaining resources with organizations that provide other community services. A Mennonite congregation in Kansas City, for example, gave its building to a Christian nonprofit that runs programs for young people. None of these are easy. They all take hard work and an intentional process of grief. But they arguably result in a better death – both for the dying congregation and for their neighbors.",
+   "doi": [],
+   "facts": [
+    "Lifeway, an evangelical research group, estimates that in 2014, 4,000 Protestant churches opened and 3,700 closed .",
+    "By 2019, those numbers had flipped : 3,000 Protestant churches opened and 4,500 closed.",
+    "Eileen Lindner, former director of research for the National Council of Churches, has estimated that between 2015 and 2030, 60,000 to 80,000 congregations may close .",
+    "Once properties like church-owned camps and other buildings are added, the total number sold could be 100,000.",
+    "While churches with 250 or more weekly attendees make up about 10% of all Protestant congregations, they draw 60% of churchgoers .",
+    "Megachurches with 2,000 or more attendees compose only 1% of all congregations but draw 17% of churchgoers.",
+    "Ryan Burge , a political scientist and Baptist pastor, estimates that “nones” have grown from just 5% of the U.S. population in the 1970s to 30% today .",
+    "Twenty years ago, 18% of Americans were mainline Protestants ; today, only 11% are.",
+    "Today, about half of children raised in a mainline congregation leave.",
+    "In the 2020 book “ The Last Pastor ,” Episcopal priest and researcher Gail Cafferata documents the pain leaders and congregants face during church closures , which can leave them feeling let down, abandoned or even betrayed by a beloved institution."
+   ],
+   "sample": []
+  },
+  {
+   "title": "Breeding only healthy dogs can backfire – how efforts to prevent disease in dachshunds can hurt in the long run",
+   "link": "https://theconversation.com/breeding-only-healthy-dogs-can-backfire-how-efforts-to-prevent-disease-in-dachshunds-can-hurt-in-the-long-run-294680",
+   "key": "https://theconversation.com/breeding-only-healthy-dogs-can-backfire-how-efforts-to-prevent-disease-in-dachshunds-can-hurt-in-the-long-run-294680",
+   "summary": "Selecting only the healthiest dogs may reduce disease risk, but it can also decrease genetic diversity. New research suggests screening tests can help strike a balance.",
+   "date": "2026-11-30",
+   "source": "The Conversation",
+   "first_seen": "2026-12-01",
+   "sources": [
+    "The Conversation"
+   ],
+   "links": [
+    "https://theconversation.com/breeding-only-healthy-dogs-can-backfire-how-efforts-to-prevent-disease-in-dachshunds-can-hurt-in-the-long-run-294680"
    ],
    "format": "",
    "catch": [
+    "동물 실험",
     "DOI 못 찾음"
    ],
-   "score": 2,
+   "score": 3,
    "why": [
-    "생활소재: love"
-   ]
-  },
-  {
-   "title": "Mpox cases are on the rise again in Brazil – just as an antiviral drug fails in trials",
-   "link": "https://theconversation.com/mpox-cases-are-on-the-rise-again-in-brazil-just-as-an-antiviral-drug-fails-in-trials-297434",
-   "key": "https://theconversation.com/mpox-cases-are-on-the-rise-again-in-brazil-just-as-an-antiviral-drug-fails-in-trials-297434",
-   "summary": "The mpox curve has started to rise again, with cases concentrated in Rio and São Paulo. There is no available treatment for this virus strain, which is different from the one in the 2022 outbreak.",
-   "date": "2026-11-25",
-   "source": "The Conversation",
-   "first_seen": "2026-11-25",
-   "text": "The city of Rio de Janeiro has reported 180 confirmed cases of mpox , an infectious disease caused by the monkeypox virus, MPXV, from Oct. 1 through Nov. 24, 2026. Skin lesions are the most common sign of the disease. They can also appear in the mouth, on the genitals or in the anal region. Other symptoms include fever, swollen glands, headache, body aches, chills and weakness. The number of cases in the capital of Rio de Janeiro is more than 22 times higher than the number reported during the same period in 2025. In the state of São Paulo, 128 cases have been identified from Oct.1 through Nov. 17 , which represents almost half of all cases of the disease that the state has reported this year. The national figures are not alarming: 1,429 confirmed cases and one death as of Nov. 23 , compared to about 10,500 cases and 14 deaths in 2022. The average, however, hides what really matters: The curve began to rise again in September, concentrated in two state capitals, with a new strain of the virus circulating that is different from the one identified in the previous outbreak. In virology, a clade is a group of viral lineages that share a common ancestor. Currently, clade Ib predominates among the samples analyzed. The 2022 mpox outbreak was caused by clade IIb. In response, the Ministry of Health purchased 25,000 doses of the vaccine against the disease and instructed states and municipalities to administer it intradermally – that is, just into the top layer of skin. This technique can increase the number of people vaccinated with the same vial fivefold. The vaccine has become even more important in the fight against mpox, because the only antiviral drug available to treat the disease has just failed two clinical trials . Clade Ib was identified in 2023 in the eastern Democratic Republic of Congo and led the World Health Organization to declare an international public health emergency in August 2024. Following a sustained decline in reported cases in Central and East Africa, the WHO declared the end of this international public health emergency. It was then that prevention, surveillance and control of the disease became part of long-term public health programs. At the Fiocruz National Institute of Infectious Diseases, or INI/Fiocruz, a leading center for the disease in Rio, 43 of the 62 samples identified between September and October 2026 were from clade Ib. Of the total, only 19 were from clade IIb. Clade Ib was first detected in Rio in March 2026. The spike in diagnoses did not occur until September. In October, the institute treated 130 people with suspected cases of the disease and confirmed 89 cases. Clade Ib arrived in Brazil via travelers. INI/Fiocruz identified the first cases with evidence of community transmission – people infected locally, with no recent travel history – in early 2026. The question is whether clade Ib would cause more severe illness. In Central Africa, it has been associated with a higher case fatality rate than that observed with clade IIb, but this difference is also linked to factors such as malnutrition, co-infections and lack of access to care. In Rio, INI/Fiocruz has not yet found any clinically significant difference between the two clades in the group of patients being monitored, which they call the Rio cohort. The profile of the most vulnerable individuals remains the same – those with severe immunosuppression, pregnant women and young children. About 45% of the patients in the Rio cohort are living with HIV. During the 2022 outbreak, the antiviral drug tecovirimat was distributed as a treatment for mpox. The drug had been approved in the U.S. for smallpox based on animal studies, since there was no way to test it on people, as smallpox had been eradicated from the planet since 1980 . But the emergence of mpox has made it possible to approve the drug for people. An April 2025 trial compared the drug tecovirimat with a placebo in 597 patients with clade I in the Democratic Republic of Congo. The time to lesions clearing up was seven days in the group that received tecovirimat and eight days in the placebo group. This difference is not considered statistically significant. In February 2026, a second trial settled the question regarding clade II . The study followed more than 400 adults divided into two groups, one that received the antiviral and another that received a placebo. Through Day 29, the estimated rates of lesion resolution were similar in the two groups – 83% with tecovirimat and 84% with the placebo. The study found no evidence that tecovirimat was able to accelerate lesion resolution in adults with clade II mpox. Thus, mpox remains a disease without a proven specific treatment, which shifts the focus of the response to early diagnosis, isolation and vaccination. The medication remains reserved for patients with severe cases and immunosuppressed patients, even though there is no evidence that it alters the course of the disease in these patients. The only vaccine for mpox is MVA-BN, also known as Jynneos , a third-generation, nonreplicating smallpox vaccine produced by Bavarian Nordic in Denmark. It has not been tested in randomized trials to assess its efficacy against mpox. There are, however, observational studies conducted in the context of the 2022 outbreak, all involving clade IIb. In these studies, researchers do not determine who receives the vaccine, but simply monitor patient outcomes. Based on these observational studies, the WHO estimates that this vaccine reduces the risk of mpox by 76% with one dose and by 82% with two , compared to unvaccinated individuals. Results varied from one study to another, particularly with a single dose. Estimates of risk reduction ranged from 35% to 86% with one dose and from 66% to 90% with two doses . In the U.S., a cohort of at-risk transgender men and women estimated 89% protection with the full vaccination series and 70% with a single dose. In another study in Germany, the effectiveness of a single dose was 58% overall, but only 35% among people living with HIV – a relevant finding for Brazil, given that nearly half of Brazilian cases occur in patients with HIV. This study also found that in those who have already been exposed, the vaccine reduces the risk of becoming ill by about 20% and appears to lessen the severity of the illness even when it does not prevent infection. There are two weaknesses in these studies. The first concerns the duration of protection: Antibody levels drop sharply between six and 12 months after the second dose, although the cellular response persists. It is not yet known which of these indicators is a better predictor of protection. The second is that there is no data on clinical efficacy against clade Ib, though there are laboratory studies. A British group showed in April 2026 that serum from 25 vaccinated healthcare workers neutralizes clade Ib , but at levels consistently lower than those observed against clade IIb. Cross-protection is likely, based on animal models challenged with clade I. The extent of this protection in humans, however, is unknown. The intradermal injection method, now recommended by Brazil’s Ministry of Health, was adopted in the United States and Europe in 2022 – this method allows the use of one-fifth of the dose – and produced an immune response comparable to that of the subcutaneous method. The costs associated with the vaccine include personnel training and vials of the vaccine that, once thawed, must be used within four weeks. The purchase of vaccines for Brazil was made through the Pan American Health Organization Revolving Fund. The initial order of 20,000 doses was increased to 25,000 following negotiations with the manufacturer, with distribution scheduled to begin Nov. 23 . Prior to that, 3,650 doses from the national stockpile had already been shipped to nine states, including Rio de Janeiro, Ceará and the Federal District. The Unified Health System is limiting vaccination to specific groups: pe",
-   "facts": [
-    "The city of Rio de Janeiro has reported 180 confirmed cases of mpox , an infectious disease caused by the monkeypox virus, MPXV, from Oct. 1 through Nov. 24, 2026.",
-    "The number of cases in the capital of Rio de Janeiro is more than 22 times higher than the number reported during the same period in 2025.",
-    "In the state of São Paulo, 128 cases have been identified from Oct.1 through Nov. 17 , which represents almost half of all cases of the disease that the state has reported this year.",
-    "The national figures are not alarming: 1,429 confirmed cases and one death as of Nov. 23 , compared to about 10,500 cases and 14 deaths in 2022.",
-    "The 2022 mpox outbreak was caused by clade IIb.",
-    "In response, the Ministry of Health purchased 25,000 doses of the vaccine against the disease and instructed states and municipalities to administer it intradermally – that is, just into the top layer of skin.",
-    "Clade Ib was identified in 2023 in the eastern Democratic Republic of Congo and led the World Health Organization to declare an international public health emergency in August 2024.",
-    "At the Fiocruz National Institute of Infectious Diseases, or INI/Fiocruz, a leading center for the disease in Rio, 43 of the 62 samples identified between September and October 2026 were from clade Ib.",
-    "Of the total, only 19 were from clade IIb.",
-    "Clade Ib was first detected in Rio in March 2026."
+    "훅: backfire",
+    "생활소재: dog"
    ],
+   "text": "If you discovered a genetic disease in dogs, wouldn’t the obvious solution be to breed only the healthiest animals? In theory, doing so would eliminate the disease-causing gene as quickly as possible, as neither parent would pass the gene along to their offspring. But in some situations, doing that can actually create new health problems. Every purebred population walks a fine line between improving the health of individual offspring in the next generation and maintaining the genetic diversity of the overall population. Push too hard in one direction and you may prevent one disease while increasing the risk of others. Newly published research from our team showed how this phenomenon can occur . We studied a breeding program in Denmark designed to improve spinal health in the dachshund , a small dog with disproportionately short legs and a long back for its height. Intervertebral disc disease – IVDD – is a serious health and welfare problem in some dog breeds, potentially leading to back pain and paralysis. Of susceptible breeds, dachshunds have one of the highest risks of IVDD . For decades, breeders and scientists knew the disease was inherited, and their initial suspicion focused mostly on body shape . They assumed that having short legs and a relatively long back left the spine unsupported and prone to excessive strain, leading to IVDD through premature aging of the discs. Then in 2017, a team of scientists challenged that assumption when they discovered a gene variant that is the common cause of both short-leggedness and IVDD. If IVDD is caused by a gene, the tantalizing possibility of eliminating this disease from dog breeds through a genetic test suddenly became real. In some dog breeds, only a small proportion of dogs carry the IVDD risk gene. In these breeds, the approach is straightforward: To eliminate the disease quickly, simply don’t breed any dogs that carry the gene. In dachshunds, however, the gene is extremely common , with around 85% of dogs carrying at least one copy of the gene. Rapidly eliminating the disease gene would mean eliminating much of the dachshund’s breeding population. For over 20 years, the Dansk Gravhundeklub, translated to Danish Dachshund Club, has taken a different approach to improving spinal health in dachshunds. Rather than focusing on screening using DNA testing, Danish breeders developed a program that looks directly at the health of the dog’s spine. If you take an X-ray of a young adult dachshund’s spine, you can assess its lifetime risk of IVDD by looking at its number of abnormal – or calcified – discs. Around 20% of young adult dachshunds have five or more calcified discs out of a total of around 26 discs, and in these dogs the lifetime risk of IVDD is around 70%. Similarly, around 20% of dachshunds have zero calcifications, and these dogs have a lifetime risk of only around 7% . In Denmark, only dogs with the most calcified discs on their spinal X-rays are removed from the breeding pool. As a result, about 80% of Dachshunds remain eligible for breeding. Using this technique provides a major advantage over relying on a single disease gene. Relying on the gene could exclude many more dogs because the gene is so common. The X-ray approach can work because IVDD is not caused by one gene alone. Instead, disease risk is a result of the combined effects of many genes , including genes that have not yet been discovered. In a previous study, a statistical model suggested that even though this program was based on the dogs’ X-ray scores instead of a single-gene test, it had still improved the genetics of the population. Our research group then wanted to look at whether the x-ray scores themselves improved in the offspring population. Our team found that clearly the program works: Dachshunds with better screening results tend to produce healthier offspring with fewer calcified discs in their spines. Beyond that, the data suggest that over time, if you limit breeding to parents with only the lowest numbers of calcifications – or none at all – with stricter and stricter standards, you’ll see progressively greater health improvements in the offspring generations. However, restricting the breeding population can go only so far. Our team found that with every incremental increase in the rigor of selection, fewer dogs qualified for breeding . And fewer breeding dogs can mean fewer family lines in the breeding pool and lower genetic diversity. Genetic diversity functions like an insurance policy. It helps populations remain fertile, resilient and adaptable. Without genetic diversity, most dogs have the exact same genetic vulnerabilities. Hidden mutations that could be lethal are more likely to be passed along to offspring. Once lost, genetic diversity can be difficult to recover. Low genetic diversity also risks the appearance of new genetic diseases in a population. It can increase the odds that two dogs with disease-carrying genes will be bred together, which can entrench new diseases in the population. In the Danish dachshunds, our team found that increasing the rigor of selection even a little more puts the population at risk of losing genetic diversity. The issue is not that the screening program failed. It works to decrease the number of calcified discs in offspring, which reduces the chances of IVDD. The challenge is ensuring enough dogs participate in screening so breeders still have a large and diverse pool from which to select. As of March 2026, X-ray screening of breeding dachshunds is now legally mandated in Denmark. This mandate means breeders will likely have a lot more screened dogs to choose from in the next few years, which may help them maintain genetic diversity. Unlike Denmark, the U.S. doesn’t have a national dachshund breeding program to make use of spinal screening like this. Responsible breeding isn’t just a simple choice between breeding only the healthiest dogs and avoiding the rest. In reality, improving a breed’s health is more complex. There is no one-size-fits-all formula. Sound breeding decisions balance the pace of disease prevention with the long-term sustainability that comes with genetic diversity. Our research into the dachshund – a small dog with a famously big voice – illustrates why that balance matters. Responsible breeding aims both for healthier dogs tomorrow and healthier breeds for generations to come.",
    "doi": [],
-   "sample": [
-    "130 people",
-    "400 adults",
-    "597 patients",
-    "9,500 people"
+   "facts": [
+    "Then in 2017, a team of scientists challenged that assumption when they discovered a gene variant that is the common cause of both short-leggedness and IVDD.",
+    "In dachshunds, however, the gene is extremely common , with around 85% of dogs carrying at least one copy of the gene.",
+    "For over 20 years, the Dansk Gravhundeklub, translated to Danish Dachshund Club, has taken a different approach to improving spinal health in dachshunds.",
+    "Around 20% of young adult dachshunds have five or more calcified discs out of a total of around 26 discs, and in these dogs the lifetime risk of IVDD is around 70%.",
+    "Similarly, around 20% of dachshunds have zero calcifications, and these dogs have a lifetime risk of only around 7% .",
+    "As a result, about 80% of Dachshunds remain eligible for breeding.",
+    "As of March 2026, X-ray screening of breeding dachshunds is now legally mandated in Denmark."
    ],
-   "catch_extra": [
-    "DOI 못 찾음"
-   ],
-   "sources": [
-    "The Conversation",
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://theconversation.com/mpox-cases-are-on-the-rise-again-in-brazil-just-as-an-antiviral-drug-fails-in-trials-297434",
-    "https://medicalxpress.com/news/2026-11-mpox-cases-brazil-antiviral-drug.html"
-   ],
-   "format": "DOSE",
-   "seen": "2026-11-23",
-   "catch": [
-    "DOI 못 찾음"
-   ],
-   "score": 2,
-   "why": [
-    "형식 DOSE",
-    "2곳 보도",
-    "이미 본 소재(2026-11-23)"
-   ]
+   "sample": []
   }
  ]
 }
