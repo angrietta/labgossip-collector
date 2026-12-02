@@ -1,6 +1,6 @@
 {
  "week": "2026-11-30",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "status": [
   {
    "feed": "ScienceDaily 전체",
@@ -14,28 +14,28 @@
    "url": "https://www.sciencedaily.com/rss/strange_offbeat.xml",
    "ok": true,
    "items": 60,
-   "span_days": 32
+   "span_days": 31
   },
   {
    "feed": "ScienceDaily 뇌·마음",
    "url": "https://www.sciencedaily.com/rss/mind_brain.xml",
    "ok": true,
    "items": 60,
-   "span_days": 28
+   "span_days": 29
   },
   {
    "feed": "ScienceDaily 동식물",
    "url": "https://www.sciencedaily.com/rss/plants_animals.xml",
    "ok": true,
    "items": 60,
-   "span_days": 39
+   "span_days": 40
   },
   {
    "feed": "ScienceDaily 건강",
    "url": "https://www.sciencedaily.com/rss/top/health.xml",
    "ok": true,
    "items": 60,
-   "span_days": 11
+   "span_days": 10
   },
   {
    "feed": "Phys.org",
@@ -56,7 +56,7 @@
    "url": "https://theconversation.com/us/articles.atom",
    "ok": true,
    "items": 50,
-   "span_days": 11
+   "span_days": 9
   }
  ],
  "top": [
@@ -108,6 +108,8 @@
    "date": "2026-12-01",
    "source": "MedicalXpress",
    "first_seen": "2026-12-01",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-weight-loss-drugs-linked-death.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -123,8 +125,7 @@
     "형식 DOSE",
     "훅: did not",
     "생활소재: ozempic"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-weight-loss-drugs-linked-death.html"
+   ]
   },
   {
    "title": "Scientists discover mysterious lakes more than a mile beneath the Red Sea",
@@ -278,6 +279,25 @@
    "date": "2026-11-30",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-12-01",
+   "text": "Vitamin B12 has long been recognized as an essential nutrient that helps the body produce red blood cells and maintain healthy nerves. However, new research from Cornell University suggests that the vitamin has a much broader influence on biological processes than previously understood, with potentially important implications for healthy aging, metabolism, and disease prevention. The study, published in the Journal of Nutrition , identifies previously unknown ways in which vitamin B12 regulates metabolism within cells. Researchers also discovered potential biomarkers, or measurable biological indicators, that could help detect nutritional stress long before the familiar symptoms of vitamin B12 deficiency develop. \"This is the first study that shows B12 deficiency affects skeletal muscle mitochondrial energy production,\" said corresponding author Martha Field, Ph.D. '07, associate professor in the Division of Nutritional Sciences and in the College of Human Ecology. \"It's highly relevant because muscles have high energy demands. More importantly, my co-author, Anna Thalacker-Mercer from the University of Alabama at Birmingham, wondered if B12 supplementation in aged mice would improve muscle mitochondrial function -- and it did.\" Previous research on vitamin B12 has largely concentrated on the medical consequences of deficiency, including megaloblastic anemia, a condition characterized by abnormally large and immature red blood cells, as well as nerve damage and cognitive decline. Comparatively little attention has been paid to the more complex biological mechanisms through which the vitamin supports cellular health. To investigate these mechanisms, Field worked with a Cornell research team that included two former members of her laboratory, first authors Luisa Castillo, Ph.D. '25, and Katarina Heyden, B.S. '18, Ph.D. '24. The researchers examined how vitamin B12 influences the way cells process fats, how structures within cells respond to stress, and how gene activity is regulated without altering the underlying DNA sequence. Their findings suggest that vitamin B12 helps regulate several interconnected biological pathways. Because these pathways influence numerous cellular functions, insufficient levels of the vitamin could have consequences extending well beyond the traditionally recognized symptoms of deficiency. Among the most notable findings was vitamin B12's influence on mitochondria, the tiny structures within cells responsible for producing most of the energy needed for cellular activities. Skeletal muscles depend heavily on mitochondria to meet their substantial energy requirements, making disruptions in mitochondrial function particularly relevant to muscle health. \"Another thing we observed in mice is that B12 deficiency seemed to inhibit growth or maintenance of muscle mass,\" Field said. \"It seems that low B12 status is associated with lower muscle mass and maybe muscle strength.\" Vitamin B12 deficiency continues to be a widespread nutritional concern around the world. Older adults are particularly vulnerable, as are people in low-income communities where access to meat (a major B12 source) may be limited. Some estimates suggest that as many as one in four older adults in developed countries may have less than optimal vitamin B12 levels. The new findings highlight the importance of identifying and addressing inadequate levels before more serious health problems emerge. The research also adds to mounting evidence that chronically insufficient levels of essential vitamins and minerals may contribute to chronic disease, even when they are not low enough to qualify as a clinical deficiency. Global public health data suggest that although outright vitamin B12 deficiency is relatively uncommon in many developed countries, inadequate levels remain widespread among older adults, vegans, vegetarians, and people whose bodies have difficulty absorbing nutrients. The study raises the possibility that even \"marginal\" B12 status could reduce the body's ability to withstand metabolic stress, respond to challenges involving the immune system, and resist some of the biological changes associated with accelerated aging. The researchers suggest that biological markers associated with vitamin B12 could eventually help clinicians develop more personalized nutritional recommendations. Rather than relying exclusively on universal supplementation guidelines, healthcare professionals might one day adjust vitamin B12 recommendations according to an individual's metabolism and lifestyle. This approach is known as precision nutrition. It aims to account for differences in how people absorb, process, and respond to nutrients. It also reflects a broader effort to combine nutritional science with systems biology, a field that examines how different biological processes interact to influence health and disease. Although the findings offer promising new directions for research, Field emphasized that the work is based on laboratory cell models and experiments in mice. Further studies are necessary to determine whether the same biological effects occur in humans. \"We want to understand the whole causal pathway -- understanding the molecules and mechanisms,\" Field said. \"This sets the stage for a future controlled human trial.\" Materials provided by Cornell University . Original written by Laura Reiley. Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
+   "facts": [
+    "Vitamin B12 has long been recognized as an essential nutrient that helps the body produce red blood cells and maintain healthy nerves.",
+    "The study, published in the Journal of Nutrition , identifies previously unknown ways in which vitamin B12 regulates metabolism within cells.",
+    "Researchers also discovered potential biomarkers, or measurable biological indicators, that could help detect nutritional stress long before the familiar symptoms of vitamin B12 deficiency develop.",
+    "\"This is the first study that shows B12 deficiency affects skeletal muscle mitochondrial energy production,\" said corresponding author Martha Field, Ph.D. '07, associate professor in the Division of Nutritional Sciences and in the College of Human Ecology.",
+    "To investigate these mechanisms, Field worked with a Cornell research team that included two former members of her laboratory, first authors Luisa Castillo, Ph.D. '25, and Katarina Heyden, B.S. '18, Ph.D. '24.",
+    "The researchers examined how vitamin B12 influences the way cells process fats, how structures within cells respond to stress, and how gene activity is regulated without altering the underlying DNA sequence.",
+    "Their findings suggest that vitamin B12 helps regulate several interconnected biological pathways.",
+    "Among the most notable findings was vitamin B12's influence on mitochondria, the tiny structures within cells responsible for producing most of the energy needed for cellular activities.",
+    "\"Another thing we observed in mice is that B12 deficiency seemed to inhibit growth or maintenance of muscle mass,\" Field said.",
+    "\"It seems that low B12 status is associated with lower muscle mass and maybe muscle strength.\" Vitamin B12 deficiency continues to be a widespread nutritional concern around the world."
+   ],
+   "doi": [
+    "10.1016/j.tjnut.2026.101367"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Luisa F Castillo, Katarina E Heyden, Abigail R Williamson, Wenxia Ma, Olga V Malysheva, Nathaniel M Vacanti, Anna E Thalacker-Mercer, Martha S Field. Vitamin B12 Supports Skeletal Muscle Oxidative Phosphorylation Capacity in Male Mice . The Journal of Nutrition , 2026; 156 (3): 101367 DOI: 10.1016/j.tjnut.2026.101367",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -292,25 +312,7 @@
    "why": [
     "형식 DOSE",
     "생활소재: aging, supplement, mice"
-   ],
-   "text": "Vitamin B12 has long been recognized as an essential nutrient that helps the body produce red blood cells and maintain healthy nerves. However, new research from Cornell University suggests that the vitamin has a much broader influence on biological processes than previously understood, with potentially important implications for healthy aging, metabolism, and disease prevention. The study, published in the Journal of Nutrition , identifies previously unknown ways in which vitamin B12 regulates metabolism within cells. Researchers also discovered potential biomarkers, or measurable biological indicators, that could help detect nutritional stress long before the familiar symptoms of vitamin B12 deficiency develop. \"This is the first study that shows B12 deficiency affects skeletal muscle mitochondrial energy production,\" said corresponding author Martha Field, Ph.D. '07, associate professor in the Division of Nutritional Sciences and in the College of Human Ecology. \"It's highly relevant because muscles have high energy demands. More importantly, my co-author, Anna Thalacker-Mercer from the University of Alabama at Birmingham, wondered if B12 supplementation in aged mice would improve muscle mitochondrial function -- and it did.\" Previous research on vitamin B12 has largely concentrated on the medical consequences of deficiency, including megaloblastic anemia, a condition characterized by abnormally large and immature red blood cells, as well as nerve damage and cognitive decline. Comparatively little attention has been paid to the more complex biological mechanisms through which the vitamin supports cellular health. To investigate these mechanisms, Field worked with a Cornell research team that included two former members of her laboratory, first authors Luisa Castillo, Ph.D. '25, and Katarina Heyden, B.S. '18, Ph.D. '24. The researchers examined how vitamin B12 influences the way cells process fats, how structures within cells respond to stress, and how gene activity is regulated without altering the underlying DNA sequence. Their findings suggest that vitamin B12 helps regulate several interconnected biological pathways. Because these pathways influence numerous cellular functions, insufficient levels of the vitamin could have consequences extending well beyond the traditionally recognized symptoms of deficiency. Among the most notable findings was vitamin B12's influence on mitochondria, the tiny structures within cells responsible for producing most of the energy needed for cellular activities. Skeletal muscles depend heavily on mitochondria to meet their substantial energy requirements, making disruptions in mitochondrial function particularly relevant to muscle health. \"Another thing we observed in mice is that B12 deficiency seemed to inhibit growth or maintenance of muscle mass,\" Field said. \"It seems that low B12 status is associated with lower muscle mass and maybe muscle strength.\" Vitamin B12 deficiency continues to be a widespread nutritional concern around the world. Older adults are particularly vulnerable, as are people in low-income communities where access to meat (a major B12 source) may be limited. Some estimates suggest that as many as one in four older adults in developed countries may have less than optimal vitamin B12 levels. The new findings highlight the importance of identifying and addressing inadequate levels before more serious health problems emerge. The research also adds to mounting evidence that chronically insufficient levels of essential vitamins and minerals may contribute to chronic disease, even when they are not low enough to qualify as a clinical deficiency. Global public health data suggest that although outright vitamin B12 deficiency is relatively uncommon in many developed countries, inadequate levels remain widespread among older adults, vegans, vegetarians, and people whose bodies have difficulty absorbing nutrients. The study raises the possibility that even \"marginal\" B12 status could reduce the body's ability to withstand metabolic stress, respond to challenges involving the immune system, and resist some of the biological changes associated with accelerated aging. The researchers suggest that biological markers associated with vitamin B12 could eventually help clinicians develop more personalized nutritional recommendations. Rather than relying exclusively on universal supplementation guidelines, healthcare professionals might one day adjust vitamin B12 recommendations according to an individual's metabolism and lifestyle. This approach is known as precision nutrition. It aims to account for differences in how people absorb, process, and respond to nutrients. It also reflects a broader effort to combine nutritional science with systems biology, a field that examines how different biological processes interact to influence health and disease. Although the findings offer promising new directions for research, Field emphasized that the work is based on laboratory cell models and experiments in mice. Further studies are necessary to determine whether the same biological effects occur in humans. \"We want to understand the whole causal pathway -- understanding the molecules and mechanisms,\" Field said. \"This sets the stage for a future controlled human trial.\" Materials provided by Cornell University . Original written by Laura Reiley. Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
-   "doi": [
-    "10.1016/j.tjnut.2026.101367"
-   ],
-   "journal_ref": "Journal Reference : Luisa F Castillo, Katarina E Heyden, Abigail R Williamson, Wenxia Ma, Olga V Malysheva, Nathaniel M Vacanti, Anna E Thalacker-Mercer, Martha S Field. Vitamin B12 Supports Skeletal Muscle Oxidative Phosphorylation Capacity in Male Mice . The Journal of Nutrition , 2026; 156 (3): 101367 DOI: 10.1016/j.tjnut.2026.101367",
-   "facts": [
-    "Vitamin B12 has long been recognized as an essential nutrient that helps the body produce red blood cells and maintain healthy nerves.",
-    "The study, published in the Journal of Nutrition , identifies previously unknown ways in which vitamin B12 regulates metabolism within cells.",
-    "Researchers also discovered potential biomarkers, or measurable biological indicators, that could help detect nutritional stress long before the familiar symptoms of vitamin B12 deficiency develop.",
-    "\"This is the first study that shows B12 deficiency affects skeletal muscle mitochondrial energy production,\" said corresponding author Martha Field, Ph.D. '07, associate professor in the Division of Nutritional Sciences and in the College of Human Ecology.",
-    "To investigate these mechanisms, Field worked with a Cornell research team that included two former members of her laboratory, first authors Luisa Castillo, Ph.D. '25, and Katarina Heyden, B.S. '18, Ph.D. '24.",
-    "The researchers examined how vitamin B12 influences the way cells process fats, how structures within cells respond to stress, and how gene activity is regulated without altering the underlying DNA sequence.",
-    "Their findings suggest that vitamin B12 helps regulate several interconnected biological pathways.",
-    "Among the most notable findings was vitamin B12's influence on mitochondria, the tiny structures within cells responsible for producing most of the energy needed for cellular activities.",
-    "\"Another thing we observed in mice is that B12 deficiency seemed to inhibit growth or maintenance of muscle mass,\" Field said.",
-    "\"It seems that low B12 status is associated with lower muscle mass and maybe muscle strength.\" Vitamin B12 deficiency continues to be a widespread nutritional concern around the world."
-   ],
-   "sample": []
+   ]
   },
   {
    "title": "They aren't looking for diets—weight-loss content on TikTok reaches girls aged 9 to 12",
@@ -320,6 +322,8 @@
    "date": "2026-12-01",
    "source": "MedicalXpress",
    "first_seen": "2026-12-01",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-diets-weight-loss-content-tiktok.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -332,8 +336,7 @@
    "why": [
     "형식 SCALE",
     "생활소재: diet"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-diets-weight-loss-content-tiktok.html"
+   ]
   },
   {
    "title": "Gut acidity may explain how dietary fiber helps keep blood pressure down",
@@ -343,6 +346,8 @@
    "date": "2026-12-01",
    "source": "MedicalXpress",
    "first_seen": "2026-12-01",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-gut-acidity-dietary-fiber-blood.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -356,136 +361,31 @@
     "형식 SCALE",
     "훅: surpris",
     "생활소재: diet"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-gut-acidity-dietary-fiber-blood.html"
+   ]
   },
   {
-   "title": "Common medications may secretly rewire your gut, with effects lasting for years",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261120071501.htm",
-   "key": "https://sciencedaily.com/releases/2026/11/261120071501.htm",
-   "summary": "Medications taken years or even long ago may leave lasting changes in your gut microbiome, according to a study of more than 2,500 people. Researchers discovered that common drugs, including antidepressants, blood pressure medications, and anxiety treatments, can leave microbial “fingerprints” long after patients stop taking them. Surprisingly, some anxiety medications had effects comparable to broad-spectrum antibiotics.",
-   "date": "2026-11-23",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-11-23",
-   "text": "Medications you stopped taking years ago may still be influencing the bacteria living in your gut. A large study from the University of Tartu Institute of Genomics has found that many commonly prescribed drugs leave lasting changes in the gut microbiome, even long after people stop using them. The gut microbiome is the vast community of bacteria and other microorganisms that inhabit the digestive tract. These microbes play important roles in digestion, immune function, and overall health. While antibiotics are well known for disrupting gut bacteria, the new findings suggest that many other medications can also have effects that persist for years. To investigate these connections, researchers examined stool samples and prescription histories from more than 2,500 participants in the Estonian Biobank's Estonian Microbiome cohort. They discovered that most of the medications studied were associated with changes in gut bacteria. Even more surprisingly, a substantial number left detectable microbial \"fingerprints\" years after patients had stopped taking them. The findings extend far beyond antibiotics. Antidepressants, beta-blockers, proton pump inhibitors, and benzodiazepines were all linked to differences in the gut microbiome. These medications are widely used to treat everyday health conditions. Beta-blockers are commonly prescribed for high blood pressure and certain heart conditions, while proton pump inhibitors reduce stomach acid and are frequently used to treat acid reflux. Benzodiazepines are often prescribed for anxiety, and antidepressants help manage depression and other mental health conditions. \"Most microbiome studies only consider current medications, but our results show that past drug use can be just as important as it is a surprisingly strong factor in explaining individual microbiome differences,\" said Dr. Oliver Aasmets, lead author. This discovery suggests that looking only at the medications someone currently takes may overlook an important part of their gut health history. Previous prescriptions could help explain why the composition of gut bacteria differs so much from one person to another. One of the most striking findings involved benzodiazepines, a class of medications commonly used to treat anxiety. Researchers found that these drugs were associated with changes in the gut microbiome comparable to those seen with broad-spectrum antibiotics. These antibiotics target a wide variety of bacteria and are known to substantially alter the microbial communities living in the digestive system. The researchers also discovered that medications within the same drug class did not necessarily produce the same effects. For example, diazepam and alprazolam are both benzodiazepines used to treat similar conditions, yet they appeared to differ in how strongly they disrupted gut bacteria. This suggests that the effects of medication on the microbiome may depend not only on the type of drug being taken, but also on the specific medication. Gut Bacteria Can Change When Medications Are Started or Stopped To investigate whether medications were actually contributing to these microbial changes, researchers collected additional stool samples from a smaller group of participants. By examining how the microbiome changed when people started or stopped certain medications, the team identified predictable shifts in gut bacteria. These findings provided additional evidence that the drugs themselves were contributing to the changes, rather than simply being associated with differences already present in patients. Although the number of participants in this follow-up analysis was relatively small, the researchers were able to verify lasting effects associated with several drug categories. These included proton pump inhibitors, selective serotonin reuptake inhibitors, and certain antibiotics, including combinations of penicillins and macrolides. Selective serotonin reuptake inhibitors, often called SSRIs, are a widely prescribed type of antidepressant. Macrolides are a class of antibiotics used to treat various bacterial infections. Why Your Medication History May Matter More Than Previously Thought The findings point to an important consideration for researchers studying the relationship between gut bacteria and disease. Differences in the microbiome may reflect not only a person's current health and medication use, but also treatments received years earlier. If previous medications are not taken into account, scientists could mistakenly attribute certain microbial differences to a disease or another health factor when past drug exposure may have contributed. The results also highlight how much remains to be understood about the long-term relationship between medications and the gut microbiome. Although the study identified persistent microbial changes, these findings do not establish that such changes are necessarily harmful or that they lead to specific health problems. \"This is a comprehensive systematic evaluation of long-term medication effects on the microbiome using real-world medical health records,\" said Professor Elin Org, corresponding author. \"We hope this encourages researchers and clinicians to factor in medication history when interpreting microbiome data.\" Materials provided by Estonian Research Council . Note: Content may be edited for style and length. Just 2 Weeks of Ultraprocessed Foods May Change How Your Brains Respond to Food A Chemical Signature Suddenly Disappeared From Earth’s Rocks. Scientists Think They Know Why Scientists Discover Bizarre Deep-Sea Creature That Survives Without Most of Its Digestive System New Once-Daily Pill Slashes Bad Cholesterol by Nearly 65% in Clinical Trial",
-   "facts": [
-    "To investigate these connections, researchers examined stool samples and prescription histories from more than 2,500 participants in the Estonian Biobank's Estonian Microbiome cohort.",
-    "Just 2 Weeks of Ultraprocessed Foods May Change How Your Brains Respond to Food A Chemical Signature Suddenly Disappeared From Earth’s Rocks.",
-    "Scientists Think They Know Why Scientists Discover Bizarre Deep-Sea Creature That Survives Without Most of Its Digestive System New Once-Daily Pill Slashes Bad Cholesterol by Nearly 65% in Clinical Trial"
-   ],
-   "doi": [
-    "10.1128/msystems.00541-25"
-   ],
-   "sample": [
-    "2,500 participants"
-   ],
-   "journal_ref": "Journal Reference : Oliver Aasmets, Nele Taba, Kertu Liis Krigul, Reidar Andreson, Elin Org, Mait Metspalu, Andres Metspalu, Lili Milani, Tõnu Esko. A hidden confounder for microbiome studies: medications used years before sample collection . mSystems , 2025; 10 (10) DOI: 10.1128/msystems.00541-25",
-   "catch_extra": [],
+   "title": "Climate change could make your cup of coffee taste less good",
+   "link": "https://phys.org/news/2026-12-climate-cup-coffee-good.html",
+   "key": "https://phys.org/news/2026-12-climate-cup-coffee-good.html",
+   "summary": "The consensus among climate scientists is that limiting human-caused global warming to 1.5°C is no longer feasible, at least in the short term. Climate change is slated to affect many aspects of our daily lives, even the most unexpected. For example, it could worsen the taste of your daily cup of joe, according to a study in Frontiers in Plant Science.",
+   "date": "2026-12-02",
+   "source": "Phys.org",
+   "first_seen": "2026-12-02",
    "sources": [
-    "ScienceDaily 전체"
+    "Phys.org"
    ],
    "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261120071501.htm"
+    "https://phys.org/news/2026-12-climate-cup-coffee-good.html"
    ],
-   "format": "DOSE",
-   "seen": "2026-11-23",
+   "format": "SCALE",
    "catch": [],
-   "score": 6,
+   "score": 7,
    "why": [
-    "형식 DOSE",
-    "훅: surpris, secret",
-    "이미 본 소재(2026-11-23)"
-   ]
-  },
-  {
-   "title": "U.S. loses measles elimination status after 25 years as vaccine myths persist",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261122060323.htm",
-   "key": "https://sciencedaily.com/releases/2026/11/261122060323.htm",
-   "summary": "The United States has lost its measles elimination status after more than 25 years, and a new survey reveals widespread misconceptions about the deadly disease and its vaccine. With measles cases surging, more than one-third of Americans still believe or are uncertain about the debunked vaccine-autism link, while most don't know the disease's risks or how many vaccine doses children need.",
-   "date": "2026-11-23",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-11-24",
-   "text": "The United States has lost its measles elimination status after more than 25 years, marking a major setback in the fight against a highly contagious disease. At the same time, a new nationwide survey from the Annenberg Public Policy Center (APPC) reveals that many Americans remain confused about the dangers of measles and the vaccines that protect against it. The United States first achieved measles elimination status in 2000. This designation meant that no strain of the virus had spread continuously within the country for 12 months or longer. However, on Nov. 17, 2026, the Pan American Health Organization confirmed that the United States no longer qualified for that status. The announcement comes during the country's worst measles resurgence in decades. According to the Centers for Disease Control and Prevention (CDC), the United States had recorded 5,412 confirmed cases in 2026 as of Nov. 12. That is more than twice the 2,290 cases reported throughout all of 2025. A November 2026 Annenberg Science and Public Health (ASAPH) survey, conducted using adults from the SSRS Omnibus survey, highlights widespread misunderstandings about childhood vaccination. Nearly two-thirds of Americans (64%) correctly rejected the claim that \"vaccines given to children for diseases like measles, mumps, and rubella cause autism.\" However, 17% believed the claim was true, while another 19% said they did not know whether it was true or false. The results closely resemble findings from earlier APPC research. Across four surveys involving a separate sample of U.S. adults (September 2024 to August 2026), the ongoing ASAPH national probability survey found that 65% to 68% correctly rejected a connection between childhood vaccines and autism (65%-68%). Another 12% to 14% incorrectly believed there was a connection (12%-14%), while 19% to 22% remained uncertain. The latest survey also asked respondents to compare autism rates among fully vaccinated and unvaccinated children. Nearly half (49%) believed both groups were \"about as likely\" to show signs of autism. Another 11% thought fully vaccinated children were \"more likely\" to show signs, 14% believed they were \"less likely,\" and 26% could not say. Extensive scientific research has found no evidence that vaccines cause autism. In 2004, the National Academy of Medicine (then named the Institute of Medicine) concluded that \"the body of epidemiological evidence favors rejection of a causal relationship between the MMR vaccine and autism evidence.\" The World Health Organization's Global Advisory Committee on Vaccine Safety reached the same conclusion in 2025, reaffirming that high-quality scientific evidence does not establish a causal relationship between vaccination and autism. FactCheck.org, which is operated by the Annenberg Public Policy Center, has also challenged claims linking vaccines to autism, explaining that the evidence does not support them. These misconceptions may have consequences for vaccination decisions. Previous Annenberg research found that people who accept false vaccine claims, including the belief that the measles, mumps, and rubella (MMR) vaccine causes autism, are less likely to recommend MMR vaccination to people who are eligible to receive it. The survey uncovered another striking knowledge gap. Most Americans appear uncertain about the risk of death associated with measles in children. When asked how many children infected with measles are likely to die from the disease, 59% of respondents said they did not know. Just 9% selected the correct response, \"about 1 in 1,000,\" which most closely matches the CDC’s estimate that 1 to 3 of every 1,000 infected children die from respiratory or neurological complications. Nearly one-quarter of respondents (23%) underestimated the death rate, while another 9% selected a higher rate. Knowledge about measles vaccination was also limited. Almost half of Americans (49%) said they were unsure how many doses children need for full protection. Only about one-third (34%) correctly identified the recommended two-dose schedule. The CDC advises giving children their first MMR vaccine dose between 12 and 15 months of age, followed by a second dose between ages 4 and 6. According to CDC data , a single dose provides 93% protection against measles, while receiving both doses increases effectiveness to 97%. The survey also examined Americans' trust in U.S. Health and Human Services Secretary Robert F. Kennedy Jr. The findings indicate that public confidence in his health-related communications has changed little since earlier surveys conducted in 2025 and 2026. In November 2026, about six in 10 respondents (61%) said they were not confident that Kennedy was providing trustworthy information about public health. The remaining four in 10 (39%) expressed confidence in the information he provides. These results are consistent with seven earlier national probability surveys conducted over two years (February 2025 to August 2026). During that period, 60% to 63% of respondents reported lacking confidence in Kennedy, while 37% to 39% expressed confidence. Kathleen Hall Jamieson, director of the Annenberg Public Policy Center's Science of Science Communication Institute and its ASAPH and ASK surveys, said the loss of measles elimination status demonstrates the consequences of declining vaccination coverage. \"The announcement that the U.S. has lost its measles elimination status confirms what we already knew,\" said Kathleen Hall Jamieson. \"Those who refused the MMR vaccine for themselves or their children and those who misled them into doing so have produced the tragic effects that science predicted would occur when community immunity dropped below the threshold needed to protect those who are not able to be vaccinated or refused to be.\" The findings draw on two types of Annenberg Science and Public Health (ASAPH) surveys. The November 2026 results come from a nationally representative survey of 1,028 U.S. adults conducted for APPC by SSRS, an independent market research organization. Participants were selected from the company's probability-based online opinion panel, and responses were collected Nov. 6-8, 2026. The survey has a margin of sampling error (MOE) of ± 3.5 percentage points at the 95% confidence level. The other findings come from APPC's ongoing ASAPH panel surveys, which are also administered by SSRS. Participants were originally recruited through probability sampling from the SSRS Opinion Panel, and their responses are weighted to reflect the U.S. adult population. This research panel operates separately from the SSRS Omnibus survey and has completed more than 30 survey waves since April 2021. Percentages are rounded to the nearest whole number, so totals may not always equal 100%. Additional results are available in the survey topline , which includes data from both the November 2026 omnibus survey and the ongoing ASAPH panel surveys. A separate methodology statement provides further details about the latest survey. Since April 2021, the Annenberg Public Policy Center has used its Annenberg Science and Public Health (ASAPH) research program and separate national samples to monitor Americans' knowledge, attitudes, and behaviors related to vaccines, Covid-19, influenza, RSV, and other important health issues. The APPC health survey team includes Ken Winneg, managing director of survey research; Laura A. Gibson, research analyst; and Patrick E. Jamieson, director of the Annenberg Health and Risk Communication Institute. Materials provided by Annenberg Public Policy Center of the University of Pennsylvania . Note: Content may be edited for style and length. Psychedelics May Leave a Lasting Mark on the Brain, New Research Reveals A Tiny Twist Reveals a Hidden Atomic Grid That Changes How Electricity Behaves Taking Weight-Loss Drugs? New Study Reveals Why Lifting Weights Could Be Essential Ancient Meteorites May Have Delivered One of Life’s Most Essential Ingredients to Earth",
-   "facts": [
-    "The United States has lost its measles elimination status after more than 25 years, marking a major setback in the fight against a highly contagious disease.",
-    "The United States first achieved measles elimination status in 2000.",
-    "This designation meant that no strain of the virus had spread continuously within the country for 12 months or longer.",
-    "However, on Nov. 17, 2026, the Pan American Health Organization confirmed that the United States no longer qualified for that status.",
-    "According to the Centers for Disease Control and Prevention (CDC), the United States had recorded 5,412 confirmed cases in 2026 as of Nov. 12.",
-    "That is more than twice the 2,290 cases reported throughout all of 2025.",
-    "A November 2026 Annenberg Science and Public Health (ASAPH) survey, conducted using adults from the SSRS Omnibus survey, highlights widespread misunderstandings about childhood vaccination.",
-    "Nearly two-thirds of Americans (64%) correctly rejected the claim that \"vaccines given to children for diseases like measles, mumps, and rubella cause autism.\" However, 17% believed the claim was true, while another 19% said they did not know whether it was true or false.",
-    "Across four surveys involving a separate sample of U.S. adults (September 2024 to August 2026), the ongoing ASAPH national probability survey found that 65% to 68% correctly rejected a connection between childhood vaccines and autism (65%-68%).",
-    "Another 12% to 14% incorrectly believed there was a connection (12%-14%), while 19% to 22% remained uncertain."
+    "형식 SCALE",
+    "훅: unexpected",
+    "생활소재: coffee"
    ],
-   "doi": [],
-   "sample": [],
-   "catch_extra": [
-    "DOI 못 찾음"
-   ],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261122060323.htm"
-   ],
-   "format": "DOSE",
-   "seen": "2026-11-23",
-   "catch": [
-    "DOI 못 찾음"
-   ],
-   "score": 6,
-   "why": [
-    "형식 DOSE",
-    "훅: myth, debunk",
-    "생활소재: children",
-    "이미 본 소재(2026-11-23)"
-   ]
-  },
-  {
-   "title": "Scientists discover that leukemia can begin developing 50 years before diagnosis",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261121221122.htm",
-   "key": "https://sciencedaily.com/releases/2026/11/261121221122.htm",
-   "summary": "A groundbreaking study reveals that acute myeloid leukemia (AML), an aggressive blood cancer, can begin developing more than 50 years before diagnosis, with the first cancer-driving mutation appearing before age 20 in two-thirds of cases. Scientists discovered that these mutated cells grow in surprisingly predictable patterns, accelerating dramatically as additional mutations accumulate.",
-   "date": "2026-11-23",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-11-24",
-   "text": "A deadly form of blood cancer may begin taking shape more than 50 years before a person is diagnosed, according to new research revealing the surprisingly long and predictable path to leukemia. Scientists have reconstructed how acute myeloid leukemia (AML) develops over a lifetime, discovering that in two-thirds of the cases studied, the first genetic mutation that helped drive the cancer appeared before age 20. These early changes could remain largely unnoticed for decades before eventually contributing to the disease. The findings suggest that doctors may one day be able to identify people at risk of developing leukemia years or even decades before symptoms appear. They also raise the possibility of preventing the cancer by slowing the growth of abnormal blood cells long before the disease takes hold. Published in Nature , the study was conducted by researchers at the University of Cambridge and University College London (UCL). By examining blood samples collected over many years, including some obtained as long as 15 years before diagnosis, the team pieced together a detailed history of how leukemia develops. The scientists treated these stored samples as a kind of genetic fossil record. Using highly sensitive DNA sequencing and mathematical models, they worked backward to estimate when cancer-related mutations first appeared, how quickly the affected cells multiplied, and how they competed with other blood cells as the disease approached. AML is an aggressive blood cancer that affects approximately 2,700 people in the UK annually. Its outlook is often poor, with only about one in six patients surviving at least five years after diagnosis. Scientists have long known that many otherwise healthy older adults carry blood cells with mutations associated with leukemia. This condition, called clonal hematopoiesis, does not necessarily lead to cancer. In fact, most people with these mutations never develop AML. Until now, researchers have struggled to understand why some individuals progress to leukemia while others do not, partly because they lacked a detailed record of the genetic changes occurring in the years before diagnosis. To investigate, the team turned to samples from the UK Collaborative Trial of Ovarian Cancer Screening (UKCTOCS). That project involved approximately 50,000 women who provided blood samples annually for as long as 11 years. For the new analysis, researchers examined samples from 47 women who eventually developed AML, with an average age at diagnosis of 72. They compared these findings with samples from 46 similar women who remained free of blood cancer. The results revealed an extraordinary timeline. In two-thirds of the women who developed AML, the earliest mutation contributing to the disease was estimated to have occurred before their 20th birthday. At first, the altered blood cells multiplied extremely slowly, sometimes taking several years just to double in number. But as additional cancer-driving mutations accumulated, their growth accelerated dramatically. Each new mutation typically increased the rate of growth by roughly two to three times. By the time cells had acquired four mutations capable of driving cancer, their populations could double within weeks instead of years. Perhaps even more surprising was how consistently these populations behaved. Researchers found that groups of genetically related blood cells, known as clones, generally expanded at predictable rates once they became established. Their growth tended to slow only when they faced limited space or competition from another clone that was multiplying more quickly. This consistency could have important medical implications. By measuring the growth of a particular clone using just a few blood samples, scientists may be able to estimate how large that population will become many years into the future, potentially even decades later. The researchers also identified a striking pattern that appeared in some patients well before leukemia was diagnosed. In at least one-third of AML cases, a single population of mutated blood cells had grown so extensively that it dominated the blood years before diagnosis. Scientists call this process a \"somatic sweep.\" None of the women in the comparison group who remained free of blood cancer showed the same pattern. The researchers then examined data from the UK Biobank and confirmed that people showing evidence of these sweeps faced a substantially greater risk of developing AML. This finding suggests that somatic sweeps could serve as an important early warning sign. However, conventional genetic testing can miss them because the mutations involved are sometimes incorrectly classified as inherited genetic variations. Professor Jamie Blundell, who led the research at the University of Cambridge's Early Cancer Institute, explained how the team reconstructed the disease's history. \"Serial blood samples are a fossil record of the blood's evolution. They let us go back in time and reconstruct when each mutation arose and how fast it grew. What surprised us most is how predictable the growth of these clones is. Once a clone is established, its growth rate today tells you where it will be years, even decades, from now.\" He added: \"Because the growth is exponential, even modestly slowing a high-risk clone over the decade or more before diagnosis could substantially reduce the chance it becomes leukemia. This opens up strategies we can exploit to prevent these clones ever becoming leukemia.\" The discovery could change how doctors approach a disease that often appears to develop with little warning. Dr. Caroline Watson, the study's first author and a researcher at the Early Cancer Institute, emphasized the contrast between the sudden impact of a leukemia diagnosis and the decades of biological changes that may precede it. \"As a hematologist, I've seen how suddenly AML can change someone's life. This study shows that the changes leading to AML can build over decades, with the affected cells growing in surprisingly predictable ways.\" Watson is also an Honorary Consultant Haematologist who treats patients at the Cambridge Clonal Haematopoiesis Clinic at Addenbrooke's Hospital. The clinic is the first in Europe dedicated to leukemia prevention and already monitors people whose blood cell mutations place them at increased risk of developing the disease. She added: \"At our clinic, we already assess and monitor people who carry blood-cell mutations that increase their risk of leukemia. Today's findings give us real hope of improving how we identify which of them are at greatest risk and point to a window in which prevention could one day be possible.\" A major reason the researchers could reconstruct leukemia's development was the availability of blood samples collected repeatedly from the same individuals over many years. Professor Usha Menon of the UCL Institute of Clinical Trials and Methodology, who led the original UKCTOCS project, highlighted the unexpected scientific value of those samples. \"While UKCTOCS was designed to assess ovarian cancer screening, a key outcome was the establishment of a unique bioresource of serial serum samples. This resource has provided unprecedented opportunities to study how cancers develop over time and to discover and validate biomarkers for earlier detection. We owe an enormous debt of gratitude to the participants whose willingness to contribute their samples and data over many years made this possible. Their generosity is the foundation of this achievement.\" The women who developed AML received their diagnoses between ages 53 and 83. Because the researchers did not have blood samples taken at the time of diagnosis, they could not directly examine the final stage of the disease's development in those patients. The findings also showed that not every case followed the same extended timeline of detectable changes. In approximately one in five cases, growing populations of mutated blood cells became dete",
-   "facts": [
-    "A deadly form of blood cancer may begin taking shape more than 50 years before a person is diagnosed, according to new research revealing the surprisingly long and predictable path to leukemia.",
-    "Scientists have reconstructed how acute myeloid leukemia (AML) develops over a lifetime, discovering that in two-thirds of the cases studied, the first genetic mutation that helped drive the cancer appeared before age 20.",
-    "By examining blood samples collected over many years, including some obtained as long as 15 years before diagnosis, the team pieced together a detailed history of how leukemia develops.",
-    "AML is an aggressive blood cancer that affects approximately 2,700 people in the UK annually.",
-    "That project involved approximately 50,000 women who provided blood samples annually for as long as 11 years.",
-    "For the new analysis, researchers examined samples from 47 women who eventually developed AML, with an average age at diagnosis of 72.",
-    "They compared these findings with samples from 46 similar women who remained free of blood cancer.",
-    "In two-thirds of the women who developed AML, the earliest mutation contributing to the disease was estimated to have occurred before their 20th birthday.",
-    "At first, the altered blood cells multiplied extremely slowly, sometimes taking several years just to double in number.",
-    "Each new mutation typically increased the rate of growth by roughly two to three times."
-   ],
-   "doi": [
-    "10.1038/s41586-026-11269-x"
-   ],
-   "sample": [
-    "2,700 people",
-    "47 women",
-    "50,000 women"
-   ],
-   "journal_ref": "Journal Reference : Caroline J. Watson, Gladys Y. P. Poon, Hamish A. J. MacGregor, Adriana V. A. Fonseca, Sophia Apostolidou, Aristi Damaskou, Christopher Boniface, Samuel Hackett, Aleksandra Gentry-Maharaj, Usha Menon, Jamie R. Blundell. Evolutionary dynamics in the years preceding acute myeloid leukaemia . Nature , 2026; DOI: 10.1038/s41586-026-11269-x",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261121221122.htm"
-   ],
-   "format": "PRESS",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 PRESS",
-    "훅: surpris"
-   ]
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-climate-cup-coffee-good.html"
   },
   {
    "title": "Earth's next ice age may have already begun. Global warming stopped it",
@@ -536,6 +436,22 @@
    "date": "2026-11-25",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-11-26",
+   "text": "Peppermint oil, best known for its refreshing flavor and soothing effects on digestion, may also offer a surprising benefit for people with mildly elevated blood pressure. Researchers at the University of Lancashire found that consuming a small amount of peppermint oil each day for just 20 days significantly reduced systolic blood pressure (the top number in a blood pressure reading). Participants who received peppermint oil had systolic readings that were an average of 8.5 mmHg lower than those who received a placebo after accounting for their starting blood pressure. The findings, published in the journal PLOS One , suggest that peppermint oil could provide a simple, inexpensive, and well-tolerated way to help manage mildly elevated blood pressure. Lead author Dr. Jonnie Sinclair, Reader in Sport and Health Sciences, said: \"High blood pressure is one of the biggest causes of heart disease and death worldwide, and it costs a huge amount of money to treat. Although medicines are commonly used to treat it, it's not always clear how well they work in the long-term, and they can cause unwanted side effects.\" Peppermint naturally contains several biologically active compounds, including menthol, which gives the plant its distinctive cooling sensation, and flavonoids, a group of plant compounds known for their antioxidant properties. Peppermint also has anti-inflammatory and vasodilatory properties, meaning it may help blood vessels relax and widen. When blood vessels widen, blood can flow more easily, potentially reducing the pressure exerted against artery walls. These properties may help explain peppermint oil's effects on blood pressure, although the precise mechanisms require further investigation. To examine these potential benefits, researchers recruited 40 adults between the ages of 18 and 65 with elevated blood pressure or stage 1 hypertension, an early stage of high blood pressure. Participants were randomly assigned to one of two groups. One group consumed a total of 100 microliters of food-grade peppermint oil each day, equivalent to one-tenth of a milliliter, divided into two doses diluted in water. The other group received a peppermint-flavored placebo that contained none of the active peppermint oil compounds. After 20 days, average systolic blood pressure among participants taking peppermint oil fell from approximately 130 to 122 mmHg. Meanwhile, blood pressure remained virtually unchanged in the placebo group. Systolic blood pressure measures the force of blood against artery walls when the heart contracts. Persistently elevated readings can damage blood vessels over time and increase the risk of serious health problems, including heart attacks, strokes, and heart failure. Although systolic blood pressure was the primary focus of the study, researchers also examined body measurements, blood test results, diastolic blood pressure (the bottom number in a blood pressure reading), resting heart rate, mental well-being, and sleep quality. Dr. Sinclair added: \"Our findings were very positive and they have significant clinical implications, especially given arterial hypertension is the most common preventable risk factor for cardiometabolic disease and the greatest single risk factor for global mortality. \"Peppermint oil is low in calories and price so it's proved to be a very simple and cost-effective solution to potentially treat millions of people around the world.\" While the results are encouraging, the study involved a relatively small number of participants and lasted less than three weeks. Larger and longer clinical trials will be needed to determine whether the benefits persist over time and whether peppermint oil could complement existing blood pressure treatments. The researchers used peppermint oil specifically intended for human consumption. The findings should not be interpreted as a reason to replace prescribed blood pressure medications or ingest essential oils that are not formulated for oral use. Materials provided by University of Lancashire . Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
+   "facts": [
+    "Researchers at the University of Lancashire found that consuming a small amount of peppermint oil each day for just 20 days significantly reduced systolic blood pressure (the top number in a blood pressure reading).",
+    "Participants who received peppermint oil had systolic readings that were an average of 8.5 mmHg lower than those who received a placebo after accounting for their starting blood pressure.",
+    "To examine these potential benefits, researchers recruited 40 adults between the ages of 18 and 65 with elevated blood pressure or stage 1 hypertension, an early stage of high blood pressure.",
+    "One group consumed a total of 100 microliters of food-grade peppermint oil each day, equivalent to one-tenth of a milliliter, divided into two doses diluted in water.",
+    "After 20 days, average systolic blood pressure among participants taking peppermint oil fell from approximately 130 to 122 mmHg."
+   ],
+   "doi": [
+    "10.1371/journal.pone.0344538"
+   ],
+   "sample": [
+    "40 adults"
+   ],
+   "journal_ref": "Journal Reference : Jonathan Sinclair, Benjamin Sant, XuanYi Du, Gareth Shadwell, Stephanie Dillon, Bobbie Butters, Lindsay Bottoms. Effects of peppermint (Mentha x piperita L.) oil on cardiometabolic outcomes in patients with pre- and stage 1 hypertension: A placebo randomized controlled trial . PLOS One , 2026; 21 (4): e0344538 DOI: 10.1371/journal.pone.0344538",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -548,21 +464,6 @@
    "why": [
     "형식 DOSE",
     "훅: surpris"
-   ],
-   "text": "Peppermint oil, best known for its refreshing flavor and soothing effects on digestion, may also offer a surprising benefit for people with mildly elevated blood pressure. Researchers at the University of Lancashire found that consuming a small amount of peppermint oil each day for just 20 days significantly reduced systolic blood pressure (the top number in a blood pressure reading). Participants who received peppermint oil had systolic readings that were an average of 8.5 mmHg lower than those who received a placebo after accounting for their starting blood pressure. The findings, published in the journal PLOS One , suggest that peppermint oil could provide a simple, inexpensive, and well-tolerated way to help manage mildly elevated blood pressure. Lead author Dr. Jonnie Sinclair, Reader in Sport and Health Sciences, said: \"High blood pressure is one of the biggest causes of heart disease and death worldwide, and it costs a huge amount of money to treat. Although medicines are commonly used to treat it, it's not always clear how well they work in the long-term, and they can cause unwanted side effects.\" Peppermint naturally contains several biologically active compounds, including menthol, which gives the plant its distinctive cooling sensation, and flavonoids, a group of plant compounds known for their antioxidant properties. Peppermint also has anti-inflammatory and vasodilatory properties, meaning it may help blood vessels relax and widen. When blood vessels widen, blood can flow more easily, potentially reducing the pressure exerted against artery walls. These properties may help explain peppermint oil's effects on blood pressure, although the precise mechanisms require further investigation. To examine these potential benefits, researchers recruited 40 adults between the ages of 18 and 65 with elevated blood pressure or stage 1 hypertension, an early stage of high blood pressure. Participants were randomly assigned to one of two groups. One group consumed a total of 100 microliters of food-grade peppermint oil each day, equivalent to one-tenth of a milliliter, divided into two doses diluted in water. The other group received a peppermint-flavored placebo that contained none of the active peppermint oil compounds. After 20 days, average systolic blood pressure among participants taking peppermint oil fell from approximately 130 to 122 mmHg. Meanwhile, blood pressure remained virtually unchanged in the placebo group. Systolic blood pressure measures the force of blood against artery walls when the heart contracts. Persistently elevated readings can damage blood vessels over time and increase the risk of serious health problems, including heart attacks, strokes, and heart failure. Although systolic blood pressure was the primary focus of the study, researchers also examined body measurements, blood test results, diastolic blood pressure (the bottom number in a blood pressure reading), resting heart rate, mental well-being, and sleep quality. Dr. Sinclair added: \"Our findings were very positive and they have significant clinical implications, especially given arterial hypertension is the most common preventable risk factor for cardiometabolic disease and the greatest single risk factor for global mortality. \"Peppermint oil is low in calories and price so it's proved to be a very simple and cost-effective solution to potentially treat millions of people around the world.\" While the results are encouraging, the study involved a relatively small number of participants and lasted less than three weeks. Larger and longer clinical trials will be needed to determine whether the benefits persist over time and whether peppermint oil could complement existing blood pressure treatments. The researchers used peppermint oil specifically intended for human consumption. The findings should not be interpreted as a reason to replace prescribed blood pressure medications or ingest essential oils that are not formulated for oral use. Materials provided by University of Lancashire . Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
-   "doi": [
-    "10.1371/journal.pone.0344538"
-   ],
-   "journal_ref": "Journal Reference : Jonathan Sinclair, Benjamin Sant, XuanYi Du, Gareth Shadwell, Stephanie Dillon, Bobbie Butters, Lindsay Bottoms. Effects of peppermint (Mentha x piperita L.) oil on cardiometabolic outcomes in patients with pre- and stage 1 hypertension: A placebo randomized controlled trial . PLOS One , 2026; 21 (4): e0344538 DOI: 10.1371/journal.pone.0344538",
-   "facts": [
-    "Researchers at the University of Lancashire found that consuming a small amount of peppermint oil each day for just 20 days significantly reduced systolic blood pressure (the top number in a blood pressure reading).",
-    "Participants who received peppermint oil had systolic readings that were an average of 8.5 mmHg lower than those who received a placebo after accounting for their starting blood pressure.",
-    "To examine these potential benefits, researchers recruited 40 adults between the ages of 18 and 65 with elevated blood pressure or stage 1 hypertension, an early stage of high blood pressure.",
-    "One group consumed a total of 100 microliters of food-grade peppermint oil each day, equivalent to one-tenth of a milliliter, divided into two doses diluted in water.",
-    "After 20 days, average systolic blood pressure among participants taking peppermint oil fell from approximately 130 to 122 mmHg."
-   ],
-   "sample": [
-    "40 adults"
    ]
   },
   {
@@ -600,6 +501,23 @@
    "date": "2026-11-26",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-11-26",
+   "text": "Robotic technology can help surgeons perform knee replacement operations with greater precision, but that accuracy does not necessarily translate into better results for patients. The RACER-Knee trial, the world's largest clinical study of its kind, found that patients who underwent robot-assisted knee replacement experienced similar levels of pain, mobility, and recovery to those who received conventional surgery. The findings provide important evidence about the use of robotics in health care and highlight where future technological developments and research could make a difference. Coordinated by the University of Warwick and University Hospitals Coventry and Warwickshire (UHCW) NHS Trust, the trial was published in The Lancet , the world's oldest and one of its best-known general medical journals. Robotic technology is becoming increasingly common in knee replacement surgery around the world. It is now used in 6% of procedures in the UK, 16% in the US, and 42% in Australia. The technology is designed to help surgeons position artificial knee joints more accurately and customize procedures to suit each patient's anatomy. The UK-wide RACER-Knee trial was funded by the National Institute for Health and Care Research (NIHR) in partnership with Stryker, the manufacturer of the robotic equipment evaluated in the study. The Warwick Clinical Trials Unit, UHCW NHS Trust, and the Royal Orthopaedic Hospital in Birmingham led the research. It represents the world's largest double-blinded, randomized controlled trial comparing traditional total knee replacement with procedures performed using the Stryker Mako robotic system, the most widely used system of its kind worldwide. Twelve months after surgery, patients in both groups reported comparable recovery, mobility, and pain levels. Although the robotic system enabled surgeons to operate with greater precision, patients did not experience measurable improvements in their overall outcomes during the first year. The researchers also found no increased risk of serious adverse events associated with robotic assistance, suggesting that it was as safe as conventional surgery. The trial was jointly led by two chief investigators in the UK. Professor Andrew Metcalfe, of Warwick Medical School at the University of Warwick and a consultant orthopedic surgeon at UHCW NHS Trust, said: \"We are delighted to have completed this world-leading randomized trial of an exciting technology that is now being used globally and at scale. It is an important step in the process of innovation and will stimulate lots more high-quality studies. We are very grateful for the support of the many patients who took part which is so important, but also the NIHR and Stryker for working so well together to support this critical study. Technology such as this could really help the care we give for patients, but for robotic-assisted knee replacements, there is still work to do before we see benefits such as less pain or better movement.\" Professor Edward Davis, a consultant orthopedic surgeon at The Royal Orthopaedic Hospital NHS Foundation Trust and honorary professor at the University of Birmingham, said: \"The trial demonstrates robotic-arm-assistance allows for higher precision, and in theory the system should allow surgeons to customize the procedure according to a patient's anatomy. These results are by no means a condemnation of the robotic systems, but more understanding of the ideal position for a knee replacement and personalization for each patient is needed. We'll then be able to truly take advantage of the advanced precision of robotic systems.\" Professor Anthony Gordon, director of the NIHR Health Technology Assessment (HTA) Programme, said: \"Innovation in healthcare depends on evaluating promising technologies rigorously and at scale. While this study shows robotic-assisted knee replacement is not yet improving patient outcomes, it highlights opportunities to refine these technologies and harness their precision to deliver better care in the future. The NIHR continues to fund robust studies, such as RACER, ensuring we learn how to deliver the latest technologies most effectively within the NHS.\" Total knee replacement is among the most frequently performed elective surgical procedures worldwide for people with knee arthritis. During traditional surgery, orthopedic surgeons use standard surgical instruments and rely on their training and experience to position the artificial joint. Robotic technology offers an alternative approach in which the surgeon controls a robotic arm during the operation. The system helps position surgical instruments with exceptional accuracy and allows surgeons to adjust the angles and depths of their cuts with greater flexibility. These capabilities make it possible to customize procedures to individual anatomy in ways that are not achievable with conventional techniques. The study involved 339 patients treated by 33 surgeons at 10 hospitals across the UK. Despite the potential advantages of robotic technology, researchers found no meaningful difference between the two groups in the trial's primary outcome measure, the Forgotten Joint Score, one year after surgery. This assessment measures how conscious patients are of their artificial joint while carrying out everyday activities. Ideally, a successful knee replacement allows patients to go about their daily lives without frequently noticing the artificial joint. Patients achieved similar scores regardless of which surgical technique was used. Other measures also showed comparable results. These included walking ability, pain during hospitalization, pain during the first three months of recovery and at 12 months, and the likelihood of requiring another operation. Researchers plan to monitor participants for ten years to determine whether differences between the two surgical approaches emerge over a longer period. One particularly important question is whether robotic assistance reduces the number of patients who eventually need additional knee surgery. Operations performed with robotic assistance required additional time (on average 10.5 minutes) and cost approximately £950 more per procedure. Although the robotic system improved surgical precision, it was not associated with a higher risk of serious adverse events, indicating that the procedure appeared to be as safe as traditional knee replacement. However, when assessed against current NHS spending thresholds, the robotic technology evaluated in the trial was not considered cost-effective during the first year following surgery. The researchers believe that robotic technology could become more valuable if surgeons learn how to use its enhanced precision to better accommodate differences in individual patients' anatomy. Determining the ideal placement of an artificial knee joint for each patient could eventually allow surgeons to turn greater technical accuracy into meaningful improvements in recovery, pain relief, and mobility. Achieving those benefits will require further technological development and additional research, making personalized robotic surgery a promising area for future investigation. The findings of the RACER-Knee trial were published in The Lancet . The research was organized by University Hospitals Coventry and Warwickshire NHS Trust and the University of Warwick. Funding was provided by the UK NHS research organization, the National Institute for Health Research, through its Health Technology Assessment Programme (NIHR128768). Stryker, the company that manufactures the robotic system, covered the additional expenses associated with performing robotic surgery during the trial. The company did not participate in analyzing or interpreting the study results. Materials provided by University of Warwick . Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Uni",
+   "facts": [
+    "It is now used in 6% of procedures in the UK, 16% in the US, and 42% in Australia.",
+    "It represents the world's largest double-blinded, randomized controlled trial comparing traditional total knee replacement with procedures performed using the Stryker Mako robotic system, the most widely used system of its kind worldwide.",
+    "The study involved 339 patients treated by 33 surgeons at 10 hospitals across the UK.",
+    "These included walking ability, pain during hospitalization, pain during the first three months of recovery and at 12 months, and the likelihood of requiring another operation.",
+    "Operations performed with robotic assistance required additional time (on average 10.5 minutes) and cost approximately £950 more per procedure.",
+    "Funding was provided by the UK NHS research organization, the National Institute for Health Research, through its Health Technology Assessment Programme (NIHR128768)."
+   ],
+   "doi": [
+    "10.1016/S0140-6736"
+   ],
+   "sample": [
+    "339 patients"
+   ],
+   "journal_ref": "Journal Reference : Helen Parsons, Andrew Metcalfe, James Griffin, Chetan Khatri, Helen Bradley, Mark Blyth, Nicholas Clement, Nirvana Croft, David Deehan, David Ellard, Samual Frempong, Nicholas Grant, Fares Haddad, Charles Hutchinson, James Mason, Hema Mistry, Seyran Naghdi, Chloe Scott, Toby Smith, John Skinner, Andrew Toms, Sophie Rees, Bryan Riemer, Martin Underwood, Edward Davis, David Beard",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -612,23 +530,45 @@
    "why": [
     "형식 SCALE",
     "훅: surpris"
-   ],
-   "text": "Robotic technology can help surgeons perform knee replacement operations with greater precision, but that accuracy does not necessarily translate into better results for patients. The RACER-Knee trial, the world's largest clinical study of its kind, found that patients who underwent robot-assisted knee replacement experienced similar levels of pain, mobility, and recovery to those who received conventional surgery. The findings provide important evidence about the use of robotics in health care and highlight where future technological developments and research could make a difference. Coordinated by the University of Warwick and University Hospitals Coventry and Warwickshire (UHCW) NHS Trust, the trial was published in The Lancet , the world's oldest and one of its best-known general medical journals. Robotic technology is becoming increasingly common in knee replacement surgery around the world. It is now used in 6% of procedures in the UK, 16% in the US, and 42% in Australia. The technology is designed to help surgeons position artificial knee joints more accurately and customize procedures to suit each patient's anatomy. The UK-wide RACER-Knee trial was funded by the National Institute for Health and Care Research (NIHR) in partnership with Stryker, the manufacturer of the robotic equipment evaluated in the study. The Warwick Clinical Trials Unit, UHCW NHS Trust, and the Royal Orthopaedic Hospital in Birmingham led the research. It represents the world's largest double-blinded, randomized controlled trial comparing traditional total knee replacement with procedures performed using the Stryker Mako robotic system, the most widely used system of its kind worldwide. Twelve months after surgery, patients in both groups reported comparable recovery, mobility, and pain levels. Although the robotic system enabled surgeons to operate with greater precision, patients did not experience measurable improvements in their overall outcomes during the first year. The researchers also found no increased risk of serious adverse events associated with robotic assistance, suggesting that it was as safe as conventional surgery. The trial was jointly led by two chief investigators in the UK. Professor Andrew Metcalfe, of Warwick Medical School at the University of Warwick and a consultant orthopedic surgeon at UHCW NHS Trust, said: \"We are delighted to have completed this world-leading randomized trial of an exciting technology that is now being used globally and at scale. It is an important step in the process of innovation and will stimulate lots more high-quality studies. We are very grateful for the support of the many patients who took part which is so important, but also the NIHR and Stryker for working so well together to support this critical study. Technology such as this could really help the care we give for patients, but for robotic-assisted knee replacements, there is still work to do before we see benefits such as less pain or better movement.\" Professor Edward Davis, a consultant orthopedic surgeon at The Royal Orthopaedic Hospital NHS Foundation Trust and honorary professor at the University of Birmingham, said: \"The trial demonstrates robotic-arm-assistance allows for higher precision, and in theory the system should allow surgeons to customize the procedure according to a patient's anatomy. These results are by no means a condemnation of the robotic systems, but more understanding of the ideal position for a knee replacement and personalization for each patient is needed. We'll then be able to truly take advantage of the advanced precision of robotic systems.\" Professor Anthony Gordon, director of the NIHR Health Technology Assessment (HTA) Programme, said: \"Innovation in healthcare depends on evaluating promising technologies rigorously and at scale. While this study shows robotic-assisted knee replacement is not yet improving patient outcomes, it highlights opportunities to refine these technologies and harness their precision to deliver better care in the future. The NIHR continues to fund robust studies, such as RACER, ensuring we learn how to deliver the latest technologies most effectively within the NHS.\" Total knee replacement is among the most frequently performed elective surgical procedures worldwide for people with knee arthritis. During traditional surgery, orthopedic surgeons use standard surgical instruments and rely on their training and experience to position the artificial joint. Robotic technology offers an alternative approach in which the surgeon controls a robotic arm during the operation. The system helps position surgical instruments with exceptional accuracy and allows surgeons to adjust the angles and depths of their cuts with greater flexibility. These capabilities make it possible to customize procedures to individual anatomy in ways that are not achievable with conventional techniques. The study involved 339 patients treated by 33 surgeons at 10 hospitals across the UK. Despite the potential advantages of robotic technology, researchers found no meaningful difference between the two groups in the trial's primary outcome measure, the Forgotten Joint Score, one year after surgery. This assessment measures how conscious patients are of their artificial joint while carrying out everyday activities. Ideally, a successful knee replacement allows patients to go about their daily lives without frequently noticing the artificial joint. Patients achieved similar scores regardless of which surgical technique was used. Other measures also showed comparable results. These included walking ability, pain during hospitalization, pain during the first three months of recovery and at 12 months, and the likelihood of requiring another operation. Researchers plan to monitor participants for ten years to determine whether differences between the two surgical approaches emerge over a longer period. One particularly important question is whether robotic assistance reduces the number of patients who eventually need additional knee surgery. Operations performed with robotic assistance required additional time (on average 10.5 minutes) and cost approximately £950 more per procedure. Although the robotic system improved surgical precision, it was not associated with a higher risk of serious adverse events, indicating that the procedure appeared to be as safe as traditional knee replacement. However, when assessed against current NHS spending thresholds, the robotic technology evaluated in the trial was not considered cost-effective during the first year following surgery. The researchers believe that robotic technology could become more valuable if surgeons learn how to use its enhanced precision to better accommodate differences in individual patients' anatomy. Determining the ideal placement of an artificial knee joint for each patient could eventually allow surgeons to turn greater technical accuracy into meaningful improvements in recovery, pain relief, and mobility. Achieving those benefits will require further technological development and additional research, making personalized robotic surgery a promising area for future investigation. The findings of the RACER-Knee trial were published in The Lancet . The research was organized by University Hospitals Coventry and Warwickshire NHS Trust and the University of Warwick. Funding was provided by the UK NHS research organization, the National Institute for Health Research, through its Health Technology Assessment Programme (NIHR128768). Stryker, the company that manufactures the robotic system, covered the additional expenses associated with performing robotic surgery during the trial. The company did not participate in analyzing or interpreting the study results. Materials provided by University of Warwick . Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Uni",
-   "doi": [
-    "10.1016/S0140-6736"
-   ],
-   "journal_ref": "Journal Reference : Helen Parsons, Andrew Metcalfe, James Griffin, Chetan Khatri, Helen Bradley, Mark Blyth, Nicholas Clement, Nirvana Croft, David Deehan, David Ellard, Samual Frempong, Nicholas Grant, Fares Haddad, Charles Hutchinson, James Mason, Hema Mistry, Seyran Naghdi, Chloe Scott, Toby Smith, John Skinner, Andrew Toms, Sophie Rees, Bryan Riemer, Martin Underwood, Edward Davis, David Beard",
-   "facts": [
-    "It is now used in 6% of procedures in the UK, 16% in the US, and 42% in Australia.",
-    "It represents the world's largest double-blinded, randomized controlled trial comparing traditional total knee replacement with procedures performed using the Stryker Mako robotic system, the most widely used system of its kind worldwide.",
-    "The study involved 339 patients treated by 33 surgeons at 10 hospitals across the UK.",
-    "These included walking ability, pain during hospitalization, pain during the first three months of recovery and at 12 months, and the likelihood of requiring another operation.",
-    "Operations performed with robotic assistance required additional time (on average 10.5 minutes) and cost approximately £950 more per procedure.",
-    "Funding was provided by the UK NHS research organization, the National Institute for Health Research, through its Health Technology Assessment Programme (NIHR128768)."
-   ],
-   "sample": [
-    "339 patients"
    ]
+  },
+  {
+   "title": "Astronomers may have discovered a black hole born before the first stars",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261122060346.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261122060346.htm",
+   "summary": "A mysterious object named Phoebe, detected when it briefly magnified a distant star, could be a primordial black hole formed just after the Big Bang. With an estimated mass only three times that of the Moon, it may be a 13-billion-year-old cosmic relic that offers new clues to the mystery of dark matter.",
+   "date": "2026-11-26",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-11-26",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261122060346.htm"
+   ],
+   "format": "WEIGH",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 WEIGH",
+    "훅: mystery"
+   ],
+   "text": "On December 18, 2019, astronomers recorded something unusual happening to a star in the Large Magellanic Cloud, a satellite galaxy of the Milky Way. For approximately one hour, the star gradually grew brighter before fading back to its usual appearance. The change was smooth and symmetrical, with no sudden explosion or flare. It looked as though an invisible object had moved between Earth and the star, bending its light in our direction. Afterward, the star returned to normal and showed no further changes in brightness. Researchers have named the mysterious object Phoebe, but its true identity remains unknown. The event appears to be an example of gravitational microlensing, a phenomenon predicted by Einstein's general theory of relativity. When a compact object with sufficient mass passes in front of a distant star, its gravity bends the star's light and temporarily magnifies its brightness. This produces a recognizable pattern that differs from the changes caused by variable stars, stellar flares, or passing asteroids. Astronomers at Swinburne University in Melbourne identified the signal while examining observations from a survey that frequently monitored stars in the Large Magellanic Cloud. The distinctive pattern convinced the team that they had detected a genuine gravitational microlensing event. What remained uncertain was the nature of the invisible object responsible. Researchers have identified three potential explanations for Phoebe. One possibility is a rogue planet that was expelled from its original solar system and now travels alone through the Milky Way. Another is a similar wandering planet located within the Large Magellanic Cloud. If the second explanation proves correct, Phoebe would become the first planet discovered through gravitational microlensing beyond our galaxy. The third possibility is far more extraordinary. Phoebe could be a primordial black hole, an ancient object that formed in the earliest moments of the universe. Unlike ordinary black holes, which develop when massive stars collapse, primordial black holes could have emerged from extremely dense regions of space during the first fractions of a second after the Big Bang. Such objects would have formed long before the first stars appeared. The unusually short duration of the brightening provides an important clue about Phoebe's mass. Gravitational microlensing events depend partly on how massive the intervening object is. Generally, lighter objects produce shorter events, although their speed and position also influence how long the magnification lasts. Phoebe's signal lasted approximately 60 minutes, placing it near the detection limit of current astronomical surveys. Using the observed duration and their models of the event, researchers estimated that the object has a mass roughly three times that of the Moon. That would make it considerably less massive than any planet in our solar system and far too small to be a conventional black hole formed by a collapsing star. Black holes produced through stellar collapse typically have masses of at least about five times that of the Sun. Phoebe's estimated mass falls enormously below that threshold. If the mysterious object really is a black hole, its tiny mass would point toward a primordial origin rather than the death of a star. Could Phoebe Be a Primordial Black Hole Linked to Dark Matter? To investigate where Phoebe might belong, the researchers compared the likelihood that the object originated from different populations. These included stars in the Milky Way, stars in the Large Magellanic Cloud, and objects associated with the surrounding dark matter halo. The results strongly favored the dark matter halo. According to the team's calculations, Phoebe is approximately 100,000 times more likely to belong to this population than to one associated with ordinary stellar matter. This enormous difference makes a potential connection to dark matter particularly intriguing, although it does not establish that Phoebe is a primordial black hole. If the primordial black hole interpretation is correct, Phoebe could be among the oldest objects ever detected. It may have formed before the first atoms and stars existed, when the universe was still experiencing the extreme conditions that followed the Big Bang. For roughly 13 billion years, such an object could have traveled unseen through space, leaving almost no trace of its existence. Then, on a single night in December 2019, its gravity may have briefly magnified the light of a distant star, offering astronomers a remarkable glimpse of something born near the very beginning of the universe. Materials provided by Universe Today . Original written by Mark Thompson. Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
+   "doi": [
+    "10.48550/arXiv.2605.19375"
+   ],
+   "journal_ref": "Journal Reference : Renee Key, Edward N. Taylor, Ken C. Freeman, Jeremy Mould, Abhijit Saha, Anais Möller, Timothy M. C. Abbott, Alan R. Duffy. AMPM II. A Lunar-Mass Primordial Black Hole Microlensing Candidate in the Milky Way Halo . arXiv , 19 May 2026 DOI: 10.48550/arXiv.2605.19375",
+   "facts": [
+    "On December 18, 2019, astronomers recorded something unusual happening to a star in the Large Magellanic Cloud, a satellite galaxy of the Milky Way.",
+    "The third possibility is far more extraordinary.",
+    "Phoebe's signal lasted approximately 60 minutes, placing it near the detection limit of current astronomical surveys.",
+    "Using the observed duration and their models of the event, researchers estimated that the object has a mass roughly three times that of the Moon.",
+    "Black holes produced through stellar collapse typically have masses of at least about five times that of the Sun.",
+    "According to the team's calculations, Phoebe is approximately 100,000 times more likely to belong to this population than to one associated with ordinary stellar matter.",
+    "For roughly 13 billion years, such an object could have traveled unseen through space, leaving almost no trace of its existence.",
+    "Then, on a single night in December 2019, its gravity may have briefly magnified the light of a distant star, offering astronomers a remarkable glimpse of something born near the very beginning of the universe."
+   ],
+   "sample": []
   },
   {
    "title": "Gut microbiome may shape blood sugar benefits of whole grains",
@@ -703,6 +643,84 @@
    ]
   },
   {
+   "title": "Scientists may have discovered the hidden root cause of allergies",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261128014255.htm",
+   "summary": "Scientists are challenging decades of medical thinking with a surprising hypothesis that allergies may begin with an energy failure inside the body's protective barrier cells rather than an overactive immune system. When these cells cannot cope with environmental stresses, they may trigger the immune reactions associated with eczema, food allergies, and other allergic conditions.",
+   "date": "2026-11-28",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-11-29",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261128014255.htm"
+   ],
+   "format": "CUT",
+   "catch": [
+    "상관관계"
+   ],
+   "score": 6,
+   "why": [
+    "형식 CUT",
+    "훅: surpris",
+    "생활소재: stress"
+   ],
+   "text": "Researchers may have uncovered a previously overlooked biological cause of allergies that challenges decades of medical thinking. Instead of originating in the immune system, allergic diseases may begin with an energy failure inside the cells that form the body's protective barriers, including those lining the skin, gut, nose, lungs, and esophagus. Professor Peter Smith, a clinical immunologist at Griffith University's School of Medicine and Dentistry, led the research. His team examined what it believes to be the largest collection of multi-omic allergy data assembled to date, encompassing 116 case-control cohorts, 3,776 patients, and 2,164 cohorts. Multi-omic research combines different types of molecular data to provide a more comprehensive picture of the biological processes underlying disease. The findings point to a potentially fundamental shift in how allergic diseases develop. \"For 60 years, we've taught that allergies start with the immune system and the barrier breaks as a consequence, but our work suggests it may be the other way around,\" Professor Smith said. \"Allergy diseases, which now affect up to one in three children, may start one step earlier as a power failure in the mitochondria of the epithelial cells which form the body's barrier surfaces. \"The barrier cell can't meet the energy and stress demands of the modern environment, so raises the alarm too easily, and the immune events we recognize as an allergy follow. \"It could help to explain why some children have eczema, food allergies, hay fever, asthma and related conditions.\" Mitochondria are tiny structures inside cells that generate most of the energy needed for cellular functions. Epithelial cells depend on this energy to maintain the protective barriers that separate the body from its surroundings, repair damage, and respond to environmental threats. When these energy supplies become compromised, the cells may struggle to perform these essential functions properly. The most compelling evidence supporting the hypothesis came from patients with eosinophilic esophagitis, a chronic allergic condition that causes inflammation in the esophagus, the tube that carries food from the mouth to the stomach. Across all 13 independent groups of patients with the condition, researchers identified reduced activity in the biological machinery responsible for removing damaged mitochondria. This cellular recycling process is known as mitophagy and is essential for maintaining a healthy population of functioning mitochondria. The researchers also identified abnormalities in the skin's protective barrier and antioxidant defenses in people with eczema, even in areas of skin showing no signs of inflammation. However, the same biological pattern did not appear consistently across all allergic diseases. Researchers found no evidence of the signature in established asthma or nasal polyps, while hay fever showed only partial evidence of the proposed mechanism. The researchers suggest that many seemingly unrelated risk factors for allergies may converge on a single biological vulnerability: the ability of protective barrier cells to generate enough energy to function properly. Potential contributors include diets rich in processed foods, air pollution, microplastics, detergents, declining dietary fiber intake, and exposure to antibiotics early in life. Associate Professor Nic West, a study co-author and molecular immunologist at Griffith University's School of Pharmacy and Medical Sciences, explained that allergic diseases have long been associated with a wide range of possible causes. However, a single biological explanation capable of accounting for the dramatic increase in allergies within just one generation has remained elusive. The proposed mechanism may also offer an explanation for why allergic diseases frequently return despite successful treatment. \"The research also explains why allergies can relapse,\" Associate Professor West said. \"Once inflammation is established, it damages the barrier further. \"Today's drugs act downstream, so the disease often returns when treatment stops as they do not reach the root cause.\" In other words, if the researchers are correct, allergic inflammation could create a damaging cycle in which weakened barrier cells trigger an immune response, and that response further compromises the protective barrier. Professor Smith emphasized that the research presents a hypothesis that requires further testing rather than a definitively established explanation for allergic disease. Nevertheless, it provides researchers with a promising new direction for investigating how allergies first develop. \"We have spent our careers managing the smoke, and for the first time we think we can see the fire, and it is not where everyone was looking,\" he said. \"This is not a cure but is something we have never had before -- a logical starting point. \"The next step is to measure these cells directly in infants before the allergy develops.\" Studying infants before they develop allergic conditions could help establish whether mitochondrial dysfunction precedes the onset of allergies or occurs as a consequence of the disease. Making that distinction will be essential to determining whether the proposed mechanism represents a true underlying cause. The international research team included co-authors from Mount Sinai, Leuven, Cork, Southampton, Zurich, Miami, Singapore, and Aberdeen. The paper, \"The origins of allergy: An outside-in, bioenergetic hypothesis,\" was published in Allergy . Materials provided by Griffith University . Original written by Emma O'Connor. Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
+   "doi": [
+    "10.1111/all.70532"
+   ],
+   "journal_ref": "Journal Reference : Peter K. Smith, Nicholas P. West, Stanley Du Preez, Hugh A. Sampson, Peter W. Hellings, David Price, Liam O\\'Mahony, Carina Venter, Cezmi A. Akdis, Gil Yosipovitch. The Origins of Allergy: An Outside‐In, Bioenergetic Hypothesis . Allergy , 2026; DOI: 10.1111/all.70532",
+   "facts": [
+    "His team examined what it believes to be the largest collection of multi-omic allergy data assembled to date, encompassing 116 case-control cohorts, 3,776 patients, and 2,164 cohorts.",
+    "\"For 60 years, we've taught that allergies start with the immune system and the barrier breaks as a consequence, but our work suggests it may be the other way around,\" Professor Smith said.",
+    "Across all 13 independent groups of patients with the condition, researchers identified reduced activity in the biological machinery responsible for removing damaged mitochondria."
+   ],
+   "sample": [
+    "3,776 patients"
+   ]
+  },
+  {
+   "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261127203623.htm",
+   "summary": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates. The discovery offers a rare glimmer of hope for a critically endangered population that has declined by more than 90% since the 1980s.",
+   "date": "2026-11-28",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-11-29",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261127203623.htm"
+   ],
+   "format": "PRESS",
+   "catch": [
+    "DOI 못 찾음"
+   ],
+   "score": 6,
+   "why": [
+    "형식 PRESS",
+    "훅: surpris"
+   ],
+   "text": "The sandy beaches of Ecuador are emerging as a promising refuge for the world's largest sea turtle, a critically endangered species facing an uncertain future. Researchers documented an unprecedented number of eastern Pacific leatherback turtle nests across several Ecuadorian beaches during the 2025-2026 nesting season. These sites are located more than 1,000 miles from the turtles' traditional nesting grounds in Mexico and Costa Rica. According to a leading marine ecotoxicologist at Simon Fraser University, the shift in nesting activity suggests that leatherbacks may be responding to rising ocean temperatures by seeking out coastal environments with cooler conditions. \"Historically, observing female Eastern Pacific leatherbacks on Ecuador's beaches was a rare or unusual event, but our findings suggest they are adapting their reproductive cycle to thrive and survive in coastal Ecuador,\" says Juan José Alava, adjunct professor at the School of Resource and Environmental Management and leading co-author of the study. \"It signals new hope for a subspecies of leatherback on track for extinction in the eastern Pacific within 60 years. They are making their way alongside nature against all odds, representing hope for this species and other sea turtle species even as they reach tipping points.\" For the study, published in the journal Chelonian Conservation and Biology , the research team examined more than 45 years of historical data from Ecuador's coastline. The records included sightings of reproductively mature females, nesting attempts, nest numbers, hatching success, and turtle strandings. The researchers compared these observations with El Niño and La Niña events, which produce recurring periods of warmer and cooler sea surface temperatures. Over the past decade, leatherback activity and nesting along Ecuador's coast have increased during La Niña events, when waters in the southeastern tropical Pacific become cooler. The team also discovered that the number of eggs laid per nest and the proportion of eggs that successfully hatched were similar to those recorded at established nesting sites farther north. According to Alava, some Ecuadorian nests even produced more hatchlings than typically observed. The eastern Pacific leatherback is unique among sea turtles in its ability to thrive in both warm and cold environments. Each year, these animals travel thousands of miles between tropical nesting beaches and feeding areas in subpolar Pacific waters, where jellyfish provide an abundant summer food source. Leatherbacks have even ventured into waters off Canada's west coast (British Columbia), with more than 150 documented records between 1931 and 2024. Since the 1980s, the eastern Pacific leatherback population has declined by more than 90%. Natural environmental pressures, including warm El Niño episodes intensified by human-caused climate change, have contributed to this dramatic decline. The turtles also face numerous threats from human activities, including accidental capture in fishing gear, plastic pollution, collisions with vessels, egg harvesting, and the destruction of nesting habitats. Alava emphasizes that securing the population's long-term survival will require continued monitoring, coordinated conservation initiatives, measures to reduce accidental capture in fisheries, and careful management of Ecuador's coastal areas to safeguard nesting beaches. \"Management and conservation efforts should be championed in close consultation and participation with local and traditional ecological knowledge through coastal, community-grounded interventions.\" On a moonlit January night in 2026, a female eastern Pacific leatherback named Bella by researchers emerged from the ocean at Ecuador's Playa de Crucita. As she searched for a suitable place to lay her eggs, artificial light from nearby streetlamps confused her. She made her way over a rocky breakwater before eventually reaching a sidewalk. Unable to find a suitable nesting location, Bella returned to the sea without laying her eggs. Two nights later, however, she emerged along a quieter stretch of beach. This time, she successfully dug a nest, laid 47 eggs, buried them beneath the sand, and returned to the water. Several weeks later, 44 baby turtles hatched and made their way toward the ocean. Researchers had fitted Bella with a tracking tag during her initial nesting attempt, allowing them to determine that she nested four to five times during 2026 alone. One nest was left undisturbed at its original location, while the remaining nests were transferred to the San Jacinto hatchery. By the end of the nesting season, 134 of Bella's 146 eggs had produced hatchlings, an impressive overall hatching success rate of 91.8%. Materials provided by Simon Fraser University . Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
+   "doi": [],
+   "journal_ref": "Journal Reference : Juan José Alava, Kerly Briones, Cristian Soledispa, Cristina Miranda, Eduardo Espinoza, Johanna Moreira, Jodie J. Darquea, Felipe Vallejo, Juan F. Pesántez-Muñoz, Jacqueline Sócola, Johnny Moreira, Carlos Cruz, Marlon Intriago, Kevin Reyes, Alan Miranda, Raúl Carvajal, Cyntia Mizobe, Pedro Jiménez, Nikita Gaibor, Nastenka Calle, María José Barragán-Paladines. A New Hope: Easter",
+   "facts": [
+    "Researchers documented an unprecedented number of eastern Pacific leatherback turtle nests across several Ecuadorian beaches during the 2025-2026 nesting season.",
+    "These sites are located more than 1,000 miles from the turtles' traditional nesting grounds in Mexico and Costa Rica.",
+    "\"It signals new hope for a subspecies of leatherback on track for extinction in the eastern Pacific within 60 years.",
+    "They are making their way alongside nature against all odds, representing hope for this species and other sea turtle species even as they reach tipping points.\" For the study, published in the journal Chelonian Conservation and Biology , the research team examined more than 45 years of historical data from Ecuador's coastline.",
+    "Leatherbacks have even ventured into waters off Canada's west coast (British Columbia), with more than 150 documented records between 1931 and 2024.",
+    "Since the 1980s, the eastern Pacific leatherback population has declined by more than 90%.",
+    "\"Management and conservation efforts should be championed in close consultation and participation with local and traditional ecological knowledge through coastal, community-grounded interventions.\" On a moonlit January night in 2026, a female eastern Pacific leatherback named Bella by researchers emerged from the ocean at Ecuador's Playa de Crucita.",
+    "This time, she successfully dug a nest, laid 47 eggs, buried them beneath the sand, and returned to the water.",
+    "Several weeks later, 44 baby turtles hatched and made their way toward the ocean.",
+    "Researchers had fitted Bella with a tracking tag during her initial nesting attempt, allowing them to determine that she nested four to five times during 2026 alone."
+   ],
+   "sample": []
+  },
+  {
    "title": "Drug duo clears aging cells and cuts liver tumor rates in preclinical models",
    "link": "https://medicalxpress.com/news/2026-11-drug-duo-aging-cells-liver.html",
    "key": "https://medicalxpress.com/news/2026-11-drug-duo-aging-cells-liver.html",
@@ -710,6 +728,8 @@
    "date": "2026-12-01",
    "source": "MedicalXpress",
    "first_seen": "2026-12-01",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-drug-duo-aging-cells-liver.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -722,31 +742,125 @@
    "why": [
     "형식 CUT",
     "생활소재: aging"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-drug-duo-aging-cells-liver.html"
+   ]
   },
   {
-   "title": "Newly identified transport pathway reveals how caveolin-1 helps cells store fat",
-   "link": "https://medicalxpress.com/news/2026-11-newly-pathway-reveals-caveolin-cells.html",
-   "key": "https://medicalxpress.com/news/2026-11-newly-pathway-reveals-caveolin-cells.html",
-   "summary": "Lipodystrophy is a serious metabolic disease characterized by abnormal lipid storage in the body. In people with this condition, ingested fats are not stored in adipose tissue as they are in healthy individuals, but are instead deposited in the liver, muscle tissue or the heart muscle, among other places, with far-reaching metabolic consequences such as fatty liver or type 2 diabetes. The visible redistribution of fat in the body and the other symptoms are very distressing for patients. The causes of the disease may include a congenital gene mutation, an immune disorder or an infection.",
-   "date": "2026-11-23",
+   "title": "When ironic brand names backfire",
+   "link": "https://phys.org/news/2026-12-ironic-brand-backfire.html",
+   "key": "https://phys.org/news/2026-12-ironic-brand-backfire.html",
+   "summary": "Brands have found success selling water with a name that evokes death and coffee that sounds downright dangerous. Those ironic names may turn heads, but new research suggests they may also leave consumers questioning how healthy the products really are.",
+   "date": "2026-12-02",
+   "source": "Phys.org",
+   "first_seen": "2026-12-02",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-ironic-brand-backfire.html"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 SCALE",
+    "훅: backfire",
+    "생활소재: coffee"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-ironic-brand-backfire.html"
+  },
+  {
+   "title": "How life recovered from Earth's worst one-day disaster",
+   "link": "https://phys.org/news/2026-12-life-recovered-earth-worst-day.html",
+   "key": "https://phys.org/news/2026-12-life-recovered-earth-worst-day.html",
+   "summary": "Sixty-six million years ago, an asteroid 6 miles (10 kilometers) wide slammed into the shallow seas off Mexico's Yucatán Peninsula. The cataclysmic impact caused a global mass extinction, marking the end of the reign of the dinosaurs.",
+   "date": "2026-12-02",
+   "source": "Phys.org",
+   "first_seen": "2026-12-02",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-life-recovered-earth-worst-day.html"
+   ],
+   "format": "PRESS",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 PRESS",
+    "생활소재: cat, dinosaur"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-life-recovered-earth-worst-day.html"
+  },
+  {
+   "title": "Eating for the gut microbiome could help you stay healthy and prevent chronic diseases",
+   "link": "https://medicalxpress.com/news/2026-12-gut-microbiome-stay-healthy-chronic.html",
+   "key": "https://medicalxpress.com/news/2026-12-gut-microbiome-stay-healthy-chronic.html",
+   "summary": "Nutrition advice, especially online, can feel like a battleground. Advocates of ketogenic, carnivore, Mediterranean and vegan diets all sound equally convinced, despite recommending very different foods. But could the microbes living in our gut help us decide what to eat?",
+   "date": "2026-12-02",
    "source": "MedicalXpress",
-   "first_seen": "2026-11-23",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-newly-pathway-reveals-caveolin-cells.html",
-   "catch_extra": [],
+   "first_seen": "2026-12-02",
    "sources": [
     "MedicalXpress"
    ],
    "links": [
-    "https://medicalxpress.com/news/2026-11-newly-pathway-reveals-caveolin-cells.html"
+    "https://medicalxpress.com/news/2026-12-gut-microbiome-stay-healthy-chronic.html"
    ],
-   "format": "CUT",
+   "format": "SCALE",
    "catch": [],
-   "score": 5,
+   "score": 6,
    "why": [
-    "형식 CUT"
-   ]
+    "형식 SCALE",
+    "생활소재: diet"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-gut-microbiome-stay-healthy-chronic.html"
+  },
+  {
+   "title": "Rat study shows that the effect of caloric restriction on memory preservation varies by sex",
+   "link": "https://medicalxpress.com/news/2026-12-rat-effect-caloric-restriction-memory.html",
+   "key": "https://medicalxpress.com/news/2026-12-rat-effect-caloric-restriction-memory.html",
+   "summary": "Learning new information, remembering it or changing strategies when a situation requires it can become more difficult as we age. These changes are partly associated with alterations in the functioning of the hippocampus, a brain region essential for learning and memory. Certain dietary interventions may help preserve these abilities, and understanding how they work may help determine the conditions under which they are most effective.",
+   "date": "2026-12-02",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-02",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-rat-effect-caloric-restriction-memory.html"
+   ],
+   "format": "SCALE",
+   "catch": [
+    "상관관계"
+   ],
+   "score": 6,
+   "why": [
+    "형식 SCALE",
+    "생활소재: diet, memory, brain"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-rat-effect-caloric-restriction-memory.html"
+  },
+  {
+   "title": "Suicide intervention effort fails in tribal communities",
+   "link": "https://medicalxpress.com/news/2026-12-suicide-intervention-effort-tribal-communities.html",
+   "key": "https://medicalxpress.com/news/2026-12-suicide-intervention-effort-tribal-communities.html",
+   "summary": "Suicide is a leading cause of death among American Indian and Alaska Native people. In a study published on Nov. 2 in JAMA Network Open, researchers report that a test intervention aimed at reducing these deaths failed to diminish the risk of suicide among participants who received the intervention. The investigators described the project as the largest-ever community-engaged suicide-prevention trial in American Indian and Alaska Native populations. The study was co-led by Kate Comtois, director of the Center for Suicide Prevention and Recovery at UW Medicine, and Lonnie Nelson, a professor at Washington State University.",
+   "date": "2026-12-02",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-02",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-suicide-intervention-effort-tribal-communities.html"
+   ],
+   "format": "PRESS",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 PRESS",
+    "훅: failed to"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-suicide-intervention-effort-tribal-communiti"
   },
   {
    "title": "T cells gone viral: New study finds host genetics shape the brain's immune response to chronic herpesvirus infection",
@@ -770,54 +884,6 @@
    "why": [
     "형식 PRESS",
     "생활소재: brain, mice"
-   ]
-  },
-  {
-   "title": "Intermittent fasting can reverse diabetes in mice, study finds",
-   "link": "https://medicalxpress.com/news/2026-11-intermittent-fasting-reverse-diabetes-mice.html",
-   "key": "https://medicalxpress.com/news/2026-11-intermittent-fasting-reverse-diabetes-mice.html",
-   "summary": "Patients with type 2 diabetes are usually treated with a combination of therapeutic drugs and lifestyle changes.",
-   "date": "2026-11-24",
-   "source": "MedicalXpress",
-   "first_seen": "2026-11-24",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-intermittent-fasting-reverse-diabetes-mice.h",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-11-intermittent-fasting-reverse-diabetes-mice.html"
-   ],
-   "format": "DOSE",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 DOSE",
-    "생활소재: mice"
-   ]
-  },
-  {
-   "title": "Use of NSAIDs may be safe in certain IBD cases, say new findings",
-   "link": "https://medicalxpress.com/news/2026-11-nsaids-safe-ibd-cases.html",
-   "key": "https://medicalxpress.com/news/2026-11-nsaids-safe-ibd-cases.html",
-   "summary": "Up to one-half of adults with inflammatory bowel disease (IBD) have musculoskeletal pain that can significantly impact their function and quality of life. Nonsteroidal anti-inflammatory drugs (NSAIDs) are frequently used to treat musculoskeletal symptoms, but there are mixed safety data as to whether these drugs may actually trigger IBD flares—a concern reflected in clinical recommendations from the American College of Gastroenterology.",
-   "date": "2026-11-24",
-   "source": "MedicalXpress",
-   "first_seen": "2026-11-24",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-nsaids-safe-ibd-cases.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-11-nsaids-safe-ibd-cases.html"
-   ],
-   "format": "DOSE",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 DOSE",
-    "훅: actually"
    ]
   },
   {
@@ -1040,72 +1106,42 @@
    ]
   },
   {
-   "title": "COP31 fails to agree on climate deal in chaotic finale",
-   "link": "https://phys.org/news/2026-11-cop31-climate-chaotic.html",
-   "key": "https://phys.org/news/2026-11-cop31-climate-chaotic.html",
-   "summary": "The COP31 climate talks headed for a historic defeat Sunday after the EU and other countries refused to endorse a pact that omitted fossil fuels as the summit lurched into record overtime in Turkey.",
-   "date": "2026-11-23",
-   "source": "Phys.org",
-   "first_seen": "2026-11-23",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-cop31-climate-chaotic.html",
-   "catch_extra": [],
+   "title": "New Farmers of America taught Black boys to envision futures in agriculture at a time when racism made it difficult to imagine",
+   "link": "https://theconversation.com/new-farmers-of-america-taught-black-boys-to-envision-futures-in-agriculture-at-a-time-when-racism-made-it-difficult-to-imagine-295126",
+   "key": "https://theconversation.com/new-farmers-of-america-taught-black-boys-to-envision-futures-in-agriculture-at-a-time-when-racism-made-it-difficult-to-imagine-295126",
+   "summary": "From 1935 to 1965, the organization offered rural Black boys and young men a chance to reclaim their agricultural heritage, on their own terms.",
+   "date": "2026-12-01",
+   "source": "The Conversation",
+   "first_seen": "2026-12-02",
    "sources": [
-    "Phys.org"
+    "The Conversation"
    ],
    "links": [
-    "https://phys.org/news/2026-11-cop31-climate-chaotic.html"
+    "https://theconversation.com/new-farmers-of-america-taught-black-boys-to-envision-futures-in-agriculture-at-a-time-when-racism-made-it-difficult-to-imagine-295126"
    ],
    "format": "CUT",
-   "catch": [],
+   "catch": [
+    "DOI 못 찾음"
+   ],
    "score": 4,
    "why": [
     "형식 CUT"
-   ]
-  },
-  {
-   "title": "Overlooked symmetry group offers new geometric blueprint for the Standard Model and topologically protected vacuums",
-   "link": "https://phys.org/news/2026-11-overlooked-symmetry-group-geometric-blueprint.html",
-   "key": "https://phys.org/news/2026-11-overlooked-symmetry-group-geometric-blueprint.html",
-   "summary": "For more than half a century, physicists searching for a grand unified theory have followed one unspoken rule: go bigger. If you want to weave nature's fundamental forces into a single mathematical framework, the classic recipe says you need a giant \"simple\" symmetry group—structures like SU(5) or SO(10) that act like massive algebraic warehouses large enough to hold every force at once.",
-   "date": "2026-11-24",
-   "source": "Phys.org",
-   "first_seen": "2026-11-24",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-overlooked-symmetry-group-geometric-blueprint.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
    ],
-   "links": [
-    "https://phys.org/news/2026-11-overlooked-symmetry-group-geometric-blueprint.html"
+   "text": "When Alfred L. Parks and Freddie L. Richards were growing up in the rural, segregated South in the 1950s and ’60s, agriculture was widely seen by Black families as a trap – a legacy of slavery and sharecropping to be escaped, not embraced. Yet both men went on to become leaders in the field: Parks as a leading agricultural economist at Prairie View A&M University , and Richards as the dean of the College of Agriculture, Food and Natural Resources at the same university. Both men credited their careers to the same high school club: the New Farmers of America. Largely forgotten today, the New Farmers of America was the first national high school student organization in the U.S. exclusively for Black farm boys studying vocational agriculture in public schools. It operated in 18 states – mostly in the South, but it had chapters as far north as New Jersey. From 1935 to 1965 it empowered rural Black boys to pursue careers as farmers and agricultural professionals through a customized, hands-on curriculum focused on leadership training, professional development and community outreach. At its height, the New Farmers of America had more than 55,000 members. In 1965, to comply with the Civil Rights Act of 1964 , it dissolved into the predominantly white National Future Farmers of America Organization , the student leadership development component of the U.S. agricultural education system. As a scholar of Black agricultural history and a Prairie View alumnus mentored by Dr. Parks and Dr. Richards, I spent the past seven years researching this organization for my 2026 book, “ Black Farm Boys: The Untold Story of the New Farmers of America .” The organization taught Black boys to envision futures in agriculture at a time when racism, educational inequality and exclusion from agriculture made those futures difficult to imagine. That lesson remains deeply relevant today, as some young Black people are working to reclaim their agricultural heritage, while thinking about ways to shape the future of American agriculture. The recent history of slavery and sharecropping led Black families and communities to have negative associations with agriculture. Many young Black people viewed farming as a source of hardship rather than opportunity. They wanted to abandon farm life altogether. Prominent Black sociologist Charles S. Johnson documented this desire to escape agricultural labor in his 1941 research . “Foremost in their minds was simply the desire to escape the drudgery of farm work,” he wrote, “which has kept and still keeps them and their families in a perpetual state of poverty.” New Farmers of America’s story, then, grew out of generations of disenchanted but talented Black farm boys in rural Southern communities. New Farmers of America was the most significant organization that helped rural young Black boys and men in the early and mid-1900s build agricultural knowledge and imagine new futures. As millions of Black people joined the Great Migration by moving to Southern and Northern cities for work, New Farmers of America offered another path for Black boys who could not or did not want to leave their rural communities. In 1927, Black farm boys who remained in Virginia founded New Farmers of Virginia clubs at Black high schools. They were advised by George Washington Owens , the first Black graduate of Kansas State University and longtime agriculture professor at Virginia State University . By 1935 the New Farmers of Virginia idea had spread across Southern and Eastern states, leading to the national New Farmers of America founding convention at Tuskegee University that August. From 1935 to 1941 the New Farmers of America operated independently and expanded, backed by every state association. Each association, except New Jersey’s, established headquarters at a historically Black college or university designated as a land-grant institution under the Second Morrill Act of 1890 . In 1941 the organization became part of the U.S. Department of Education , remaining so until 1965. Against this backdrop, the New Farmers of America regularly held conventions, fairs, livestock judging contests, on-farm training demonstrations and summer camps. These events encouraged rural Black boys and young men to approach agriculture with a sense of curiosity and empowerment rather than shame. Beyond the classroom and agricultural activities, local chapters of the New Farmers of America organized community banquets, such as the father-son banquet, along with music and quartet-singing contests, film screenings and, in some communities, their own basketball leagues. On the surface, New Farmers of America’s work consisted mostly of extracurricular activities. But my research shows that the group’s mission also involved showing Black boys that agriculture could be empowering, uplifting and joyful. This approach drew on the advocacy of leading Tuskegee scientist George Washington Carver , who in his June 1910 book, “ Nature Study and Gardening for Rural Schools ,” urged Black educators to turn their classrooms into agricultural laboratories where students could discover a new relationship to the practice. The Black teachers who advised New Farmers of America chapters treated this call as a mandate, creating activities that strengthened boys’ leadership and showed how agricultural education could improve their and their communities’ lives. New Farmers of America members learned up-to-date farming methods and management skills, from farm infrastructure development to irrigation techniques. These young men learned from inspiring Black scientists, professors and teachers. Many of these professionals were also graduates of land-grant universities. New Farmers of America inspired Black boys like Dr. Parks and Dr. Richards to dream in one of the most unlikely places: agriculture. The organization’s vision echoes in a growing global movement to encourage young Black people in urban and rural communities to participate in agriculture. In North Carolina, Sankofa Farms – a farm that seeks to also improve people’s access to quality food – runs a year-round agricultural academy that helps young Black people learn about careers in agriculture. In Canada, the Black Youth Farming Collective promotes food security in Black communities through education and leadership development. In Nigeria, an organization called the Youth Farmers Organization for Agricultural Development empowers young Nigerians to learn about agriculture through innovation and partnerships. Like the New Farmers of America, these organizations attract and develop Black talent, helping young people see agriculture differently – as a viable career option and as a way they can play a critical role in solving the challenges facing the global agricultural industry and their own communities.",
+   "doi": [],
+   "facts": [
+    "Richards were growing up in the rural, segregated South in the 1950s and ’60s, agriculture was widely seen by Black families as a trap – a legacy of slavery and sharecropping to be escaped, not embraced.",
+    "It operated in 18 states – mostly in the South, but it had chapters as far north as New Jersey.",
+    "From 1935 to 1965 it empowered rural Black boys to pursue careers as farmers and agricultural professionals through a customized, hands-on curriculum focused on leadership training, professional development and community outreach.",
+    "At its height, the New Farmers of America had more than 55,000 members.",
+    "In 1965, to comply with the Civil Rights Act of 1964 , it dissolved into the predominantly white National Future Farmers of America Organization , the student leadership development component of the U.S. agricultural education system.",
+    "Richards, I spent the past seven years researching this organization for my 2026 book, “ Black Farm Boys: The Untold Story of the New Farmers of America .” The organization taught Black boys to envision futures in agriculture at a time when racism, educational inequality and exclusion from agriculture made those futures difficult to imagine.",
+    "Johnson documented this desire to escape agricultural labor in his 1941 research .",
+    "New Farmers of America was the most significant organization that helped rural young Black boys and men in the early and mid-1900s build agricultural knowledge and imagine new futures.",
+    "In 1927, Black farm boys who remained in Virginia founded New Farmers of Virginia clubs at Black high schools.",
+    "By 1935 the New Farmers of Virginia idea had spread across Southern and Eastern states, leading to the national New Farmers of America founding convention at Tuskegee University that August."
    ],
-   "format": "WEIGH",
-   "catch": [],
-   "score": 4,
-   "why": [
-    "형식 WEIGH"
-   ]
-  },
-  {
-   "title": "Stellar pulses reveal hidden binary in JWST calibration star sample",
-   "link": "https://phys.org/news/2026-11-stellar-pulses-reveal-hidden-binary.html",
-   "key": "https://phys.org/news/2026-11-stellar-pulses-reveal-hidden-binary.html",
-   "summary": "Stars used to calibrate the James Webb Space Telescope (JWST) must have precisely characterized spectra so that their fluxes can be measured accurately. Yet some stars that appear single may in fact harbor unresolved companions that alter their predicted radiation. One such object, HD 158485—an A-type star in the JWST calibration program—has now been shown to be a binary system whose two stars both pulsate.",
-   "date": "2026-11-24",
-   "source": "Phys.org",
-   "first_seen": "2026-11-24",
-   "sources": [
-    "Phys.org"
-   ],
-   "links": [
-    "https://phys.org/news/2026-11-stellar-pulses-reveal-hidden-binary.html"
-   ],
-   "format": "PRESS",
-   "catch": [],
-   "score": 4,
-   "why": [
-    "형식 PRESS"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-stellar-pulses-reveal-hidden-binary.html"
+   "sample": []
   },
   {
    "title": "Bloody, brutal and growing: More states are adopting the firing squad as an execution method",
@@ -1197,6 +1233,24 @@
    "date": "2026-11-30",
    "source": "The Conversation",
    "first_seen": "2026-12-01",
+   "text": "Twenty years ago, I was living in Seattle, working on my Ph.D. and raising three young kids. For a while my family had attended a vibrant church that was growing and looking for more space. It got it – for free. Another congregation, where the typical member was much older, was struggling to keep the lights on. Even though the church probably had a couple of years left, its leaders decided to close down and give all its property and resources to the younger, up-and-coming congregation. As a sociologist of religion , I was absolutely fascinated. Everything I had learned about how organizations behave said that, like people, they try to survive for as long as possible. They don’t willingly die; they hold on until they can’t, find ways to reinvent themselves, or find new resources to sustain themselves – even if for just a little longer. But this church in Seattle intentionally chose not to do any of those things. They chose to die in a way that was life-giving for another congregation. That case lingered in the back of my mind for almost two decades. Recently, I came across a similar story that reawoke my interest. I am now studying congregations that choose to die in ways that serve needs in their communities. This matters even more today, when church closures are accelerating at historic rates . How a congregation chooses to end its existence can profoundly impact its members as well as its community. Americans are standing at the front edge of a coming wave of congregational closures . Lifeway, an evangelical research group, estimates that in 2014, 4,000 Protestant churches opened and 3,700 closed . By 2019, those numbers had flipped : 3,000 Protestant churches opened and 4,500 closed. Eileen Lindner, former director of research for the National Council of Churches, has estimated that between 2015 and 2030, 60,000 to 80,000 congregations may close . Once properties like church-owned camps and other buildings are added, the total number sold could be 100,000. This wave is the result of multiple converging forces, including competition. Over the past couple of decades, with the rise of megachurches, there has been a shift of worshippers moving to larger congregations . While churches with 250 or more weekly attendees make up about 10% of all Protestant congregations, they draw 60% of churchgoers . Megachurches with 2,000 or more attendees compose only 1% of all congregations but draw 17% of churchgoers. These large congregations can offer more programming, including youth groups, sports programs and professional quality worship music. There are the broader cultural forces, including an increase in religious “nones ” – people who identify as having no religious identity. Ryan Burge , a political scientist and Baptist pastor, estimates that “nones” have grown from just 5% of the U.S. population in the 1970s to 30% today . Finally, there are the demographic forces: birth rates and death rates. Many churches in America are aging, with fewer young Christians to take elderly members’ place. That has hit mainline Protestant denominations, which once dominated America’s religious landscape, especially hard . Twenty years ago, 18% of Americans were mainline Protestants ; today, only 11% are. Mainline Protestants are having fewer children than in the past , and fewer of those children stay . Today, about half of children raised in a mainline congregation leave. Now, as the older generation of adherents is dying, so is its congregations . Congregations, like people, do not want to die. Throughout history, cultures have developed guides to help people face mortality and experience a “good death.” During the Middle Ages, for example, texts called the “ Ars Moriendi ” were used to prepare Christians for death. These guidebooks, which were mainly pictures for a mostly illiterate population, instructed the faithful to “die gladly and willfully” and to resist fear and despair. The “Ars Moriendi” asked dying Christians a series of questions to reflect on their lives. These questions centered on making peace with decisions and people; giving and seeking forgiveness; fulfilling their responsibilities, or planning for others to fulfill them; and letting go of their material possessions. I have found that, like people, congregations struggle to accept their death. Most face similar challenges, both emotional and logistical. Yet congregations are often ill-prepared for their own ending. In some ways it is ironic, given that congregations help many religious people come to terms with their own death. In the 2020 book “ The Last Pastor ,” Episcopal priest and researcher Gail Cafferata documents the pain leaders and congregants face during church closures , which can leave them feeling let down, abandoned or even betrayed by a beloved institution. Many worshippers left behind are approaching their own mortality, and losing their congregation can feel like stripping away another important part of their personal identity and history. Dealing with the congregation’s assets is often done hurriedly at the close, or even after the fact, with sales to outsiders eyeing their real estate . The closure of neighborhood churches can contribute to gentrification , if their property becomes another luxury condo investment in a developer’s portfolio. Some congregations, however, like the one I discovered in grad school, are able to divest their resources in a way that feels consistent with their values . Despite grieving, these churches approach closure with acceptance, intentionality and imagination. One way that I have seen congregations do this is by giving their building and other surviving financial resources to another congregation , like that case in Seattle that first piqued my interest. Another way, increasingly common, is working with a nonprofit developer to turn church property into affordable housing . Some congregations sell or rent part of their land while they are still operating, subsidizing their shrinking budget while still fulfilling their mission to serve those in need. Other congregations do so to close in a way that benefits their community. For example, one congregation I am studying has decided to build low-income housing for teens and young adults, with affordable childcare for children with disabilities, on their lot. They have made arrangements for their denomination’s governing body to continue the process if the congregation has to shutter. A third way, which can take a little more imagination and time, is to partner with local nonprofits to invest the congregation’s remaining resources with organizations that provide other community services. A Mennonite congregation in Kansas City, for example, gave its building to a Christian nonprofit that runs programs for young people. None of these are easy. They all take hard work and an intentional process of grief. But they arguably result in a better death – both for the dying congregation and for their neighbors.",
+   "facts": [
+    "Lifeway, an evangelical research group, estimates that in 2014, 4,000 Protestant churches opened and 3,700 closed .",
+    "By 2019, those numbers had flipped : 3,000 Protestant churches opened and 4,500 closed.",
+    "Eileen Lindner, former director of research for the National Council of Churches, has estimated that between 2015 and 2030, 60,000 to 80,000 congregations may close .",
+    "Once properties like church-owned camps and other buildings are added, the total number sold could be 100,000.",
+    "While churches with 250 or more weekly attendees make up about 10% of all Protestant congregations, they draw 60% of churchgoers .",
+    "Megachurches with 2,000 or more attendees compose only 1% of all congregations but draw 17% of churchgoers.",
+    "Ryan Burge , a political scientist and Baptist pastor, estimates that “nones” have grown from just 5% of the U.S. population in the 1970s to 30% today .",
+    "Twenty years ago, 18% of Americans were mainline Protestants ; today, only 11% are.",
+    "Today, about half of children raised in a mainline congregation leave.",
+    "In the 2020 book “ The Last Pastor ,” Episcopal priest and researcher Gail Cafferata documents the pain leaders and congregants face during church closures , which can leave them feeling let down, abandoned or even betrayed by a beloved institution."
+   ],
+   "doi": [],
+   "sample": [],
+   "catch_extra": [
+    "DOI 못 찾음"
+   ],
    "sources": [
     "The Conversation"
    ],
@@ -1210,59 +1264,7 @@
    "score": 3,
    "why": [
     "형식 PRESS"
-   ],
-   "text": "Twenty years ago, I was living in Seattle, working on my Ph.D. and raising three young kids. For a while my family had attended a vibrant church that was growing and looking for more space. It got it – for free. Another congregation, where the typical member was much older, was struggling to keep the lights on. Even though the church probably had a couple of years left, its leaders decided to close down and give all its property and resources to the younger, up-and-coming congregation. As a sociologist of religion , I was absolutely fascinated. Everything I had learned about how organizations behave said that, like people, they try to survive for as long as possible. They don’t willingly die; they hold on until they can’t, find ways to reinvent themselves, or find new resources to sustain themselves – even if for just a little longer. But this church in Seattle intentionally chose not to do any of those things. They chose to die in a way that was life-giving for another congregation. That case lingered in the back of my mind for almost two decades. Recently, I came across a similar story that reawoke my interest. I am now studying congregations that choose to die in ways that serve needs in their communities. This matters even more today, when church closures are accelerating at historic rates . How a congregation chooses to end its existence can profoundly impact its members as well as its community. Americans are standing at the front edge of a coming wave of congregational closures . Lifeway, an evangelical research group, estimates that in 2014, 4,000 Protestant churches opened and 3,700 closed . By 2019, those numbers had flipped : 3,000 Protestant churches opened and 4,500 closed. Eileen Lindner, former director of research for the National Council of Churches, has estimated that between 2015 and 2030, 60,000 to 80,000 congregations may close . Once properties like church-owned camps and other buildings are added, the total number sold could be 100,000. This wave is the result of multiple converging forces, including competition. Over the past couple of decades, with the rise of megachurches, there has been a shift of worshippers moving to larger congregations . While churches with 250 or more weekly attendees make up about 10% of all Protestant congregations, they draw 60% of churchgoers . Megachurches with 2,000 or more attendees compose only 1% of all congregations but draw 17% of churchgoers. These large congregations can offer more programming, including youth groups, sports programs and professional quality worship music. There are the broader cultural forces, including an increase in religious “nones ” – people who identify as having no religious identity. Ryan Burge , a political scientist and Baptist pastor, estimates that “nones” have grown from just 5% of the U.S. population in the 1970s to 30% today . Finally, there are the demographic forces: birth rates and death rates. Many churches in America are aging, with fewer young Christians to take elderly members’ place. That has hit mainline Protestant denominations, which once dominated America’s religious landscape, especially hard . Twenty years ago, 18% of Americans were mainline Protestants ; today, only 11% are. Mainline Protestants are having fewer children than in the past , and fewer of those children stay . Today, about half of children raised in a mainline congregation leave. Now, as the older generation of adherents is dying, so is its congregations . Congregations, like people, do not want to die. Throughout history, cultures have developed guides to help people face mortality and experience a “good death.” During the Middle Ages, for example, texts called the “ Ars Moriendi ” were used to prepare Christians for death. These guidebooks, which were mainly pictures for a mostly illiterate population, instructed the faithful to “die gladly and willfully” and to resist fear and despair. The “Ars Moriendi” asked dying Christians a series of questions to reflect on their lives. These questions centered on making peace with decisions and people; giving and seeking forgiveness; fulfilling their responsibilities, or planning for others to fulfill them; and letting go of their material possessions. I have found that, like people, congregations struggle to accept their death. Most face similar challenges, both emotional and logistical. Yet congregations are often ill-prepared for their own ending. In some ways it is ironic, given that congregations help many religious people come to terms with their own death. In the 2020 book “ The Last Pastor ,” Episcopal priest and researcher Gail Cafferata documents the pain leaders and congregants face during church closures , which can leave them feeling let down, abandoned or even betrayed by a beloved institution. Many worshippers left behind are approaching their own mortality, and losing their congregation can feel like stripping away another important part of their personal identity and history. Dealing with the congregation’s assets is often done hurriedly at the close, or even after the fact, with sales to outsiders eyeing their real estate . The closure of neighborhood churches can contribute to gentrification , if their property becomes another luxury condo investment in a developer’s portfolio. Some congregations, however, like the one I discovered in grad school, are able to divest their resources in a way that feels consistent with their values . Despite grieving, these churches approach closure with acceptance, intentionality and imagination. One way that I have seen congregations do this is by giving their building and other surviving financial resources to another congregation , like that case in Seattle that first piqued my interest. Another way, increasingly common, is working with a nonprofit developer to turn church property into affordable housing . Some congregations sell or rent part of their land while they are still operating, subsidizing their shrinking budget while still fulfilling their mission to serve those in need. Other congregations do so to close in a way that benefits their community. For example, one congregation I am studying has decided to build low-income housing for teens and young adults, with affordable childcare for children with disabilities, on their lot. They have made arrangements for their denomination’s governing body to continue the process if the congregation has to shutter. A third way, which can take a little more imagination and time, is to partner with local nonprofits to invest the congregation’s remaining resources with organizations that provide other community services. A Mennonite congregation in Kansas City, for example, gave its building to a Christian nonprofit that runs programs for young people. None of these are easy. They all take hard work and an intentional process of grief. But they arguably result in a better death – both for the dying congregation and for their neighbors.",
-   "doi": [],
-   "facts": [
-    "Lifeway, an evangelical research group, estimates that in 2014, 4,000 Protestant churches opened and 3,700 closed .",
-    "By 2019, those numbers had flipped : 3,000 Protestant churches opened and 4,500 closed.",
-    "Eileen Lindner, former director of research for the National Council of Churches, has estimated that between 2015 and 2030, 60,000 to 80,000 congregations may close .",
-    "Once properties like church-owned camps and other buildings are added, the total number sold could be 100,000.",
-    "While churches with 250 or more weekly attendees make up about 10% of all Protestant congregations, they draw 60% of churchgoers .",
-    "Megachurches with 2,000 or more attendees compose only 1% of all congregations but draw 17% of churchgoers.",
-    "Ryan Burge , a political scientist and Baptist pastor, estimates that “nones” have grown from just 5% of the U.S. population in the 1970s to 30% today .",
-    "Twenty years ago, 18% of Americans were mainline Protestants ; today, only 11% are.",
-    "Today, about half of children raised in a mainline congregation leave.",
-    "In the 2020 book “ The Last Pastor ,” Episcopal priest and researcher Gail Cafferata documents the pain leaders and congregants face during church closures , which can leave them feeling let down, abandoned or even betrayed by a beloved institution."
-   ],
-   "sample": []
-  },
-  {
-   "title": "Breeding only healthy dogs can backfire – how efforts to prevent disease in dachshunds can hurt in the long run",
-   "link": "https://theconversation.com/breeding-only-healthy-dogs-can-backfire-how-efforts-to-prevent-disease-in-dachshunds-can-hurt-in-the-long-run-294680",
-   "key": "https://theconversation.com/breeding-only-healthy-dogs-can-backfire-how-efforts-to-prevent-disease-in-dachshunds-can-hurt-in-the-long-run-294680",
-   "summary": "Selecting only the healthiest dogs may reduce disease risk, but it can also decrease genetic diversity. New research suggests screening tests can help strike a balance.",
-   "date": "2026-11-30",
-   "source": "The Conversation",
-   "first_seen": "2026-12-01",
-   "sources": [
-    "The Conversation"
-   ],
-   "links": [
-    "https://theconversation.com/breeding-only-healthy-dogs-can-backfire-how-efforts-to-prevent-disease-in-dachshunds-can-hurt-in-the-long-run-294680"
-   ],
-   "format": "",
-   "catch": [
-    "동물 실험",
-    "DOI 못 찾음"
-   ],
-   "score": 3,
-   "why": [
-    "훅: backfire",
-    "생활소재: dog"
-   ],
-   "text": "If you discovered a genetic disease in dogs, wouldn’t the obvious solution be to breed only the healthiest animals? In theory, doing so would eliminate the disease-causing gene as quickly as possible, as neither parent would pass the gene along to their offspring. But in some situations, doing that can actually create new health problems. Every purebred population walks a fine line between improving the health of individual offspring in the next generation and maintaining the genetic diversity of the overall population. Push too hard in one direction and you may prevent one disease while increasing the risk of others. Newly published research from our team showed how this phenomenon can occur . We studied a breeding program in Denmark designed to improve spinal health in the dachshund , a small dog with disproportionately short legs and a long back for its height. Intervertebral disc disease – IVDD – is a serious health and welfare problem in some dog breeds, potentially leading to back pain and paralysis. Of susceptible breeds, dachshunds have one of the highest risks of IVDD . For decades, breeders and scientists knew the disease was inherited, and their initial suspicion focused mostly on body shape . They assumed that having short legs and a relatively long back left the spine unsupported and prone to excessive strain, leading to IVDD through premature aging of the discs. Then in 2017, a team of scientists challenged that assumption when they discovered a gene variant that is the common cause of both short-leggedness and IVDD. If IVDD is caused by a gene, the tantalizing possibility of eliminating this disease from dog breeds through a genetic test suddenly became real. In some dog breeds, only a small proportion of dogs carry the IVDD risk gene. In these breeds, the approach is straightforward: To eliminate the disease quickly, simply don’t breed any dogs that carry the gene. In dachshunds, however, the gene is extremely common , with around 85% of dogs carrying at least one copy of the gene. Rapidly eliminating the disease gene would mean eliminating much of the dachshund’s breeding population. For over 20 years, the Dansk Gravhundeklub, translated to Danish Dachshund Club, has taken a different approach to improving spinal health in dachshunds. Rather than focusing on screening using DNA testing, Danish breeders developed a program that looks directly at the health of the dog’s spine. If you take an X-ray of a young adult dachshund’s spine, you can assess its lifetime risk of IVDD by looking at its number of abnormal – or calcified – discs. Around 20% of young adult dachshunds have five or more calcified discs out of a total of around 26 discs, and in these dogs the lifetime risk of IVDD is around 70%. Similarly, around 20% of dachshunds have zero calcifications, and these dogs have a lifetime risk of only around 7% . In Denmark, only dogs with the most calcified discs on their spinal X-rays are removed from the breeding pool. As a result, about 80% of Dachshunds remain eligible for breeding. Using this technique provides a major advantage over relying on a single disease gene. Relying on the gene could exclude many more dogs because the gene is so common. The X-ray approach can work because IVDD is not caused by one gene alone. Instead, disease risk is a result of the combined effects of many genes , including genes that have not yet been discovered. In a previous study, a statistical model suggested that even though this program was based on the dogs’ X-ray scores instead of a single-gene test, it had still improved the genetics of the population. Our research group then wanted to look at whether the x-ray scores themselves improved in the offspring population. Our team found that clearly the program works: Dachshunds with better screening results tend to produce healthier offspring with fewer calcified discs in their spines. Beyond that, the data suggest that over time, if you limit breeding to parents with only the lowest numbers of calcifications – or none at all – with stricter and stricter standards, you’ll see progressively greater health improvements in the offspring generations. However, restricting the breeding population can go only so far. Our team found that with every incremental increase in the rigor of selection, fewer dogs qualified for breeding . And fewer breeding dogs can mean fewer family lines in the breeding pool and lower genetic diversity. Genetic diversity functions like an insurance policy. It helps populations remain fertile, resilient and adaptable. Without genetic diversity, most dogs have the exact same genetic vulnerabilities. Hidden mutations that could be lethal are more likely to be passed along to offspring. Once lost, genetic diversity can be difficult to recover. Low genetic diversity also risks the appearance of new genetic diseases in a population. It can increase the odds that two dogs with disease-carrying genes will be bred together, which can entrench new diseases in the population. In the Danish dachshunds, our team found that increasing the rigor of selection even a little more puts the population at risk of losing genetic diversity. The issue is not that the screening program failed. It works to decrease the number of calcified discs in offspring, which reduces the chances of IVDD. The challenge is ensuring enough dogs participate in screening so breeders still have a large and diverse pool from which to select. As of March 2026, X-ray screening of breeding dachshunds is now legally mandated in Denmark. This mandate means breeders will likely have a lot more screened dogs to choose from in the next few years, which may help them maintain genetic diversity. Unlike Denmark, the U.S. doesn’t have a national dachshund breeding program to make use of spinal screening like this. Responsible breeding isn’t just a simple choice between breeding only the healthiest dogs and avoiding the rest. In reality, improving a breed’s health is more complex. There is no one-size-fits-all formula. Sound breeding decisions balance the pace of disease prevention with the long-term sustainability that comes with genetic diversity. Our research into the dachshund – a small dog with a famously big voice – illustrates why that balance matters. Responsible breeding aims both for healthier dogs tomorrow and healthier breeds for generations to come.",
-   "doi": [],
-   "facts": [
-    "Then in 2017, a team of scientists challenged that assumption when they discovered a gene variant that is the common cause of both short-leggedness and IVDD.",
-    "In dachshunds, however, the gene is extremely common , with around 85% of dogs carrying at least one copy of the gene.",
-    "For over 20 years, the Dansk Gravhundeklub, translated to Danish Dachshund Club, has taken a different approach to improving spinal health in dachshunds.",
-    "Around 20% of young adult dachshunds have five or more calcified discs out of a total of around 26 discs, and in these dogs the lifetime risk of IVDD is around 70%.",
-    "Similarly, around 20% of dachshunds have zero calcifications, and these dogs have a lifetime risk of only around 7% .",
-    "As a result, about 80% of Dachshunds remain eligible for breeding.",
-    "As of March 2026, X-ray screening of breeding dachshunds is now legally mandated in Denmark."
-   ],
-   "sample": []
+   ]
   }
  ]
 }
