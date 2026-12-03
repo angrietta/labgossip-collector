@@ -1,6 +1,6 @@
 {
  "week": "2026-11-30",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "status": [
   {
    "feed": "ScienceDaily 전체",
@@ -14,28 +14,28 @@
    "url": "https://www.sciencedaily.com/rss/strange_offbeat.xml",
    "ok": true,
    "items": 60,
-   "span_days": 31
+   "span_days": 30
   },
   {
    "feed": "ScienceDaily 뇌·마음",
    "url": "https://www.sciencedaily.com/rss/mind_brain.xml",
    "ok": true,
    "items": 60,
-   "span_days": 29
+   "span_days": 28
   },
   {
    "feed": "ScienceDaily 동식물",
    "url": "https://www.sciencedaily.com/rss/plants_animals.xml",
    "ok": true,
    "items": 60,
-   "span_days": 40
+   "span_days": 42
   },
   {
    "feed": "ScienceDaily 건강",
    "url": "https://www.sciencedaily.com/rss/top/health.xml",
    "ok": true,
    "items": 60,
-   "span_days": 10
+   "span_days": 9
   },
   {
    "feed": "Phys.org",
@@ -125,6 +125,84 @@
     "형식 DOSE",
     "훅: did not",
     "생활소재: ozempic"
+   ]
+  },
+  {
+   "title": "A hidden cost of weight-loss drugs may have a surprisingly simple solution",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128193128.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261128193128.htm",
+   "summary": "Combining the popular weight-loss drug tirzepatide with resistance training can significantly reduce lean tissue loss while actually increasing muscle strength. The landmark study suggests that lifting weights could be key to unlocking healthier, more functional weight loss.",
+   "date": "2026-12-02",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-03",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261128193128.htm"
+   ],
+   "format": "WEIGH",
+   "catch": [],
+   "score": 8,
+   "why": [
+    "형식 WEIGH",
+    "훅: surpris, actually",
+    "생활소재: weight loss"
+   ],
+   "text": "A pioneering clinical trial has found that resistance (weight) training can help people taking weight-loss medications retain more lean tissue and muscle mass while becoming significantly stronger. Published in Nature Medicine , the Tirzepatide and Resistance Exercise (T-REx) study is the first to investigate how combining a GLP-1 medication with resistance training affects body composition, muscle mass, physical strength, and several indicators of cardiovascular health. Popular medications such as semaglutide (Ozempic and Wegovy) and tirzepatide (Mounjaro) are widely used to help people lose weight. These drugs have also been shown to improve chronic health conditions, lower the risk of cardiovascular diseases associated with obesity, and enhance quality of life. Lead investigator Winthrop Professor Danny Green, from The University of Western Australia's School of Human Sciences and HealthSpan Institute, said resistance exercise should be incorporated into treatment plans for people using weight-loss medications such as tirzepatide. Although GLP-1 medications can produce substantial reductions in body weight and fat, their effectiveness has also raised concerns about the accompanying loss of lean tissue and muscle, Green explained. (Lean mass is your body weight minus your body fat mass and includes muscles, organs, bones, skin, and body water, while muscle mass refers to the weight of muscle tissue in your body, which is mostly skeletal muscle). \"Loss of lean mass, including muscle, is an inevitable part of weight loss by any method - whether through diet and exercise alone, or medical or surgical interventions,\" he said. \"With GLP-1 medicines now widely used and reducing body weight by an average of 20-25 percent, and more than that in many people, it's crucial that we understand how best to achieve optimal body composition and health in the weight-reduced state. \"We now know that muscle loss can be reduced and strength increased when regular resistance training is used alongside tirzepatide treatment.\" The researchers tracked 120 men and postmenopausal women between the ages of 50 and 70 over a period of 40 weeks. Participants had obesity or were overweight with an associated health condition. None had type 2 diabetes, and all were prescribed tirzepatide to manage their weight. Half of the participants completed three sessions of resistance training (weight training) per week. Everyone in the study received general guidance on staying hydrated and consuming protein and fiber. Both groups experienced rapid and substantial weight loss, regardless of whether they lifted weights. By the end of the 40 weeks, participants in the resistance training group had lost an average of 22.28 kg, or 49.1 pounds, compared with 22.61 kg, or 49.8 pounds, in the group that did not train. Average fat loss exceeded 17 kg, or approximately 37 pounds, in both groups (17.98kg in the trained group and 17.19kg in the untrained group). Despite achieving similar reductions in body weight, the two groups experienced strikingly different outcomes in muscle preservation and physical strength. Those who regularly lifted weights lost 25 percent less lean tissue (including muscle) than participants who did not engage in resistance training. Perhaps most importantly, upper and lower body strength increased by 10 percent among those who trained, while it decreased by 10 percent among those who did not. According to Green, the ultimate goal of treatment with weight-loss medications should extend beyond reducing the number on the scale to improving physical function and overall health. \"This study shows that combining weight loss therapy and resistance exercise improves overall health,\" Professor Green said. \"In theory, that should translate to a longer healthspan, the number of healthy, independent, and productive years of life that are lived free from debilitating chronic diseases.\" The T-REx trial was initiated by the researchers. Although the manufacturer of tirzepatide supplied the medication at no cost, it played no role in designing, conducting, or evaluating the study. The University of Western Australia's HealthSpan Institute is a flagship research initiative headed by Green. Its mission is to extend human healthspan by increasing the number of years people can remain healthy, independent, productive, and free from debilitating chronic diseases. Materials provided by University of Western Australia . Note: Content may be edited for style and length. Stanford Scientists Discover a Material That Could Revolutionize Computer Chips NASA’s Largest Deep-Space Spacecraft Is About To Slingshot Past Earth Scientists Uncover Recipe for One of the World’s Most Important Cancer Drugs Scientists Are Uncovering the Hidden Origins of Rheumatoid Arthritis",
+   "doi": [
+    "10.1038/s41591-026-04752-5"
+   ],
+   "journal_ref": "Journal Reference : Daniel J. Green, Andrew Haynes, Destiny R. Underwood, Evangeline R. Winterton, Abbey A. Green, Robin M. Daly, Elena S. George, Leanne Lester, Louise H. Naylor, Graham S. Hillis, P. Gerry Fegan, Bu B. Yeap. Resistance exercise to attenuate lean mass loss during tirzepatide therapy for obesity: a randomized controlled trial . Nature Medicine , 2026; DOI: 10.1038/s41591-026-04752-",
+   "facts": [
+    "Published in Nature Medicine , the Tirzepatide and Resistance Exercise (T-REx) study is the first to investigate how combining a GLP-1 medication with resistance training affects body composition, muscle mass, physical strength, and several indicators of cardiovascular health.",
+    "\"With GLP-1 medicines now widely used and reducing body weight by an average of 20-25 percent, and more than that in many people, it's crucial that we understand how best to achieve optimal body composition and health in the weight-reduced state.",
+    "\"We now know that muscle loss can be reduced and strength increased when regular resistance training is used alongside tirzepatide treatment.\" The researchers tracked 120 men and postmenopausal women between the ages of 50 and 70 over a period of 40 weeks.",
+    "None had type 2 diabetes, and all were prescribed tirzepatide to manage their weight.",
+    "Half of the participants completed three sessions of resistance training (weight training) per week.",
+    "By the end of the 40 weeks, participants in the resistance training group had lost an average of 22.28 kg, or 49.1 pounds, compared with 22.61 kg, or 49.8 pounds, in the group that did not train.",
+    "Average fat loss exceeded 17 kg, or approximately 37 pounds, in both groups (17.98kg in the trained group and 17.19kg in the untrained group).",
+    "Those who regularly lifted weights lost 25 percent less lean tissue (including muscle) than participants who did not engage in resistance training.",
+    "Perhaps most importantly, upper and lower body strength increased by 10 percent among those who trained, while it decreased by 10 percent among those who did not."
+   ],
+   "sample": [
+    "120 men"
+   ]
+  },
+  {
+   "title": "Heart stents may not prevent heart attacks or help patients live longer",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128014252.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261128014252.htm",
+   "summary": "Researchers following nearly 1,000 heart disease patients for up to 25 years uncovered a surprising finding: opening blocked arteries did not significantly reduce the risk of heart attack or death compared with medical therapy alone. The results challenge common assumptions about the long-term benefits of stents for patients with stable coronary artery disease.",
+   "date": "2026-12-03",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-03",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261128014252.htm"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 8,
+   "why": [
+    "형식 CUT",
+    "훅: surpris, did not"
+   ],
+   "text": "Opening a narrowed or blocked heart artery can improve blood flow and relieve symptoms such as chest pain. However, new research challenges the assumption that undergoing this procedure also helps patients avoid future heart attacks or live longer. A study led by University of Colorado Anschutz researcher Neel Butala, MD, found that patients with stable coronary artery disease who initially underwent a procedure to open narrowed arteries in addition to medical therapy had no significantly lower long-term risk of death or heart attack than those who received medical therapy alone. Published in JAMA and presented at the 2026 American Heart Association Scientific Sessions, the findings offer a rare look at patient outcomes spanning decades. The research addresses a fundamental question in cardiology: Does restoring blood flow through a narrowed heart artery provide lasting protection beyond what can be achieved with medications and other medical treatments? \"When someone is told they have a blockage in a heart artery, the natural reaction is to want to open it. While opening a coronary blockage can relieve someone's symptoms, it is unclear whether it affects chances of having a heart attack or living longer. We wanted to look beyond whether the procedure works technically and understand what happens to patients over time,\" said Butala, also an assistant professor of medicine-cardiology at the CU Anschutz School of Medicine. Coronary artery disease develops when fatty deposits called plaque accumulate inside the arteries that supply blood to the heart. As these arteries become narrower, they can restrict the flow of oxygen-rich blood to the heart muscle. The original COURAGE clinical trial investigated two different strategies for managing stable coronary artery disease. One group received optimal medical therapy along with an initial procedure known as percutaneous coronary intervention (PCI), commonly called angioplasty. The other group received optimal medical therapy alone. Angioplasty involves inserting a small balloon into a narrowed section of an artery and inflating it to widen the passage. Doctors often insert a tiny metal mesh tube called a stent to keep the artery open and maintain blood flow. In the latest investigation, researchers used linked health records to track the outcomes of 959 participants from the original COURAGE trial. The median follow-up period was 15 years, although some patients were followed for as long as 25 years. Despite the lengthy observation period, the team detected no statistically significant difference between the two treatment groups in the combined risk of experiencing a heart attack or dying. By 25 years, the estimated cumulative incidence of these outcomes was 93.3% among patients originally assigned to angioplasty plus medical therapy, compared with 91% among those assigned to medical therapy alone. Previous investigations following the COURAGE trial had focused on long-term survival. By also examining heart attacks, the new analysis addresses a lingering question about whether initially opening a narrowed artery can help protect patients from major cardiovascular events in the decades that follow. For patients with stable coronary artery disease, the results highlight an important distinction between restoring blood flow to the heart and reducing the likelihood of serious health complications over time. \"When we open a blocked artery, we know we've improved blood flow through that artery and that relieves symptoms. But the bigger question is whether that translates into a reduction in clinical events such as heart attacks or death for patients over the long term. That's what we wanted to understand with this study,\" said Butala. \"We found no significant difference in the risk of death or heart attack between the two treatment groups. That's important information for doctors and patients as they consider the best approach to treating stable coronary artery disease.\" Importantly, the findings do not suggest that angioplasty or stents have no value. Both can play an important role in relieving chest pain and other symptoms associated with restricted blood flow. Emergency procedures to restore circulation can also save lives in patients experiencing certain types of heart attacks. The new research focused specifically on whether performing angioplasty as part of an initial treatment strategy provides additional long-term protection for people with stable coronary artery disease. Its conclusions should not be extended to patients requiring emergency cardiac care. Study Limitations and Implications for Heart Disease Treatment The researchers conducted a post hoc observational analysis of participants enrolled in the original randomized COURAGE trial rather than carrying out a new randomized clinical trial. The study population consisted of veterans whose medical records could be linked to the original research. These individuals had higher underlying health risks than the broader group of patients who participated in the COURAGE trial, which may limit how widely the findings can be applied. The researchers also acknowledged that relying on routinely collected health records to identify heart attacks has certain limitations. Nevertheless, the findings were consistent with cardiovascular events that had been independently verified during the original trial. According to Butala, the research underscores the importance of evaluating medical procedures based on their effects on patients' health over time, rather than simply whether they achieve their immediate technical goals. Understanding the difference between successfully opening an artery and providing lasting protection against heart attacks or death could help doctors and patients make better-informed decisions about managing coronary artery disease. Materials provided by University of Colorado Anschutz Medical Campus . Original written by Laura Kelley. Note: Content may be edited for style and length. Stanford Scientists Discover a Material That Could Revolutionize Computer Chips NASA’s Largest Deep-Space Spacecraft Is About To Slingshot Past Earth Scientists Uncover Recipe for One of the World’s Most Important Cancer Drugs Scientists Are Uncovering the Hidden Origins of Rheumatoid Arthritis",
+   "doi": [
+    "10.1001/jama.2026.23488"
+   ],
+   "journal_ref": "Journal Reference : Neel M. Butala, Nandini Murali, Natalia Rahman, Shayna Cave, Siamack Ayandeh, Mary E. Plomondon, Jonathan W. Cunningham, William S. Weintraub, Robert W. Yeh, Stephen W. Waldo, William E. Boden. Percutaneous Coronary Intervention and Long-Term Outcomes in Stable Coronary Artery Disease . JAMA , 2026; DOI: 10.1001/jama.2026.23488",
+   "facts": [
+    "Published in JAMA and presented at the 2026 American Heart Association Scientific Sessions, the findings offer a rare look at patient outcomes spanning decades.",
+    "In the latest investigation, researchers used linked health records to track the outcomes of 959 participants from the original COURAGE trial.",
+    "The median follow-up period was 15 years, although some patients were followed for as long as 25 years.",
+    "By 25 years, the estimated cumulative incidence of these outcomes was 93.3% among patients originally assigned to angioplasty plus medical therapy, compared with 91% among those assigned to medical therapy alone."
+   ],
+   "sample": [
+    "959 participants"
    ]
   },
   {
@@ -371,6 +449,8 @@
    "date": "2026-12-02",
    "source": "Phys.org",
    "first_seen": "2026-12-02",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-climate-cup-coffee-good.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -384,86 +464,172 @@
     "형식 SCALE",
     "훅: unexpected",
     "생활소재: coffee"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-climate-cup-coffee-good.html"
-  },
-  {
-   "title": "Earth's next ice age may have already begun. Global warming stopped it",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm",
-   "key": "https://sciencedaily.com/releases/2026/11/261123005350.htm",
-   "summary": "Scientists have uncovered surprising evidence that Earth’s next ice age may have already begun, only to be stopped by global warming. By studying ancient plants preserved beneath the Barnes Ice Cap in the Canadian Arctic, researchers discovered that the remnants of a massive ice sheet began expanding again about 2,000 years ago, signaling the possible start of a new glacial period. But by the 1960s, rising temperatures had reversed that growth, causing the ice to shrink instead.",
-   "date": "2026-11-24",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-11-25",
-   "text": "About 2,000 years ago, the remnants of a massive ice sheet in the Canadian Arctic began expanding once again. According to new research, this slow buildup of ice may have marked the beginning of Earth's next glacial period, commonly called an ice age. But something unexpected happened. By the 1960s, rising summer temperatures had reversed the trend, causing the ice to retreat instead of grow. The findings suggest that global warming may have interrupted a new ice age that was already getting underway, fundamentally altering a natural climate cycle that has shaped Earth for millions of years. \"It was just getting started, everything was normal, the next glaciation was about to happen -- and yet it stopped,\" says Nicolás Young, a geochemist at Columbia Climate School's Lamont-Doherty Earth Observatory. \"It's a very powerful example of how we have jolted the system.\" In a study published in Science , Young and fellow Lamont geochemist Joerg Schaefer, along with their colleagues, investigated the history of the Laurentide Ice Sheet. This enormous mass of ice covered much of Canada and the northern United States between approximately 95,000 and 20,000 years ago. At its greatest extent, the Laurentide stretched from north of the Arctic Circle all the way south to Illinois. In some locations, its ice was more than two miles thick. Although most of this enormous ice sheet disappeared as the climate warmed, one surviving piece remains. Known as the Barnes Ice Cap, this ancient remnant sits on central Baffin Island in Nunavut, Canada, and covers an area roughly the size of Delaware. \"People always say that it disappeared, but that's not true,\" says Young. Scientists already knew that the Laurentide Ice Sheet had repeatedly grown and retreated during the roughly 2.6 million years since extensive continental glaciation began in North America. What remained uncertain was whether the ice sheet had ever become smaller than it is today before expanding again. Answering that question could reveal whether a new cycle of glaciation had begun much more recently than scientists previously believed. (A note on terminology: Technically, we are still living in an ice age-the Late Cenozoic Ice Age-which started about 34 million years ago. Within it, colder glacial periods alternate with warmer interglacial ones, including the one we live in now. What people casually call an \"ice age\" is usually a glacial period. The last glacial period ended about 11,700 years ago.) Piecing together the history of an ice sheet is particularly challenging when researchers are looking for evidence of its smallest extent and earliest stages of regrowth. As glaciers advance, they frequently scrape across the land, destroying the geological traces that could reveal where and when the ice first began spreading. The Barnes Ice Cap, however, offers an unusual opportunity to investigate this history. Unlike most glaciers, it is frozen directly to the bedrock beneath it and does not slide across the landscape. As a result, plants that once grew in areas later covered by expanding ice can remain preserved in place for thousands of years. Since the Barnes Ice Cap began retreating in 1960, previously buried vegetation has gradually emerged from beneath the melting ice. Researchers can collect these ancient plant remains and determine when they were alive using radiocarbon dating. This technique measures carbon-14, a harmlessly radioactive form of carbon that living organisms absorb from the atmosphere. Once an organism dies, its carbon-14 begins breaking down at a predictable rate. By measuring how much remains, scientists can estimate when the plant stopped growing and became buried beneath the ice. These dates provide a record of when the advancing glacier covered different parts of the landscape. \"If you do this enough times, you can actually develop a timeline of that ice margin systematically advancing over plants. You're actually tracking the expansion of that ice margin,\" says Young. The research team examined ancient vegetation uncovered by the retreating Barnes Ice Cap, along with plant remains exposed beneath smaller ice caps that have recently melted in the surrounding region. Together, these samples allowed the scientists to reconstruct thousands of years of glacial change. Their results indicate that the Laurentide Ice Sheet reached its smallest extent approximately 3,000 years ago. Then, around 2,000 years ago, temperatures became cold enough for the remaining ice to begin expanding again. Young and his colleagues argue that this renewed growth should be recognized as the start of Earth's next glacial period. That interpretation differs from previous research based on climate models, which has generally suggested that the next glaciation would not begin for thousands or even tens of thousands of years. The disagreement partly comes down to how scientists define the beginning of a glacial period. Rather than waiting until enormous ice sheets have spread across continents, Young's team proposes that the first sustained expansion of an existing ice sheet should mark the starting point. Under that definition, the next glaciation had already begun long before modern scientists recognized it. The discovery also casts new light on a controversial scientific debate from the 1970s, when some climate researchers suggested that another ice age might be approaching. \"It actually was happening,\" Young says. \"They couldn't quite prove it, but now we sort of have the evidence.\" However, this early expansion would not have produced an immediate or dramatic transformation of the planet. According to Young, it would have taken thousands of years for the cooling to become noticeable and roughly 30,000 years for the Laurentide Ice Sheet to regain its enormous continental dimensions. The process was only in its earliest stages when the warming climate brought it to a halt. By the 1960s, conditions had changed enough that the Barnes Ice Cap was losing more ice during the summer than it could replace through winter snowfall. Instead of continuing to expand, the ancient ice began shrinking. According to the researchers' interpretation, this reversal effectively ended the developing glacial period before it could progress into a full-scale ice age. The consequences may extend far beyond the present day. Models projecting the future of the Barnes Ice Cap indicate that it could disappear entirely within the next few centuries. \"That will be the true very last remains of the Laurentide, disappearing for good,\" Young says. The disappearance of the Barnes Ice Cap could also have implications for how future glacial periods develop. In the past, the Laurentide Ice Sheet provided a starting point for renewed glaciation whenever Earth's climate cooled sufficiently. Because a large existing mass of ice helps create conditions favorable for further ice accumulation, it can trigger reinforcing processes that allow glaciers to expand. Scientists describe this kind of process as a positive feedback. In this case, existing ice helps promote the growth of additional ice, allowing an ice sheet to become increasingly extensive as temperatures remain cold. Without the Laurentide's last surviving remnant, a future glacial period might unfold differently. Researchers cannot yet determine when another glaciation could begin under atmospheric conditions influenced by elevated greenhouse gas concentrations. If enormous continental ice sheets eventually start forming again, they may have to develop without the ancient ice that previously helped initiate their growth. The findings suggest that global warming has done more than melt glaciers and shrink existing ice sheets. It may have interrupted a glacial cycle that was already beginning, while also removing a feature that helped sustain ice age cycles across North America for millions of years. \"What has been an extremely natural and predictable phenomenon is now gone,\" says Young. Mater",
-   "facts": [
-    "About 2,000 years ago, the remnants of a massive ice sheet in the Canadian Arctic began expanding once again.",
-    "By the 1960s, rising summer temperatures had reversed the trend, causing the ice to retreat instead of grow.",
-    "This enormous mass of ice covered much of Canada and the northern United States between approximately 95,000 and 20,000 years ago.",
-    "Scientists already knew that the Laurentide Ice Sheet had repeatedly grown and retreated during the roughly 2.6 million years since extensive continental glaciation began in North America.",
-    "Answering that question could reveal whether a new cycle of glaciation had begun much more recently than scientists previously believed. (A note on terminology: Technically, we are still living in an ice age-the Late Cenozoic Ice Age-which started about 34 million years ago.",
-    "The last glacial period ended about 11,700 years ago.) Piecing together the history of an ice sheet is particularly challenging when researchers are looking for evidence of its smallest extent and earliest stages of regrowth.",
-    "Since the Barnes Ice Cap began retreating in 1960, previously buried vegetation has gradually emerged from beneath the melting ice.",
-    "This technique measures carbon-14, a harmlessly radioactive form of carbon that living organisms absorb from the atmosphere.",
-    "Once an organism dies, its carbon-14 begins breaking down at a predictable rate.",
-    "\"If you do this enough times, you can actually develop a timeline of that ice margin systematically advancing over plants."
-   ],
-   "doi": [
-    "10.1126/science.aed3379"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Nicolás E. Young, Gifford H. Miller, Martha Raynolds, Helga Bueltmann, Scott J. Lehman, Jonathan H. Raberg, Kylie Seward, Simon L. Pendleton, John T. Andrews, Patrick J. Webber, Joerg M. Schaefer. Late Holocene reexpansion of the Laurentide Ice Sheet . Science , 2026; 394 (6822): 455 DOI: 10.1126/science.aed3379",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261123005350.htm"
-   ],
-   "format": "WEIGH",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 WEIGH",
-    "훅: surpris"
    ]
   },
   {
-   "title": "Peppermint oil significantly lowers blood pressure in just 20 days",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261123231553.htm",
-   "key": "https://sciencedaily.com/releases/2026/11/261123231553.htm",
-   "summary": "Peppermint oil may have a surprisingly powerful effect on blood pressure. In a randomized study of 40 adults, researchers found that taking small doses twice daily for 20 days lowered systolic blood pressure by an average of 8.5 mmHg. Those receiving a placebo experienced no significant improvement. The discovery points to a promising, low-cost natural approach to managing mildly elevated blood pressure.",
-   "date": "2026-11-25",
+   "title": "Popular brain-boosting supplement ingredient linked to shorter lifespan in men",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261130220504.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261130220504.htm",
+   "summary": "Higher levels of tyrosine, an amino acid found in protein-rich foods and popular brain-boosting supplements, may shorten men's lifespan by nearly one year. The surprising absence of a similar effect in women points to an overlooked biological difference in how men and women age.",
+   "date": "2026-12-03",
    "source": "ScienceDaily 전체",
-   "first_seen": "2026-11-26",
-   "text": "Peppermint oil, best known for its refreshing flavor and soothing effects on digestion, may also offer a surprising benefit for people with mildly elevated blood pressure. Researchers at the University of Lancashire found that consuming a small amount of peppermint oil each day for just 20 days significantly reduced systolic blood pressure (the top number in a blood pressure reading). Participants who received peppermint oil had systolic readings that were an average of 8.5 mmHg lower than those who received a placebo after accounting for their starting blood pressure. The findings, published in the journal PLOS One , suggest that peppermint oil could provide a simple, inexpensive, and well-tolerated way to help manage mildly elevated blood pressure. Lead author Dr. Jonnie Sinclair, Reader in Sport and Health Sciences, said: \"High blood pressure is one of the biggest causes of heart disease and death worldwide, and it costs a huge amount of money to treat. Although medicines are commonly used to treat it, it's not always clear how well they work in the long-term, and they can cause unwanted side effects.\" Peppermint naturally contains several biologically active compounds, including menthol, which gives the plant its distinctive cooling sensation, and flavonoids, a group of plant compounds known for their antioxidant properties. Peppermint also has anti-inflammatory and vasodilatory properties, meaning it may help blood vessels relax and widen. When blood vessels widen, blood can flow more easily, potentially reducing the pressure exerted against artery walls. These properties may help explain peppermint oil's effects on blood pressure, although the precise mechanisms require further investigation. To examine these potential benefits, researchers recruited 40 adults between the ages of 18 and 65 with elevated blood pressure or stage 1 hypertension, an early stage of high blood pressure. Participants were randomly assigned to one of two groups. One group consumed a total of 100 microliters of food-grade peppermint oil each day, equivalent to one-tenth of a milliliter, divided into two doses diluted in water. The other group received a peppermint-flavored placebo that contained none of the active peppermint oil compounds. After 20 days, average systolic blood pressure among participants taking peppermint oil fell from approximately 130 to 122 mmHg. Meanwhile, blood pressure remained virtually unchanged in the placebo group. Systolic blood pressure measures the force of blood against artery walls when the heart contracts. Persistently elevated readings can damage blood vessels over time and increase the risk of serious health problems, including heart attacks, strokes, and heart failure. Although systolic blood pressure was the primary focus of the study, researchers also examined body measurements, blood test results, diastolic blood pressure (the bottom number in a blood pressure reading), resting heart rate, mental well-being, and sleep quality. Dr. Sinclair added: \"Our findings were very positive and they have significant clinical implications, especially given arterial hypertension is the most common preventable risk factor for cardiometabolic disease and the greatest single risk factor for global mortality. \"Peppermint oil is low in calories and price so it's proved to be a very simple and cost-effective solution to potentially treat millions of people around the world.\" While the results are encouraging, the study involved a relatively small number of participants and lasted less than three weeks. Larger and longer clinical trials will be needed to determine whether the benefits persist over time and whether peppermint oil could complement existing blood pressure treatments. The researchers used peppermint oil specifically intended for human consumption. The findings should not be interpreted as a reason to replace prescribed blood pressure medications or ingest essential oils that are not formulated for oral use. Materials provided by University of Lancashire . Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
-   "facts": [
-    "Researchers at the University of Lancashire found that consuming a small amount of peppermint oil each day for just 20 days significantly reduced systolic blood pressure (the top number in a blood pressure reading).",
-    "Participants who received peppermint oil had systolic readings that were an average of 8.5 mmHg lower than those who received a placebo after accounting for their starting blood pressure.",
-    "To examine these potential benefits, researchers recruited 40 adults between the ages of 18 and 65 with elevated blood pressure or stage 1 hypertension, an early stage of high blood pressure.",
-    "One group consumed a total of 100 microliters of food-grade peppermint oil each day, equivalent to one-tenth of a milliliter, divided into two doses diluted in water.",
-    "After 20 days, average systolic blood pressure among participants taking peppermint oil fell from approximately 130 to 122 mmHg."
-   ],
-   "doi": [
-    "10.1371/journal.pone.0344538"
-   ],
-   "sample": [
-    "40 adults"
-   ],
-   "journal_ref": "Journal Reference : Jonathan Sinclair, Benjamin Sant, XuanYi Du, Gareth Shadwell, Stephanie Dillon, Bobbie Butters, Lindsay Bottoms. Effects of peppermint (Mentha x piperita L.) oil on cardiometabolic outcomes in patients with pre- and stage 1 hypertension: A placebo randomized controlled trial . PLOS One , 2026; 21 (4): e0344538 DOI: 10.1371/journal.pone.0344538",
-   "catch_extra": [],
+   "first_seen": "2026-12-03",
    "sources": [
     "ScienceDaily 전체"
    ],
    "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261123231553.htm"
+    "https://www.sciencedaily.com/releases/2026/11/261130220504.htm"
    ],
    "format": "DOSE",
-   "catch": [],
-   "score": 6,
+   "catch": [
+    "상관관계"
+   ],
+   "score": 7,
    "why": [
     "형식 DOSE",
-    "훅: surpris"
+    "훅: surpris",
+    "생활소재: supplement, brain"
+   ],
+   "text": "An amino acid widely used in dietary supplements to support focus and mental performance may have an unexpected connection to how long men live. Research involving more than 270,000 people has linked elevated blood levels of tyrosine to shorter male life expectancy, with genetic evidence suggesting a reduction in lifespan of nearly one year. Interestingly, researchers did not identify a statistically significant association in women. The findings, published in October 2025 in the journal Aging-US , offer a potentially overlooked clue to why women generally live longer than men. Subsequent research has also linked elevated tyrosine levels to poorer survival among heart attack patients, adding to growing scientific interest in the relationship between amino acid metabolism and human health. The original investigation, titled \"The role of phenylalanine and tyrosine in longevity: a cohort and Mendelian randomization study,\" was led by Jie V. Zhao, Yitang Sun, Junmeng Zhang, and Kaixiong Ye from the University of Hong Kong and the University of Georgia. The researchers set out to determine whether two closely related amino acids, phenylalanine and tyrosine, influence how long people live (lifespan). Amino acids are the molecular building blocks of proteins, but their functions extend far beyond building and maintaining muscle. They also participate in energy metabolism, hormone production, immune function, and communication between brain cells. Phenylalanine and tyrosine occur naturally in protein-rich foods, including meat, fish, eggs, dairy products, soy, and legumes. Both are also available as dietary supplements. However, their potential influence on human aging remains poorly understood. Phenylalanine is an essential amino acid, meaning the body cannot produce enough of it on its own and must obtain it through food. The body can convert phenylalanine into tyrosine, which is then used to manufacture several important chemical messengers. These include dopamine, which plays a central role in motivation, reward, movement, and cognitive function, as well as norepinephrine and epinephrine, also known as adrenaline. Tyrosine is also involved in the production of thyroid hormones, which help regulate metabolism. Because of its role in brain chemistry, L-tyrosine is frequently marketed as a supplement for improving concentration, alertness, and mental performance, particularly during periods of stress. To investigate whether these amino acids influence longevity, the researchers examined health and genetic information from 272,475 participants in the UK Biobank, a large biomedical database that allows scientists to investigate relationships between genetics, lifestyle, and disease. The team combined conventional observational research with a genetic technique known as Mendelian randomization. This approach uses naturally occurring genetic differences that influence biological characteristics to investigate whether a relationship is potentially causal rather than simply coincidental. Although elevated levels of both amino acids showed associations with mortality in parts of the initial analysis, tyrosine emerged as the more compelling candidate for a direct influence on longevity. After accounting for phenylalanine, the genetic analysis estimated that an increase of one standard deviation in tyrosine levels corresponded to approximately 0.91 fewer years of life in men. The equivalent result in women was smaller and did not reach statistical significance. The association persisted even after the researchers considered the close biological relationship between the two amino acids. \"Phenylalanine showed no association with lifespan in either men or women after controlling for tyrosine.\" Men also tend to have higher circulating tyrosine concentrations than women. The researchers suggest that this difference could contribute to the longstanding gap in life expectancy between the sexes, although further investigation is needed to establish whether tyrosine genuinely affects men and women differently. The biological mechanisms connecting elevated tyrosine levels with shorter lifespan are not yet fully understood. However, researchers have identified several possible explanations involving metabolic health and the body's response to stress. One potential connection involves insulin resistance, a condition in which cells become less responsive to insulin, the hormone that helps regulate blood sugar. Insulin resistance can develop years before type 2 diabetes becomes apparent and is associated with numerous chronic conditions that become more common with age. Elevated concentrations of certain amino acids, including tyrosine, have been associated with impaired metabolic health. However, it remains difficult to determine when these changes contribute to disease and when they reflect underlying metabolic disturbances. Another possibility involves tyrosine's role in producing neurotransmitters and hormones associated with the body's stress response. Differences in hormonal activity and amino acid metabolism between men and women could potentially influence the relationship between tyrosine and longevity. These explanations remain hypotheses, rather than established mechanisms. The UK Biobank findings are not the only evidence connecting elevated tyrosine levels with an increased risk of death. A separate study published in July 2025 in Frontiers in Endocrinology tracked 1,238 Chinese adults aged 60 and older over nine years. Researchers measured five different amino acids to investigate whether their concentrations could help predict mortality. Participants in the highest quarter of tyrosine concentrations had approximately 2.18 times the risk of death from any cause compared with those in the lowest quarter after accounting for other factors. Of the five amino acids investigated, tyrosine was the only one individually associated with overall mortality in the preliminary analysis. The researchers suggested that measuring tyrosine might eventually help identify older adults at elevated risk of death. However, the relatively small number of deaths recorded during the study means the findings require further confirmation. More recently, a May 2026 study published in Nutrition & Metabolism examined amino acid concentrations in 724 patients hospitalized in Germany following a serious type of heart attack. Higher blood concentrations of tyrosine and four other amino acids were associated with greater odds of dying within 28 days of hospitalization. The researchers suggested that these changes might reflect disruptions in energy metabolism and the intense physiological stress experienced during a heart attack. Their findings also highlight the potential value of measuring circulating amino acids to help identify patients at greater risk of complications. Although these studies reinforce scientific interest in tyrosine as a marker of health and mortality, they do not establish that elevated tyrosine directly causes premature death or independently confirm its estimated effect on male lifespan. The potential relationship between tyrosine and longevity raises questions about the long-term use of supplements containing this amino acid. However, an important distinction is that the UK Biobank investigation focused on tyrosine concentrations in the blood and genetic factors influencing those concentrations, not on the effects of taking L-tyrosine supplements. Blood amino acid levels are influenced by numerous factors, including diet, genetics, metabolic activity, and the body's ability to process and utilize nutrients. Consequently, consuming more tyrosine does not necessarily produce the same biological effects as having persistently elevated circulating levels. The research therefore does not demonstrate that taking tyrosine supplements or eating foods rich in tyrosine will shorten a person's life. It also does not establish a harmful supplement dose or a blood concentration at wh",
+   "doi": [
+    "10.1186/s12986-026-01139-8",
+    "10.18632/aging.206326",
+    "10.3389/fendo.2025.1552752"
+   ],
+   "journal_ref": "Journal References : Jie V. Zhao, Yitang Sun, Junmeng Zhang, Kaixiong Ye. The role of phenylalanine and tyrosine in longevity: a cohort and Mendelian randomization study . Aging , 2025; 17 (10): 2500 DOI: 10.18632/aging.206326 Yuhong Dai, Yong Zhang, Yue Zhang, Haoran Zheng, Ling Xiang, Liang Cheng, Xiaoqing Wang, Jie Zhang, Hairong Hao, De Huai, Wen Hu. Serum tyrosine increases all-cause mortalit",
+   "facts": [
+    "Research involving more than 270,000 people has linked elevated blood levels of tyrosine to shorter male life expectancy, with genetic evidence suggesting a reduction in lifespan of nearly one year.",
+    "The findings, published in October 2025 in the journal Aging-US , offer a potentially overlooked clue to why women generally live longer than men.",
+    "To investigate whether these amino acids influence longevity, the researchers examined health and genetic information from 272,475 participants in the UK Biobank, a large biomedical database that allows scientists to investigate relationships between genetics, lifestyle, and disease.",
+    "After accounting for phenylalanine, the genetic analysis estimated that an increase of one standard deviation in tyrosine levels corresponded to approximately 0.91 fewer years of life in men.",
+    "Insulin resistance can develop years before type 2 diabetes becomes apparent and is associated with numerous chronic conditions that become more common with age.",
+    "A separate study published in July 2025 in Frontiers in Endocrinology tracked 1,238 Chinese adults aged 60 and older over nine years.",
+    "Participants in the highest quarter of tyrosine concentrations had approximately 2.18 times the risk of death from any cause compared with those in the lowest quarter after accounting for other factors.",
+    "More recently, a May 2026 study published in Nutrition & Metabolism examined amino acid concentrations in 724 patients hospitalized in Germany following a serious type of heart attack.",
+    "Higher blood concentrations of tyrosine and four other amino acids were associated with greater odds of dying within 28 days of hospitalization."
+   ],
+   "sample": [
+    "270,000 people",
+    "272,475 participants",
+    "724 patients"
+   ]
+  },
+  {
+   "title": "A nutrient found in red meat and fitness supplements may fuel inflammation",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261130004239.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261130004239.htm",
+   "summary": "Yale researchers have discovered that L-carnitine, a nutrient abundant in red meat and popular fitness supplements, can unexpectedly amplify inflammation. In mice experiencing sepsis-like inflammation, the molecule activated an immune alarm system that worsened outcomes and increased mortality. The discovery could open new avenues for treating sepsis and understanding several chronic inflammatory diseases.",
+   "date": "2026-12-03",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-03",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261130004239.htm"
+   ],
+   "format": "DOSE",
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 7,
+   "why": [
+    "형식 DOSE",
+    "훅: unexpected",
+    "생활소재: supplement, mice"
+   ],
+   "text": "A nutrient abundant in red meat and widely used in fitness supplements may have a previously unrecognized effect on the immune system. In a study published in Cell , Yale scientists uncovered a biological mechanism through which L-carnitine can intensify inflammation under certain conditions. L-carnitine is naturally produced by the body and is particularly abundant in skeletal muscle. It plays an important role in converting fat into usable energy, explains Eric Elliott, MD, PhD, assistant professor of medicine (infectious diseases) at Yale School of Medicine (YSM) and lead author of the study. \"L-carnitine helps transport fats into mitochondria so they can be broken down for energy,\" Elliott says. \"In simpler terms, it has become synonymous with fat burning, which is why it has also gained prominence as an exercise and weight-loss supplement.\" The scientists stumbled upon L-carnitine's inflammatory effects while examining how the body's metabolism changes during sepsis. This potentially fatal medical condition occurs when the immune response to an infection becomes dysregulated, damaging the body's own tissues and organs. \"Sepsis is incredibly challenging,\" Elliott says. \"Patients with sepsis can become critically ill, and among patients with sepsis treated in intensive care units, some studies report mortality rates approaching 40%.\" In many cases, the damage associated with sepsis stems not simply from the body's failure to fight off an infection, but from an excessive or poorly controlled inflammatory response, Elliott explains. To investigate these processes, the scientists administered lipopolysaccharide (LPS) to mice. This bacterial component is commonly used in laboratory experiments to reproduce the inflammatory response associated with sepsis. After exposure, the animals experienced a considerable drop in circulating L-carnitine levels. The team initially suspected that restoring those levels might help the animals recover. Instead, the experiment produced the opposite result. \"We predicted giving carnitine back to these animals might improve their outcomes, but they actually did much worse,\" Elliott says. \"That told us the reduction in carnitine was an adaptive response.\" Intrigued by the unexpected results, the researchers set out to uncover why restoring L-carnitine had such detrimental effects. Through experiments involving both mouse and human immune cells, they discovered that the molecule activated a cellular defense mechanism known as the pyrin inflammasome. Inflammasomes function much like microscopic alarm systems, helping immune cells recognize potential threats and initiate inflammatory responses. The activation of the pyrin inflammasome by L-carnitine triggered a chain of events involving an inflammatory signaling molecule called IL-17. This response increased the death rate among the mice. The discovery could provide a valuable new avenue for developing sepsis treatments, particularly given the limited therapeutic progress made against the condition. \"We have made frustratingly little progress in improving sepsis treatment beyond learning how to better deliver fluids, antibiotics, and medications that support blood pressure,\" Elliott says. IL-17 has emerged as a particularly interesting potential therapeutic target. \"What was particularly striking was how detrimental IL-17 was in this model,\" Elliott says. The researchers hope to investigate whether interfering with IL-17 activity could improve outcomes for certain patients with sepsis. Additional studies will be necessary to establish whether such an approach would be effective in humans. The implications of the discovery could extend well beyond sepsis. According to Andrew Wang, MD, PhD, associate professor of medicine (rheumatology, allergy & immunology) and of immunobiology at YSM and senior author of the study, the newly identified mechanism raises important questions about the role of muscle in a range of inflammatory disorders. \"There is tantalizing genetic evidence that the pathway we uncovered could be contributing to inflammation in a variety of diseases, particularly diseases in which muscle involvement has perhaps been thought to be a casualty of the disease rather than a potential driver,\" Wang says. The researchers uncovered evidence supporting this possibility while studying rhabdomyolysis. This serious medical condition involves the rapid breakdown of damaged skeletal muscle, causing substances normally contained within muscle cells to spill into the bloodstream. In severe cases, this process can lead to acute kidney injury. Experiments using a mouse model of rhabdomyolysis showed that the transport of L-carnitine and subsequent activation of the pyrin inflammasome helped drive inflammation. The results suggest that when injured muscles release L-carnitine, immune cells may recognize the molecule as a signal of tissue damage and respond accordingly. The same biological mechanism could potentially be involved in chronic inflammatory conditions, including cardiovascular disease, inflammatory bowel disease, and cancer. However, scientists have yet to establish whether the pathway plays a meaningful role in these diseases. Does Red Meat or L-Carnitine Supplementation Cause Inflammation? The discovery also raises intriguing questions about how L-carnitine obtained through food or supplements might interact with the immune system. For people who follow a typical diet that includes both plant and animal foods, dietary sources account for most of their L-carnitine. Vegetarians and vegans generally synthesize more of the molecule within their bodies but tend to have lower overall levels. Elliott cautions against drawing broad dietary conclusions from the findings. The experiments focused on isolated L-carnitine rather than red meat or dietary supplements. Importantly, the researchers did not demonstrate that consuming these products causes inflammation. \"We did not study red meat as a whole, and carnitine by itself did not induce inflammation,\" Elliott says. \"A substantial background of inflammation was required, and we do not yet know what inflammatory context might produce this effect in people. We cannot say that carnitine supplementation or heavy red meat consumption is always harmful. It is probably safe most of the time, but there may be specific circumstances in which it becomes a problem.\" The Yale team ultimately hopes to gain a clearer understanding of how specific molecules in food interact with the body's existing biological conditions, including a person's overall health and levels of inflammation. Such research could help explain why the effects of individual nutrients may vary depending on a person's health at the time of consumption. Rather than classifying foods as universally beneficial or harmful, scientists could eventually develop a more detailed understanding of how dietary components behave under different physiological circumstances. \"Food science currently exists in the realm of phenomenology,\" Wang says. \"I think that a deep understanding of all the elements that make up food, akin to a periodic table, will be required to understand what makes a 'good' or 'bad' diet for a particular individual in a particular health state.\" The research reported in this news article was supported by the National Institutes of Health (awards T32AI007517, K08AI196242, T32HL007974, U01TR001863, R01AI162645, R01AR080104, R01AI193160, F31NS130957, R01AG073969, R01AG076782, P01AG051459, U54AG079759, R01AI175101, R01AI177233) and Yale University. The content is solely the responsibility of the authors and does not necessarily represent the official views of the NIH. Additional support was provided by Food Allergy Science Initiative, Pew Biomedical Scholars, Herbert W. Hoover Foundation, Smith Family Foundation, Charles Hood Family Foundation, Colton Center for Autoimmunity at Yale, Chan Zuckerberg Institute, and Knights of Columbus. Materials provided by Yale Schoo",
+   "doi": [
+    "10.1016/j.cell.2026.09.015"
+   ],
+   "journal_ref": "Journal Reference : Eric I. Elliott, Tomomi M. Yoshida, Susana C.B.R. Nakandakari, Scott Pope, Cuiling Zhang, Timothy Nottoli, Jae Jin Chae, Daniel L. Kastner, Richard A. Flavell, Vishwa Deep Dixit, Vijay A. Rathinam, Fayyaz S. Sutterwala, Andrew Wang. The pyrin inflammasome senses OCTN2-mediated uptake of extracellular ʟ-carnitine from muscle injury or ingestion . Cell , 2026; DOI: 10.1016/j.cell",
+   "facts": [
+    "\"Patients with sepsis can become critically ill, and among patients with sepsis treated in intensive care units, some studies report mortality rates approaching 40%.\" In many cases, the damage associated with sepsis stems not simply from the body's failure to fight off an infection, but from an excessive or poorly controlled inflammatory response, Elliott explains.",
+    "The activation of the pyrin inflammasome by L-carnitine triggered a chain of events involving an inflammatory signaling molecule called IL-17.",
+    "IL-17 has emerged as a particularly interesting potential therapeutic target.",
+    "\"What was particularly striking was how detrimental IL-17 was in this model,\" Elliott says.",
+    "The researchers hope to investigate whether interfering with IL-17 activity could improve outcomes for certain patients with sepsis."
+   ],
+   "sample": []
+  },
+  {
+   "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261129014730.htm",
+   "summary": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions.",
+   "date": "2026-12-03",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-03",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261129014730.htm"
+   ],
+   "format": "PRESS",
+   "catch": [],
+   "score": 7,
+   "why": [
+    "형식 PRESS",
+    "훅: surpris, mystery"
+   ],
+   "text": "Nitrogen makes up roughly 78% of Earth's atmosphere and is one of the most familiar elements in nature. Its molecules consist of just two nitrogen atoms joined by a strong chemical bond. Yet despite this seemingly simple arrangement, nitrogen can exhibit remarkably complex behavior when subjected to extreme pressures and temperatures. For more than half a century, scientists have debated the precise crystal structure of a form of solid nitrogen known as gamma nitrogen, or γ-N 2 . Despite decades of experimental and theoretical research, the way its molecules are arranged remained unresolved. Now, an international research team led by Professor Xiaodi Liu of the Hefei Institute of Solid State Physics, part of the Hefei Institutes of Physical Science of the Chinese Academy of Sciences, has determined the elusive structure. In collaboration with researchers from the University of Edinburgh and other international institutions, the team combined experiments under high pressure with advanced theoretical calculations. The findings were published in the journal Matter and Radiation at Extremes . Although nitrogen is typically encountered as a gas, it can become a liquid or solid under appropriate temperature and pressure conditions. Solid nitrogen can also exist in several distinct crystalline forms, known as phases. Each phase is characterized by a particular arrangement of molecules or atoms. Changes in temperature and pressure can cause nitrogen molecules to reorganize, producing different crystal structures with distinct physical properties. Scientists identify many of these phases using letters from the Greek alphabet. The researchers discovered that gamma nitrogen remains stable across a considerably broader range of temperatures and pressures than previously believed. Its stability range also overlaps with those of several other molecular phases of nitrogen, highlighting the complexity of its behavior under extreme conditions. To determine how nitrogen molecules are arranged within the gamma phase, the researchers employed several complementary experimental techniques under high pressure. One of these, synchrotron X-ray diffraction, uses exceptionally bright beams of X-rays to reveal the internal structure of crystalline materials. The team also used Raman and infrared spectroscopy, techniques that provide information about molecular vibrations by examining how materials interact with light. These experiments were complemented by first-principles calculations based on density functional theory, a computational approach grounded in quantum mechanics that allows scientists to predict the properties and behavior of materials. Together, the results revealed that γ-N 2 has a monoclinic crystal structure. In this type of structure, the basic geometric building block of the crystal has three axes of different lengths, with one angle that differs from 90 degrees. The researchers also established that each unit cell, the smallest repeating structural building block of a crystal, contains two nitrogen molecules. Repetition of this arrangement throughout the material produces its overall crystalline structure. The investigation also uncovered a close structural relationship between gamma nitrogen and another molecular phase known as theta nitrogen, or θ-N 2 . This similarity helps explain why the two phases produce nearly identical Raman spectroscopy signals. These signals act as molecular fingerprints, providing clues about how molecules vibrate and interact with their surroundings. Interestingly, the researchers observed an unusual vibrational resonance effect in both phases that appears to arise from interactions between nitrogen molecules containing different isotopes. Isotopes are versions of the same chemical element that contain identical numbers of protons but different numbers of neutrons. The two naturally occurring stable isotopes of nitrogen, nitrogen-14 and nitrogen-15, have slightly different masses. These differences influence the frequencies at which molecules vibrate, and interactions between their vibrational modes can produce distinctive spectroscopic features. Determining how materials behave under intense pressure is an important area of physics. Extreme conditions can alter the arrangement of atoms and molecules, sometimes giving familiar substances unexpected structures and properties. Nitrogen is particularly interesting because of its relatively simple molecular composition and the remarkable variety of phases it can form. By resolving a structural puzzle that has persisted for more than 50 years, the new research provides a clearer picture of gamma nitrogen and its relationship to other crystalline phases. According to the researchers, the findings also advance our broader understanding of how nitrogen behaves under extreme conditions. Materials provided by Hefei Institutes of Physical Science, Chinese Academy of Sciences . Note: Content may be edited for style and length. Stanford Scientists Discover a Material That Could Revolutionize Computer Chips NASA’s Largest Deep-Space Spacecraft Is About To Slingshot Past Earth Scientists Uncover Recipe for One of the World’s Most Important Cancer Drugs Scientists Are Uncovering the Hidden Origins of Rheumatoid Arthritis",
+   "doi": [
+    "10.1063/5.0315313"
+   ],
+   "journal_ref": "Journal Reference : Jinwei Yan, Hai-An Xu, Pu Wang, Lewis J. Conway, Wan Xu, Chuansheng Hu, Zeming Qi, Xiao-Di Liu, Eugene Gregoryanz. Revisiting the structural and optical properties of γ-N2 . Matter and Radiation at Extremes , 2026; 11 (4) DOI: 10.1063/5.0315313",
+   "facts": [
+    "Nitrogen makes up roughly 78% of Earth's atmosphere and is one of the most familiar elements in nature.",
+    "For more than half a century, scientists have debated the precise crystal structure of a form of solid nitrogen known as gamma nitrogen, or γ-N 2 .",
+    "Together, the results revealed that γ-N 2 has a monoclinic crystal structure.",
+    "In this type of structure, the basic geometric building block of the crystal has three axes of different lengths, with one angle that differs from 90 degrees.",
+    "The investigation also uncovered a close structural relationship between gamma nitrogen and another molecular phase known as theta nitrogen, or θ-N 2 .",
+    "The two naturally occurring stable isotopes of nitrogen, nitrogen-14 and nitrogen-15, have slightly different masses.",
+    "By resolving a structural puzzle that has persisted for more than 50 years, the new research provides a clearer picture of gamma nitrogen and its relationship to other crystalline phases."
+   ],
+   "sample": []
+  },
+  {
+   "title": "This common treatment for achilles tendon pain is no better than a placebo",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128193131.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261128193131.htm",
+   "summary": "A new clinical trial suggests that popular injections for persistent Achilles tendon pain may offer far less benefit than previously hoped. Researchers found no meaningful improvement in pain or disability compared with a placebo treatment after one year. Although corticosteroid injections provided some short-term relief, the benefits did not last.",
+   "date": "2026-12-02",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-03",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261128193131.htm"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 7,
+   "why": [
+    "형식 SCALE",
+    "훅: did not"
+   ],
+   "text": "A commonly used injection treatment for Achilles tendinopathy offers no meaningful long-term clinical benefit over a placebo (sham) procedure, according to a clinical trial published in The BMJ . The condition causes pain, stiffness, and swelling in the Achilles tendon. Researchers found that high-volume injections, which involve delivering saline, a local anesthetic, and sometimes a low dose of corticosteroid around the Achilles tendon, were no more effective than sham injections at reducing pain and disability after 12 months. The findings do not support the routine use of these treatments. Achilles tendinopathy is a major cause of persistent lower limb pain, affecting approximately 6% of people at some point in their lives. It can interfere with everyday activities, including walking. Although exercise-based rehabilitation is recommended, up to 44% of patients fail to recover, prompting many to explore alternative treatments such as injections. Previous research suggests that injections containing corticosteroids may temporarily relieve symptoms. However, uncertainty has remained about the long-term clinical benefits and cost-effectiveness of high-volume injections, both with and without corticosteroids. To investigate these questions, researchers recruited 192 adults (mean age 49; 55% male) with tendinopathy affecting the middle portion of the Achilles tendon. Participants were enrolled through a radiology clinic in Melbourne, Australia, between December 2019 and July 2022. The researchers randomly allocated participants to one of three treatment groups: sham injection (64), high-volume injection without corticosteroid (63), or high-volume injection with corticosteroid (65). Regardless of their assigned treatment, all participants followed the same exercise program and received identical educational guidance and recommendations for modifying their physical activities. The researchers primarily assessed participants' reported pain and disability after 52 weeks using the Victoria Institute of Sport Assessment-Achilles (VISA_A) scale (0-100, where 100 is no pain or disability). They also evaluated the cost per quality-adjusted life-year (QALY), a measure that accounts for both the length and quality of a person's life. When the study began, participants experienced moderate to severe pain and disability (mean VISA-A score 48.7). They had been living with symptoms for a median of two years. After 12 months, VISA-A scores were available for 181 of the 192 participants (94%). The results revealed no clear differences between the sham treatment and either type of high-volume injection. Neither active injection treatment demonstrated a clear advantage over the other at this point. Injections without corticosteroids failed to provide benefits beyond those of the sham treatment at any stage of the trial. Those containing corticosteroids produced modest improvements compared with the sham procedure at six weeks. However, at 26 weeks, participants who received corticosteroids had worse outcomes than those who received high-volume injections without them. Although corticosteroid-containing high-volume injections were more effective (QALYs gained) and less expensive than the sham treatment, the overall clinical results do not justify their routine use. Researchers recorded no serious adverse events associated with the trial. The study had several limitations. Most participants were recruited through social media, which could limit how broadly the findings apply to other patient populations. The researchers were also unable to prevent those administering the injections from knowing which treatment they were providing. Additionally, some observed effects may have resulted from chance rather than genuine differences between treatments. Nevertheless, the authors say the evidence \"should prompt clinicians to reconsider the rationale for using these injections in people with Achilles tendinopathy.\" In an accompanying editorial, John Orchard of the University of Sydney explains that corticosteroids are neither universally beneficial nor inherently harmful. Their use should be restricted to appropriate circumstances (where short-term needs predominate over longer-term needs). Importantly, Orchard emphasizes that patients should never be led to believe that corticosteroid injections will repair or cure tendinopathy. \"All clinicians recommending or performing corticosteroid injections for tendinopathy need to understand this trade-off and make every effort to explain the broader overview to the patient as part of the informed consent process,\" he concludes. Materials provided by BMJ Group . Note: Content may be edited for style and length. Stanford Scientists Discover a Material That Could Revolutionize Computer Chips NASA’s Largest Deep-Space Spacecraft Is About To Slingshot Past Earth Scientists Uncover Recipe for One of the World’s Most Important Cancer Drugs Scientists Are Uncovering the Hidden Origins of Rheumatoid Arthritis",
+   "doi": [
+    "10.1136/bmj-2026-100807"
+   ],
+   "journal_ref": "Journal Reference : Peter Malliaras, David Connell, Anders Ploug Boesen, Rebecca S Kearney, Hylton B Menz, Dylan Morrissey, Shannon E Munteanu, Karin Gravare Silbernagel, Martin Underwood, Andrew Forbes, Terry P Haines. Efficacy and cost effectiveness of high volume injections with and without corticosteroid compared with sham for midportion Achilles tendinopathy (Inject trial): randomised control",
+   "facts": [
+    "Researchers found that high-volume injections, which involve delivering saline, a local anesthetic, and sometimes a low dose of corticosteroid around the Achilles tendon, were no more effective than sham injections at reducing pain and disability after 12 months.",
+    "Achilles tendinopathy is a major cause of persistent lower limb pain, affecting approximately 6% of people at some point in their lives.",
+    "Although exercise-based rehabilitation is recommended, up to 44% of patients fail to recover, prompting many to explore alternative treatments such as injections.",
+    "To investigate these questions, researchers recruited 192 adults (mean age 49; 55% male) with tendinopathy affecting the middle portion of the Achilles tendon.",
+    "Participants were enrolled through a radiology clinic in Melbourne, Australia, between December 2019 and July 2022.",
+    "The researchers randomly allocated participants to one of three treatment groups: sham injection (64), high-volume injection without corticosteroid (63), or high-volume injection with corticosteroid (65).",
+    "The researchers primarily assessed participants' reported pain and disability after 52 weeks using the Victoria Institute of Sport Assessment-Achilles (VISA_A) scale (0-100, where 100 is no pain or disability).",
+    "When the study began, participants experienced moderate to severe pain and disability (mean VISA-A score 48.7).",
+    "After 12 months, VISA-A scores were available for 181 of the 192 participants (94%).",
+    "However, at 26 weeks, participants who received corticosteroids had worse outcomes than those who received high-volume injections without them."
+   ],
+   "sample": [
+    "192 adults",
+    "192 participants"
    ]
   },
   {
@@ -492,83 +658,6 @@
     "형식 CUT",
     "생활소재: alzheimer, brain"
    ]
-  },
-  {
-   "title": "World’s largest trial of robotic knee replacement reveals surprising results",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261124055904.htm",
-   "key": "https://sciencedaily.com/releases/2026/11/261124055904.htm",
-   "summary": "Robot-assisted knee replacement surgery offers greater surgical precision, but a landmark clinical trial has revealed a surprising limitation. Despite the advanced technology, patients experienced no meaningful improvements in pain, mobility, or recovery compared with conventional surgery after one year.",
-   "date": "2026-11-26",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-11-26",
-   "text": "Robotic technology can help surgeons perform knee replacement operations with greater precision, but that accuracy does not necessarily translate into better results for patients. The RACER-Knee trial, the world's largest clinical study of its kind, found that patients who underwent robot-assisted knee replacement experienced similar levels of pain, mobility, and recovery to those who received conventional surgery. The findings provide important evidence about the use of robotics in health care and highlight where future technological developments and research could make a difference. Coordinated by the University of Warwick and University Hospitals Coventry and Warwickshire (UHCW) NHS Trust, the trial was published in The Lancet , the world's oldest and one of its best-known general medical journals. Robotic technology is becoming increasingly common in knee replacement surgery around the world. It is now used in 6% of procedures in the UK, 16% in the US, and 42% in Australia. The technology is designed to help surgeons position artificial knee joints more accurately and customize procedures to suit each patient's anatomy. The UK-wide RACER-Knee trial was funded by the National Institute for Health and Care Research (NIHR) in partnership with Stryker, the manufacturer of the robotic equipment evaluated in the study. The Warwick Clinical Trials Unit, UHCW NHS Trust, and the Royal Orthopaedic Hospital in Birmingham led the research. It represents the world's largest double-blinded, randomized controlled trial comparing traditional total knee replacement with procedures performed using the Stryker Mako robotic system, the most widely used system of its kind worldwide. Twelve months after surgery, patients in both groups reported comparable recovery, mobility, and pain levels. Although the robotic system enabled surgeons to operate with greater precision, patients did not experience measurable improvements in their overall outcomes during the first year. The researchers also found no increased risk of serious adverse events associated with robotic assistance, suggesting that it was as safe as conventional surgery. The trial was jointly led by two chief investigators in the UK. Professor Andrew Metcalfe, of Warwick Medical School at the University of Warwick and a consultant orthopedic surgeon at UHCW NHS Trust, said: \"We are delighted to have completed this world-leading randomized trial of an exciting technology that is now being used globally and at scale. It is an important step in the process of innovation and will stimulate lots more high-quality studies. We are very grateful for the support of the many patients who took part which is so important, but also the NIHR and Stryker for working so well together to support this critical study. Technology such as this could really help the care we give for patients, but for robotic-assisted knee replacements, there is still work to do before we see benefits such as less pain or better movement.\" Professor Edward Davis, a consultant orthopedic surgeon at The Royal Orthopaedic Hospital NHS Foundation Trust and honorary professor at the University of Birmingham, said: \"The trial demonstrates robotic-arm-assistance allows for higher precision, and in theory the system should allow surgeons to customize the procedure according to a patient's anatomy. These results are by no means a condemnation of the robotic systems, but more understanding of the ideal position for a knee replacement and personalization for each patient is needed. We'll then be able to truly take advantage of the advanced precision of robotic systems.\" Professor Anthony Gordon, director of the NIHR Health Technology Assessment (HTA) Programme, said: \"Innovation in healthcare depends on evaluating promising technologies rigorously and at scale. While this study shows robotic-assisted knee replacement is not yet improving patient outcomes, it highlights opportunities to refine these technologies and harness their precision to deliver better care in the future. The NIHR continues to fund robust studies, such as RACER, ensuring we learn how to deliver the latest technologies most effectively within the NHS.\" Total knee replacement is among the most frequently performed elective surgical procedures worldwide for people with knee arthritis. During traditional surgery, orthopedic surgeons use standard surgical instruments and rely on their training and experience to position the artificial joint. Robotic technology offers an alternative approach in which the surgeon controls a robotic arm during the operation. The system helps position surgical instruments with exceptional accuracy and allows surgeons to adjust the angles and depths of their cuts with greater flexibility. These capabilities make it possible to customize procedures to individual anatomy in ways that are not achievable with conventional techniques. The study involved 339 patients treated by 33 surgeons at 10 hospitals across the UK. Despite the potential advantages of robotic technology, researchers found no meaningful difference between the two groups in the trial's primary outcome measure, the Forgotten Joint Score, one year after surgery. This assessment measures how conscious patients are of their artificial joint while carrying out everyday activities. Ideally, a successful knee replacement allows patients to go about their daily lives without frequently noticing the artificial joint. Patients achieved similar scores regardless of which surgical technique was used. Other measures also showed comparable results. These included walking ability, pain during hospitalization, pain during the first three months of recovery and at 12 months, and the likelihood of requiring another operation. Researchers plan to monitor participants for ten years to determine whether differences between the two surgical approaches emerge over a longer period. One particularly important question is whether robotic assistance reduces the number of patients who eventually need additional knee surgery. Operations performed with robotic assistance required additional time (on average 10.5 minutes) and cost approximately £950 more per procedure. Although the robotic system improved surgical precision, it was not associated with a higher risk of serious adverse events, indicating that the procedure appeared to be as safe as traditional knee replacement. However, when assessed against current NHS spending thresholds, the robotic technology evaluated in the trial was not considered cost-effective during the first year following surgery. The researchers believe that robotic technology could become more valuable if surgeons learn how to use its enhanced precision to better accommodate differences in individual patients' anatomy. Determining the ideal placement of an artificial knee joint for each patient could eventually allow surgeons to turn greater technical accuracy into meaningful improvements in recovery, pain relief, and mobility. Achieving those benefits will require further technological development and additional research, making personalized robotic surgery a promising area for future investigation. The findings of the RACER-Knee trial were published in The Lancet . The research was organized by University Hospitals Coventry and Warwickshire NHS Trust and the University of Warwick. Funding was provided by the UK NHS research organization, the National Institute for Health Research, through its Health Technology Assessment Programme (NIHR128768). Stryker, the company that manufactures the robotic system, covered the additional expenses associated with performing robotic surgery during the trial. The company did not participate in analyzing or interpreting the study results. Materials provided by University of Warwick . Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Uni",
-   "facts": [
-    "It is now used in 6% of procedures in the UK, 16% in the US, and 42% in Australia.",
-    "It represents the world's largest double-blinded, randomized controlled trial comparing traditional total knee replacement with procedures performed using the Stryker Mako robotic system, the most widely used system of its kind worldwide.",
-    "The study involved 339 patients treated by 33 surgeons at 10 hospitals across the UK.",
-    "These included walking ability, pain during hospitalization, pain during the first three months of recovery and at 12 months, and the likelihood of requiring another operation.",
-    "Operations performed with robotic assistance required additional time (on average 10.5 minutes) and cost approximately £950 more per procedure.",
-    "Funding was provided by the UK NHS research organization, the National Institute for Health Research, through its Health Technology Assessment Programme (NIHR128768)."
-   ],
-   "doi": [
-    "10.1016/S0140-6736"
-   ],
-   "sample": [
-    "339 patients"
-   ],
-   "journal_ref": "Journal Reference : Helen Parsons, Andrew Metcalfe, James Griffin, Chetan Khatri, Helen Bradley, Mark Blyth, Nicholas Clement, Nirvana Croft, David Deehan, David Ellard, Samual Frempong, Nicholas Grant, Fares Haddad, Charles Hutchinson, James Mason, Hema Mistry, Seyran Naghdi, Chloe Scott, Toby Smith, John Skinner, Andrew Toms, Sophie Rees, Bryan Riemer, Martin Underwood, Edward Davis, David Beard",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261124055904.htm"
-   ],
-   "format": "SCALE",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 SCALE",
-    "훅: surpris"
-   ]
-  },
-  {
-   "title": "Astronomers may have discovered a black hole born before the first stars",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261122060346.htm",
-   "key": "https://sciencedaily.com/releases/2026/11/261122060346.htm",
-   "summary": "A mysterious object named Phoebe, detected when it briefly magnified a distant star, could be a primordial black hole formed just after the Big Bang. With an estimated mass only three times that of the Moon, it may be a 13-billion-year-old cosmic relic that offers new clues to the mystery of dark matter.",
-   "date": "2026-11-26",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-11-26",
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261122060346.htm"
-   ],
-   "format": "WEIGH",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 WEIGH",
-    "훅: mystery"
-   ],
-   "text": "On December 18, 2019, astronomers recorded something unusual happening to a star in the Large Magellanic Cloud, a satellite galaxy of the Milky Way. For approximately one hour, the star gradually grew brighter before fading back to its usual appearance. The change was smooth and symmetrical, with no sudden explosion or flare. It looked as though an invisible object had moved between Earth and the star, bending its light in our direction. Afterward, the star returned to normal and showed no further changes in brightness. Researchers have named the mysterious object Phoebe, but its true identity remains unknown. The event appears to be an example of gravitational microlensing, a phenomenon predicted by Einstein's general theory of relativity. When a compact object with sufficient mass passes in front of a distant star, its gravity bends the star's light and temporarily magnifies its brightness. This produces a recognizable pattern that differs from the changes caused by variable stars, stellar flares, or passing asteroids. Astronomers at Swinburne University in Melbourne identified the signal while examining observations from a survey that frequently monitored stars in the Large Magellanic Cloud. The distinctive pattern convinced the team that they had detected a genuine gravitational microlensing event. What remained uncertain was the nature of the invisible object responsible. Researchers have identified three potential explanations for Phoebe. One possibility is a rogue planet that was expelled from its original solar system and now travels alone through the Milky Way. Another is a similar wandering planet located within the Large Magellanic Cloud. If the second explanation proves correct, Phoebe would become the first planet discovered through gravitational microlensing beyond our galaxy. The third possibility is far more extraordinary. Phoebe could be a primordial black hole, an ancient object that formed in the earliest moments of the universe. Unlike ordinary black holes, which develop when massive stars collapse, primordial black holes could have emerged from extremely dense regions of space during the first fractions of a second after the Big Bang. Such objects would have formed long before the first stars appeared. The unusually short duration of the brightening provides an important clue about Phoebe's mass. Gravitational microlensing events depend partly on how massive the intervening object is. Generally, lighter objects produce shorter events, although their speed and position also influence how long the magnification lasts. Phoebe's signal lasted approximately 60 minutes, placing it near the detection limit of current astronomical surveys. Using the observed duration and their models of the event, researchers estimated that the object has a mass roughly three times that of the Moon. That would make it considerably less massive than any planet in our solar system and far too small to be a conventional black hole formed by a collapsing star. Black holes produced through stellar collapse typically have masses of at least about five times that of the Sun. Phoebe's estimated mass falls enormously below that threshold. If the mysterious object really is a black hole, its tiny mass would point toward a primordial origin rather than the death of a star. Could Phoebe Be a Primordial Black Hole Linked to Dark Matter? To investigate where Phoebe might belong, the researchers compared the likelihood that the object originated from different populations. These included stars in the Milky Way, stars in the Large Magellanic Cloud, and objects associated with the surrounding dark matter halo. The results strongly favored the dark matter halo. According to the team's calculations, Phoebe is approximately 100,000 times more likely to belong to this population than to one associated with ordinary stellar matter. This enormous difference makes a potential connection to dark matter particularly intriguing, although it does not establish that Phoebe is a primordial black hole. If the primordial black hole interpretation is correct, Phoebe could be among the oldest objects ever detected. It may have formed before the first atoms and stars existed, when the universe was still experiencing the extreme conditions that followed the Big Bang. For roughly 13 billion years, such an object could have traveled unseen through space, leaving almost no trace of its existence. Then, on a single night in December 2019, its gravity may have briefly magnified the light of a distant star, offering astronomers a remarkable glimpse of something born near the very beginning of the universe. Materials provided by Universe Today . Original written by Mark Thompson. Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
-   "doi": [
-    "10.48550/arXiv.2605.19375"
-   ],
-   "journal_ref": "Journal Reference : Renee Key, Edward N. Taylor, Ken C. Freeman, Jeremy Mould, Abhijit Saha, Anais Möller, Timothy M. C. Abbott, Alan R. Duffy. AMPM II. A Lunar-Mass Primordial Black Hole Microlensing Candidate in the Milky Way Halo . arXiv , 19 May 2026 DOI: 10.48550/arXiv.2605.19375",
-   "facts": [
-    "On December 18, 2019, astronomers recorded something unusual happening to a star in the Large Magellanic Cloud, a satellite galaxy of the Milky Way.",
-    "The third possibility is far more extraordinary.",
-    "Phoebe's signal lasted approximately 60 minutes, placing it near the detection limit of current astronomical surveys.",
-    "Using the observed duration and their models of the event, researchers estimated that the object has a mass roughly three times that of the Moon.",
-    "Black holes produced through stellar collapse typically have masses of at least about five times that of the Sun.",
-    "According to the team's calculations, Phoebe is approximately 100,000 times more likely to belong to this population than to one associated with ordinary stellar matter.",
-    "For roughly 13 billion years, such an object could have traveled unseen through space, leaving almost no trace of its existence.",
-    "Then, on a single night in December 2019, its gravity may have briefly magnified the light of a distant star, offering astronomers a remarkable glimpse of something born near the very beginning of the universe."
-   ],
-   "sample": []
   },
   {
    "title": "Gut microbiome may shape blood sugar benefits of whole grains",
@@ -643,84 +732,6 @@
    ]
   },
   {
-   "title": "Scientists may have discovered the hidden root cause of allergies",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
-   "key": "https://sciencedaily.com/releases/2026/11/261128014255.htm",
-   "summary": "Scientists are challenging decades of medical thinking with a surprising hypothesis that allergies may begin with an energy failure inside the body's protective barrier cells rather than an overactive immune system. When these cells cannot cope with environmental stresses, they may trigger the immune reactions associated with eczema, food allergies, and other allergic conditions.",
-   "date": "2026-11-28",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-11-29",
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261128014255.htm"
-   ],
-   "format": "CUT",
-   "catch": [
-    "상관관계"
-   ],
-   "score": 6,
-   "why": [
-    "형식 CUT",
-    "훅: surpris",
-    "생활소재: stress"
-   ],
-   "text": "Researchers may have uncovered a previously overlooked biological cause of allergies that challenges decades of medical thinking. Instead of originating in the immune system, allergic diseases may begin with an energy failure inside the cells that form the body's protective barriers, including those lining the skin, gut, nose, lungs, and esophagus. Professor Peter Smith, a clinical immunologist at Griffith University's School of Medicine and Dentistry, led the research. His team examined what it believes to be the largest collection of multi-omic allergy data assembled to date, encompassing 116 case-control cohorts, 3,776 patients, and 2,164 cohorts. Multi-omic research combines different types of molecular data to provide a more comprehensive picture of the biological processes underlying disease. The findings point to a potentially fundamental shift in how allergic diseases develop. \"For 60 years, we've taught that allergies start with the immune system and the barrier breaks as a consequence, but our work suggests it may be the other way around,\" Professor Smith said. \"Allergy diseases, which now affect up to one in three children, may start one step earlier as a power failure in the mitochondria of the epithelial cells which form the body's barrier surfaces. \"The barrier cell can't meet the energy and stress demands of the modern environment, so raises the alarm too easily, and the immune events we recognize as an allergy follow. \"It could help to explain why some children have eczema, food allergies, hay fever, asthma and related conditions.\" Mitochondria are tiny structures inside cells that generate most of the energy needed for cellular functions. Epithelial cells depend on this energy to maintain the protective barriers that separate the body from its surroundings, repair damage, and respond to environmental threats. When these energy supplies become compromised, the cells may struggle to perform these essential functions properly. The most compelling evidence supporting the hypothesis came from patients with eosinophilic esophagitis, a chronic allergic condition that causes inflammation in the esophagus, the tube that carries food from the mouth to the stomach. Across all 13 independent groups of patients with the condition, researchers identified reduced activity in the biological machinery responsible for removing damaged mitochondria. This cellular recycling process is known as mitophagy and is essential for maintaining a healthy population of functioning mitochondria. The researchers also identified abnormalities in the skin's protective barrier and antioxidant defenses in people with eczema, even in areas of skin showing no signs of inflammation. However, the same biological pattern did not appear consistently across all allergic diseases. Researchers found no evidence of the signature in established asthma or nasal polyps, while hay fever showed only partial evidence of the proposed mechanism. The researchers suggest that many seemingly unrelated risk factors for allergies may converge on a single biological vulnerability: the ability of protective barrier cells to generate enough energy to function properly. Potential contributors include diets rich in processed foods, air pollution, microplastics, detergents, declining dietary fiber intake, and exposure to antibiotics early in life. Associate Professor Nic West, a study co-author and molecular immunologist at Griffith University's School of Pharmacy and Medical Sciences, explained that allergic diseases have long been associated with a wide range of possible causes. However, a single biological explanation capable of accounting for the dramatic increase in allergies within just one generation has remained elusive. The proposed mechanism may also offer an explanation for why allergic diseases frequently return despite successful treatment. \"The research also explains why allergies can relapse,\" Associate Professor West said. \"Once inflammation is established, it damages the barrier further. \"Today's drugs act downstream, so the disease often returns when treatment stops as they do not reach the root cause.\" In other words, if the researchers are correct, allergic inflammation could create a damaging cycle in which weakened barrier cells trigger an immune response, and that response further compromises the protective barrier. Professor Smith emphasized that the research presents a hypothesis that requires further testing rather than a definitively established explanation for allergic disease. Nevertheless, it provides researchers with a promising new direction for investigating how allergies first develop. \"We have spent our careers managing the smoke, and for the first time we think we can see the fire, and it is not where everyone was looking,\" he said. \"This is not a cure but is something we have never had before -- a logical starting point. \"The next step is to measure these cells directly in infants before the allergy develops.\" Studying infants before they develop allergic conditions could help establish whether mitochondrial dysfunction precedes the onset of allergies or occurs as a consequence of the disease. Making that distinction will be essential to determining whether the proposed mechanism represents a true underlying cause. The international research team included co-authors from Mount Sinai, Leuven, Cork, Southampton, Zurich, Miami, Singapore, and Aberdeen. The paper, \"The origins of allergy: An outside-in, bioenergetic hypothesis,\" was published in Allergy . Materials provided by Griffith University . Original written by Emma O'Connor. Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
-   "doi": [
-    "10.1111/all.70532"
-   ],
-   "journal_ref": "Journal Reference : Peter K. Smith, Nicholas P. West, Stanley Du Preez, Hugh A. Sampson, Peter W. Hellings, David Price, Liam O\\'Mahony, Carina Venter, Cezmi A. Akdis, Gil Yosipovitch. The Origins of Allergy: An Outside‐In, Bioenergetic Hypothesis . Allergy , 2026; DOI: 10.1111/all.70532",
-   "facts": [
-    "His team examined what it believes to be the largest collection of multi-omic allergy data assembled to date, encompassing 116 case-control cohorts, 3,776 patients, and 2,164 cohorts.",
-    "\"For 60 years, we've taught that allergies start with the immune system and the barrier breaks as a consequence, but our work suggests it may be the other way around,\" Professor Smith said.",
-    "Across all 13 independent groups of patients with the condition, researchers identified reduced activity in the biological machinery responsible for removing damaged mitochondria."
-   ],
-   "sample": [
-    "3,776 patients"
-   ]
-  },
-  {
-   "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
-   "key": "https://sciencedaily.com/releases/2026/11/261127203623.htm",
-   "summary": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates. The discovery offers a rare glimmer of hope for a critically endangered population that has declined by more than 90% since the 1980s.",
-   "date": "2026-11-28",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-11-29",
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261127203623.htm"
-   ],
-   "format": "PRESS",
-   "catch": [
-    "DOI 못 찾음"
-   ],
-   "score": 6,
-   "why": [
-    "형식 PRESS",
-    "훅: surpris"
-   ],
-   "text": "The sandy beaches of Ecuador are emerging as a promising refuge for the world's largest sea turtle, a critically endangered species facing an uncertain future. Researchers documented an unprecedented number of eastern Pacific leatherback turtle nests across several Ecuadorian beaches during the 2025-2026 nesting season. These sites are located more than 1,000 miles from the turtles' traditional nesting grounds in Mexico and Costa Rica. According to a leading marine ecotoxicologist at Simon Fraser University, the shift in nesting activity suggests that leatherbacks may be responding to rising ocean temperatures by seeking out coastal environments with cooler conditions. \"Historically, observing female Eastern Pacific leatherbacks on Ecuador's beaches was a rare or unusual event, but our findings suggest they are adapting their reproductive cycle to thrive and survive in coastal Ecuador,\" says Juan José Alava, adjunct professor at the School of Resource and Environmental Management and leading co-author of the study. \"It signals new hope for a subspecies of leatherback on track for extinction in the eastern Pacific within 60 years. They are making their way alongside nature against all odds, representing hope for this species and other sea turtle species even as they reach tipping points.\" For the study, published in the journal Chelonian Conservation and Biology , the research team examined more than 45 years of historical data from Ecuador's coastline. The records included sightings of reproductively mature females, nesting attempts, nest numbers, hatching success, and turtle strandings. The researchers compared these observations with El Niño and La Niña events, which produce recurring periods of warmer and cooler sea surface temperatures. Over the past decade, leatherback activity and nesting along Ecuador's coast have increased during La Niña events, when waters in the southeastern tropical Pacific become cooler. The team also discovered that the number of eggs laid per nest and the proportion of eggs that successfully hatched were similar to those recorded at established nesting sites farther north. According to Alava, some Ecuadorian nests even produced more hatchlings than typically observed. The eastern Pacific leatherback is unique among sea turtles in its ability to thrive in both warm and cold environments. Each year, these animals travel thousands of miles between tropical nesting beaches and feeding areas in subpolar Pacific waters, where jellyfish provide an abundant summer food source. Leatherbacks have even ventured into waters off Canada's west coast (British Columbia), with more than 150 documented records between 1931 and 2024. Since the 1980s, the eastern Pacific leatherback population has declined by more than 90%. Natural environmental pressures, including warm El Niño episodes intensified by human-caused climate change, have contributed to this dramatic decline. The turtles also face numerous threats from human activities, including accidental capture in fishing gear, plastic pollution, collisions with vessels, egg harvesting, and the destruction of nesting habitats. Alava emphasizes that securing the population's long-term survival will require continued monitoring, coordinated conservation initiatives, measures to reduce accidental capture in fisheries, and careful management of Ecuador's coastal areas to safeguard nesting beaches. \"Management and conservation efforts should be championed in close consultation and participation with local and traditional ecological knowledge through coastal, community-grounded interventions.\" On a moonlit January night in 2026, a female eastern Pacific leatherback named Bella by researchers emerged from the ocean at Ecuador's Playa de Crucita. As she searched for a suitable place to lay her eggs, artificial light from nearby streetlamps confused her. She made her way over a rocky breakwater before eventually reaching a sidewalk. Unable to find a suitable nesting location, Bella returned to the sea without laying her eggs. Two nights later, however, she emerged along a quieter stretch of beach. This time, she successfully dug a nest, laid 47 eggs, buried them beneath the sand, and returned to the water. Several weeks later, 44 baby turtles hatched and made their way toward the ocean. Researchers had fitted Bella with a tracking tag during her initial nesting attempt, allowing them to determine that she nested four to five times during 2026 alone. One nest was left undisturbed at its original location, while the remaining nests were transferred to the San Jacinto hatchery. By the end of the nesting season, 134 of Bella's 146 eggs had produced hatchlings, an impressive overall hatching success rate of 91.8%. Materials provided by Simon Fraser University . Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
-   "doi": [],
-   "journal_ref": "Journal Reference : Juan José Alava, Kerly Briones, Cristian Soledispa, Cristina Miranda, Eduardo Espinoza, Johanna Moreira, Jodie J. Darquea, Felipe Vallejo, Juan F. Pesántez-Muñoz, Jacqueline Sócola, Johnny Moreira, Carlos Cruz, Marlon Intriago, Kevin Reyes, Alan Miranda, Raúl Carvajal, Cyntia Mizobe, Pedro Jiménez, Nikita Gaibor, Nastenka Calle, María José Barragán-Paladines. A New Hope: Easter",
-   "facts": [
-    "Researchers documented an unprecedented number of eastern Pacific leatherback turtle nests across several Ecuadorian beaches during the 2025-2026 nesting season.",
-    "These sites are located more than 1,000 miles from the turtles' traditional nesting grounds in Mexico and Costa Rica.",
-    "\"It signals new hope for a subspecies of leatherback on track for extinction in the eastern Pacific within 60 years.",
-    "They are making their way alongside nature against all odds, representing hope for this species and other sea turtle species even as they reach tipping points.\" For the study, published in the journal Chelonian Conservation and Biology , the research team examined more than 45 years of historical data from Ecuador's coastline.",
-    "Leatherbacks have even ventured into waters off Canada's west coast (British Columbia), with more than 150 documented records between 1931 and 2024.",
-    "Since the 1980s, the eastern Pacific leatherback population has declined by more than 90%.",
-    "\"Management and conservation efforts should be championed in close consultation and participation with local and traditional ecological knowledge through coastal, community-grounded interventions.\" On a moonlit January night in 2026, a female eastern Pacific leatherback named Bella by researchers emerged from the ocean at Ecuador's Playa de Crucita.",
-    "This time, she successfully dug a nest, laid 47 eggs, buried them beneath the sand, and returned to the water.",
-    "Several weeks later, 44 baby turtles hatched and made their way toward the ocean.",
-    "Researchers had fitted Bella with a tracking tag during her initial nesting attempt, allowing them to determine that she nested four to five times during 2026 alone."
-   ],
-   "sample": []
-  },
-  {
    "title": "Drug duo clears aging cells and cuts liver tumor rates in preclinical models",
    "link": "https://medicalxpress.com/news/2026-11-drug-duo-aging-cells-liver.html",
    "key": "https://medicalxpress.com/news/2026-11-drug-duo-aging-cells-liver.html",
@@ -752,6 +763,8 @@
    "date": "2026-12-02",
    "source": "Phys.org",
    "first_seen": "2026-12-02",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-ironic-brand-backfire.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -765,8 +778,7 @@
     "형식 SCALE",
     "훅: backfire",
     "생활소재: coffee"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-ironic-brand-backfire.html"
+   ]
   },
   {
    "title": "How life recovered from Earth's worst one-day disaster",
@@ -776,6 +788,8 @@
    "date": "2026-12-02",
    "source": "Phys.org",
    "first_seen": "2026-12-02",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-life-recovered-earth-worst-day.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -788,8 +802,7 @@
    "why": [
     "형식 PRESS",
     "생활소재: cat, dinosaur"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-life-recovered-earth-worst-day.html"
+   ]
   },
   {
    "title": "Eating for the gut microbiome could help you stay healthy and prevent chronic diseases",
@@ -799,6 +812,8 @@
    "date": "2026-12-02",
    "source": "MedicalXpress",
    "first_seen": "2026-12-02",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-gut-microbiome-stay-healthy-chronic.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -811,8 +826,7 @@
    "why": [
     "형식 SCALE",
     "생활소재: diet"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-gut-microbiome-stay-healthy-chronic.html"
+   ]
   },
   {
    "title": "Rat study shows that the effect of caloric restriction on memory preservation varies by sex",
@@ -822,6 +836,8 @@
    "date": "2026-12-02",
    "source": "MedicalXpress",
    "first_seen": "2026-12-02",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-rat-effect-caloric-restriction-memory.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -836,8 +852,7 @@
    "why": [
     "형식 SCALE",
     "생활소재: diet, memory, brain"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-rat-effect-caloric-restriction-memory.html"
+   ]
   },
   {
    "title": "Suicide intervention effort fails in tribal communities",
@@ -847,6 +862,8 @@
    "date": "2026-12-02",
    "source": "MedicalXpress",
    "first_seen": "2026-12-02",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-suicide-intervention-effort-tribal-communiti",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -859,56 +876,53 @@
    "why": [
     "형식 PRESS",
     "훅: failed to"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-suicide-intervention-effort-tribal-communiti"
-  },
-  {
-   "title": "T cells gone viral: New study finds host genetics shape the brain's immune response to chronic herpesvirus infection",
-   "link": "https://medicalxpress.com/news/2026-11-cells-viral-host-genetics-brain.html",
-   "key": "https://medicalxpress.com/news/2026-11-cells-viral-host-genetics-brain.html",
-   "summary": "Scientists have long suspected a common human herpesvirus contributed to the development of multiple sclerosis, a disease affecting the central nervous system and a leading cause of disability in young adults. A new study published in the Proceedings of the National Academy of Sciences (PNAS) demonstrates genetically determined differences in host control of a similar herpesvirus in mice are a major risk factor for allowing T cells to enter the brain and may offer clues to why only a fraction of the population infected with Epstein-Barr virus (EBV) develops MS.",
-   "date": "2026-11-24",
-   "source": "MedicalXpress",
-   "first_seen": "2026-11-24",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-cells-viral-host-genetics-brain.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-11-cells-viral-host-genetics-brain.html"
-   ],
-   "format": "PRESS",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 PRESS",
-    "생활소재: brain, mice"
    ]
   },
   {
-   "title": "A nearly 100-million-year-old hairy snail pays tribute to the Prodigy's lead singer",
-   "link": "https://phys.org/news/2026-11-million-year-hairy-snail-pays.html",
-   "key": "https://phys.org/news/2026-11-million-year-hairy-snail-pays.html",
-   "summary": "Myanmar amber (more commonly known as \"burmite\") is one of the most important sources of information about biodiversity during the Mesozoic Era. This amber dates back to the age of the dinosaurs and is approximately 99 million years old. Burmite preserves numerous now-extinct organisms (animals, plants, fungi, etc.) as inclusions, often in astonishing detail. This is because amber can preserve even soft tissues, which would otherwise decompose rapidly, and do so in three dimensions.",
-   "date": "2026-11-24",
+   "title": "Humans are driving Earth's second‑fastest mass extinction—but could become greatest force for biodiversity recovery",
+   "link": "https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html",
+   "key": "https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html",
+   "summary": "The disaster movie \"Don't Look Up\" is based on a catastrophe that has happened before. The fossil record shows that 66 million years ago, an asteroid 10 km (6.2 miles) wide traveling at 20 km a second (12.4 miles a second) slammed into the Gulf of Mexico, killing off the dinosaurs, causing a decades-long winter and collapsing Earth's ecosystems.",
+   "date": "2026-12-03",
    "source": "Phys.org",
-   "first_seen": "2026-11-24",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-million-year-hairy-snail-pays.html",
-   "catch_extra": [],
+   "first_seen": "2026-12-03",
    "sources": [
     "Phys.org"
    ],
    "links": [
-    "https://phys.org/news/2026-11-million-year-hairy-snail-pays.html"
+    "https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html"
    ],
    "format": "CUT",
    "catch": [],
-   "score": 5,
+   "score": 6,
    "why": [
     "형식 CUT",
-    "생활소재: dinosaur"
-   ]
+    "생활소재: cat, dinosaur"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html"
+  },
+  {
+   "title": "AI tool allows doctors to flag antibiotic resistance early from a routine hospital test",
+   "link": "https://medicalxpress.com/news/2026-12-ai-tool-doctors-flag-antibiotic.html",
+   "key": "https://medicalxpress.com/news/2026-12-ai-tool-doctors-flag-antibiotic.html",
+   "summary": "When a patient arrives at the emergency department with a serious infection, doctors must choose an antibiotic right away. But the laboratory report that identifies which antibiotics can still kill the bacteria usually takes one to three days. Until then, physicians rely on broad-spectrum drugs and educated guesswork, which can mean the wrong drug for the patient and more pressure driving antibiotic resistance.",
+   "date": "2026-12-03",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-03",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-ai-tool-doctors-flag-antibiotic.html"
+   ],
+   "format": "DOSE",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 DOSE",
+    "훅: wrong"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-ai-tool-doctors-flag-antibiotic.html"
   },
   {
    "title": "Vaporized rock reveals titanium oxide around massive young star for first time",
@@ -1113,6 +1127,24 @@
    "date": "2026-12-01",
    "source": "The Conversation",
    "first_seen": "2026-12-02",
+   "text": "When Alfred L. Parks and Freddie L. Richards were growing up in the rural, segregated South in the 1950s and ’60s, agriculture was widely seen by Black families as a trap – a legacy of slavery and sharecropping to be escaped, not embraced. Yet both men went on to become leaders in the field: Parks as a leading agricultural economist at Prairie View A&M University , and Richards as the dean of the College of Agriculture, Food and Natural Resources at the same university. Both men credited their careers to the same high school club: the New Farmers of America. Largely forgotten today, the New Farmers of America was the first national high school student organization in the U.S. exclusively for Black farm boys studying vocational agriculture in public schools. It operated in 18 states – mostly in the South, but it had chapters as far north as New Jersey. From 1935 to 1965 it empowered rural Black boys to pursue careers as farmers and agricultural professionals through a customized, hands-on curriculum focused on leadership training, professional development and community outreach. At its height, the New Farmers of America had more than 55,000 members. In 1965, to comply with the Civil Rights Act of 1964 , it dissolved into the predominantly white National Future Farmers of America Organization , the student leadership development component of the U.S. agricultural education system. As a scholar of Black agricultural history and a Prairie View alumnus mentored by Dr. Parks and Dr. Richards, I spent the past seven years researching this organization for my 2026 book, “ Black Farm Boys: The Untold Story of the New Farmers of America .” The organization taught Black boys to envision futures in agriculture at a time when racism, educational inequality and exclusion from agriculture made those futures difficult to imagine. That lesson remains deeply relevant today, as some young Black people are working to reclaim their agricultural heritage, while thinking about ways to shape the future of American agriculture. The recent history of slavery and sharecropping led Black families and communities to have negative associations with agriculture. Many young Black people viewed farming as a source of hardship rather than opportunity. They wanted to abandon farm life altogether. Prominent Black sociologist Charles S. Johnson documented this desire to escape agricultural labor in his 1941 research . “Foremost in their minds was simply the desire to escape the drudgery of farm work,” he wrote, “which has kept and still keeps them and their families in a perpetual state of poverty.” New Farmers of America’s story, then, grew out of generations of disenchanted but talented Black farm boys in rural Southern communities. New Farmers of America was the most significant organization that helped rural young Black boys and men in the early and mid-1900s build agricultural knowledge and imagine new futures. As millions of Black people joined the Great Migration by moving to Southern and Northern cities for work, New Farmers of America offered another path for Black boys who could not or did not want to leave their rural communities. In 1927, Black farm boys who remained in Virginia founded New Farmers of Virginia clubs at Black high schools. They were advised by George Washington Owens , the first Black graduate of Kansas State University and longtime agriculture professor at Virginia State University . By 1935 the New Farmers of Virginia idea had spread across Southern and Eastern states, leading to the national New Farmers of America founding convention at Tuskegee University that August. From 1935 to 1941 the New Farmers of America operated independently and expanded, backed by every state association. Each association, except New Jersey’s, established headquarters at a historically Black college or university designated as a land-grant institution under the Second Morrill Act of 1890 . In 1941 the organization became part of the U.S. Department of Education , remaining so until 1965. Against this backdrop, the New Farmers of America regularly held conventions, fairs, livestock judging contests, on-farm training demonstrations and summer camps. These events encouraged rural Black boys and young men to approach agriculture with a sense of curiosity and empowerment rather than shame. Beyond the classroom and agricultural activities, local chapters of the New Farmers of America organized community banquets, such as the father-son banquet, along with music and quartet-singing contests, film screenings and, in some communities, their own basketball leagues. On the surface, New Farmers of America’s work consisted mostly of extracurricular activities. But my research shows that the group’s mission also involved showing Black boys that agriculture could be empowering, uplifting and joyful. This approach drew on the advocacy of leading Tuskegee scientist George Washington Carver , who in his June 1910 book, “ Nature Study and Gardening for Rural Schools ,” urged Black educators to turn their classrooms into agricultural laboratories where students could discover a new relationship to the practice. The Black teachers who advised New Farmers of America chapters treated this call as a mandate, creating activities that strengthened boys’ leadership and showed how agricultural education could improve their and their communities’ lives. New Farmers of America members learned up-to-date farming methods and management skills, from farm infrastructure development to irrigation techniques. These young men learned from inspiring Black scientists, professors and teachers. Many of these professionals were also graduates of land-grant universities. New Farmers of America inspired Black boys like Dr. Parks and Dr. Richards to dream in one of the most unlikely places: agriculture. The organization’s vision echoes in a growing global movement to encourage young Black people in urban and rural communities to participate in agriculture. In North Carolina, Sankofa Farms – a farm that seeks to also improve people’s access to quality food – runs a year-round agricultural academy that helps young Black people learn about careers in agriculture. In Canada, the Black Youth Farming Collective promotes food security in Black communities through education and leadership development. In Nigeria, an organization called the Youth Farmers Organization for Agricultural Development empowers young Nigerians to learn about agriculture through innovation and partnerships. Like the New Farmers of America, these organizations attract and develop Black talent, helping young people see agriculture differently – as a viable career option and as a way they can play a critical role in solving the challenges facing the global agricultural industry and their own communities.",
+   "facts": [
+    "Richards were growing up in the rural, segregated South in the 1950s and ’60s, agriculture was widely seen by Black families as a trap – a legacy of slavery and sharecropping to be escaped, not embraced.",
+    "It operated in 18 states – mostly in the South, but it had chapters as far north as New Jersey.",
+    "From 1935 to 1965 it empowered rural Black boys to pursue careers as farmers and agricultural professionals through a customized, hands-on curriculum focused on leadership training, professional development and community outreach.",
+    "At its height, the New Farmers of America had more than 55,000 members.",
+    "In 1965, to comply with the Civil Rights Act of 1964 , it dissolved into the predominantly white National Future Farmers of America Organization , the student leadership development component of the U.S. agricultural education system.",
+    "Richards, I spent the past seven years researching this organization for my 2026 book, “ Black Farm Boys: The Untold Story of the New Farmers of America .” The organization taught Black boys to envision futures in agriculture at a time when racism, educational inequality and exclusion from agriculture made those futures difficult to imagine.",
+    "Johnson documented this desire to escape agricultural labor in his 1941 research .",
+    "New Farmers of America was the most significant organization that helped rural young Black boys and men in the early and mid-1900s build agricultural knowledge and imagine new futures.",
+    "In 1927, Black farm boys who remained in Virginia founded New Farmers of Virginia clubs at Black high schools.",
+    "By 1935 the New Farmers of Virginia idea had spread across Southern and Eastern states, leading to the national New Farmers of America founding convention at Tuskegee University that August."
+   ],
+   "doi": [],
+   "sample": [],
+   "catch_extra": [
+    "DOI 못 찾음"
+   ],
    "sources": [
     "The Conversation"
    ],
@@ -1126,104 +1158,46 @@
    "score": 4,
    "why": [
     "형식 CUT"
-   ],
-   "text": "When Alfred L. Parks and Freddie L. Richards were growing up in the rural, segregated South in the 1950s and ’60s, agriculture was widely seen by Black families as a trap – a legacy of slavery and sharecropping to be escaped, not embraced. Yet both men went on to become leaders in the field: Parks as a leading agricultural economist at Prairie View A&M University , and Richards as the dean of the College of Agriculture, Food and Natural Resources at the same university. Both men credited their careers to the same high school club: the New Farmers of America. Largely forgotten today, the New Farmers of America was the first national high school student organization in the U.S. exclusively for Black farm boys studying vocational agriculture in public schools. It operated in 18 states – mostly in the South, but it had chapters as far north as New Jersey. From 1935 to 1965 it empowered rural Black boys to pursue careers as farmers and agricultural professionals through a customized, hands-on curriculum focused on leadership training, professional development and community outreach. At its height, the New Farmers of America had more than 55,000 members. In 1965, to comply with the Civil Rights Act of 1964 , it dissolved into the predominantly white National Future Farmers of America Organization , the student leadership development component of the U.S. agricultural education system. As a scholar of Black agricultural history and a Prairie View alumnus mentored by Dr. Parks and Dr. Richards, I spent the past seven years researching this organization for my 2026 book, “ Black Farm Boys: The Untold Story of the New Farmers of America .” The organization taught Black boys to envision futures in agriculture at a time when racism, educational inequality and exclusion from agriculture made those futures difficult to imagine. That lesson remains deeply relevant today, as some young Black people are working to reclaim their agricultural heritage, while thinking about ways to shape the future of American agriculture. The recent history of slavery and sharecropping led Black families and communities to have negative associations with agriculture. Many young Black people viewed farming as a source of hardship rather than opportunity. They wanted to abandon farm life altogether. Prominent Black sociologist Charles S. Johnson documented this desire to escape agricultural labor in his 1941 research . “Foremost in their minds was simply the desire to escape the drudgery of farm work,” he wrote, “which has kept and still keeps them and their families in a perpetual state of poverty.” New Farmers of America’s story, then, grew out of generations of disenchanted but talented Black farm boys in rural Southern communities. New Farmers of America was the most significant organization that helped rural young Black boys and men in the early and mid-1900s build agricultural knowledge and imagine new futures. As millions of Black people joined the Great Migration by moving to Southern and Northern cities for work, New Farmers of America offered another path for Black boys who could not or did not want to leave their rural communities. In 1927, Black farm boys who remained in Virginia founded New Farmers of Virginia clubs at Black high schools. They were advised by George Washington Owens , the first Black graduate of Kansas State University and longtime agriculture professor at Virginia State University . By 1935 the New Farmers of Virginia idea had spread across Southern and Eastern states, leading to the national New Farmers of America founding convention at Tuskegee University that August. From 1935 to 1941 the New Farmers of America operated independently and expanded, backed by every state association. Each association, except New Jersey’s, established headquarters at a historically Black college or university designated as a land-grant institution under the Second Morrill Act of 1890 . In 1941 the organization became part of the U.S. Department of Education , remaining so until 1965. Against this backdrop, the New Farmers of America regularly held conventions, fairs, livestock judging contests, on-farm training demonstrations and summer camps. These events encouraged rural Black boys and young men to approach agriculture with a sense of curiosity and empowerment rather than shame. Beyond the classroom and agricultural activities, local chapters of the New Farmers of America organized community banquets, such as the father-son banquet, along with music and quartet-singing contests, film screenings and, in some communities, their own basketball leagues. On the surface, New Farmers of America’s work consisted mostly of extracurricular activities. But my research shows that the group’s mission also involved showing Black boys that agriculture could be empowering, uplifting and joyful. This approach drew on the advocacy of leading Tuskegee scientist George Washington Carver , who in his June 1910 book, “ Nature Study and Gardening for Rural Schools ,” urged Black educators to turn their classrooms into agricultural laboratories where students could discover a new relationship to the practice. The Black teachers who advised New Farmers of America chapters treated this call as a mandate, creating activities that strengthened boys’ leadership and showed how agricultural education could improve their and their communities’ lives. New Farmers of America members learned up-to-date farming methods and management skills, from farm infrastructure development to irrigation techniques. These young men learned from inspiring Black scientists, professors and teachers. Many of these professionals were also graduates of land-grant universities. New Farmers of America inspired Black boys like Dr. Parks and Dr. Richards to dream in one of the most unlikely places: agriculture. The organization’s vision echoes in a growing global movement to encourage young Black people in urban and rural communities to participate in agriculture. In North Carolina, Sankofa Farms – a farm that seeks to also improve people’s access to quality food – runs a year-round agricultural academy that helps young Black people learn about careers in agriculture. In Canada, the Black Youth Farming Collective promotes food security in Black communities through education and leadership development. In Nigeria, an organization called the Youth Farmers Organization for Agricultural Development empowers young Nigerians to learn about agriculture through innovation and partnerships. Like the New Farmers of America, these organizations attract and develop Black talent, helping young people see agriculture differently – as a viable career option and as a way they can play a critical role in solving the challenges facing the global agricultural industry and their own communities.",
-   "doi": [],
-   "facts": [
-    "Richards were growing up in the rural, segregated South in the 1950s and ’60s, agriculture was widely seen by Black families as a trap – a legacy of slavery and sharecropping to be escaped, not embraced.",
-    "It operated in 18 states – mostly in the South, but it had chapters as far north as New Jersey.",
-    "From 1935 to 1965 it empowered rural Black boys to pursue careers as farmers and agricultural professionals through a customized, hands-on curriculum focused on leadership training, professional development and community outreach.",
-    "At its height, the New Farmers of America had more than 55,000 members.",
-    "In 1965, to comply with the Civil Rights Act of 1964 , it dissolved into the predominantly white National Future Farmers of America Organization , the student leadership development component of the U.S. agricultural education system.",
-    "Richards, I spent the past seven years researching this organization for my 2026 book, “ Black Farm Boys: The Untold Story of the New Farmers of America .” The organization taught Black boys to envision futures in agriculture at a time when racism, educational inequality and exclusion from agriculture made those futures difficult to imagine.",
-    "Johnson documented this desire to escape agricultural labor in his 1941 research .",
-    "New Farmers of America was the most significant organization that helped rural young Black boys and men in the early and mid-1900s build agricultural knowledge and imagine new futures.",
-    "In 1927, Black farm boys who remained in Virginia founded New Farmers of Virginia clubs at Black high schools.",
-    "By 1935 the New Farmers of Virginia idea had spread across Southern and Eastern states, leading to the national New Farmers of America founding convention at Tuskegee University that August."
-   ],
-   "sample": []
+   ]
   },
   {
-   "title": "Bloody, brutal and growing: More states are adopting the firing squad as an execution method",
-   "link": "https://theconversation.com/bloody-brutal-and-growing-more-states-are-adopting-the-firing-squad-as-an-execution-method-294307",
-   "key": "https://theconversation.com/bloody-brutal-and-growing-more-states-are-adopting-the-firing-squad-as-an-execution-method-294307",
-   "summary": "In early December, Americans will consider whether they can stomach an execution by firing squad and whether the US should be carrying out executions at all.",
-   "date": "2026-11-24",
+   "title": "Money – not journalistic values – is leading newspapers out of the endorsement business",
+   "link": "https://theconversation.com/money-not-journalistic-values-is-leading-newspapers-out-of-the-endorsement-business-295200",
+   "key": "https://theconversation.com/money-not-journalistic-values-is-leading-newspapers-out-of-the-endorsement-business-295200",
+   "summary": "In 2026, more than half of the country’s 100 largest newspapers, from the LA Times to The Minneapolis Star Tribune, did not make endorsements for any candidate in the midterms, local or otherwise.",
+   "date": "2026-12-02",
    "source": "The Conversation",
-   "first_seen": "2026-11-25",
-   "text": "The U.S. Army is scheduled to execute Nidal Hasan on Dec. 3, 2026, after Hasan killed 12 soldiers and one civilian at Fort Hood , Texas, in 2009. Secretary of Defense Pete Hegseth got President Donald Trump’s approval to use the firing squad to put Hasan to death . However, the U.S. military hasn’t used the firing squad since 1945 . And the execution method has been minimally used outside the military, accounting for only six of 1,664 executions in the U.S. in the past 50 years. Since 1976, the firing squad has been used in only two states : South Carolina and Utah. The infrequency of its use might seem surprising to many Americans. After all, the firing squad is the least complicated execution method ever used in the U.S. All that is needed are guns, bullets and marksmen. Still, it has not caught on throughout America’s history. And as a scholar of execution methods , I know why. Firing squad executions are bloody and brutal, and the U.S. has been more comfortable using methods that appear more humane. The first use of a firing squad in what eventually became the U.S. occurred in 1608 in the English settlement of Jamestown. George Kendal, a British naval officer, was tried, convicted and sentenced to death for mutiny and treason . He was shot rather than hanged because of his high social standing. It was thought of as a more honorable way to die. In 1996, a group of archaeologists found the skeleton of a young man in the walls of the original Jamestown fort, in what is modern-day Virginia. The skeleton showed signs of several gunshot wounds, and the archaeologists suspected it was Kendall’s remains. The firing squad was used in the American Revolution to punish desertion. During the Civil War, both sides used it to create a “public spectacle, a vision of terror” to discourage desertion. The U.S. Supreme Court in 1878 upheld the constitutionality of firing squad executions . Firing squads, the court decided, would not bring the sort of “terror, pain and disgrace” that would violate the Eighth Amendment’s ban on cruel and unusual punishment . Nonetheless, after the Civil War and into the early 20th century, the firing squad was used only in Utah and Nevada . In 1913, Nevada built a device that fired three guns by pulling strings. The move came after the state had trouble finding volunteers to serve on firing squads. In 1915, labor activist Joe Hill was put to death in Utah by firing squad after being convicted of murdering three people. Hill had been a very vocal critic of capitalism and what he called the “greedy master class.” Some of his sympathizers claimed he was murdered as much for his activism as for his crimes. As The Salt Lake Tribune noted in 2015, “Joe Hill was tied to a chair. Blindfolded. A small target was pinned to his chest. ‘Let it go, fire,’ he yelled. Rifles protruding from the blacksmith shop at Utah’s state prison obliged. Three of the bullets pierced his heart. The fourth went a little wide.” In 1951, a firing squad execution in Utah went awry when the state put Eliseo J. Mares to death. He had been sentenced for the 1946 murder of an Ohio sailor who was killed while traveling to California for his marriage. Two of the four bullets missed Mares’s heart . They hit his hip and abdomen. He did not die quickly. In January 1977, Utah also killed Gary Gilmore by firing squad . Utah law allowed prisoners to choose hanging or firing squad as execution methods. Gilmore elected the latter, saying it would allow him to “die with dignity.” Gilmore was the first person executed in the U.S. after the Supreme Court‘s 1976 ruling that the death penalty was not a cruel and unusual punishment . As Time magazine reported , “His neck, waist, wrists and feet were loosely bound to the chair. Twenty-six feet away hung a sailcloth partition with five slits. Hidden behind the curtain stood five riflemen armed with .30-.30 deer rifles, four loaded with steel-jacketed shells, the fifth with a blank.” I believe the firing squad has not played a large role in America’s death penalty history because it’s offensive to this country’s evolving standards of decency. As an anesthesiologist told The Associated Press in March 2023 , “Inmates could remain conscious for up to 10 seconds after being shot depending on where bullets strike … and those seconds could be ‘severely painful, especially related to shattering of bone and damage to the spinal cord.’” States abandoned the firing squad because it was thought to mimic the violence to which executions were responding . But Hasan’s execution comes at a time of revived interest in firing squads as an execution method, aided by continuing problems with lethal injection . They are now legal in five states : Idaho, Mississippi, Oklahoma, South Carolina and Utah. Idaho is the only state that designates the firing squad as its primary execution method. Idaho state Rep. Bruce Skaug has called the method “certain” and “quick.” Others agree. In a 2017 opinion, Supreme Court Justice Sonia Sotomayor wrote , “In addition to being near instant, death by shooting may also be comparatively painless.” And in October 2026, former federal appellate judge Alex Kozinski applauded Hegseth’s decision to execute Hasan by firing squad. He was reiterating a view he expressed in a 2014 dissenting opinion: “Eight or ten large-caliber rifle bullets fired at close range can inflict massive damage, causing instant death every time.” “Sure,” Kozinski added, “firing squads can be messy, but if we are willing to carry out executions, we should not shield ourselves from the reality that we are shedding human blood. If we, as a society, cannot stomach the splatter from an execution carried out by firing squad, then we shouldn’t be carrying out executions at all.” On Dec. 3, Americans will again have a chance to consider whether they can stomach an execution by firing squad or whether they should be carrying out executions at all.",
-   "facts": [
-    "Army is scheduled to execute Nidal Hasan on Dec. 3, 2026, after Hasan killed 12 soldiers and one civilian at Fort Hood , Texas, in 2009.",
-    "However, the U.S. military hasn’t used the firing squad since 1945 .",
-    "And the execution method has been minimally used outside the military, accounting for only six of 1,664 executions in the U.S. in the past 50 years.",
-    "Since 1976, the firing squad has been used in only two states : South Carolina and Utah.",
-    "The first use of a firing squad in what eventually became the U.S. occurred in 1608 in the English settlement of Jamestown.",
-    "In 1996, a group of archaeologists found the skeleton of a young man in the walls of the original Jamestown fort, in what is modern-day Virginia.",
-    "Supreme Court in 1878 upheld the constitutionality of firing squad executions .",
-    "Nonetheless, after the Civil War and into the early 20th century, the firing squad was used only in Utah and Nevada .",
-    "In 1913, Nevada built a device that fired three guns by pulling strings.",
-    "In 1915, labor activist Joe Hill was put to death in Utah by firing squad after being convicted of murdering three people."
-   ],
-   "doi": [],
-   "sample": [],
-   "catch_extra": [
-    "DOI 못 찾음"
-   ],
+   "first_seen": "2026-12-03",
    "sources": [
     "The Conversation"
    ],
    "links": [
-    "https://theconversation.com/bloody-brutal-and-growing-more-states-are-adopting-the-firing-squad-as-an-execution-method-294307"
-   ],
-   "format": "WEIGH",
-   "catch": [
-    "DOI 못 찾음"
-   ],
-   "score": 3,
-   "why": [
-    "형식 WEIGH"
-   ]
-  },
-  {
-   "title": "From solving to ‘digesting’: How mathematicians can adapt to the dramatic changes AI has brought to their field",
-   "link": "https://theconversation.com/from-solving-to-digesting-how-mathematicians-can-adapt-to-the-dramatic-changes-ai-has-brought-to-their-field-295539",
-   "key": "https://theconversation.com/from-solving-to-digesting-how-mathematicians-can-adapt-to-the-dramatic-changes-ai-has-brought-to-their-field-295539",
-   "summary": "Mathematics is having an existential crisis. On Nov. 20, 2026, a mathematician at the AI company Anthropic claimed that while working with the model Claude, he had solved the generalized Riemann hypothesis, the most famous problem in mathematics. This problem has stood unsolved for 167 years, and solving it could easily warrant a Fields Medal—considered equivalent to a Nobel Prize, but for mathematics.",
-   "date": "2026-11-24",
-   "source": "The Conversation",
-   "first_seen": "2026-11-25",
-   "text": "On Nov. 20, 2026, a mathematician at the AI company Anthropic claimed that while working with the model Claude, he had solved the generalized Riemann hypothesis , the most famous problem in mathematics. This problem has stood unsolved for 167 years , and solving it could easily warrant a Fields Medal – considered equivalent to a Nobel Prize, but for mathematics. In its current state, however, the solution is roughly 250,000 pages long, so it will take a while before human mathematicians can be satisfied that it is correct. This proof emerged a month after OpenAI released 722 mathematics research papers that contained results generated by an internal AI model. While they have already retracted some of the papers due to mistakes, others, assuming they are correct, would also be impressive enough to earn a Fields Medal. If AI can generate papers that would take a human mathematician years to research and write, does that mean mathematics is dead? Many headlines have been asking this question – and some school-age children may be rejoicing. But it’s not that simple. I’ve been a mathematician for 45 years , and my work has taught me that mathematics is not just about solving problems or proving theorems. It is about understanding why the solutions and proofs work and then extending that mathematics to new contexts. Fueling this existential crisis is the fact that over the past century, mathematicians have come to attach greater prestige to the solution and the proof than the understanding. Now that an AI can come up with a solution and a proof, the underlying understanding could vanish. Mathematicians are being forced to rethink what they value. If you’re not a mathematician, this crisis might seem inconsequential. But math isn’t all abstract problems. It’s used to design and optimize technology that’s essential to modern society. One example is MRI, or magnetic resonance imaging . MRI is a very useful tool in medical diagnosis. X-rays see only your bones, but MRI machines allow a physician to see the soft tissue inside a person in a noninvasive manner. MRI scans used to require a patient to lie still inside a metal tube for up to half an hour or more while a loud machine made images by scanning back and forth. At the end, it combined the images. This process was difficult for many adults and virtually impossible for children without sedation. Modern MRI machines require many fewer scans in a shorter period, and they get better resolution. Now, more patients find the procedure no big deal. The key to this vast improvement was the mathematics of compressed sensing , a relatively recent invention. Compressed sensing allows the machine to construct an image from fewer scans. At first, doing so didn’t seem possible. But in the mid 2000s, a mathematician, statisticians and an electrical engineer figured out how to use the fact that many of the scans are very similar to develop the mathematics that made compressed sensing possible. They showed that images can be reconstructed from far fewer samples than previously thought necessary. This solution required a deep understanding of many different areas of mathematics, and even the development of new mathematics. Moreover, it involved asking the right questions – something I believe current AI models would not have known how to do. Today’s iterations of AI may have been able to speed up the invention of compressed sensing, with humans in the loop. But coming up with the mathematics behind compressed sensing most likely would have been beyond the current capabilities of AI by itself. AI-led research still requires the involvement of human mathematicians. But mathematicians are now asking each other what they have to change about their approach and the field’s norms. Many problems that would have been given to Ph.D. students to solve for their dissertation can now be done by AI. But most of Open AI’s 722 mathematics research papers are not understandable to a human mathematician, and this is certainly the case for the claimed proof of the generalized Riemann hypothesis. Even the outputs from these papers that have gone through the proof-checking software Lean , which can verify a proof, are often incomprehensible to a human. AI’s current mathematical writing ability is quite primitive. In other words, the mathematics will be known to be true by the mathematicians, but they won’t have a clue in most cases as to why it is true. And if there is no understanding as to why, then the mathematics loses its value. If you don’t know why it works, then you can’t apply the math. As Terrence Tao, the mathematician who solved the MRI problem, has said, mathematicians will now have to place value on the digestion of the proofs . By digestion he means absorbing, simplifying and contextualizing the proof. Once digested, researchers gain understanding, and then the ability to apply the results in new realms. Many mathematicians are now arguing that Ph.D. programs should change their emphasis from solving a problem to solving, digesting and then showing understanding by explaining the solution to other mathematicians and colleagues in other scientific fields. Mathematicians will also have to change how they teach their classes. AI can now easily solve any standard math homework problem. To get around this, instructors might try to design their classes around understanding, rather than reaching solutions. They might accomplish this shift using oral exams or class presentations. Many mathematicians – me included – view this shift in the field as an opportunity to emphasize understanding. The invention of the calculator freed students from computation. AI may do the same at another level. AI is not just changing mathematics. It will affect other disciplines, too. It is already speeding up the development of new materials and chemicals. In these fields, human scientists will still want to verify that the model yields what they desire. Four years ago, ChatGPT was incapable of basic arithmetic. These models have progressed very quickly, so it’s hard to say where mathematics will be in the future. But regardless, learning math teaches students important problem-solving and critical-thinking skills that AI cannot, at least at this point in time, entirely replace.",
-   "facts": [
-    "On Nov. 20, 2026, a mathematician at the AI company Anthropic claimed that while working with the model Claude, he had solved the generalized Riemann hypothesis , the most famous problem in mathematics.",
-    "This problem has stood unsolved for 167 years , and solving it could easily warrant a Fields Medal – considered equivalent to a Nobel Prize, but for mathematics.",
-    "In its current state, however, the solution is roughly 250,000 pages long, so it will take a while before human mathematicians can be satisfied that it is correct.",
-    "This proof emerged a month after OpenAI released 722 mathematics research papers that contained results generated by an internal AI model.",
-    "I’ve been a mathematician for 45 years , and my work has taught me that mathematics is not just about solving problems or proving theorems.",
-    "MRI scans used to require a patient to lie still inside a metal tube for up to half an hour or more while a loud machine made images by scanning back and forth.",
-    "But in the mid 2000s, a mathematician, statisticians and an electrical engineer figured out how to use the fact that many of the scans are very similar to develop the mathematics that made compressed sensing possible.",
-    "But most of Open AI’s 722 mathematics research papers are not understandable to a human mathematician, and this is certainly the case for the claimed proof of the generalized Riemann hypothesis."
-   ],
-   "doi": [],
-   "sample": [],
-   "catch_extra": [
-    "DOI 못 찾음"
-   ],
-   "sources": [
-    "The Conversation",
-    "Phys.org"
-   ],
-   "links": [
-    "https://theconversation.com/from-solving-to-digesting-how-mathematicians-can-adapt-to-the-dramatic-changes-ai-has-brought-to-their-field-295539",
-    "https://phys.org/news/2026-11-digesting-mathematicians-ai-brought-field.html"
+    "https://theconversation.com/money-not-journalistic-values-is-leading-newspapers-out-of-the-endorsement-business-295200"
    ],
    "format": "",
    "catch": [
     "DOI 못 찾음"
    ],
-   "score": 3,
+   "score": 4,
    "why": [
-    "2곳 보도"
-   ]
+    "훅: did not",
+    "생활소재: money"
+   ],
+   "text": "Newspapers have backed presidential candidates since the country’s founding. The first newspaper editors and publishers were often local political leaders themselves, and newspaper funding came from political parties and politicians . The New York Times and Chicago Tribune, both run by men who had helped form the Republican Party, endorsed Abraham Lincoln in the 1860 presidential election . Throughout the late 19th century, as advertising revenues grew, newspapers became financially independent from political parties . Their political endorsements came to reflect editorial boards’ judgments of candidates, with the publisher and owner holding the final word. Joseph Pulitzer, founder of the St. Louis Post-Dispatch and namesake of the Pulitzer Prizes, wrote in 1907 that newspapers should “never belong to any party” but also should “never be satisfied with merely printing news.” Following his advice, by the 1920s a majority of daily newspapers were politically independent , but they continued to make endorsements. Yet the practice of endorsing presidential candidates has diminished swiftly and precipitously in the past 20 years, and that decline has been well documented . In the 2000 presidential election, 93 of the largest 100 newspapers endorsed a candidate in the presidential race. In 2024, only 24 did. Many papers said they were turning their focus to local elections instead. Newspaper chains such as Gannett, Alden and McClatchy have all adopted policies that ban or discourage their papers from endorsing in top races but allow it in local ones. This year, however, more than half of the country’s 100 largest newspapers, from the Los Angeles Times to The Minneapolis Star Tribune, did not make endorsements for any candidate in the 2026 midterms, local or otherwise. The share making any endorsement declined to 48%, from 86% in 2016. Economists have shown that newspaper endorsements can move voters when they are unexpected, as is the case when a conservative paper backs a Democratic nominee or when a liberal paper decides to support a Republican one. The unexpected or surprising endorsements appear to have more power to sway opinions . Earlier in 2026, The Plain Dealer – Ohio’s largest paper – announced it would not make endorsements in elections for governor and U.S. Senate, following the trend of most papers. But in October it broke its new policy and endorsed Democrat Amy Acton in the governor’s race in response to an attack ad by the campaign of her opponent, Republican Vivek Ramaswamy, which the editorial board said had “crossed a line.” In my own research , I show that newspaper endorsements reflect the quality of candidates; newspapers are more likely to endorse candidates with more experience and fewer scandals. The candidates who earn unexpected endorsements win more votes than expected and go on to pass more bills and have higher approval ratings once in office. Editorial boards judge the candidates’ records and qualifications and occasionally endorse against the party they normally support, despite knowing that some of their readers will be upset. In October 2026, The Dallas Morning News endorsed Democrat James Talarico for U.S. Senate over Republican Ken Paxton. The board noted that in the past it had “supported Republican John Cornyn in every race he ran for Senate.” It described the choice this year as one “between a man who is unfit for office based on a long history of corruption and a man of integrity who is well prepared for higher office.” The editorial board endorsed the Democratic candidate while acknowledging there were “many issues where Talarico is further to the left than we would like.” Newspapers break from their usual party only when they judge the other side’s candidate to be a much better choice, and their readers learn from that judgment even if they ultimately disagree. Newspaper owners and editors who stop endorsing often say that endorsements erode trust in their news coverage. Many journalists agree. Readers, the argument goes, can’t tell the editorial board from the newsroom , so endorsements look like a partisan agenda and imply that the supposedly independent newsroom pursues that agenda as well. The timing of the decline in media trust doesn’t fit this explanation. When Gallup started asking about media trust in the 1970s, about 70% of the American public trusted the mass media. And in that era, nearly every newspaper endorsed political candidates, and many more people read them. Today, only 33% trust the media. The strongest declines in media trust over time come from Republicans, who have long accused the press of having liberal bias . Newspapers’ endorsement records tell a different story. Looking at the data, newspaper editorials have historically favored Republicans in presidential races. Three years after the Nixon White House began its attacks on a “biased” press , newspaper editorials endorsed his reelection by about 9 to 1. Only since 2016 have newspapers’ presidential endorsements consistently favored Democrats. By then, about two-thirds of the decline in Republicans’ confidence in the press had already happened. Recent research points to messaging by politicians as a more likely cause behind declining media trust. Additionally, people’s trust in the news depends strongly on whether the media source is local . In the Reuters Institute’s 2026 survey , 53% of Americans said they trust their regional or local newspaper, and 56% said they trust local television news. In contrast, trust in national media outlets ranged from only 33%-44%. Despite making political endorsements, local newspapers are still one of the most trusted sources of media. The explanations that newspapers offer for no longer giving editorial endorsements suggest that financial pressure has pushed them toward neutrality. Gannett’s editors concluded in 2022 that “readers don’t want us to tell them what to think.” But that concern is not new – what has changed is that the cost of endorsing has gone up. As political polarization increased, endorsements became more likely to anger readers, and readers who are angry might cancel subscriptions. At the same time, newspaper advertising revenues declined from US$49 billion in 2006 to under $10 billion in 2022, which has left newspapers unable to afford to lose a few readers due to editorial opinions. When it decided to stop endorsing, the New York Daily News said that “picking a candidate in this environment may alienate more readers than it persuades.” This also helps to explain the order in which endorsements are disappearing. When newspaper chain Alden restricted endorsements, it cited reader confusion between news and opinion pages. But it applied its ban only to top-of-the-ticket races that were “increasingly nationalized” and not to local ones, where readers could confuse editorial and news reporting just as easily. A second explanation is staffing. As newspaper revenues fell, papers cut employees who researched and wrote editorials . But many papers continued to make endorsements in local races, even as presidential endorsements disappeared. Endorsements in local races can mean interviewing dozens of candidates for many different offices. Staffing cuts may explain why local endorsements are now disappearing, but they don’t explain why presidential ones were the first to go. Who pays for a newspaper has always affected what newspapers can say. As advertising revenues and cheap printing turned newspapers into big businesses, they could afford to break with the parties and judge candidates individually. Today, advertising revenue is mostly gone. Without it, newspapers are less able to risk angering readers with an endorsement or to afford the editorial staff who write them. If this explanation is correct, then the future of endorsements depends less on debates about neutrality and more about how news will be paid for. A press that is financially strong is one that can afford independent editoria",
+   "doi": [],
+   "facts": [
+    "The New York Times and Chicago Tribune, both run by men who had helped form the Republican Party, endorsed Abraham Lincoln in the 1860 presidential election .",
+    "Throughout the late 19th century, as advertising revenues grew, newspapers became financially independent from political parties .",
+    "Louis Post-Dispatch and namesake of the Pulitzer Prizes, wrote in 1907 that newspapers should “never belong to any party” but also should “never be satisfied with merely printing news.” Following his advice, by the 1920s a majority of daily newspapers were politically independent , but they continued to make endorsements.",
+    "Yet the practice of endorsing presidential candidates has diminished swiftly and precipitously in the past 20 years, and that decline has been well documented .",
+    "In the 2000 presidential election, 93 of the largest 100 newspapers endorsed a candidate in the presidential race.",
+    "This year, however, more than half of the country’s 100 largest newspapers, from the Los Angeles Times to The Minneapolis Star Tribune, did not make endorsements for any candidate in the 2026 midterms, local or otherwise.",
+    "The share making any endorsement declined to 48%, from 86% in 2016.",
+    "Earlier in 2026, The Plain Dealer – Ohio’s largest paper – announced it would not make endorsements in elections for governor and U.S.",
+    "In October 2026, The Dallas Morning News endorsed Democrat James Talarico for U.S.",
+    "When Gallup started asking about media trust in the 1970s, about 70% of the American public trusted the mass media."
+   ],
+   "sample": []
   },
   {
    "title": "US churches are closing at record rates. Some congregations are choosing a ‘good death’",
@@ -1264,6 +1238,46 @@
    "score": 3,
    "why": [
     "형식 PRESS"
+   ]
+  },
+  {
+   "title": "Breeding only healthy dogs can backfire – how efforts to prevent disease in dachshunds can hurt in the long run",
+   "link": "https://theconversation.com/breeding-only-healthy-dogs-can-backfire-how-efforts-to-prevent-disease-in-dachshunds-can-hurt-in-the-long-run-294680",
+   "key": "https://theconversation.com/breeding-only-healthy-dogs-can-backfire-how-efforts-to-prevent-disease-in-dachshunds-can-hurt-in-the-long-run-294680",
+   "summary": "Selecting only the healthiest dogs may reduce disease risk, but it can also decrease genetic diversity. New research suggests screening tests can help strike a balance.",
+   "date": "2026-11-30",
+   "source": "The Conversation",
+   "first_seen": "2026-12-01",
+   "text": "If you discovered a genetic disease in dogs, wouldn’t the obvious solution be to breed only the healthiest animals? In theory, doing so would eliminate the disease-causing gene as quickly as possible, as neither parent would pass the gene along to their offspring. But in some situations, doing that can actually create new health problems. Every purebred population walks a fine line between improving the health of individual offspring in the next generation and maintaining the genetic diversity of the overall population. Push too hard in one direction and you may prevent one disease while increasing the risk of others. Newly published research from our team showed how this phenomenon can occur . We studied a breeding program in Denmark designed to improve spinal health in the dachshund , a small dog with disproportionately short legs and a long back for its height. Intervertebral disc disease – IVDD – is a serious health and welfare problem in some dog breeds, potentially leading to back pain and paralysis. Of susceptible breeds, dachshunds have one of the highest risks of IVDD . For decades, breeders and scientists knew the disease was inherited, and their initial suspicion focused mostly on body shape . They assumed that having short legs and a relatively long back left the spine unsupported and prone to excessive strain, leading to IVDD through premature aging of the discs. Then in 2017, a team of scientists challenged that assumption when they discovered a gene variant that is the common cause of both short-leggedness and IVDD. If IVDD is caused by a gene, the tantalizing possibility of eliminating this disease from dog breeds through a genetic test suddenly became real. In some dog breeds, only a small proportion of dogs carry the IVDD risk gene. In these breeds, the approach is straightforward: To eliminate the disease quickly, simply don’t breed any dogs that carry the gene. In dachshunds, however, the gene is extremely common , with around 85% of dogs carrying at least one copy of the gene. Rapidly eliminating the disease gene would mean eliminating much of the dachshund’s breeding population. For over 20 years, the Dansk Gravhundeklub, translated to Danish Dachshund Club, has taken a different approach to improving spinal health in dachshunds. Rather than focusing on screening using DNA testing, Danish breeders developed a program that looks directly at the health of the dog’s spine. If you take an X-ray of a young adult dachshund’s spine, you can assess its lifetime risk of IVDD by looking at its number of abnormal – or calcified – discs. Around 20% of young adult dachshunds have five or more calcified discs out of a total of around 26 discs, and in these dogs the lifetime risk of IVDD is around 70%. Similarly, around 20% of dachshunds have zero calcifications, and these dogs have a lifetime risk of only around 7% . In Denmark, only dogs with the most calcified discs on their spinal X-rays are removed from the breeding pool. As a result, about 80% of Dachshunds remain eligible for breeding. Using this technique provides a major advantage over relying on a single disease gene. Relying on the gene could exclude many more dogs because the gene is so common. The X-ray approach can work because IVDD is not caused by one gene alone. Instead, disease risk is a result of the combined effects of many genes , including genes that have not yet been discovered. In a previous study, a statistical model suggested that even though this program was based on the dogs’ X-ray scores instead of a single-gene test, it had still improved the genetics of the population. Our research group then wanted to look at whether the x-ray scores themselves improved in the offspring population. Our team found that clearly the program works: Dachshunds with better screening results tend to produce healthier offspring with fewer calcified discs in their spines. Beyond that, the data suggest that over time, if you limit breeding to parents with only the lowest numbers of calcifications – or none at all – with stricter and stricter standards, you’ll see progressively greater health improvements in the offspring generations. However, restricting the breeding population can go only so far. Our team found that with every incremental increase in the rigor of selection, fewer dogs qualified for breeding . And fewer breeding dogs can mean fewer family lines in the breeding pool and lower genetic diversity. Genetic diversity functions like an insurance policy. It helps populations remain fertile, resilient and adaptable. Without genetic diversity, most dogs have the exact same genetic vulnerabilities. Hidden mutations that could be lethal are more likely to be passed along to offspring. Once lost, genetic diversity can be difficult to recover. Low genetic diversity also risks the appearance of new genetic diseases in a population. It can increase the odds that two dogs with disease-carrying genes will be bred together, which can entrench new diseases in the population. In the Danish dachshunds, our team found that increasing the rigor of selection even a little more puts the population at risk of losing genetic diversity. The issue is not that the screening program failed. It works to decrease the number of calcified discs in offspring, which reduces the chances of IVDD. The challenge is ensuring enough dogs participate in screening so breeders still have a large and diverse pool from which to select. As of March 2026, X-ray screening of breeding dachshunds is now legally mandated in Denmark. This mandate means breeders will likely have a lot more screened dogs to choose from in the next few years, which may help them maintain genetic diversity. Unlike Denmark, the U.S. doesn’t have a national dachshund breeding program to make use of spinal screening like this. Responsible breeding isn’t just a simple choice between breeding only the healthiest dogs and avoiding the rest. In reality, improving a breed’s health is more complex. There is no one-size-fits-all formula. Sound breeding decisions balance the pace of disease prevention with the long-term sustainability that comes with genetic diversity. Our research into the dachshund – a small dog with a famously big voice – illustrates why that balance matters. Responsible breeding aims both for healthier dogs tomorrow and healthier breeds for generations to come.",
+   "facts": [
+    "Then in 2017, a team of scientists challenged that assumption when they discovered a gene variant that is the common cause of both short-leggedness and IVDD.",
+    "In dachshunds, however, the gene is extremely common , with around 85% of dogs carrying at least one copy of the gene.",
+    "For over 20 years, the Dansk Gravhundeklub, translated to Danish Dachshund Club, has taken a different approach to improving spinal health in dachshunds.",
+    "Around 20% of young adult dachshunds have five or more calcified discs out of a total of around 26 discs, and in these dogs the lifetime risk of IVDD is around 70%.",
+    "Similarly, around 20% of dachshunds have zero calcifications, and these dogs have a lifetime risk of only around 7% .",
+    "As a result, about 80% of Dachshunds remain eligible for breeding.",
+    "As of March 2026, X-ray screening of breeding dachshunds is now legally mandated in Denmark."
+   ],
+   "doi": [],
+   "sample": [],
+   "catch_extra": [
+    "DOI 못 찾음"
+   ],
+   "sources": [
+    "The Conversation"
+   ],
+   "links": [
+    "https://theconversation.com/breeding-only-healthy-dogs-can-backfire-how-efforts-to-prevent-disease-in-dachshunds-can-hurt-in-the-long-run-294680"
+   ],
+   "format": "",
+   "catch": [
+    "동물 실험",
+    "DOI 못 찾음"
+   ],
+   "score": 3,
+   "why": [
+    "훅: backfire",
+    "생활소재: dog"
    ]
   }
  ]
