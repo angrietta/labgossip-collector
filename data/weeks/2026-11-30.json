@@ -1,6 +1,6 @@
 {
  "week": "2026-11-30",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "status": [
   {
    "feed": "ScienceDaily 전체",
@@ -14,28 +14,28 @@
    "url": "https://www.sciencedaily.com/rss/strange_offbeat.xml",
    "ok": true,
    "items": 60,
-   "span_days": 30
+   "span_days": 31
   },
   {
    "feed": "ScienceDaily 뇌·마음",
    "url": "https://www.sciencedaily.com/rss/mind_brain.xml",
    "ok": true,
    "items": 60,
-   "span_days": 28
+   "span_days": 27
   },
   {
    "feed": "ScienceDaily 동식물",
    "url": "https://www.sciencedaily.com/rss/plants_animals.xml",
    "ok": true,
    "items": 60,
-   "span_days": 42
+   "span_days": 40
   },
   {
    "feed": "ScienceDaily 건강",
    "url": "https://www.sciencedaily.com/rss/top/health.xml",
    "ok": true,
    "items": 60,
-   "span_days": 9
+   "span_days": 8
   },
   {
    "feed": "Phys.org",
@@ -135,6 +135,26 @@
    "date": "2026-12-02",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-12-03",
+   "text": "A pioneering clinical trial has found that resistance (weight) training can help people taking weight-loss medications retain more lean tissue and muscle mass while becoming significantly stronger. Published in Nature Medicine , the Tirzepatide and Resistance Exercise (T-REx) study is the first to investigate how combining a GLP-1 medication with resistance training affects body composition, muscle mass, physical strength, and several indicators of cardiovascular health. Popular medications such as semaglutide (Ozempic and Wegovy) and tirzepatide (Mounjaro) are widely used to help people lose weight. These drugs have also been shown to improve chronic health conditions, lower the risk of cardiovascular diseases associated with obesity, and enhance quality of life. Lead investigator Winthrop Professor Danny Green, from The University of Western Australia's School of Human Sciences and HealthSpan Institute, said resistance exercise should be incorporated into treatment plans for people using weight-loss medications such as tirzepatide. Although GLP-1 medications can produce substantial reductions in body weight and fat, their effectiveness has also raised concerns about the accompanying loss of lean tissue and muscle, Green explained. (Lean mass is your body weight minus your body fat mass and includes muscles, organs, bones, skin, and body water, while muscle mass refers to the weight of muscle tissue in your body, which is mostly skeletal muscle). \"Loss of lean mass, including muscle, is an inevitable part of weight loss by any method - whether through diet and exercise alone, or medical or surgical interventions,\" he said. \"With GLP-1 medicines now widely used and reducing body weight by an average of 20-25 percent, and more than that in many people, it's crucial that we understand how best to achieve optimal body composition and health in the weight-reduced state. \"We now know that muscle loss can be reduced and strength increased when regular resistance training is used alongside tirzepatide treatment.\" The researchers tracked 120 men and postmenopausal women between the ages of 50 and 70 over a period of 40 weeks. Participants had obesity or were overweight with an associated health condition. None had type 2 diabetes, and all were prescribed tirzepatide to manage their weight. Half of the participants completed three sessions of resistance training (weight training) per week. Everyone in the study received general guidance on staying hydrated and consuming protein and fiber. Both groups experienced rapid and substantial weight loss, regardless of whether they lifted weights. By the end of the 40 weeks, participants in the resistance training group had lost an average of 22.28 kg, or 49.1 pounds, compared with 22.61 kg, or 49.8 pounds, in the group that did not train. Average fat loss exceeded 17 kg, or approximately 37 pounds, in both groups (17.98kg in the trained group and 17.19kg in the untrained group). Despite achieving similar reductions in body weight, the two groups experienced strikingly different outcomes in muscle preservation and physical strength. Those who regularly lifted weights lost 25 percent less lean tissue (including muscle) than participants who did not engage in resistance training. Perhaps most importantly, upper and lower body strength increased by 10 percent among those who trained, while it decreased by 10 percent among those who did not. According to Green, the ultimate goal of treatment with weight-loss medications should extend beyond reducing the number on the scale to improving physical function and overall health. \"This study shows that combining weight loss therapy and resistance exercise improves overall health,\" Professor Green said. \"In theory, that should translate to a longer healthspan, the number of healthy, independent, and productive years of life that are lived free from debilitating chronic diseases.\" The T-REx trial was initiated by the researchers. Although the manufacturer of tirzepatide supplied the medication at no cost, it played no role in designing, conducting, or evaluating the study. The University of Western Australia's HealthSpan Institute is a flagship research initiative headed by Green. Its mission is to extend human healthspan by increasing the number of years people can remain healthy, independent, productive, and free from debilitating chronic diseases. Materials provided by University of Western Australia . Note: Content may be edited for style and length. Stanford Scientists Discover a Material That Could Revolutionize Computer Chips NASA’s Largest Deep-Space Spacecraft Is About To Slingshot Past Earth Scientists Uncover Recipe for One of the World’s Most Important Cancer Drugs Scientists Are Uncovering the Hidden Origins of Rheumatoid Arthritis",
+   "facts": [
+    "Published in Nature Medicine , the Tirzepatide and Resistance Exercise (T-REx) study is the first to investigate how combining a GLP-1 medication with resistance training affects body composition, muscle mass, physical strength, and several indicators of cardiovascular health.",
+    "\"With GLP-1 medicines now widely used and reducing body weight by an average of 20-25 percent, and more than that in many people, it's crucial that we understand how best to achieve optimal body composition and health in the weight-reduced state.",
+    "\"We now know that muscle loss can be reduced and strength increased when regular resistance training is used alongside tirzepatide treatment.\" The researchers tracked 120 men and postmenopausal women between the ages of 50 and 70 over a period of 40 weeks.",
+    "None had type 2 diabetes, and all were prescribed tirzepatide to manage their weight.",
+    "Half of the participants completed three sessions of resistance training (weight training) per week.",
+    "By the end of the 40 weeks, participants in the resistance training group had lost an average of 22.28 kg, or 49.1 pounds, compared with 22.61 kg, or 49.8 pounds, in the group that did not train.",
+    "Average fat loss exceeded 17 kg, or approximately 37 pounds, in both groups (17.98kg in the trained group and 17.19kg in the untrained group).",
+    "Those who regularly lifted weights lost 25 percent less lean tissue (including muscle) than participants who did not engage in resistance training.",
+    "Perhaps most importantly, upper and lower body strength increased by 10 percent among those who trained, while it decreased by 10 percent among those who did not."
+   ],
+   "doi": [
+    "10.1038/s41591-026-04752-5"
+   ],
+   "sample": [
+    "120 men"
+   ],
+   "journal_ref": "Journal Reference : Daniel J. Green, Andrew Haynes, Destiny R. Underwood, Evangeline R. Winterton, Abbey A. Green, Robin M. Daly, Elena S. George, Leanne Lester, Louise H. Naylor, Graham S. Hillis, P. Gerry Fegan, Bu B. Yeap. Resistance exercise to attenuate lean mass loss during tirzepatide therapy for obesity: a randomized controlled trial . Nature Medicine , 2026; DOI: 10.1038/s41591-026-04752-",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -148,25 +168,6 @@
     "형식 WEIGH",
     "훅: surpris, actually",
     "생활소재: weight loss"
-   ],
-   "text": "A pioneering clinical trial has found that resistance (weight) training can help people taking weight-loss medications retain more lean tissue and muscle mass while becoming significantly stronger. Published in Nature Medicine , the Tirzepatide and Resistance Exercise (T-REx) study is the first to investigate how combining a GLP-1 medication with resistance training affects body composition, muscle mass, physical strength, and several indicators of cardiovascular health. Popular medications such as semaglutide (Ozempic and Wegovy) and tirzepatide (Mounjaro) are widely used to help people lose weight. These drugs have also been shown to improve chronic health conditions, lower the risk of cardiovascular diseases associated with obesity, and enhance quality of life. Lead investigator Winthrop Professor Danny Green, from The University of Western Australia's School of Human Sciences and HealthSpan Institute, said resistance exercise should be incorporated into treatment plans for people using weight-loss medications such as tirzepatide. Although GLP-1 medications can produce substantial reductions in body weight and fat, their effectiveness has also raised concerns about the accompanying loss of lean tissue and muscle, Green explained. (Lean mass is your body weight minus your body fat mass and includes muscles, organs, bones, skin, and body water, while muscle mass refers to the weight of muscle tissue in your body, which is mostly skeletal muscle). \"Loss of lean mass, including muscle, is an inevitable part of weight loss by any method - whether through diet and exercise alone, or medical or surgical interventions,\" he said. \"With GLP-1 medicines now widely used and reducing body weight by an average of 20-25 percent, and more than that in many people, it's crucial that we understand how best to achieve optimal body composition and health in the weight-reduced state. \"We now know that muscle loss can be reduced and strength increased when regular resistance training is used alongside tirzepatide treatment.\" The researchers tracked 120 men and postmenopausal women between the ages of 50 and 70 over a period of 40 weeks. Participants had obesity or were overweight with an associated health condition. None had type 2 diabetes, and all were prescribed tirzepatide to manage their weight. Half of the participants completed three sessions of resistance training (weight training) per week. Everyone in the study received general guidance on staying hydrated and consuming protein and fiber. Both groups experienced rapid and substantial weight loss, regardless of whether they lifted weights. By the end of the 40 weeks, participants in the resistance training group had lost an average of 22.28 kg, or 49.1 pounds, compared with 22.61 kg, or 49.8 pounds, in the group that did not train. Average fat loss exceeded 17 kg, or approximately 37 pounds, in both groups (17.98kg in the trained group and 17.19kg in the untrained group). Despite achieving similar reductions in body weight, the two groups experienced strikingly different outcomes in muscle preservation and physical strength. Those who regularly lifted weights lost 25 percent less lean tissue (including muscle) than participants who did not engage in resistance training. Perhaps most importantly, upper and lower body strength increased by 10 percent among those who trained, while it decreased by 10 percent among those who did not. According to Green, the ultimate goal of treatment with weight-loss medications should extend beyond reducing the number on the scale to improving physical function and overall health. \"This study shows that combining weight loss therapy and resistance exercise improves overall health,\" Professor Green said. \"In theory, that should translate to a longer healthspan, the number of healthy, independent, and productive years of life that are lived free from debilitating chronic diseases.\" The T-REx trial was initiated by the researchers. Although the manufacturer of tirzepatide supplied the medication at no cost, it played no role in designing, conducting, or evaluating the study. The University of Western Australia's HealthSpan Institute is a flagship research initiative headed by Green. Its mission is to extend human healthspan by increasing the number of years people can remain healthy, independent, productive, and free from debilitating chronic diseases. Materials provided by University of Western Australia . Note: Content may be edited for style and length. Stanford Scientists Discover a Material That Could Revolutionize Computer Chips NASA’s Largest Deep-Space Spacecraft Is About To Slingshot Past Earth Scientists Uncover Recipe for One of the World’s Most Important Cancer Drugs Scientists Are Uncovering the Hidden Origins of Rheumatoid Arthritis",
-   "doi": [
-    "10.1038/s41591-026-04752-5"
-   ],
-   "journal_ref": "Journal Reference : Daniel J. Green, Andrew Haynes, Destiny R. Underwood, Evangeline R. Winterton, Abbey A. Green, Robin M. Daly, Elena S. George, Leanne Lester, Louise H. Naylor, Graham S. Hillis, P. Gerry Fegan, Bu B. Yeap. Resistance exercise to attenuate lean mass loss during tirzepatide therapy for obesity: a randomized controlled trial . Nature Medicine , 2026; DOI: 10.1038/s41591-026-04752-",
-   "facts": [
-    "Published in Nature Medicine , the Tirzepatide and Resistance Exercise (T-REx) study is the first to investigate how combining a GLP-1 medication with resistance training affects body composition, muscle mass, physical strength, and several indicators of cardiovascular health.",
-    "\"With GLP-1 medicines now widely used and reducing body weight by an average of 20-25 percent, and more than that in many people, it's crucial that we understand how best to achieve optimal body composition and health in the weight-reduced state.",
-    "\"We now know that muscle loss can be reduced and strength increased when regular resistance training is used alongside tirzepatide treatment.\" The researchers tracked 120 men and postmenopausal women between the ages of 50 and 70 over a period of 40 weeks.",
-    "None had type 2 diabetes, and all were prescribed tirzepatide to manage their weight.",
-    "Half of the participants completed three sessions of resistance training (weight training) per week.",
-    "By the end of the 40 weeks, participants in the resistance training group had lost an average of 22.28 kg, or 49.1 pounds, compared with 22.61 kg, or 49.8 pounds, in the group that did not train.",
-    "Average fat loss exceeded 17 kg, or approximately 37 pounds, in both groups (17.98kg in the trained group and 17.19kg in the untrained group).",
-    "Those who regularly lifted weights lost 25 percent less lean tissue (including muscle) than participants who did not engage in resistance training.",
-    "Perhaps most importantly, upper and lower body strength increased by 10 percent among those who trained, while it decreased by 10 percent among those who did not."
-   ],
-   "sample": [
-    "120 men"
    ]
   },
   {
@@ -177,6 +178,21 @@
    "date": "2026-12-03",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-12-03",
+   "text": "Opening a narrowed or blocked heart artery can improve blood flow and relieve symptoms such as chest pain. However, new research challenges the assumption that undergoing this procedure also helps patients avoid future heart attacks or live longer. A study led by University of Colorado Anschutz researcher Neel Butala, MD, found that patients with stable coronary artery disease who initially underwent a procedure to open narrowed arteries in addition to medical therapy had no significantly lower long-term risk of death or heart attack than those who received medical therapy alone. Published in JAMA and presented at the 2026 American Heart Association Scientific Sessions, the findings offer a rare look at patient outcomes spanning decades. The research addresses a fundamental question in cardiology: Does restoring blood flow through a narrowed heart artery provide lasting protection beyond what can be achieved with medications and other medical treatments? \"When someone is told they have a blockage in a heart artery, the natural reaction is to want to open it. While opening a coronary blockage can relieve someone's symptoms, it is unclear whether it affects chances of having a heart attack or living longer. We wanted to look beyond whether the procedure works technically and understand what happens to patients over time,\" said Butala, also an assistant professor of medicine-cardiology at the CU Anschutz School of Medicine. Coronary artery disease develops when fatty deposits called plaque accumulate inside the arteries that supply blood to the heart. As these arteries become narrower, they can restrict the flow of oxygen-rich blood to the heart muscle. The original COURAGE clinical trial investigated two different strategies for managing stable coronary artery disease. One group received optimal medical therapy along with an initial procedure known as percutaneous coronary intervention (PCI), commonly called angioplasty. The other group received optimal medical therapy alone. Angioplasty involves inserting a small balloon into a narrowed section of an artery and inflating it to widen the passage. Doctors often insert a tiny metal mesh tube called a stent to keep the artery open and maintain blood flow. In the latest investigation, researchers used linked health records to track the outcomes of 959 participants from the original COURAGE trial. The median follow-up period was 15 years, although some patients were followed for as long as 25 years. Despite the lengthy observation period, the team detected no statistically significant difference between the two treatment groups in the combined risk of experiencing a heart attack or dying. By 25 years, the estimated cumulative incidence of these outcomes was 93.3% among patients originally assigned to angioplasty plus medical therapy, compared with 91% among those assigned to medical therapy alone. Previous investigations following the COURAGE trial had focused on long-term survival. By also examining heart attacks, the new analysis addresses a lingering question about whether initially opening a narrowed artery can help protect patients from major cardiovascular events in the decades that follow. For patients with stable coronary artery disease, the results highlight an important distinction between restoring blood flow to the heart and reducing the likelihood of serious health complications over time. \"When we open a blocked artery, we know we've improved blood flow through that artery and that relieves symptoms. But the bigger question is whether that translates into a reduction in clinical events such as heart attacks or death for patients over the long term. That's what we wanted to understand with this study,\" said Butala. \"We found no significant difference in the risk of death or heart attack between the two treatment groups. That's important information for doctors and patients as they consider the best approach to treating stable coronary artery disease.\" Importantly, the findings do not suggest that angioplasty or stents have no value. Both can play an important role in relieving chest pain and other symptoms associated with restricted blood flow. Emergency procedures to restore circulation can also save lives in patients experiencing certain types of heart attacks. The new research focused specifically on whether performing angioplasty as part of an initial treatment strategy provides additional long-term protection for people with stable coronary artery disease. Its conclusions should not be extended to patients requiring emergency cardiac care. Study Limitations and Implications for Heart Disease Treatment The researchers conducted a post hoc observational analysis of participants enrolled in the original randomized COURAGE trial rather than carrying out a new randomized clinical trial. The study population consisted of veterans whose medical records could be linked to the original research. These individuals had higher underlying health risks than the broader group of patients who participated in the COURAGE trial, which may limit how widely the findings can be applied. The researchers also acknowledged that relying on routinely collected health records to identify heart attacks has certain limitations. Nevertheless, the findings were consistent with cardiovascular events that had been independently verified during the original trial. According to Butala, the research underscores the importance of evaluating medical procedures based on their effects on patients' health over time, rather than simply whether they achieve their immediate technical goals. Understanding the difference between successfully opening an artery and providing lasting protection against heart attacks or death could help doctors and patients make better-informed decisions about managing coronary artery disease. Materials provided by University of Colorado Anschutz Medical Campus . Original written by Laura Kelley. Note: Content may be edited for style and length. Stanford Scientists Discover a Material That Could Revolutionize Computer Chips NASA’s Largest Deep-Space Spacecraft Is About To Slingshot Past Earth Scientists Uncover Recipe for One of the World’s Most Important Cancer Drugs Scientists Are Uncovering the Hidden Origins of Rheumatoid Arthritis",
+   "facts": [
+    "Published in JAMA and presented at the 2026 American Heart Association Scientific Sessions, the findings offer a rare look at patient outcomes spanning decades.",
+    "In the latest investigation, researchers used linked health records to track the outcomes of 959 participants from the original COURAGE trial.",
+    "The median follow-up period was 15 years, although some patients were followed for as long as 25 years.",
+    "By 25 years, the estimated cumulative incidence of these outcomes was 93.3% among patients originally assigned to angioplasty plus medical therapy, compared with 91% among those assigned to medical therapy alone."
+   ],
+   "doi": [
+    "10.1001/jama.2026.23488"
+   ],
+   "sample": [
+    "959 participants"
+   ],
+   "journal_ref": "Journal Reference : Neel M. Butala, Nandini Murali, Natalia Rahman, Shayna Cave, Siamack Ayandeh, Mary E. Plomondon, Jonathan W. Cunningham, William S. Weintraub, Robert W. Yeh, Stephen W. Waldo, William E. Boden. Percutaneous Coronary Intervention and Long-Term Outcomes in Stable Coronary Artery Disease . JAMA , 2026; DOI: 10.1001/jama.2026.23488",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -189,20 +205,49 @@
    "why": [
     "형식 CUT",
     "훅: surpris, did not"
+   ]
+  },
+  {
+   "title": "This ancient herbal remedy could make it easier to drink less alcohol",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261130004228.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261130004228.htm",
+   "summary": "An herbal remedy used for centuries in traditional East Asian medicine could offer a surprisingly effective way to help people cut back on binge drinking. In a study of 120 adults with alcohol use disorder, UC San Francisco researchers found that taking a standardized kudzu extract before anticipated heavy drinking significantly reduced the frequency of binge drinking compared with a placebo.",
+   "date": "2026-12-04",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-04",
+   "sources": [
+    "ScienceDaily 전체"
    ],
-   "text": "Opening a narrowed or blocked heart artery can improve blood flow and relieve symptoms such as chest pain. However, new research challenges the assumption that undergoing this procedure also helps patients avoid future heart attacks or live longer. A study led by University of Colorado Anschutz researcher Neel Butala, MD, found that patients with stable coronary artery disease who initially underwent a procedure to open narrowed arteries in addition to medical therapy had no significantly lower long-term risk of death or heart attack than those who received medical therapy alone. Published in JAMA and presented at the 2026 American Heart Association Scientific Sessions, the findings offer a rare look at patient outcomes spanning decades. The research addresses a fundamental question in cardiology: Does restoring blood flow through a narrowed heart artery provide lasting protection beyond what can be achieved with medications and other medical treatments? \"When someone is told they have a blockage in a heart artery, the natural reaction is to want to open it. While opening a coronary blockage can relieve someone's symptoms, it is unclear whether it affects chances of having a heart attack or living longer. We wanted to look beyond whether the procedure works technically and understand what happens to patients over time,\" said Butala, also an assistant professor of medicine-cardiology at the CU Anschutz School of Medicine. Coronary artery disease develops when fatty deposits called plaque accumulate inside the arteries that supply blood to the heart. As these arteries become narrower, they can restrict the flow of oxygen-rich blood to the heart muscle. The original COURAGE clinical trial investigated two different strategies for managing stable coronary artery disease. One group received optimal medical therapy along with an initial procedure known as percutaneous coronary intervention (PCI), commonly called angioplasty. The other group received optimal medical therapy alone. Angioplasty involves inserting a small balloon into a narrowed section of an artery and inflating it to widen the passage. Doctors often insert a tiny metal mesh tube called a stent to keep the artery open and maintain blood flow. In the latest investigation, researchers used linked health records to track the outcomes of 959 participants from the original COURAGE trial. The median follow-up period was 15 years, although some patients were followed for as long as 25 years. Despite the lengthy observation period, the team detected no statistically significant difference between the two treatment groups in the combined risk of experiencing a heart attack or dying. By 25 years, the estimated cumulative incidence of these outcomes was 93.3% among patients originally assigned to angioplasty plus medical therapy, compared with 91% among those assigned to medical therapy alone. Previous investigations following the COURAGE trial had focused on long-term survival. By also examining heart attacks, the new analysis addresses a lingering question about whether initially opening a narrowed artery can help protect patients from major cardiovascular events in the decades that follow. For patients with stable coronary artery disease, the results highlight an important distinction between restoring blood flow to the heart and reducing the likelihood of serious health complications over time. \"When we open a blocked artery, we know we've improved blood flow through that artery and that relieves symptoms. But the bigger question is whether that translates into a reduction in clinical events such as heart attacks or death for patients over the long term. That's what we wanted to understand with this study,\" said Butala. \"We found no significant difference in the risk of death or heart attack between the two treatment groups. That's important information for doctors and patients as they consider the best approach to treating stable coronary artery disease.\" Importantly, the findings do not suggest that angioplasty or stents have no value. Both can play an important role in relieving chest pain and other symptoms associated with restricted blood flow. Emergency procedures to restore circulation can also save lives in patients experiencing certain types of heart attacks. The new research focused specifically on whether performing angioplasty as part of an initial treatment strategy provides additional long-term protection for people with stable coronary artery disease. Its conclusions should not be extended to patients requiring emergency cardiac care. Study Limitations and Implications for Heart Disease Treatment The researchers conducted a post hoc observational analysis of participants enrolled in the original randomized COURAGE trial rather than carrying out a new randomized clinical trial. The study population consisted of veterans whose medical records could be linked to the original research. These individuals had higher underlying health risks than the broader group of patients who participated in the COURAGE trial, which may limit how widely the findings can be applied. The researchers also acknowledged that relying on routinely collected health records to identify heart attacks has certain limitations. Nevertheless, the findings were consistent with cardiovascular events that had been independently verified during the original trial. According to Butala, the research underscores the importance of evaluating medical procedures based on their effects on patients' health over time, rather than simply whether they achieve their immediate technical goals. Understanding the difference between successfully opening an artery and providing lasting protection against heart attacks or death could help doctors and patients make better-informed decisions about managing coronary artery disease. Materials provided by University of Colorado Anschutz Medical Campus . Original written by Laura Kelley. Note: Content may be edited for style and length. Stanford Scientists Discover a Material That Could Revolutionize Computer Chips NASA’s Largest Deep-Space Spacecraft Is About To Slingshot Past Earth Scientists Uncover Recipe for One of the World’s Most Important Cancer Drugs Scientists Are Uncovering the Hidden Origins of Rheumatoid Arthritis",
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261130004228.htm"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 8,
+   "why": [
+    "형식 SCALE",
+    "훅: surpris",
+    "생활소재: alcohol"
+   ],
+   "text": "A plant with a long history in traditional East Asian medicine could provide a promising new tool for reducing binge drinking. Researchers at UC San Francisco (UCSF) found that an herbal supplement derived from kudzu helped people with alcohol use disorder cut back on heavy drinking. Participants who took kudzu before situations in which they anticipated drinking heavily experienced significantly fewer binge-drinking days than those who took a placebo. Even more encouraging, the benefits remained evident three months after participants stopped taking the supplement. Binge drinking represents a serious public health challenge, contributing to more than half of the approximately 80,000 deaths attributed to excessive alcohol consumption in the United States each year. Despite the scale of the problem, fewer than 10% of people with alcohol use disorder have ever received medication to manage the condition. \"Binge drinking is incredibly common, but we don't have many tools to offer people who want to cut back,\" said Glenn-Milo Santos, PhD, MPH, the study's lead author and a UCSF professor of community health systems. \"Our goal is to expand that toolkit. What's exciting about this approach is that people can use it when they know they may be at risk of heavy drinking, rather than taking a medication every day.\" The study, published on November 4 in the American Journal of Psychiatry , enrolled 120 adults with alcohol use disorder who engaged in binge drinking at least once a week. The researchers defined binge drinking as consuming five or more alcoholic drinks on a single occasion for men and four or more for women. The participants were divided into two groups. One received a standardized extract of kudzu, while the other received a placebo. Over the course of 12 weeks, participants were asked to take their assigned treatment approximately 2.5 hours before situations in which they anticipated drinking heavily. Everyone in the study also attended brief counseling sessions each week. The results revealed a substantial difference between the two groups. Participants taking kudzu reduced their average number of weekly binge-drinking days from 2.15 to 1.42, a decline of approximately 34%. In contrast, those receiving the placebo experienced only a slight reduction, from 2.15 to 2.06 days per week. The researchers also examined how frequently participants went an entire week without binge drinking. In the kudzu group, the percentage of weeks involving at least one episode of binge drinking dropped from 88% to 58%. Among participants receiving the placebo, that figure decreased only modestly, from 88% to 81%. One of the most encouraging findings emerged after the treatment period was over. Three months after participants stopped taking their assigned supplements, those in the kudzu group continued to report significantly fewer binge-drinking days than those in the placebo group. The researchers suggest that successfully reducing alcohol consumption during the treatment period may have helped participants develop a different perspective on their drinking habits. Experiencing success in cutting back may also have strengthened their confidence in their ability to control how much they drink. Kudzu was generally well tolerated throughout the study. Participants receiving the herbal extract experienced no more side effects than those taking the placebo, and no serious adverse effects were attributed to the treatment. Although the findings are promising, the researchers emphasize that consumers should not expect every commercially available kudzu supplement to deliver comparable benefits. The clinical trial used a standardized formulation, whereas the composition of over-the-counter products can vary. Further research involving larger and more diverse groups of participants will be necessary to confirm the effectiveness of kudzu and determine whether the findings extend to a broader population. Additional UCSF authors of the study include Phillip Coffin, MD, Allie Dunham, Thomas Hoffmann, PhD, John Walker, NP, Tim Matheson, PhD, and Steven Batki, MD. The National Institutes of Health funded the research (R01AA025930). Santos also receives support through a K24 career development grant from the National Institute on Alcohol Abuse and Alcoholism (NIAAA), which is part of the NIH. Materials provided by University of California - San Francisco . Note: Content may be edited for style and length. Stanford Scientists Discover a Material That Could Revolutionize Computer Chips NASA’s Largest Deep-Space Spacecraft Is About To Slingshot Past Earth Scientists Uncover Recipe for One of the World’s Most Important Cancer Drugs Scientists Are Uncovering the Hidden Origins of Rheumatoid Arthritis",
    "doi": [
-    "10.1001/jama.2026.23488"
+    "10.1176/appi.ajp.20251354"
    ],
-   "journal_ref": "Journal Reference : Neel M. Butala, Nandini Murali, Natalia Rahman, Shayna Cave, Siamack Ayandeh, Mary E. Plomondon, Jonathan W. Cunningham, William S. Weintraub, Robert W. Yeh, Stephen W. Waldo, William E. Boden. Percutaneous Coronary Intervention and Long-Term Outcomes in Stable Coronary Artery Disease . JAMA , 2026; DOI: 10.1001/jama.2026.23488",
+   "journal_ref": "Journal Reference : Glenn-Milo Santos, Phillip Coffin, Allie Dunham, Thomas Hoffmann, John Walker, Tim Matheson, Steven Batki. Targeted Use of Kudzu for Binge Drinking Among Adults With Alcohol Use Disorder: A Phase 2b Randomized Trial . American Journal of Psychiatry , 2026; DOI: 10.1176/appi.ajp.20251354",
    "facts": [
-    "Published in JAMA and presented at the 2026 American Heart Association Scientific Sessions, the findings offer a rare look at patient outcomes spanning decades.",
-    "In the latest investigation, researchers used linked health records to track the outcomes of 959 participants from the original COURAGE trial.",
-    "The median follow-up period was 15 years, although some patients were followed for as long as 25 years.",
-    "By 25 years, the estimated cumulative incidence of these outcomes was 93.3% among patients originally assigned to angioplasty plus medical therapy, compared with 91% among those assigned to medical therapy alone."
+    "Binge drinking represents a serious public health challenge, contributing to more than half of the approximately 80,000 deaths attributed to excessive alcohol consumption in the United States each year.",
+    "Despite the scale of the problem, fewer than 10% of people with alcohol use disorder have ever received medication to manage the condition.",
+    "What's exciting about this approach is that people can use it when they know they may be at risk of heavy drinking, rather than taking a medication every day.\" The study, published on November 4 in the American Journal of Psychiatry , enrolled 120 adults with alcohol use disorder who engaged in binge drinking at least once a week.",
+    "Over the course of 12 weeks, participants were asked to take their assigned treatment approximately 2.5 hours before situations in which they anticipated drinking heavily.",
+    "Participants taking kudzu reduced their average number of weekly binge-drinking days from 2.15 to 1.42, a decline of approximately 34%.",
+    "In contrast, those receiving the placebo experienced only a slight reduction, from 2.15 to 2.06 days per week.",
+    "In the kudzu group, the percentage of weeks involving at least one episode of binge drinking dropped from 88% to 58%.",
+    "Among participants receiving the placebo, that figure decreased only modestly, from 88% to 81%.",
+    "The National Institutes of Health funded the research (R01AA025930).",
+    "Santos also receives support through a K24 career development grant from the National Institute on Alcohol Abuse and Alcoholism (NIAAA), which is part of the NIH."
    ],
    "sample": [
-    "959 participants"
+    "120 adults"
    ]
   },
   {
@@ -474,6 +519,30 @@
    "date": "2026-12-03",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-12-03",
+   "text": "An amino acid widely used in dietary supplements to support focus and mental performance may have an unexpected connection to how long men live. Research involving more than 270,000 people has linked elevated blood levels of tyrosine to shorter male life expectancy, with genetic evidence suggesting a reduction in lifespan of nearly one year. Interestingly, researchers did not identify a statistically significant association in women. The findings, published in October 2025 in the journal Aging-US , offer a potentially overlooked clue to why women generally live longer than men. Subsequent research has also linked elevated tyrosine levels to poorer survival among heart attack patients, adding to growing scientific interest in the relationship between amino acid metabolism and human health. The original investigation, titled \"The role of phenylalanine and tyrosine in longevity: a cohort and Mendelian randomization study,\" was led by Jie V. Zhao, Yitang Sun, Junmeng Zhang, and Kaixiong Ye from the University of Hong Kong and the University of Georgia. The researchers set out to determine whether two closely related amino acids, phenylalanine and tyrosine, influence how long people live (lifespan). Amino acids are the molecular building blocks of proteins, but their functions extend far beyond building and maintaining muscle. They also participate in energy metabolism, hormone production, immune function, and communication between brain cells. Phenylalanine and tyrosine occur naturally in protein-rich foods, including meat, fish, eggs, dairy products, soy, and legumes. Both are also available as dietary supplements. However, their potential influence on human aging remains poorly understood. Phenylalanine is an essential amino acid, meaning the body cannot produce enough of it on its own and must obtain it through food. The body can convert phenylalanine into tyrosine, which is then used to manufacture several important chemical messengers. These include dopamine, which plays a central role in motivation, reward, movement, and cognitive function, as well as norepinephrine and epinephrine, also known as adrenaline. Tyrosine is also involved in the production of thyroid hormones, which help regulate metabolism. Because of its role in brain chemistry, L-tyrosine is frequently marketed as a supplement for improving concentration, alertness, and mental performance, particularly during periods of stress. To investigate whether these amino acids influence longevity, the researchers examined health and genetic information from 272,475 participants in the UK Biobank, a large biomedical database that allows scientists to investigate relationships between genetics, lifestyle, and disease. The team combined conventional observational research with a genetic technique known as Mendelian randomization. This approach uses naturally occurring genetic differences that influence biological characteristics to investigate whether a relationship is potentially causal rather than simply coincidental. Although elevated levels of both amino acids showed associations with mortality in parts of the initial analysis, tyrosine emerged as the more compelling candidate for a direct influence on longevity. After accounting for phenylalanine, the genetic analysis estimated that an increase of one standard deviation in tyrosine levels corresponded to approximately 0.91 fewer years of life in men. The equivalent result in women was smaller and did not reach statistical significance. The association persisted even after the researchers considered the close biological relationship between the two amino acids. \"Phenylalanine showed no association with lifespan in either men or women after controlling for tyrosine.\" Men also tend to have higher circulating tyrosine concentrations than women. The researchers suggest that this difference could contribute to the longstanding gap in life expectancy between the sexes, although further investigation is needed to establish whether tyrosine genuinely affects men and women differently. The biological mechanisms connecting elevated tyrosine levels with shorter lifespan are not yet fully understood. However, researchers have identified several possible explanations involving metabolic health and the body's response to stress. One potential connection involves insulin resistance, a condition in which cells become less responsive to insulin, the hormone that helps regulate blood sugar. Insulin resistance can develop years before type 2 diabetes becomes apparent and is associated with numerous chronic conditions that become more common with age. Elevated concentrations of certain amino acids, including tyrosine, have been associated with impaired metabolic health. However, it remains difficult to determine when these changes contribute to disease and when they reflect underlying metabolic disturbances. Another possibility involves tyrosine's role in producing neurotransmitters and hormones associated with the body's stress response. Differences in hormonal activity and amino acid metabolism between men and women could potentially influence the relationship between tyrosine and longevity. These explanations remain hypotheses, rather than established mechanisms. The UK Biobank findings are not the only evidence connecting elevated tyrosine levels with an increased risk of death. A separate study published in July 2025 in Frontiers in Endocrinology tracked 1,238 Chinese adults aged 60 and older over nine years. Researchers measured five different amino acids to investigate whether their concentrations could help predict mortality. Participants in the highest quarter of tyrosine concentrations had approximately 2.18 times the risk of death from any cause compared with those in the lowest quarter after accounting for other factors. Of the five amino acids investigated, tyrosine was the only one individually associated with overall mortality in the preliminary analysis. The researchers suggested that measuring tyrosine might eventually help identify older adults at elevated risk of death. However, the relatively small number of deaths recorded during the study means the findings require further confirmation. More recently, a May 2026 study published in Nutrition & Metabolism examined amino acid concentrations in 724 patients hospitalized in Germany following a serious type of heart attack. Higher blood concentrations of tyrosine and four other amino acids were associated with greater odds of dying within 28 days of hospitalization. The researchers suggested that these changes might reflect disruptions in energy metabolism and the intense physiological stress experienced during a heart attack. Their findings also highlight the potential value of measuring circulating amino acids to help identify patients at greater risk of complications. Although these studies reinforce scientific interest in tyrosine as a marker of health and mortality, they do not establish that elevated tyrosine directly causes premature death or independently confirm its estimated effect on male lifespan. The potential relationship between tyrosine and longevity raises questions about the long-term use of supplements containing this amino acid. However, an important distinction is that the UK Biobank investigation focused on tyrosine concentrations in the blood and genetic factors influencing those concentrations, not on the effects of taking L-tyrosine supplements. Blood amino acid levels are influenced by numerous factors, including diet, genetics, metabolic activity, and the body's ability to process and utilize nutrients. Consequently, consuming more tyrosine does not necessarily produce the same biological effects as having persistently elevated circulating levels. The research therefore does not demonstrate that taking tyrosine supplements or eating foods rich in tyrosine will shorten a person's life. It also does not establish a harmful supplement dose or a blood concentration at wh",
+   "facts": [
+    "Research involving more than 270,000 people has linked elevated blood levels of tyrosine to shorter male life expectancy, with genetic evidence suggesting a reduction in lifespan of nearly one year.",
+    "The findings, published in October 2025 in the journal Aging-US , offer a potentially overlooked clue to why women generally live longer than men.",
+    "To investigate whether these amino acids influence longevity, the researchers examined health and genetic information from 272,475 participants in the UK Biobank, a large biomedical database that allows scientists to investigate relationships between genetics, lifestyle, and disease.",
+    "After accounting for phenylalanine, the genetic analysis estimated that an increase of one standard deviation in tyrosine levels corresponded to approximately 0.91 fewer years of life in men.",
+    "Insulin resistance can develop years before type 2 diabetes becomes apparent and is associated with numerous chronic conditions that become more common with age.",
+    "A separate study published in July 2025 in Frontiers in Endocrinology tracked 1,238 Chinese adults aged 60 and older over nine years.",
+    "Participants in the highest quarter of tyrosine concentrations had approximately 2.18 times the risk of death from any cause compared with those in the lowest quarter after accounting for other factors.",
+    "More recently, a May 2026 study published in Nutrition & Metabolism examined amino acid concentrations in 724 patients hospitalized in Germany following a serious type of heart attack.",
+    "Higher blood concentrations of tyrosine and four other amino acids were associated with greater odds of dying within 28 days of hospitalization."
+   ],
+   "doi": [
+    "10.1186/s12986-026-01139-8",
+    "10.18632/aging.206326",
+    "10.3389/fendo.2025.1552752"
+   ],
+   "sample": [
+    "270,000 people",
+    "272,475 participants",
+    "724 patients"
+   ],
+   "journal_ref": "Journal References : Jie V. Zhao, Yitang Sun, Junmeng Zhang, Kaixiong Ye. The role of phenylalanine and tyrosine in longevity: a cohort and Mendelian randomization study . Aging , 2025; 17 (10): 2500 DOI: 10.18632/aging.206326 Yuhong Dai, Yong Zhang, Yue Zhang, Haoran Zheng, Ling Xiang, Liang Cheng, Xiaoqing Wang, Jie Zhang, Hairong Hao, De Huai, Wen Hu. Serum tyrosine increases all-cause mortalit",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -489,29 +558,6 @@
     "형식 DOSE",
     "훅: surpris",
     "생활소재: supplement, brain"
-   ],
-   "text": "An amino acid widely used in dietary supplements to support focus and mental performance may have an unexpected connection to how long men live. Research involving more than 270,000 people has linked elevated blood levels of tyrosine to shorter male life expectancy, with genetic evidence suggesting a reduction in lifespan of nearly one year. Interestingly, researchers did not identify a statistically significant association in women. The findings, published in October 2025 in the journal Aging-US , offer a potentially overlooked clue to why women generally live longer than men. Subsequent research has also linked elevated tyrosine levels to poorer survival among heart attack patients, adding to growing scientific interest in the relationship between amino acid metabolism and human health. The original investigation, titled \"The role of phenylalanine and tyrosine in longevity: a cohort and Mendelian randomization study,\" was led by Jie V. Zhao, Yitang Sun, Junmeng Zhang, and Kaixiong Ye from the University of Hong Kong and the University of Georgia. The researchers set out to determine whether two closely related amino acids, phenylalanine and tyrosine, influence how long people live (lifespan). Amino acids are the molecular building blocks of proteins, but their functions extend far beyond building and maintaining muscle. They also participate in energy metabolism, hormone production, immune function, and communication between brain cells. Phenylalanine and tyrosine occur naturally in protein-rich foods, including meat, fish, eggs, dairy products, soy, and legumes. Both are also available as dietary supplements. However, their potential influence on human aging remains poorly understood. Phenylalanine is an essential amino acid, meaning the body cannot produce enough of it on its own and must obtain it through food. The body can convert phenylalanine into tyrosine, which is then used to manufacture several important chemical messengers. These include dopamine, which plays a central role in motivation, reward, movement, and cognitive function, as well as norepinephrine and epinephrine, also known as adrenaline. Tyrosine is also involved in the production of thyroid hormones, which help regulate metabolism. Because of its role in brain chemistry, L-tyrosine is frequently marketed as a supplement for improving concentration, alertness, and mental performance, particularly during periods of stress. To investigate whether these amino acids influence longevity, the researchers examined health and genetic information from 272,475 participants in the UK Biobank, a large biomedical database that allows scientists to investigate relationships between genetics, lifestyle, and disease. The team combined conventional observational research with a genetic technique known as Mendelian randomization. This approach uses naturally occurring genetic differences that influence biological characteristics to investigate whether a relationship is potentially causal rather than simply coincidental. Although elevated levels of both amino acids showed associations with mortality in parts of the initial analysis, tyrosine emerged as the more compelling candidate for a direct influence on longevity. After accounting for phenylalanine, the genetic analysis estimated that an increase of one standard deviation in tyrosine levels corresponded to approximately 0.91 fewer years of life in men. The equivalent result in women was smaller and did not reach statistical significance. The association persisted even after the researchers considered the close biological relationship between the two amino acids. \"Phenylalanine showed no association with lifespan in either men or women after controlling for tyrosine.\" Men also tend to have higher circulating tyrosine concentrations than women. The researchers suggest that this difference could contribute to the longstanding gap in life expectancy between the sexes, although further investigation is needed to establish whether tyrosine genuinely affects men and women differently. The biological mechanisms connecting elevated tyrosine levels with shorter lifespan are not yet fully understood. However, researchers have identified several possible explanations involving metabolic health and the body's response to stress. One potential connection involves insulin resistance, a condition in which cells become less responsive to insulin, the hormone that helps regulate blood sugar. Insulin resistance can develop years before type 2 diabetes becomes apparent and is associated with numerous chronic conditions that become more common with age. Elevated concentrations of certain amino acids, including tyrosine, have been associated with impaired metabolic health. However, it remains difficult to determine when these changes contribute to disease and when they reflect underlying metabolic disturbances. Another possibility involves tyrosine's role in producing neurotransmitters and hormones associated with the body's stress response. Differences in hormonal activity and amino acid metabolism between men and women could potentially influence the relationship between tyrosine and longevity. These explanations remain hypotheses, rather than established mechanisms. The UK Biobank findings are not the only evidence connecting elevated tyrosine levels with an increased risk of death. A separate study published in July 2025 in Frontiers in Endocrinology tracked 1,238 Chinese adults aged 60 and older over nine years. Researchers measured five different amino acids to investigate whether their concentrations could help predict mortality. Participants in the highest quarter of tyrosine concentrations had approximately 2.18 times the risk of death from any cause compared with those in the lowest quarter after accounting for other factors. Of the five amino acids investigated, tyrosine was the only one individually associated with overall mortality in the preliminary analysis. The researchers suggested that measuring tyrosine might eventually help identify older adults at elevated risk of death. However, the relatively small number of deaths recorded during the study means the findings require further confirmation. More recently, a May 2026 study published in Nutrition & Metabolism examined amino acid concentrations in 724 patients hospitalized in Germany following a serious type of heart attack. Higher blood concentrations of tyrosine and four other amino acids were associated with greater odds of dying within 28 days of hospitalization. The researchers suggested that these changes might reflect disruptions in energy metabolism and the intense physiological stress experienced during a heart attack. Their findings also highlight the potential value of measuring circulating amino acids to help identify patients at greater risk of complications. Although these studies reinforce scientific interest in tyrosine as a marker of health and mortality, they do not establish that elevated tyrosine directly causes premature death or independently confirm its estimated effect on male lifespan. The potential relationship between tyrosine and longevity raises questions about the long-term use of supplements containing this amino acid. However, an important distinction is that the UK Biobank investigation focused on tyrosine concentrations in the blood and genetic factors influencing those concentrations, not on the effects of taking L-tyrosine supplements. Blood amino acid levels are influenced by numerous factors, including diet, genetics, metabolic activity, and the body's ability to process and utilize nutrients. Consequently, consuming more tyrosine does not necessarily produce the same biological effects as having persistently elevated circulating levels. The research therefore does not demonstrate that taking tyrosine supplements or eating foods rich in tyrosine will shorten a person's life. It also does not establish a harmful supplement dose or a blood concentration at wh",
-   "doi": [
-    "10.1186/s12986-026-01139-8",
-    "10.18632/aging.206326",
-    "10.3389/fendo.2025.1552752"
-   ],
-   "journal_ref": "Journal References : Jie V. Zhao, Yitang Sun, Junmeng Zhang, Kaixiong Ye. The role of phenylalanine and tyrosine in longevity: a cohort and Mendelian randomization study . Aging , 2025; 17 (10): 2500 DOI: 10.18632/aging.206326 Yuhong Dai, Yong Zhang, Yue Zhang, Haoran Zheng, Ling Xiang, Liang Cheng, Xiaoqing Wang, Jie Zhang, Hairong Hao, De Huai, Wen Hu. Serum tyrosine increases all-cause mortalit",
-   "facts": [
-    "Research involving more than 270,000 people has linked elevated blood levels of tyrosine to shorter male life expectancy, with genetic evidence suggesting a reduction in lifespan of nearly one year.",
-    "The findings, published in October 2025 in the journal Aging-US , offer a potentially overlooked clue to why women generally live longer than men.",
-    "To investigate whether these amino acids influence longevity, the researchers examined health and genetic information from 272,475 participants in the UK Biobank, a large biomedical database that allows scientists to investigate relationships between genetics, lifestyle, and disease.",
-    "After accounting for phenylalanine, the genetic analysis estimated that an increase of one standard deviation in tyrosine levels corresponded to approximately 0.91 fewer years of life in men.",
-    "Insulin resistance can develop years before type 2 diabetes becomes apparent and is associated with numerous chronic conditions that become more common with age.",
-    "A separate study published in July 2025 in Frontiers in Endocrinology tracked 1,238 Chinese adults aged 60 and older over nine years.",
-    "Participants in the highest quarter of tyrosine concentrations had approximately 2.18 times the risk of death from any cause compared with those in the lowest quarter after accounting for other factors.",
-    "More recently, a May 2026 study published in Nutrition & Metabolism examined amino acid concentrations in 724 patients hospitalized in Germany following a serious type of heart attack.",
-    "Higher blood concentrations of tyrosine and four other amino acids were associated with greater odds of dying within 28 days of hospitalization."
-   ],
-   "sample": [
-    "270,000 people",
-    "272,475 participants",
-    "724 patients"
    ]
   },
   {
@@ -522,6 +568,20 @@
    "date": "2026-12-03",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-12-03",
+   "text": "A nutrient abundant in red meat and widely used in fitness supplements may have a previously unrecognized effect on the immune system. In a study published in Cell , Yale scientists uncovered a biological mechanism through which L-carnitine can intensify inflammation under certain conditions. L-carnitine is naturally produced by the body and is particularly abundant in skeletal muscle. It plays an important role in converting fat into usable energy, explains Eric Elliott, MD, PhD, assistant professor of medicine (infectious diseases) at Yale School of Medicine (YSM) and lead author of the study. \"L-carnitine helps transport fats into mitochondria so they can be broken down for energy,\" Elliott says. \"In simpler terms, it has become synonymous with fat burning, which is why it has also gained prominence as an exercise and weight-loss supplement.\" The scientists stumbled upon L-carnitine's inflammatory effects while examining how the body's metabolism changes during sepsis. This potentially fatal medical condition occurs when the immune response to an infection becomes dysregulated, damaging the body's own tissues and organs. \"Sepsis is incredibly challenging,\" Elliott says. \"Patients with sepsis can become critically ill, and among patients with sepsis treated in intensive care units, some studies report mortality rates approaching 40%.\" In many cases, the damage associated with sepsis stems not simply from the body's failure to fight off an infection, but from an excessive or poorly controlled inflammatory response, Elliott explains. To investigate these processes, the scientists administered lipopolysaccharide (LPS) to mice. This bacterial component is commonly used in laboratory experiments to reproduce the inflammatory response associated with sepsis. After exposure, the animals experienced a considerable drop in circulating L-carnitine levels. The team initially suspected that restoring those levels might help the animals recover. Instead, the experiment produced the opposite result. \"We predicted giving carnitine back to these animals might improve their outcomes, but they actually did much worse,\" Elliott says. \"That told us the reduction in carnitine was an adaptive response.\" Intrigued by the unexpected results, the researchers set out to uncover why restoring L-carnitine had such detrimental effects. Through experiments involving both mouse and human immune cells, they discovered that the molecule activated a cellular defense mechanism known as the pyrin inflammasome. Inflammasomes function much like microscopic alarm systems, helping immune cells recognize potential threats and initiate inflammatory responses. The activation of the pyrin inflammasome by L-carnitine triggered a chain of events involving an inflammatory signaling molecule called IL-17. This response increased the death rate among the mice. The discovery could provide a valuable new avenue for developing sepsis treatments, particularly given the limited therapeutic progress made against the condition. \"We have made frustratingly little progress in improving sepsis treatment beyond learning how to better deliver fluids, antibiotics, and medications that support blood pressure,\" Elliott says. IL-17 has emerged as a particularly interesting potential therapeutic target. \"What was particularly striking was how detrimental IL-17 was in this model,\" Elliott says. The researchers hope to investigate whether interfering with IL-17 activity could improve outcomes for certain patients with sepsis. Additional studies will be necessary to establish whether such an approach would be effective in humans. The implications of the discovery could extend well beyond sepsis. According to Andrew Wang, MD, PhD, associate professor of medicine (rheumatology, allergy & immunology) and of immunobiology at YSM and senior author of the study, the newly identified mechanism raises important questions about the role of muscle in a range of inflammatory disorders. \"There is tantalizing genetic evidence that the pathway we uncovered could be contributing to inflammation in a variety of diseases, particularly diseases in which muscle involvement has perhaps been thought to be a casualty of the disease rather than a potential driver,\" Wang says. The researchers uncovered evidence supporting this possibility while studying rhabdomyolysis. This serious medical condition involves the rapid breakdown of damaged skeletal muscle, causing substances normally contained within muscle cells to spill into the bloodstream. In severe cases, this process can lead to acute kidney injury. Experiments using a mouse model of rhabdomyolysis showed that the transport of L-carnitine and subsequent activation of the pyrin inflammasome helped drive inflammation. The results suggest that when injured muscles release L-carnitine, immune cells may recognize the molecule as a signal of tissue damage and respond accordingly. The same biological mechanism could potentially be involved in chronic inflammatory conditions, including cardiovascular disease, inflammatory bowel disease, and cancer. However, scientists have yet to establish whether the pathway plays a meaningful role in these diseases. Does Red Meat or L-Carnitine Supplementation Cause Inflammation? The discovery also raises intriguing questions about how L-carnitine obtained through food or supplements might interact with the immune system. For people who follow a typical diet that includes both plant and animal foods, dietary sources account for most of their L-carnitine. Vegetarians and vegans generally synthesize more of the molecule within their bodies but tend to have lower overall levels. Elliott cautions against drawing broad dietary conclusions from the findings. The experiments focused on isolated L-carnitine rather than red meat or dietary supplements. Importantly, the researchers did not demonstrate that consuming these products causes inflammation. \"We did not study red meat as a whole, and carnitine by itself did not induce inflammation,\" Elliott says. \"A substantial background of inflammation was required, and we do not yet know what inflammatory context might produce this effect in people. We cannot say that carnitine supplementation or heavy red meat consumption is always harmful. It is probably safe most of the time, but there may be specific circumstances in which it becomes a problem.\" The Yale team ultimately hopes to gain a clearer understanding of how specific molecules in food interact with the body's existing biological conditions, including a person's overall health and levels of inflammation. Such research could help explain why the effects of individual nutrients may vary depending on a person's health at the time of consumption. Rather than classifying foods as universally beneficial or harmful, scientists could eventually develop a more detailed understanding of how dietary components behave under different physiological circumstances. \"Food science currently exists in the realm of phenomenology,\" Wang says. \"I think that a deep understanding of all the elements that make up food, akin to a periodic table, will be required to understand what makes a 'good' or 'bad' diet for a particular individual in a particular health state.\" The research reported in this news article was supported by the National Institutes of Health (awards T32AI007517, K08AI196242, T32HL007974, U01TR001863, R01AI162645, R01AR080104, R01AI193160, F31NS130957, R01AG073969, R01AG076782, P01AG051459, U54AG079759, R01AI175101, R01AI177233) and Yale University. The content is solely the responsibility of the authors and does not necessarily represent the official views of the NIH. Additional support was provided by Food Allergy Science Initiative, Pew Biomedical Scholars, Herbert W. Hoover Foundation, Smith Family Foundation, Charles Hood Family Foundation, Colton Center for Autoimmunity at Yale, Chan Zuckerberg Institute, and Knights of Columbus. Materials provided by Yale Schoo",
+   "facts": [
+    "\"Patients with sepsis can become critically ill, and among patients with sepsis treated in intensive care units, some studies report mortality rates approaching 40%.\" In many cases, the damage associated with sepsis stems not simply from the body's failure to fight off an infection, but from an excessive or poorly controlled inflammatory response, Elliott explains.",
+    "The activation of the pyrin inflammasome by L-carnitine triggered a chain of events involving an inflammatory signaling molecule called IL-17.",
+    "IL-17 has emerged as a particularly interesting potential therapeutic target.",
+    "\"What was particularly striking was how detrimental IL-17 was in this model,\" Elliott says.",
+    "The researchers hope to investigate whether interfering with IL-17 activity could improve outcomes for certain patients with sepsis."
+   ],
+   "doi": [
+    "10.1016/j.cell.2026.09.015"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Eric I. Elliott, Tomomi M. Yoshida, Susana C.B.R. Nakandakari, Scott Pope, Cuiling Zhang, Timothy Nottoli, Jae Jin Chae, Daniel L. Kastner, Richard A. Flavell, Vishwa Deep Dixit, Vijay A. Rathinam, Fayyaz S. Sutterwala, Andrew Wang. The pyrin inflammasome senses OCTN2-mediated uptake of extracellular ʟ-carnitine from muscle injury or ingestion . Cell , 2026; DOI: 10.1016/j.cell",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -537,20 +597,7 @@
     "형식 DOSE",
     "훅: unexpected",
     "생활소재: supplement, mice"
-   ],
-   "text": "A nutrient abundant in red meat and widely used in fitness supplements may have a previously unrecognized effect on the immune system. In a study published in Cell , Yale scientists uncovered a biological mechanism through which L-carnitine can intensify inflammation under certain conditions. L-carnitine is naturally produced by the body and is particularly abundant in skeletal muscle. It plays an important role in converting fat into usable energy, explains Eric Elliott, MD, PhD, assistant professor of medicine (infectious diseases) at Yale School of Medicine (YSM) and lead author of the study. \"L-carnitine helps transport fats into mitochondria so they can be broken down for energy,\" Elliott says. \"In simpler terms, it has become synonymous with fat burning, which is why it has also gained prominence as an exercise and weight-loss supplement.\" The scientists stumbled upon L-carnitine's inflammatory effects while examining how the body's metabolism changes during sepsis. This potentially fatal medical condition occurs when the immune response to an infection becomes dysregulated, damaging the body's own tissues and organs. \"Sepsis is incredibly challenging,\" Elliott says. \"Patients with sepsis can become critically ill, and among patients with sepsis treated in intensive care units, some studies report mortality rates approaching 40%.\" In many cases, the damage associated with sepsis stems not simply from the body's failure to fight off an infection, but from an excessive or poorly controlled inflammatory response, Elliott explains. To investigate these processes, the scientists administered lipopolysaccharide (LPS) to mice. This bacterial component is commonly used in laboratory experiments to reproduce the inflammatory response associated with sepsis. After exposure, the animals experienced a considerable drop in circulating L-carnitine levels. The team initially suspected that restoring those levels might help the animals recover. Instead, the experiment produced the opposite result. \"We predicted giving carnitine back to these animals might improve their outcomes, but they actually did much worse,\" Elliott says. \"That told us the reduction in carnitine was an adaptive response.\" Intrigued by the unexpected results, the researchers set out to uncover why restoring L-carnitine had such detrimental effects. Through experiments involving both mouse and human immune cells, they discovered that the molecule activated a cellular defense mechanism known as the pyrin inflammasome. Inflammasomes function much like microscopic alarm systems, helping immune cells recognize potential threats and initiate inflammatory responses. The activation of the pyrin inflammasome by L-carnitine triggered a chain of events involving an inflammatory signaling molecule called IL-17. This response increased the death rate among the mice. The discovery could provide a valuable new avenue for developing sepsis treatments, particularly given the limited therapeutic progress made against the condition. \"We have made frustratingly little progress in improving sepsis treatment beyond learning how to better deliver fluids, antibiotics, and medications that support blood pressure,\" Elliott says. IL-17 has emerged as a particularly interesting potential therapeutic target. \"What was particularly striking was how detrimental IL-17 was in this model,\" Elliott says. The researchers hope to investigate whether interfering with IL-17 activity could improve outcomes for certain patients with sepsis. Additional studies will be necessary to establish whether such an approach would be effective in humans. The implications of the discovery could extend well beyond sepsis. According to Andrew Wang, MD, PhD, associate professor of medicine (rheumatology, allergy & immunology) and of immunobiology at YSM and senior author of the study, the newly identified mechanism raises important questions about the role of muscle in a range of inflammatory disorders. \"There is tantalizing genetic evidence that the pathway we uncovered could be contributing to inflammation in a variety of diseases, particularly diseases in which muscle involvement has perhaps been thought to be a casualty of the disease rather than a potential driver,\" Wang says. The researchers uncovered evidence supporting this possibility while studying rhabdomyolysis. This serious medical condition involves the rapid breakdown of damaged skeletal muscle, causing substances normally contained within muscle cells to spill into the bloodstream. In severe cases, this process can lead to acute kidney injury. Experiments using a mouse model of rhabdomyolysis showed that the transport of L-carnitine and subsequent activation of the pyrin inflammasome helped drive inflammation. The results suggest that when injured muscles release L-carnitine, immune cells may recognize the molecule as a signal of tissue damage and respond accordingly. The same biological mechanism could potentially be involved in chronic inflammatory conditions, including cardiovascular disease, inflammatory bowel disease, and cancer. However, scientists have yet to establish whether the pathway plays a meaningful role in these diseases. Does Red Meat or L-Carnitine Supplementation Cause Inflammation? The discovery also raises intriguing questions about how L-carnitine obtained through food or supplements might interact with the immune system. For people who follow a typical diet that includes both plant and animal foods, dietary sources account for most of their L-carnitine. Vegetarians and vegans generally synthesize more of the molecule within their bodies but tend to have lower overall levels. Elliott cautions against drawing broad dietary conclusions from the findings. The experiments focused on isolated L-carnitine rather than red meat or dietary supplements. Importantly, the researchers did not demonstrate that consuming these products causes inflammation. \"We did not study red meat as a whole, and carnitine by itself did not induce inflammation,\" Elliott says. \"A substantial background of inflammation was required, and we do not yet know what inflammatory context might produce this effect in people. We cannot say that carnitine supplementation or heavy red meat consumption is always harmful. It is probably safe most of the time, but there may be specific circumstances in which it becomes a problem.\" The Yale team ultimately hopes to gain a clearer understanding of how specific molecules in food interact with the body's existing biological conditions, including a person's overall health and levels of inflammation. Such research could help explain why the effects of individual nutrients may vary depending on a person's health at the time of consumption. Rather than classifying foods as universally beneficial or harmful, scientists could eventually develop a more detailed understanding of how dietary components behave under different physiological circumstances. \"Food science currently exists in the realm of phenomenology,\" Wang says. \"I think that a deep understanding of all the elements that make up food, akin to a periodic table, will be required to understand what makes a 'good' or 'bad' diet for a particular individual in a particular health state.\" The research reported in this news article was supported by the National Institutes of Health (awards T32AI007517, K08AI196242, T32HL007974, U01TR001863, R01AI162645, R01AR080104, R01AI193160, F31NS130957, R01AG073969, R01AG076782, P01AG051459, U54AG079759, R01AI175101, R01AI177233) and Yale University. The content is solely the responsibility of the authors and does not necessarily represent the official views of the NIH. Additional support was provided by Food Allergy Science Initiative, Pew Biomedical Scholars, Herbert W. Hoover Foundation, Smith Family Foundation, Charles Hood Family Foundation, Colton Center for Autoimmunity at Yale, Chan Zuckerberg Institute, and Knights of Columbus. Materials provided by Yale Schoo",
-   "doi": [
-    "10.1016/j.cell.2026.09.015"
-   ],
-   "journal_ref": "Journal Reference : Eric I. Elliott, Tomomi M. Yoshida, Susana C.B.R. Nakandakari, Scott Pope, Cuiling Zhang, Timothy Nottoli, Jae Jin Chae, Daniel L. Kastner, Richard A. Flavell, Vishwa Deep Dixit, Vijay A. Rathinam, Fayyaz S. Sutterwala, Andrew Wang. The pyrin inflammasome senses OCTN2-mediated uptake of extracellular ʟ-carnitine from muscle injury or ingestion . Cell , 2026; DOI: 10.1016/j.cell",
-   "facts": [
-    "\"Patients with sepsis can become critically ill, and among patients with sepsis treated in intensive care units, some studies report mortality rates approaching 40%.\" In many cases, the damage associated with sepsis stems not simply from the body's failure to fight off an infection, but from an excessive or poorly controlled inflammatory response, Elliott explains.",
-    "The activation of the pyrin inflammasome by L-carnitine triggered a chain of events involving an inflammatory signaling molecule called IL-17.",
-    "IL-17 has emerged as a particularly interesting potential therapeutic target.",
-    "\"What was particularly striking was how detrimental IL-17 was in this model,\" Elliott says.",
-    "The researchers hope to investigate whether interfering with IL-17 activity could improve outcomes for certain patients with sepsis."
-   ],
-   "sample": []
+   ]
   },
   {
    "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
@@ -560,6 +607,22 @@
    "date": "2026-12-03",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-12-03",
+   "text": "Nitrogen makes up roughly 78% of Earth's atmosphere and is one of the most familiar elements in nature. Its molecules consist of just two nitrogen atoms joined by a strong chemical bond. Yet despite this seemingly simple arrangement, nitrogen can exhibit remarkably complex behavior when subjected to extreme pressures and temperatures. For more than half a century, scientists have debated the precise crystal structure of a form of solid nitrogen known as gamma nitrogen, or γ-N 2 . Despite decades of experimental and theoretical research, the way its molecules are arranged remained unresolved. Now, an international research team led by Professor Xiaodi Liu of the Hefei Institute of Solid State Physics, part of the Hefei Institutes of Physical Science of the Chinese Academy of Sciences, has determined the elusive structure. In collaboration with researchers from the University of Edinburgh and other international institutions, the team combined experiments under high pressure with advanced theoretical calculations. The findings were published in the journal Matter and Radiation at Extremes . Although nitrogen is typically encountered as a gas, it can become a liquid or solid under appropriate temperature and pressure conditions. Solid nitrogen can also exist in several distinct crystalline forms, known as phases. Each phase is characterized by a particular arrangement of molecules or atoms. Changes in temperature and pressure can cause nitrogen molecules to reorganize, producing different crystal structures with distinct physical properties. Scientists identify many of these phases using letters from the Greek alphabet. The researchers discovered that gamma nitrogen remains stable across a considerably broader range of temperatures and pressures than previously believed. Its stability range also overlaps with those of several other molecular phases of nitrogen, highlighting the complexity of its behavior under extreme conditions. To determine how nitrogen molecules are arranged within the gamma phase, the researchers employed several complementary experimental techniques under high pressure. One of these, synchrotron X-ray diffraction, uses exceptionally bright beams of X-rays to reveal the internal structure of crystalline materials. The team also used Raman and infrared spectroscopy, techniques that provide information about molecular vibrations by examining how materials interact with light. These experiments were complemented by first-principles calculations based on density functional theory, a computational approach grounded in quantum mechanics that allows scientists to predict the properties and behavior of materials. Together, the results revealed that γ-N 2 has a monoclinic crystal structure. In this type of structure, the basic geometric building block of the crystal has three axes of different lengths, with one angle that differs from 90 degrees. The researchers also established that each unit cell, the smallest repeating structural building block of a crystal, contains two nitrogen molecules. Repetition of this arrangement throughout the material produces its overall crystalline structure. The investigation also uncovered a close structural relationship between gamma nitrogen and another molecular phase known as theta nitrogen, or θ-N 2 . This similarity helps explain why the two phases produce nearly identical Raman spectroscopy signals. These signals act as molecular fingerprints, providing clues about how molecules vibrate and interact with their surroundings. Interestingly, the researchers observed an unusual vibrational resonance effect in both phases that appears to arise from interactions between nitrogen molecules containing different isotopes. Isotopes are versions of the same chemical element that contain identical numbers of protons but different numbers of neutrons. The two naturally occurring stable isotopes of nitrogen, nitrogen-14 and nitrogen-15, have slightly different masses. These differences influence the frequencies at which molecules vibrate, and interactions between their vibrational modes can produce distinctive spectroscopic features. Determining how materials behave under intense pressure is an important area of physics. Extreme conditions can alter the arrangement of atoms and molecules, sometimes giving familiar substances unexpected structures and properties. Nitrogen is particularly interesting because of its relatively simple molecular composition and the remarkable variety of phases it can form. By resolving a structural puzzle that has persisted for more than 50 years, the new research provides a clearer picture of gamma nitrogen and its relationship to other crystalline phases. According to the researchers, the findings also advance our broader understanding of how nitrogen behaves under extreme conditions. Materials provided by Hefei Institutes of Physical Science, Chinese Academy of Sciences . Note: Content may be edited for style and length. Stanford Scientists Discover a Material That Could Revolutionize Computer Chips NASA’s Largest Deep-Space Spacecraft Is About To Slingshot Past Earth Scientists Uncover Recipe for One of the World’s Most Important Cancer Drugs Scientists Are Uncovering the Hidden Origins of Rheumatoid Arthritis",
+   "facts": [
+    "Nitrogen makes up roughly 78% of Earth's atmosphere and is one of the most familiar elements in nature.",
+    "For more than half a century, scientists have debated the precise crystal structure of a form of solid nitrogen known as gamma nitrogen, or γ-N 2 .",
+    "Together, the results revealed that γ-N 2 has a monoclinic crystal structure.",
+    "In this type of structure, the basic geometric building block of the crystal has three axes of different lengths, with one angle that differs from 90 degrees.",
+    "The investigation also uncovered a close structural relationship between gamma nitrogen and another molecular phase known as theta nitrogen, or θ-N 2 .",
+    "The two naturally occurring stable isotopes of nitrogen, nitrogen-14 and nitrogen-15, have slightly different masses.",
+    "By resolving a structural puzzle that has persisted for more than 50 years, the new research provides a clearer picture of gamma nitrogen and its relationship to other crystalline phases."
+   ],
+   "doi": [
+    "10.1063/5.0315313"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Jinwei Yan, Hai-An Xu, Pu Wang, Lewis J. Conway, Wan Xu, Chuansheng Hu, Zeming Qi, Xiao-Di Liu, Eugene Gregoryanz. Revisiting the structural and optical properties of γ-N2 . Matter and Radiation at Extremes , 2026; 11 (4) DOI: 10.1063/5.0315313",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -572,65 +635,53 @@
    "why": [
     "형식 PRESS",
     "훅: surpris, mystery"
-   ],
-   "text": "Nitrogen makes up roughly 78% of Earth's atmosphere and is one of the most familiar elements in nature. Its molecules consist of just two nitrogen atoms joined by a strong chemical bond. Yet despite this seemingly simple arrangement, nitrogen can exhibit remarkably complex behavior when subjected to extreme pressures and temperatures. For more than half a century, scientists have debated the precise crystal structure of a form of solid nitrogen known as gamma nitrogen, or γ-N 2 . Despite decades of experimental and theoretical research, the way its molecules are arranged remained unresolved. Now, an international research team led by Professor Xiaodi Liu of the Hefei Institute of Solid State Physics, part of the Hefei Institutes of Physical Science of the Chinese Academy of Sciences, has determined the elusive structure. In collaboration with researchers from the University of Edinburgh and other international institutions, the team combined experiments under high pressure with advanced theoretical calculations. The findings were published in the journal Matter and Radiation at Extremes . Although nitrogen is typically encountered as a gas, it can become a liquid or solid under appropriate temperature and pressure conditions. Solid nitrogen can also exist in several distinct crystalline forms, known as phases. Each phase is characterized by a particular arrangement of molecules or atoms. Changes in temperature and pressure can cause nitrogen molecules to reorganize, producing different crystal structures with distinct physical properties. Scientists identify many of these phases using letters from the Greek alphabet. The researchers discovered that gamma nitrogen remains stable across a considerably broader range of temperatures and pressures than previously believed. Its stability range also overlaps with those of several other molecular phases of nitrogen, highlighting the complexity of its behavior under extreme conditions. To determine how nitrogen molecules are arranged within the gamma phase, the researchers employed several complementary experimental techniques under high pressure. One of these, synchrotron X-ray diffraction, uses exceptionally bright beams of X-rays to reveal the internal structure of crystalline materials. The team also used Raman and infrared spectroscopy, techniques that provide information about molecular vibrations by examining how materials interact with light. These experiments were complemented by first-principles calculations based on density functional theory, a computational approach grounded in quantum mechanics that allows scientists to predict the properties and behavior of materials. Together, the results revealed that γ-N 2 has a monoclinic crystal structure. In this type of structure, the basic geometric building block of the crystal has three axes of different lengths, with one angle that differs from 90 degrees. The researchers also established that each unit cell, the smallest repeating structural building block of a crystal, contains two nitrogen molecules. Repetition of this arrangement throughout the material produces its overall crystalline structure. The investigation also uncovered a close structural relationship between gamma nitrogen and another molecular phase known as theta nitrogen, or θ-N 2 . This similarity helps explain why the two phases produce nearly identical Raman spectroscopy signals. These signals act as molecular fingerprints, providing clues about how molecules vibrate and interact with their surroundings. Interestingly, the researchers observed an unusual vibrational resonance effect in both phases that appears to arise from interactions between nitrogen molecules containing different isotopes. Isotopes are versions of the same chemical element that contain identical numbers of protons but different numbers of neutrons. The two naturally occurring stable isotopes of nitrogen, nitrogen-14 and nitrogen-15, have slightly different masses. These differences influence the frequencies at which molecules vibrate, and interactions between their vibrational modes can produce distinctive spectroscopic features. Determining how materials behave under intense pressure is an important area of physics. Extreme conditions can alter the arrangement of atoms and molecules, sometimes giving familiar substances unexpected structures and properties. Nitrogen is particularly interesting because of its relatively simple molecular composition and the remarkable variety of phases it can form. By resolving a structural puzzle that has persisted for more than 50 years, the new research provides a clearer picture of gamma nitrogen and its relationship to other crystalline phases. According to the researchers, the findings also advance our broader understanding of how nitrogen behaves under extreme conditions. Materials provided by Hefei Institutes of Physical Science, Chinese Academy of Sciences . Note: Content may be edited for style and length. Stanford Scientists Discover a Material That Could Revolutionize Computer Chips NASA’s Largest Deep-Space Spacecraft Is About To Slingshot Past Earth Scientists Uncover Recipe for One of the World’s Most Important Cancer Drugs Scientists Are Uncovering the Hidden Origins of Rheumatoid Arthritis",
-   "doi": [
-    "10.1063/5.0315313"
-   ],
-   "journal_ref": "Journal Reference : Jinwei Yan, Hai-An Xu, Pu Wang, Lewis J. Conway, Wan Xu, Chuansheng Hu, Zeming Qi, Xiao-Di Liu, Eugene Gregoryanz. Revisiting the structural and optical properties of γ-N2 . Matter and Radiation at Extremes , 2026; 11 (4) DOI: 10.1063/5.0315313",
-   "facts": [
-    "Nitrogen makes up roughly 78% of Earth's atmosphere and is one of the most familiar elements in nature.",
-    "For more than half a century, scientists have debated the precise crystal structure of a form of solid nitrogen known as gamma nitrogen, or γ-N 2 .",
-    "Together, the results revealed that γ-N 2 has a monoclinic crystal structure.",
-    "In this type of structure, the basic geometric building block of the crystal has three axes of different lengths, with one angle that differs from 90 degrees.",
-    "The investigation also uncovered a close structural relationship between gamma nitrogen and another molecular phase known as theta nitrogen, or θ-N 2 .",
-    "The two naturally occurring stable isotopes of nitrogen, nitrogen-14 and nitrogen-15, have slightly different masses.",
-    "By resolving a structural puzzle that has persisted for more than 50 years, the new research provides a clearer picture of gamma nitrogen and its relationship to other crystalline phases."
-   ],
-   "sample": []
+   ]
   },
   {
-   "title": "This common treatment for achilles tendon pain is no better than a placebo",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261128193131.htm",
-   "key": "https://sciencedaily.com/releases/2026/11/261128193131.htm",
-   "summary": "A new clinical trial suggests that popular injections for persistent Achilles tendon pain may offer far less benefit than previously hoped. Researchers found no meaningful improvement in pain or disability compared with a placebo treatment after one year. Although corticosteroid injections provided some short-term relief, the benefits did not last.",
-   "date": "2026-12-02",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-03",
+   "title": "Kids' and teens' blood pressure likely rises after just 1 caffeinated or energy drink",
+   "link": "https://medicalxpress.com/news/2026-12-kids-teens-blood-pressure-caffeinated.html",
+   "key": "https://medicalxpress.com/news/2026-12-kids-teens-blood-pressure-caffeinated.html",
+   "summary": "A single caffeinated drink probably raises blood pressure for several hours in children and teens, including at levels (3 mg/kg daily) within the recommended limit of the European Food Safety Authority (EFSA), while a single energy drink may do so, finds a systematic review of the available evidence, published online in the Archives of Disease in Childhood.",
+   "date": "2026-12-04",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-04",
    "sources": [
-    "ScienceDaily 전체"
+    "MedicalXpress"
    ],
    "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261128193131.htm"
+    "https://medicalxpress.com/news/2026-12-kids-teens-blood-pressure-caffeinated.html"
    ],
    "format": "SCALE",
    "catch": [],
    "score": 7,
    "why": [
     "형식 SCALE",
-    "훅: did not"
+    "생활소재: kids, children, teen"
    ],
-   "text": "A commonly used injection treatment for Achilles tendinopathy offers no meaningful long-term clinical benefit over a placebo (sham) procedure, according to a clinical trial published in The BMJ . The condition causes pain, stiffness, and swelling in the Achilles tendon. Researchers found that high-volume injections, which involve delivering saline, a local anesthetic, and sometimes a low dose of corticosteroid around the Achilles tendon, were no more effective than sham injections at reducing pain and disability after 12 months. The findings do not support the routine use of these treatments. Achilles tendinopathy is a major cause of persistent lower limb pain, affecting approximately 6% of people at some point in their lives. It can interfere with everyday activities, including walking. Although exercise-based rehabilitation is recommended, up to 44% of patients fail to recover, prompting many to explore alternative treatments such as injections. Previous research suggests that injections containing corticosteroids may temporarily relieve symptoms. However, uncertainty has remained about the long-term clinical benefits and cost-effectiveness of high-volume injections, both with and without corticosteroids. To investigate these questions, researchers recruited 192 adults (mean age 49; 55% male) with tendinopathy affecting the middle portion of the Achilles tendon. Participants were enrolled through a radiology clinic in Melbourne, Australia, between December 2019 and July 2022. The researchers randomly allocated participants to one of three treatment groups: sham injection (64), high-volume injection without corticosteroid (63), or high-volume injection with corticosteroid (65). Regardless of their assigned treatment, all participants followed the same exercise program and received identical educational guidance and recommendations for modifying their physical activities. The researchers primarily assessed participants' reported pain and disability after 52 weeks using the Victoria Institute of Sport Assessment-Achilles (VISA_A) scale (0-100, where 100 is no pain or disability). They also evaluated the cost per quality-adjusted life-year (QALY), a measure that accounts for both the length and quality of a person's life. When the study began, participants experienced moderate to severe pain and disability (mean VISA-A score 48.7). They had been living with symptoms for a median of two years. After 12 months, VISA-A scores were available for 181 of the 192 participants (94%). The results revealed no clear differences between the sham treatment and either type of high-volume injection. Neither active injection treatment demonstrated a clear advantage over the other at this point. Injections without corticosteroids failed to provide benefits beyond those of the sham treatment at any stage of the trial. Those containing corticosteroids produced modest improvements compared with the sham procedure at six weeks. However, at 26 weeks, participants who received corticosteroids had worse outcomes than those who received high-volume injections without them. Although corticosteroid-containing high-volume injections were more effective (QALYs gained) and less expensive than the sham treatment, the overall clinical results do not justify their routine use. Researchers recorded no serious adverse events associated with the trial. The study had several limitations. Most participants were recruited through social media, which could limit how broadly the findings apply to other patient populations. The researchers were also unable to prevent those administering the injections from knowing which treatment they were providing. Additionally, some observed effects may have resulted from chance rather than genuine differences between treatments. Nevertheless, the authors say the evidence \"should prompt clinicians to reconsider the rationale for using these injections in people with Achilles tendinopathy.\" In an accompanying editorial, John Orchard of the University of Sydney explains that corticosteroids are neither universally beneficial nor inherently harmful. Their use should be restricted to appropriate circumstances (where short-term needs predominate over longer-term needs). Importantly, Orchard emphasizes that patients should never be led to believe that corticosteroid injections will repair or cure tendinopathy. \"All clinicians recommending or performing corticosteroid injections for tendinopathy need to understand this trade-off and make every effort to explain the broader overview to the patient as part of the informed consent process,\" he concludes. Materials provided by BMJ Group . Note: Content may be edited for style and length. Stanford Scientists Discover a Material That Could Revolutionize Computer Chips NASA’s Largest Deep-Space Spacecraft Is About To Slingshot Past Earth Scientists Uncover Recipe for One of the World’s Most Important Cancer Drugs Scientists Are Uncovering the Hidden Origins of Rheumatoid Arthritis",
-   "doi": [
-    "10.1136/bmj-2026-100807"
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-kids-teens-blood-pressure-caffeinated.html"
+  },
+  {
+   "title": "Reading the brain's own language: AI model learns to spot diseases and drug effects directly from EEG",
+   "link": "https://medicalxpress.com/news/2026-12-brain-language-ai-diseases-drug.html",
+   "key": "https://medicalxpress.com/news/2026-12-brain-language-ai-diseases-drug.html",
+   "summary": "A routine electroencephalogram (EEG) can tell a neurologist whether someone is having seizures. What it doesn't reveal, however, is whether that person has liver disease or cerebral palsy or whether they take common sleep medications. But a new AI model from MIT's Computer Science and Artificial Intelligence Laboratory (CSAIL) can pick up signs of all three and of hundreds of other conditions and drugs—from the same 20-minute recording.",
+   "date": "2026-12-04",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-04",
+   "sources": [
+    "MedicalXpress"
    ],
-   "journal_ref": "Journal Reference : Peter Malliaras, David Connell, Anders Ploug Boesen, Rebecca S Kearney, Hylton B Menz, Dylan Morrissey, Shannon E Munteanu, Karin Gravare Silbernagel, Martin Underwood, Andrew Forbes, Terry P Haines. Efficacy and cost effectiveness of high volume injections with and without corticosteroid compared with sham for midportion Achilles tendinopathy (Inject trial): randomised control",
-   "facts": [
-    "Researchers found that high-volume injections, which involve delivering saline, a local anesthetic, and sometimes a low dose of corticosteroid around the Achilles tendon, were no more effective than sham injections at reducing pain and disability after 12 months.",
-    "Achilles tendinopathy is a major cause of persistent lower limb pain, affecting approximately 6% of people at some point in their lives.",
-    "Although exercise-based rehabilitation is recommended, up to 44% of patients fail to recover, prompting many to explore alternative treatments such as injections.",
-    "To investigate these questions, researchers recruited 192 adults (mean age 49; 55% male) with tendinopathy affecting the middle portion of the Achilles tendon.",
-    "Participants were enrolled through a radiology clinic in Melbourne, Australia, between December 2019 and July 2022.",
-    "The researchers randomly allocated participants to one of three treatment groups: sham injection (64), high-volume injection without corticosteroid (63), or high-volume injection with corticosteroid (65).",
-    "The researchers primarily assessed participants' reported pain and disability after 52 weeks using the Victoria Institute of Sport Assessment-Achilles (VISA_A) scale (0-100, where 100 is no pain or disability).",
-    "When the study began, participants experienced moderate to severe pain and disability (mean VISA-A score 48.7).",
-    "After 12 months, VISA-A scores were available for 181 of the 192 participants (94%).",
-    "However, at 26 weeks, participants who received corticosteroids had worse outcomes than those who received high-volume injections without them."
+   "links": [
+    "https://medicalxpress.com/news/2026-12-brain-language-ai-diseases-drug.html"
    ],
-   "sample": [
-    "192 adults",
-    "192 participants"
-   ]
+   "format": "DOSE",
+   "catch": [],
+   "score": 7,
+   "why": [
+    "형식 DOSE",
+    "생활소재: sleep, brain"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-brain-language-ai-diseases-drug.html"
   },
   {
    "title": "Brain organoids in space reveal new clues to Alzheimer's disease",
@@ -855,30 +906,6 @@
    ]
   },
   {
-   "title": "Suicide intervention effort fails in tribal communities",
-   "link": "https://medicalxpress.com/news/2026-12-suicide-intervention-effort-tribal-communities.html",
-   "key": "https://medicalxpress.com/news/2026-12-suicide-intervention-effort-tribal-communities.html",
-   "summary": "Suicide is a leading cause of death among American Indian and Alaska Native people. In a study published on Nov. 2 in JAMA Network Open, researchers report that a test intervention aimed at reducing these deaths failed to diminish the risk of suicide among participants who received the intervention. The investigators described the project as the largest-ever community-engaged suicide-prevention trial in American Indian and Alaska Native populations. The study was co-led by Kate Comtois, director of the Center for Suicide Prevention and Recovery at UW Medicine, and Lonnie Nelson, a professor at Washington State University.",
-   "date": "2026-12-02",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-02",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-suicide-intervention-effort-tribal-communiti",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-suicide-intervention-effort-tribal-communities.html"
-   ],
-   "format": "PRESS",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 PRESS",
-    "훅: failed to"
-   ]
-  },
-  {
    "title": "Humans are driving Earth's second‑fastest mass extinction—but could become greatest force for biodiversity recovery",
    "link": "https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html",
    "key": "https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html",
@@ -886,6 +913,8 @@
    "date": "2026-12-03",
    "source": "Phys.org",
    "first_seen": "2026-12-03",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -898,102 +927,6 @@
    "why": [
     "형식 CUT",
     "생활소재: cat, dinosaur"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html"
-  },
-  {
-   "title": "AI tool allows doctors to flag antibiotic resistance early from a routine hospital test",
-   "link": "https://medicalxpress.com/news/2026-12-ai-tool-doctors-flag-antibiotic.html",
-   "key": "https://medicalxpress.com/news/2026-12-ai-tool-doctors-flag-antibiotic.html",
-   "summary": "When a patient arrives at the emergency department with a serious infection, doctors must choose an antibiotic right away. But the laboratory report that identifies which antibiotics can still kill the bacteria usually takes one to three days. Until then, physicians rely on broad-spectrum drugs and educated guesswork, which can mean the wrong drug for the patient and more pressure driving antibiotic resistance.",
-   "date": "2026-12-03",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-03",
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-ai-tool-doctors-flag-antibiotic.html"
-   ],
-   "format": "DOSE",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 DOSE",
-    "훅: wrong"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-ai-tool-doctors-flag-antibiotic.html"
-  },
-  {
-   "title": "Vaporized rock reveals titanium oxide around massive young star for first time",
-   "link": "https://phys.org/news/2026-11-vaporized-reveals-titanium-oxide-massive.html",
-   "key": "https://phys.org/news/2026-11-vaporized-reveals-titanium-oxide-massive.html",
-   "summary": "Scientists have observed titanium oxide in gas form around a massive, young star for the first time. The finding identifies the first region in which scientists have been able to determine the composition of solid materials outside of our solar system without having to collect a sample and bring it back to Earth.",
-   "date": "2026-11-25",
-   "source": "Phys.org",
-   "first_seen": "2026-11-25",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-vaporized-reveals-titanium-oxide-massive.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
-   ],
-   "links": [
-    "https://phys.org/news/2026-11-vaporized-reveals-titanium-oxide-massive.html"
-   ],
-   "format": "WEIGH",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 WEIGH",
-    "훅: first time"
-   ]
-  },
-  {
-   "title": "Highly sociable Indo-Pacific bottlenose dolphins with predictable group size preferences may live longer",
-   "link": "https://phys.org/news/2026-11-highly-sociable-indo-pacific-bottlenose.html",
-   "key": "https://phys.org/news/2026-11-highly-sociable-indo-pacific-bottlenose.html",
-   "summary": "Aging can bring changes in sociability, such as decreased network size, increased social selectivity, reduced social influence and connectedness and reduced affiliative interactions. A study published Nov. 24 in the open-access journal PLOS Biology by Kelley Caroline Meehan at The University of Queensland, St. Lucia, Australia, and colleagues suggests a relationship in Indo-Pacific bottlenose dolphins between sociability (group size), its predictability and longevity.",
-   "date": "2026-11-25",
-   "source": "Phys.org",
-   "first_seen": "2026-11-25",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-highly-sociable-indo-pacific-bottlenose.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
-   ],
-   "links": [
-    "https://phys.org/news/2026-11-highly-sociable-indo-pacific-bottlenose.html"
-   ],
-   "format": "PRESS",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 PRESS",
-    "생활소재: aging"
-   ]
-  },
-  {
-   "title": "Getting blood out of bone",
-   "link": "https://phys.org/news/2026-11-blood-bone.html",
-   "key": "https://phys.org/news/2026-11-blood-bone.html",
-   "summary": "\"Jurassic Park\" gave us a mosquito in amber, dinosaur DNA and a fantastic argument against opening a theme park. No mosquitoes were needed for this recent discovery, because the dinosaur fossil preserved its own bloody evidence of a land before time.",
-   "date": "2026-11-25",
-   "source": "Phys.org",
-   "first_seen": "2026-11-25",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-blood-bone.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
-   ],
-   "links": [
-    "https://phys.org/news/2026-11-blood-bone.html"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 CUT",
-    "생활소재: dinosaur"
    ]
   },
   {
@@ -1120,6 +1053,77 @@
    ]
   },
   {
+   "title": "With more rain, caterpillars may face a fungal onslaught",
+   "link": "https://phys.org/news/2026-12-caterpillars-fungal-onslaught.html",
+   "key": "https://phys.org/news/2026-12-caterpillars-fungal-onslaught.html",
+   "summary": "A Dartmouth-led team working in a remote New Hampshire forest discovered that populations of caterpillars—a critical part of the natural food chain—plummeted over the past 50 years as annual rainfall increased, according to a new study.",
+   "date": "2026-12-02",
+   "source": "Phys.org",
+   "first_seen": "2026-12-02",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-caterpillars-fungal-onslaught.html"
+   ],
+   "format": "PRESS",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 PRESS",
+    "생활소재: cat"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-caterpillars-fungal-onslaught.html"
+  },
+  {
+   "title": "Fish were symbols—but rarely supper—for the Picts, archaeologists discover",
+   "link": "https://phys.org/news/2026-12-fish-rarely-supper-picts-archaeologists.html",
+   "key": "https://phys.org/news/2026-12-fish-rarely-supper-picts-archaeologists.html",
+   "summary": "The Picts carved fish, including salmon, into stone but generally favored meat such as pork or mutton in their daily diets, new archaeological analysis has revealed.",
+   "date": "2026-12-02",
+   "source": "Phys.org",
+   "first_seen": "2026-12-02",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-fish-rarely-supper-picts-archaeologists.html"
+   ],
+   "format": "SCALE",
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 5,
+   "why": [
+    "형식 SCALE",
+    "생활소재: diet, fish"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-fish-rarely-supper-picts-archaeologists.html"
+  },
+  {
+   "title": "Endangered southern resident killer whales eat a more diverse diet than previously thought, study finds",
+   "link": "https://phys.org/news/2026-12-endangered-southern-resident-killer-whales.html",
+   "key": "https://phys.org/news/2026-12-endangered-southern-resident-killer-whales.html",
+   "summary": "Southern resident killer whales may be best known as big consumers of Chinook salmon, but a new study found the whales' diets include significant amounts of coho salmon, chum salmon and such groundfish species as Pacific halibut.",
+   "date": "2026-12-02",
+   "source": "Phys.org",
+   "first_seen": "2026-12-02",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-endangered-southern-resident-killer-whales.html"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 SCALE",
+    "생활소재: diet"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-endangered-southern-resident-killer-whales.html"
+  },
+  {
    "title": "New Farmers of America taught Black boys to envision futures in agriculture at a time when racism made it difficult to imagine",
    "link": "https://theconversation.com/new-farmers-of-america-taught-black-boys-to-envision-futures-in-agriculture-at-a-time-when-racism-made-it-difficult-to-imagine-295126",
    "key": "https://theconversation.com/new-farmers-of-america-taught-black-boys-to-envision-futures-in-agriculture-at-a-time-when-racism-made-it-difficult-to-imagine-295126",
@@ -1168,6 +1172,24 @@
    "date": "2026-12-02",
    "source": "The Conversation",
    "first_seen": "2026-12-03",
+   "text": "Newspapers have backed presidential candidates since the country’s founding. The first newspaper editors and publishers were often local political leaders themselves, and newspaper funding came from political parties and politicians . The New York Times and Chicago Tribune, both run by men who had helped form the Republican Party, endorsed Abraham Lincoln in the 1860 presidential election . Throughout the late 19th century, as advertising revenues grew, newspapers became financially independent from political parties . Their political endorsements came to reflect editorial boards’ judgments of candidates, with the publisher and owner holding the final word. Joseph Pulitzer, founder of the St. Louis Post-Dispatch and namesake of the Pulitzer Prizes, wrote in 1907 that newspapers should “never belong to any party” but also should “never be satisfied with merely printing news.” Following his advice, by the 1920s a majority of daily newspapers were politically independent , but they continued to make endorsements. Yet the practice of endorsing presidential candidates has diminished swiftly and precipitously in the past 20 years, and that decline has been well documented . In the 2000 presidential election, 93 of the largest 100 newspapers endorsed a candidate in the presidential race. In 2024, only 24 did. Many papers said they were turning their focus to local elections instead. Newspaper chains such as Gannett, Alden and McClatchy have all adopted policies that ban or discourage their papers from endorsing in top races but allow it in local ones. This year, however, more than half of the country’s 100 largest newspapers, from the Los Angeles Times to The Minneapolis Star Tribune, did not make endorsements for any candidate in the 2026 midterms, local or otherwise. The share making any endorsement declined to 48%, from 86% in 2016. Economists have shown that newspaper endorsements can move voters when they are unexpected, as is the case when a conservative paper backs a Democratic nominee or when a liberal paper decides to support a Republican one. The unexpected or surprising endorsements appear to have more power to sway opinions . Earlier in 2026, The Plain Dealer – Ohio’s largest paper – announced it would not make endorsements in elections for governor and U.S. Senate, following the trend of most papers. But in October it broke its new policy and endorsed Democrat Amy Acton in the governor’s race in response to an attack ad by the campaign of her opponent, Republican Vivek Ramaswamy, which the editorial board said had “crossed a line.” In my own research , I show that newspaper endorsements reflect the quality of candidates; newspapers are more likely to endorse candidates with more experience and fewer scandals. The candidates who earn unexpected endorsements win more votes than expected and go on to pass more bills and have higher approval ratings once in office. Editorial boards judge the candidates’ records and qualifications and occasionally endorse against the party they normally support, despite knowing that some of their readers will be upset. In October 2026, The Dallas Morning News endorsed Democrat James Talarico for U.S. Senate over Republican Ken Paxton. The board noted that in the past it had “supported Republican John Cornyn in every race he ran for Senate.” It described the choice this year as one “between a man who is unfit for office based on a long history of corruption and a man of integrity who is well prepared for higher office.” The editorial board endorsed the Democratic candidate while acknowledging there were “many issues where Talarico is further to the left than we would like.” Newspapers break from their usual party only when they judge the other side’s candidate to be a much better choice, and their readers learn from that judgment even if they ultimately disagree. Newspaper owners and editors who stop endorsing often say that endorsements erode trust in their news coverage. Many journalists agree. Readers, the argument goes, can’t tell the editorial board from the newsroom , so endorsements look like a partisan agenda and imply that the supposedly independent newsroom pursues that agenda as well. The timing of the decline in media trust doesn’t fit this explanation. When Gallup started asking about media trust in the 1970s, about 70% of the American public trusted the mass media. And in that era, nearly every newspaper endorsed political candidates, and many more people read them. Today, only 33% trust the media. The strongest declines in media trust over time come from Republicans, who have long accused the press of having liberal bias . Newspapers’ endorsement records tell a different story. Looking at the data, newspaper editorials have historically favored Republicans in presidential races. Three years after the Nixon White House began its attacks on a “biased” press , newspaper editorials endorsed his reelection by about 9 to 1. Only since 2016 have newspapers’ presidential endorsements consistently favored Democrats. By then, about two-thirds of the decline in Republicans’ confidence in the press had already happened. Recent research points to messaging by politicians as a more likely cause behind declining media trust. Additionally, people’s trust in the news depends strongly on whether the media source is local . In the Reuters Institute’s 2026 survey , 53% of Americans said they trust their regional or local newspaper, and 56% said they trust local television news. In contrast, trust in national media outlets ranged from only 33%-44%. Despite making political endorsements, local newspapers are still one of the most trusted sources of media. The explanations that newspapers offer for no longer giving editorial endorsements suggest that financial pressure has pushed them toward neutrality. Gannett’s editors concluded in 2022 that “readers don’t want us to tell them what to think.” But that concern is not new – what has changed is that the cost of endorsing has gone up. As political polarization increased, endorsements became more likely to anger readers, and readers who are angry might cancel subscriptions. At the same time, newspaper advertising revenues declined from US$49 billion in 2006 to under $10 billion in 2022, which has left newspapers unable to afford to lose a few readers due to editorial opinions. When it decided to stop endorsing, the New York Daily News said that “picking a candidate in this environment may alienate more readers than it persuades.” This also helps to explain the order in which endorsements are disappearing. When newspaper chain Alden restricted endorsements, it cited reader confusion between news and opinion pages. But it applied its ban only to top-of-the-ticket races that were “increasingly nationalized” and not to local ones, where readers could confuse editorial and news reporting just as easily. A second explanation is staffing. As newspaper revenues fell, papers cut employees who researched and wrote editorials . But many papers continued to make endorsements in local races, even as presidential endorsements disappeared. Endorsements in local races can mean interviewing dozens of candidates for many different offices. Staffing cuts may explain why local endorsements are now disappearing, but they don’t explain why presidential ones were the first to go. Who pays for a newspaper has always affected what newspapers can say. As advertising revenues and cheap printing turned newspapers into big businesses, they could afford to break with the parties and judge candidates individually. Today, advertising revenue is mostly gone. Without it, newspapers are less able to risk angering readers with an endorsement or to afford the editorial staff who write them. If this explanation is correct, then the future of endorsements depends less on debates about neutrality and more about how news will be paid for. A press that is financially strong is one that can afford independent editoria",
+   "facts": [
+    "The New York Times and Chicago Tribune, both run by men who had helped form the Republican Party, endorsed Abraham Lincoln in the 1860 presidential election .",
+    "Throughout the late 19th century, as advertising revenues grew, newspapers became financially independent from political parties .",
+    "Louis Post-Dispatch and namesake of the Pulitzer Prizes, wrote in 1907 that newspapers should “never belong to any party” but also should “never be satisfied with merely printing news.” Following his advice, by the 1920s a majority of daily newspapers were politically independent , but they continued to make endorsements.",
+    "Yet the practice of endorsing presidential candidates has diminished swiftly and precipitously in the past 20 years, and that decline has been well documented .",
+    "In the 2000 presidential election, 93 of the largest 100 newspapers endorsed a candidate in the presidential race.",
+    "This year, however, more than half of the country’s 100 largest newspapers, from the Los Angeles Times to The Minneapolis Star Tribune, did not make endorsements for any candidate in the 2026 midterms, local or otherwise.",
+    "The share making any endorsement declined to 48%, from 86% in 2016.",
+    "Earlier in 2026, The Plain Dealer – Ohio’s largest paper – announced it would not make endorsements in elections for governor and U.S.",
+    "In October 2026, The Dallas Morning News endorsed Democrat James Talarico for U.S.",
+    "When Gallup started asking about media trust in the 1970s, about 70% of the American public trusted the mass media."
+   ],
+   "doi": [],
+   "sample": [],
+   "catch_extra": [
+    "DOI 못 찾음"
+   ],
    "sources": [
     "The Conversation"
    ],
@@ -1182,22 +1204,7 @@
    "why": [
     "훅: did not",
     "생활소재: money"
-   ],
-   "text": "Newspapers have backed presidential candidates since the country’s founding. The first newspaper editors and publishers were often local political leaders themselves, and newspaper funding came from political parties and politicians . The New York Times and Chicago Tribune, both run by men who had helped form the Republican Party, endorsed Abraham Lincoln in the 1860 presidential election . Throughout the late 19th century, as advertising revenues grew, newspapers became financially independent from political parties . Their political endorsements came to reflect editorial boards’ judgments of candidates, with the publisher and owner holding the final word. Joseph Pulitzer, founder of the St. Louis Post-Dispatch and namesake of the Pulitzer Prizes, wrote in 1907 that newspapers should “never belong to any party” but also should “never be satisfied with merely printing news.” Following his advice, by the 1920s a majority of daily newspapers were politically independent , but they continued to make endorsements. Yet the practice of endorsing presidential candidates has diminished swiftly and precipitously in the past 20 years, and that decline has been well documented . In the 2000 presidential election, 93 of the largest 100 newspapers endorsed a candidate in the presidential race. In 2024, only 24 did. Many papers said they were turning their focus to local elections instead. Newspaper chains such as Gannett, Alden and McClatchy have all adopted policies that ban or discourage their papers from endorsing in top races but allow it in local ones. This year, however, more than half of the country’s 100 largest newspapers, from the Los Angeles Times to The Minneapolis Star Tribune, did not make endorsements for any candidate in the 2026 midterms, local or otherwise. The share making any endorsement declined to 48%, from 86% in 2016. Economists have shown that newspaper endorsements can move voters when they are unexpected, as is the case when a conservative paper backs a Democratic nominee or when a liberal paper decides to support a Republican one. The unexpected or surprising endorsements appear to have more power to sway opinions . Earlier in 2026, The Plain Dealer – Ohio’s largest paper – announced it would not make endorsements in elections for governor and U.S. Senate, following the trend of most papers. But in October it broke its new policy and endorsed Democrat Amy Acton in the governor’s race in response to an attack ad by the campaign of her opponent, Republican Vivek Ramaswamy, which the editorial board said had “crossed a line.” In my own research , I show that newspaper endorsements reflect the quality of candidates; newspapers are more likely to endorse candidates with more experience and fewer scandals. The candidates who earn unexpected endorsements win more votes than expected and go on to pass more bills and have higher approval ratings once in office. Editorial boards judge the candidates’ records and qualifications and occasionally endorse against the party they normally support, despite knowing that some of their readers will be upset. In October 2026, The Dallas Morning News endorsed Democrat James Talarico for U.S. Senate over Republican Ken Paxton. The board noted that in the past it had “supported Republican John Cornyn in every race he ran for Senate.” It described the choice this year as one “between a man who is unfit for office based on a long history of corruption and a man of integrity who is well prepared for higher office.” The editorial board endorsed the Democratic candidate while acknowledging there were “many issues where Talarico is further to the left than we would like.” Newspapers break from their usual party only when they judge the other side’s candidate to be a much better choice, and their readers learn from that judgment even if they ultimately disagree. Newspaper owners and editors who stop endorsing often say that endorsements erode trust in their news coverage. Many journalists agree. Readers, the argument goes, can’t tell the editorial board from the newsroom , so endorsements look like a partisan agenda and imply that the supposedly independent newsroom pursues that agenda as well. The timing of the decline in media trust doesn’t fit this explanation. When Gallup started asking about media trust in the 1970s, about 70% of the American public trusted the mass media. And in that era, nearly every newspaper endorsed political candidates, and many more people read them. Today, only 33% trust the media. The strongest declines in media trust over time come from Republicans, who have long accused the press of having liberal bias . Newspapers’ endorsement records tell a different story. Looking at the data, newspaper editorials have historically favored Republicans in presidential races. Three years after the Nixon White House began its attacks on a “biased” press , newspaper editorials endorsed his reelection by about 9 to 1. Only since 2016 have newspapers’ presidential endorsements consistently favored Democrats. By then, about two-thirds of the decline in Republicans’ confidence in the press had already happened. Recent research points to messaging by politicians as a more likely cause behind declining media trust. Additionally, people’s trust in the news depends strongly on whether the media source is local . In the Reuters Institute’s 2026 survey , 53% of Americans said they trust their regional or local newspaper, and 56% said they trust local television news. In contrast, trust in national media outlets ranged from only 33%-44%. Despite making political endorsements, local newspapers are still one of the most trusted sources of media. The explanations that newspapers offer for no longer giving editorial endorsements suggest that financial pressure has pushed them toward neutrality. Gannett’s editors concluded in 2022 that “readers don’t want us to tell them what to think.” But that concern is not new – what has changed is that the cost of endorsing has gone up. As political polarization increased, endorsements became more likely to anger readers, and readers who are angry might cancel subscriptions. At the same time, newspaper advertising revenues declined from US$49 billion in 2006 to under $10 billion in 2022, which has left newspapers unable to afford to lose a few readers due to editorial opinions. When it decided to stop endorsing, the New York Daily News said that “picking a candidate in this environment may alienate more readers than it persuades.” This also helps to explain the order in which endorsements are disappearing. When newspaper chain Alden restricted endorsements, it cited reader confusion between news and opinion pages. But it applied its ban only to top-of-the-ticket races that were “increasingly nationalized” and not to local ones, where readers could confuse editorial and news reporting just as easily. A second explanation is staffing. As newspaper revenues fell, papers cut employees who researched and wrote editorials . But many papers continued to make endorsements in local races, even as presidential endorsements disappeared. Endorsements in local races can mean interviewing dozens of candidates for many different offices. Staffing cuts may explain why local endorsements are now disappearing, but they don’t explain why presidential ones were the first to go. Who pays for a newspaper has always affected what newspapers can say. As advertising revenues and cheap printing turned newspapers into big businesses, they could afford to break with the parties and judge candidates individually. Today, advertising revenue is mostly gone. Without it, newspapers are less able to risk angering readers with an endorsement or to afford the editorial staff who write them. If this explanation is correct, then the future of endorsements depends less on debates about neutrality and more about how news will be paid for. A press that is financially strong is one that can afford independent editoria",
-   "doi": [],
-   "facts": [
-    "The New York Times and Chicago Tribune, both run by men who had helped form the Republican Party, endorsed Abraham Lincoln in the 1860 presidential election .",
-    "Throughout the late 19th century, as advertising revenues grew, newspapers became financially independent from political parties .",
-    "Louis Post-Dispatch and namesake of the Pulitzer Prizes, wrote in 1907 that newspapers should “never belong to any party” but also should “never be satisfied with merely printing news.” Following his advice, by the 1920s a majority of daily newspapers were politically independent , but they continued to make endorsements.",
-    "Yet the practice of endorsing presidential candidates has diminished swiftly and precipitously in the past 20 years, and that decline has been well documented .",
-    "In the 2000 presidential election, 93 of the largest 100 newspapers endorsed a candidate in the presidential race.",
-    "This year, however, more than half of the country’s 100 largest newspapers, from the Los Angeles Times to The Minneapolis Star Tribune, did not make endorsements for any candidate in the 2026 midterms, local or otherwise.",
-    "The share making any endorsement declined to 48%, from 86% in 2016.",
-    "Earlier in 2026, The Plain Dealer – Ohio’s largest paper – announced it would not make endorsements in elections for governor and U.S.",
-    "In October 2026, The Dallas Morning News endorsed Democrat James Talarico for U.S.",
-    "When Gallup started asking about media trust in the 1970s, about 70% of the American public trusted the mass media."
-   ],
-   "sample": []
+   ]
   },
   {
    "title": "US churches are closing at record rates. Some congregations are choosing a ‘good death’",
