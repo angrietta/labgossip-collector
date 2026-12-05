@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-11-30
 
-최근 8일 누적 583건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 562건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. LSD and psilocybin leave surprisingly different marks on the brain
 - 점수 8 · DOSE · ScienceDaily 전체 · 2026-11-29
@@ -56,18 +56,7 @@
   - "Over the course of 12 weeks, participants were asked to take their assigned treatment approximately 2.5 hours before situations in which they anticipated drinking heavily."
   - "Participants taking kudzu reduced their average number of weekly binge-drinking days from 2.15 to 1.42, a decline of approximately 34%."
 
-## 6. This dietary supplement may have an unexpected benefit for the brain
-- 점수 7 · SCALE · ScienceDaily 전체 · 2026-11-27
-- https://www.sciencedaily.com/releases/2026/11/261125045311.htm
-- DOI: 10.1001/jamanetworkopen.2026.38047
-- 대상: 50 adults
-- 이미 본 소재: 2026-11-23 보드에 있었음
-- 요약: A naturally derived dietary supplement called urolithin A may help the brain get more oxygen and nutrients when it needs them most. In a randomized clinical trial involving 50 middle-aged adults with obesity, researchers found that taking the supplement daily for four weeks increased blood flow to t
-  - "To investigate whether urolithin A could help counter these effects, the research team recruited 50 adults with obesity between the ages of 40 and 64 for a randomized clinical trial."
-  - "For four weeks, participants took either 1,000 milligrams of urolithin A each day or a placebo."
-  - "Study Reveals a Dark Side of Keto Scientists Discover 130-Year-Old Fish Still Swimming in an American River America’s Data Centers Have a Hidden Death Toll, MIT Researchers Warn Scientists Discover a Potential New Way To Treat Diabetes – No Insulin Required"
-
-## 7. Early humans collected strange stones 500,000 years ago. Scientists may know why
+## 6. Early humans collected strange stones 500,000 years ago. Scientists may know why
 - 점수 7 · CUT · ScienceDaily 전체 · 2026-11-29
 - https://www.sciencedaily.com/releases/2026/11/261128014244.htm
 - DOI: 10.1002/evan.70051
@@ -75,7 +64,7 @@
   - "New research from Tel Aviv University suggests that humans may have been collecting souvenirs as early as 500,000 years ago, and that this habit could have played an important role in the evolution of memory."
   - "However, the archaeological record points to a remarkably long history of humans collecting and retaining objects that may have been associated with personal memories, extending from roughly half a million years ago to the present day."
 
-## 8. Vitamin B12 may be far more important for healthy aging than we thought
+## 7. Vitamin B12 may be far more important for healthy aging than we thought
 - 점수 7 · DOSE · ScienceDaily 전체 · 2026-11-30
 - https://www.sciencedaily.com/releases/2026/11/261130004236.htm
 - DOI: 10.1016/j.tjnut.2026.101367
@@ -87,25 +76,25 @@
   - ""This is the first study that shows B12 deficiency affects skeletal muscle mitochondrial energy production," said corresponding author Martha Field, Ph.D. '07, associate professor in the Division of Nutritional Sciences and in the College of Human Ecology."
   - "To investigate these mechanisms, Field worked with a Cornell research team that included two former members of her laboratory, first authors Luisa Castillo, Ph.D. '25, and Katarina Heyden, B.S. '18, Ph.D. '24."
 
-## 9. They aren't looking for diets—weight-loss content on TikTok reaches girls aged 9 to 12
+## 8. They aren't looking for diets—weight-loss content on TikTok reaches girls aged 9 to 12
 - 점수 7 · SCALE · MedicalXpress · 2026-12-01
 - https://medicalxpress.com/news/2026-11-diets-weight-loss-content-tiktok.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Ask a 9- or 10-year-old girl if she watches diet or nutrition videos on TikTok, and she will likely say no. Ask her if she watches What I Eat in a Day vlogs, microwave mug-cake tutorials or competitive fast-food challenges, and the answer is an enthusiastic yes.
 
-## 10. Gut acidity may explain how dietary fiber helps keep blood pressure down
+## 9. Gut acidity may explain how dietary fiber helps keep blood pressure down
 - 점수 7 · SCALE · MedicalXpress · 2026-12-01
 - https://medicalxpress.com/news/2026-11-gut-acidity-dietary-fiber-blood.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: High blood pressure is a leading risk factor for death. Eating more fiber helps reduce the risk. Now, new research has found a surprising reason why: how acidic the gut becomes and how the body listens to this.
 
-## 11. Climate change could make your cup of coffee taste less good
+## 10. Climate change could make your cup of coffee taste less good
 - 점수 7 · SCALE · Phys.org · 2026-12-02
 - https://phys.org/news/2026-12-climate-cup-coffee-good.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The consensus among climate scientists is that limiting human-caused global warming to 1.5°C is no longer feasible, at least in the short term. Climate change is slated to affect many aspects of our daily lives, even the most unexpected. For example, it could worsen the taste of your daily cup of jo
 
-## 12. Popular brain-boosting supplement ingredient linked to shorter lifespan in men
+## 11. Popular brain-boosting supplement ingredient linked to shorter lifespan in men
 - 점수 7 · DOSE · ScienceDaily 전체 · 2026-12-03
 - https://www.sciencedaily.com/releases/2026/11/261130220504.htm
 - DOI: 10.1186/s12986-026-01139-8, 10.18632/aging.206326, 10.3389/fendo.2025.1552752
@@ -118,7 +107,7 @@
   - "After accounting for phenylalanine, the genetic analysis estimated that an increase of one standard deviation in tyrosine levels corresponded to approximately 0.91 fewer years of life in men."
   - "Insulin resistance can develop years before type 2 diabetes becomes apparent and is associated with numerous chronic conditions that become more common with age."
 
-## 13. A nutrient found in red meat and fitness supplements may fuel inflammation
+## 12. A nutrient found in red meat and fitness supplements may fuel inflammation
 - 점수 7 · DOSE · ScienceDaily 전체 · 2026-12-03
 - https://www.sciencedaily.com/releases/2026/11/261130004239.htm
 - DOI: 10.1016/j.cell.2026.09.015
@@ -130,7 +119,7 @@
   - ""What was particularly striking was how detrimental IL-17 was in this model," Elliott says."
   - "The researchers hope to investigate whether interfering with IL-17 activity could improve outcomes for certain patients with sepsis."
 
-## 14. Scientists may have finally solved a 50-year-old mystery about nitrogen
+## 13. Scientists may have finally solved a 50-year-old mystery about nitrogen
 - 점수 7 · PRESS · ScienceDaily 전체 · 2026-12-03
 - https://www.sciencedaily.com/releases/2026/11/261129014730.htm
 - DOI: 10.1063/5.0315313
@@ -141,7 +130,7 @@
   - "In this type of structure, the basic geometric building block of the crystal has three axes of different lengths, with one angle that differs from 90 degrees."
   - "The investigation also uncovered a close structural relationship between gamma nitrogen and another molecular phase known as theta nitrogen, or θ-N 2 ."
 
-## 15. This common treatment for achilles tendon pain is no better than a placebo
+## 14. This common treatment for achilles tendon pain is no better than a placebo
 - 점수 7 · SCALE · ScienceDaily 전체 · 2026-12-02
 - https://www.sciencedaily.com/releases/2026/11/261128193131.htm
 - DOI: 10.1136/bmj-2026-100807
@@ -153,19 +142,19 @@
   - "To investigate these questions, researchers recruited 192 adults (mean age 49; 55% male) with tendinopathy affecting the middle portion of the Achilles tendon."
   - "Participants were enrolled through a radiology clinic in Melbourne, Australia, between December 2019 and July 2022."
 
-## 16. Kids' and teens' blood pressure likely rises after just 1 caffeinated or energy drink
+## 15. Kids' and teens' blood pressure likely rises after just 1 caffeinated or energy drink
 - 점수 7 · SCALE · MedicalXpress · 2026-12-04
 - https://medicalxpress.com/news/2026-12-kids-teens-blood-pressure-caffeinated.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A single caffeinated drink probably raises blood pressure for several hours in children and teens, including at levels (3 mg/kg daily) within the recommended limit of the European Food Safety Authority (EFSA), while a single energy drink may do so, finds a systematic review of the available evidence
 
-## 17. Reading the brain's own language: AI model learns to spot diseases and drug effects directly from EEG
+## 16. Reading the brain's own language: AI model learns to spot diseases and drug effects directly from EEG
 - 점수 7 · DOSE · MedicalXpress · 2026-12-04
 - https://medicalxpress.com/news/2026-12-brain-language-ai-diseases-drug.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A routine electroencephalogram (EEG) can tell a neurologist whether someone is having seizures. What it doesn't reveal, however, is whether that person has liver disease or cerebral palsy or whether they take common sleep medications. But a new AI model from MIT's Computer Science and Artificial Int
 
-## 18. Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression
+## 17. Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression
 - 점수 7 · DOSE · ScienceDaily 전체 · 2026-12-05
 - https://www.sciencedaily.com/releases/2026/12/261203012316.htm
 - DOI: 10.1038/s42255-026-01538-4
@@ -178,72 +167,84 @@
   - "Approximately 8% of patients in each diagnostic group reported using glucosamine."
   - "This included 1,896 individuals with Alzheimer's disease or related dementias and 2,750 with mild cognitive impairment."
 
-## 19. 4 shark myths Hollywood keeps swimming back to
+## 18. 4 shark myths Hollywood keeps swimming back to
 - 점수 7 · WEIGH · Phys.org · 2026-12-05
 - https://phys.org/news/2026-12-shark-myths-hollywood.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Sharks have been swimming in our oceans for more than 400 million years. They survived mass extinctions and ice ages, but in recent decades sharks have had to deal with Hollywood.
 
-## 20. New evidence suggests heart cells transmit electrical signals through more than direct connections
-- 점수 6 · CUT · MedicalXpress · 2026-11-27
-- https://medicalxpress.com/news/2026-11-evidence-heart-cells-transmit-electrical.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Your heart may beat 3 billion times or more over a long lifetime. Across 75 years or longer, it carries on without a thought while you sleep, work and exercise.
+## 19. Nearly 10,000 patients reveal what really works for knee arthritis pain
+- 점수 7 · DOSE · ScienceDaily 전체 · 2026-12-06
+- https://www.sciencedaily.com/releases/2026/12/261202040559.htm
+- DOI: 10.1371/journal.pone.0324864
+- 대상: 10,000 participants, 10,000 patients
+- 요약: An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to reli
+  - "A large analysis of nearly 10,000 patients found that knee braces, water-based therapy, and exercise were the most promising treatments that do not involve medication."
+  - "The findings were published on June 18, 2025, in the open-access journal PLOS One by Yuan Luo of the First People's Hospital of Neijiang, China, and colleagues."
+  - "To determine which approaches offer the greatest benefits, the researchers analyzed data from 139 clinical trials involving nearly 10,000 participants."
+  - "Their investigation compared 12 different treatments, including laser therapy, electrical stimulation, knee braces, shoe insoles, kinesiology tape, water-based therapy, exercise, and therapeutic ultrasound."
+  - "Patients and clinicians should prioritize these evidence-based options." "Our analysis of nearly 10,000 patients reveals that simple, accessible therapies like knee bracing and water-based exercise outperform high-tech options like ultrasound."
 
-## 21. Drug duo clears aging cells and cuts liver tumor rates in preclinical models
+## 20. Drug duo clears aging cells and cuts liver tumor rates in preclinical models
 - 점수 6 · CUT · MedicalXpress · 2026-12-01
 - https://medicalxpress.com/news/2026-11-drug-duo-aging-cells-liver.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Worldwide, liver cancer is the third-leading cause of cancer death, claiming more than 730,000 lives each year. Because the disease is frequently diagnosed at an advanced stage when treatment options are limited, identifying ways to prevent it in high-risk aging adults is a major public health prior
 
-## 22. When ironic brand names backfire
+## 21. When ironic brand names backfire
 - 점수 6 · SCALE · Phys.org · 2026-12-02
 - https://phys.org/news/2026-12-ironic-brand-backfire.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Brands have found success selling water with a name that evokes death and coffee that sounds downright dangerous. Those ironic names may turn heads, but new research suggests they may also leave consumers questioning how healthy the products really are.
 
-## 23. How life recovered from Earth's worst one-day disaster
+## 22. How life recovered from Earth's worst one-day disaster
 - 점수 6 · PRESS · Phys.org · 2026-12-02
 - https://phys.org/news/2026-12-life-recovered-earth-worst-day.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Sixty-six million years ago, an asteroid 6 miles (10 kilometers) wide slammed into the shallow seas off Mexico's Yucatán Peninsula. The cataclysmic impact caused a global mass extinction, marking the end of the reign of the dinosaurs.
 
-## 24. Eating for the gut microbiome could help you stay healthy and prevent chronic diseases
+## 23. Eating for the gut microbiome could help you stay healthy and prevent chronic diseases
 - 점수 6 · SCALE · MedicalXpress · 2026-12-02
 - https://medicalxpress.com/news/2026-12-gut-microbiome-stay-healthy-chronic.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Nutrition advice, especially online, can feel like a battleground. Advocates of ketogenic, carnivore, Mediterranean and vegan diets all sound equally convinced, despite recommending very different foods. But could the microbes living in our gut help us decide what to eat?
 
-## 25. Rat study shows that the effect of caloric restriction on memory preservation varies by sex
+## 24. Rat study shows that the effect of caloric restriction on memory preservation varies by sex
 - 점수 6 · SCALE · MedicalXpress · 2026-12-02
 - https://medicalxpress.com/news/2026-12-rat-effect-caloric-restriction-memory.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Learning new information, remembering it or changing strategies when a situation requires it can become more difficult as we age. These changes are partly associated with alterations in the functioning of the hippocampus, a brain region essential for learning and memory. Certain dietary intervention
 
-## 26. Suicide intervention effort fails in tribal communities
+## 25. Suicide intervention effort fails in tribal communities
 - 점수 6 · PRESS · MedicalXpress · 2026-12-02
 - https://medicalxpress.com/news/2026-12-suicide-intervention-effort-tribal-communities.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Suicide is a leading cause of death among American Indian and Alaska Native people. In a study published on Nov. 2 in JAMA Network Open, researchers report that a test intervention aimed at reducing these deaths failed to diminish the risk of suicide among participants who received the intervention.
 
-## 27. Humans are driving Earth's second‑fastest mass extinction—but could become greatest force for biodiversity recovery
+## 26. Humans are driving Earth's second‑fastest mass extinction—but could become greatest force for biodiversity recovery
 - 점수 6 · CUT · Phys.org · 2026-12-03
 - https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The disaster movie "Don't Look Up" is based on a catastrophe that has happened before. The fossil record shows that 66 million years ago, an asteroid 10 km (6.2 miles) wide traveling at 20 km a second (12.4 miles a second) slammed into the Gulf of Mexico, killing off the dinosaurs, causing a decades
 
-## 28. AI tool allows doctors to flag antibiotic resistance early from a routine hospital test
+## 27. AI tool allows doctors to flag antibiotic resistance early from a routine hospital test
 - 점수 6 · DOSE · MedicalXpress · 2026-12-03
 - https://medicalxpress.com/news/2026-12-ai-tool-doctors-flag-antibiotic.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: When a patient arrives at the emergency department with a serious infection, doctors must choose an antibiotic right away. But the laboratory report that identifies which antibiotics can still kill the bacteria usually takes one to three days. Until then, physicians rely on broad-spectrum drugs and 
 
-## 29. Health systems must stop evaluating clinical AI in silos to unlock shared learning, new editorial urges
+## 28. Health systems must stop evaluating clinical AI in silos to unlock shared learning, new editorial urges
 - 점수 6 · CUT · MedicalXpress · 2026-12-04
 - https://medicalxpress.com/news/2026-12-health-clinical-ai-silos-editorial.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: As clinical artificial intelligence (AI) rapidly enters routine medical care—exemplified by Canada's national AI Scribe Program, which scaled to over 12,000 primary care clinicians and 1.22 million monthly patient encounters by early 2026—individual hospitals and clinics are racing to evaluate wheth
+
+## 29. Report details rare fatal case of alpha-gal syndrome in Missouri man who ate cheesesteak
+- 점수 6 · SCALE · MedicalXpress · 2026-12-04
+- https://medicalxpress.com/news/2026-12-rare-fatal-case-alpha-gal.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: One evening, a Missouri man in his mid-30s enjoyed a cheesesteak sandwich for dinner and went to bed. About six hours after eating, stomach cramps and diarrhea jolted him from sleep, and he headed to the bathroom. In the morning, he was found dead on the bathroom floor.
 
 ## 30. European oil and gas firms likely downplayed energy crisis profits, study finds
 - 점수 5 · WEIGH · Phys.org · 2026-11-28
@@ -258,39 +259,50 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: In the cold, dark Kuiper belt region beyond Neptune, some icy bodies travel on steeply tilted paths, while others stay far from the giant planets even at their closest approach to the sun. A simulation study suggests that a hidden planet about twice Earth's mass could help explain both populations o
 
-## 32. With more rain, caterpillars may face a fungal onslaught
+## 32. How to save the Congo Basin’s tropical forests from the wildfire fate of the Amazon
+- 점수 5 · PRESS · The Conversation / Phys.org · 2026-12-01
+- https://theconversation.com/how-to-save-the-congo-basins-tropical-forests-from-the-wildfire-fate-of-the-amazon-297532
+- 주의: DOI 못 찾음
+- 요약: The moment you step off the plane in Yaoundé, Cameroon, you smell smoke. Fire is used for almost everything here, from cooking and burning trash in cities to clearing farm fields in villages at the end of the dry seasons.
+  - "In fact, most of the Congo Basin’s vast, emerald-green tropical rainforest, stretching across more than 1.1 million square miles (3 million square kilometers) of central Africa, rarely burns."
+  - "As 2026-27’s super El Niño continues to dry out the region, thousands of fires are already engulfing parts of the northern Amazon in Brazil, suggesting another bad year."
+  - "Scientists estimate that the Cuvette Centrale stores roughly 30 billion metric tons of carbon , the equivalent of almost three years’ worth of all human-caused carbon emissions."
+  - "Beyond the peatlands, the Congo Basin is home to nearly 80 million people , whose livelihoods and cultures are deeply intertwined with the forests."
+  - "At the 2025 U.N. climate summit in Belém, Brazil, climate experts and policymakers came together to discuss the world’s most pressing environmental issues."
+
+## 33. With more rain, caterpillars may face a fungal onslaught
 - 점수 5 · PRESS · Phys.org · 2026-12-02
 - https://phys.org/news/2026-12-caterpillars-fungal-onslaught.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A Dartmouth-led team working in a remote New Hampshire forest discovered that populations of caterpillars—a critical part of the natural food chain—plummeted over the past 50 years as annual rainfall increased, according to a new study.
 
-## 33. Fish were symbols—but rarely supper—for the Picts, archaeologists discover
+## 34. Fish were symbols—but rarely supper—for the Picts, archaeologists discover
 - 점수 5 · SCALE · Phys.org · 2026-12-02
 - https://phys.org/news/2026-12-fish-rarely-supper-picts-archaeologists.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The Picts carved fish, including salmon, into stone but generally favored meat such as pork or mutton in their daily diets, new archaeological analysis has revealed.
 
-## 34. Endangered southern resident killer whales eat a more diverse diet than previously thought, study finds
+## 35. Endangered southern resident killer whales eat a more diverse diet than previously thought, study finds
 - 점수 5 · SCALE · Phys.org · 2026-12-02
 - https://phys.org/news/2026-12-endangered-southern-resident-killer-whales.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Southern resident killer whales may be best known as big consumers of Chinook salmon, but a new study found the whales' diets include significant amounts of coho salmon, chum salmon and such groundfish species as Pacific halibut.
 
-## 35. Hundreds of black holes are revealing secrets of the universe
+## 36. Hundreds of black holes are revealing secrets of the universe
 - 점수 5 · WEIGH · Phys.org · 2026-12-03
 - https://phys.org/news/2026-12-hundreds-black-holes-revealing-secrets.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Gravitational waves are ripples in spacetime, created by massive accelerating objects. They are particularly powerful when extremely dense objects, like black holes, orbit one another and collide. These waves were long deemed undetectable. They were even dismissed as mathematical coordinate artifact
 
-## 36. How an ancient asteroid cooked interstellar chemicals before crashing onto a UK driveway
+## 37. How an ancient asteroid cooked interstellar chemicals before crashing onto a UK driveway
 - 점수 5 · WEIGH · Phys.org · 2026-12-04
 - https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: On Feb. 28, 2021, a massive fireball streaked across the skies of Gloucestershire in the U.K. Flying over such a populated area, it was tracked by 16 dedicated meteor cameras and captured in thousands of doorbell videos before finally crashing to Earth after 4.6 billion years floating through the em
 
-## 37. New Farmers of America taught Black boys to envision futures in agriculture at a time when racism made it difficult to imagine
+## 38. New Farmers of America taught Black boys to envision futures in agriculture at a time when racism made it difficult to imagine
 - 점수 4 · CUT · The Conversation · 2026-12-01
 - https://theconversation.com/new-farmers-of-america-taught-black-boys-to-envision-futures-in-agriculture-at-a-time-when-racism-made-it-difficult-to-imagine-295126
 - 주의: DOI 못 찾음
@@ -301,7 +313,7 @@
   - "At its height, the New Farmers of America had more than 55,000 members."
   - "In 1965, to comply with the Civil Rights Act of 1964 , it dissolved into the predominantly white National Future Farmers of America Organization , the student leadership development component of the U.S. agricultural education system."
 
-## 38. Money – not journalistic values – is leading newspapers out of the endorsement business
+## 39. Money – not journalistic values – is leading newspapers out of the endorsement business
 - 점수 4 · 형식? · The Conversation · 2026-12-02
 - https://theconversation.com/money-not-journalistic-values-is-leading-newspapers-out-of-the-endorsement-business-295200
 - 주의: DOI 못 찾음
@@ -312,7 +324,7 @@
   - "Yet the practice of endorsing presidential candidates has diminished swiftly and precipitously in the past 20 years, and that decline has been well documented ."
   - "In the 2000 presidential election, 93 of the largest 100 newspapers endorsed a candidate in the presidential race."
 
-## 39. US churches are closing at record rates. Some congregations are choosing a ‘good death’
+## 40. US churches are closing at record rates. Some congregations are choosing a ‘good death’
 - 점수 3 · PRESS · The Conversation · 2026-11-30
 - https://theconversation.com/us-churches-are-closing-at-record-rates-some-congregations-are-choosing-a-good-death-293649
 - 주의: DOI 못 찾음
@@ -322,14 +334,3 @@
   - "Eileen Lindner, former director of research for the National Council of Churches, has estimated that between 2015 and 2030, 60,000 to 80,000 congregations may close ."
   - "Once properties like church-owned camps and other buildings are added, the total number sold could be 100,000."
   - "While churches with 250 or more weekly attendees make up about 10% of all Protestant congregations, they draw 60% of churchgoers ."
-
-## 40. Breeding only healthy dogs can backfire – how efforts to prevent disease in dachshunds can hurt in the long run
-- 점수 3 · 형식? · The Conversation · 2026-11-30
-- https://theconversation.com/breeding-only-healthy-dogs-can-backfire-how-efforts-to-prevent-disease-in-dachshunds-can-hurt-in-the-long-run-294680
-- 주의: 동물 실험, DOI 못 찾음
-- 요약: Selecting only the healthiest dogs may reduce disease risk, but it can also decrease genetic diversity. New research suggests screening tests can help strike a balance.
-  - "Then in 2017, a team of scientists challenged that assumption when they discovered a gene variant that is the common cause of both short-leggedness and IVDD."
-  - "In dachshunds, however, the gene is extremely common , with around 85% of dogs carrying at least one copy of the gene."
-  - "For over 20 years, the Dansk Gravhundeklub, translated to Danish Dachshund Club, has taken a different approach to improving spinal health in dachshunds."
-  - "Around 20% of young adult dachshunds have five or more calcified discs out of a total of around 26 discs, and in these dogs the lifetime risk of IVDD is around 70%."
-  - "Similarly, around 20% of dachshunds have zero calcifications, and these dogs have a lifetime risk of only around 7% ."
