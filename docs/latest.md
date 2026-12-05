@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-11-30
 
-최근 8일 누적 639건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 583건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. LSD and psilocybin leave surprisingly different marks on the brain
 - 점수 8 · DOSE · ScienceDaily 전체 · 2026-11-29
@@ -56,27 +56,7 @@
   - "Over the course of 12 weeks, participants were asked to take their assigned treatment approximately 2.5 hours before situations in which they anticipated drinking heavily."
   - "Participants taking kudzu reduced their average number of weekly binge-drinking days from 2.15 to 1.42, a decline of approximately 34%."
 
-## 6. Scientists discover mysterious lakes more than a mile beneath the Red Sea
-- 점수 7 · CUT · ScienceDaily 전체 · 2026-11-26
-- https://www.sciencedaily.com/releases/2026/11/261125045259.htm
-- DOI: 10.1038/s43247-022-00482-x
-- 요약: More than a mile beneath the surface of the Red Sea, scientists have discovered rare underwater lakes that could reveal secrets about Earth's ancient oceans and the possibility of alien life. Known as brine pools, these extremely salty, oxygen-free environments are surprisingly teeming with microbia
-  - "The researchers located the pools at a depth of more than one mile (1,770 meters) using a remotely operated underwater vehicle (ROV) deployed from the OceanXplorer, an advanced research vessel equipped to investigate some of the least accessible environments on Earth."
-  - "Earlier in 2022, Purkis and his colleagues uncovered evidence of a 500-year-old underwater landslide that likely generated a substantial tsunami."
-  - "The study, titled "Discovery of the deep-sea NEOM Brine Pools in the Gulf of Aqaba, Red Sea," was published on June 27, 2022, in Communications Earth & Environment ."
-  - "Watch the NEOM OceanX documentary about the discovery: https://youtu.be/bWNftnYDx9c Materials provided by University of Miami Rosenstiel School of Marine, Atmospheric, and Earth Science ."
-
-## 7. Scientists discover a surprising twist in how the body burns calories
-- 점수 7 · WEIGH · ScienceDaily 전체 · 2026-11-26
-- https://www.sciencedaily.com/releases/2026/11/261124055856.htm
-- DOI: 10.1016/j.cmet.2026.07.012
-- 대상: 11 volunteers
-- 요약: Researchers have discovered that a drug can significantly increase the body's energy expenditure without clearly activating calorie-burning brown fat. The unexpected finding reveals a new challenge in developing obesity treatments that harness the body's natural fat-burning machinery.
-  - "A research team led by Professor Matthias Betz at the University of Basel and University Hospital Basel examined whether activating a specific receptor, known as the beta2 adrenergic receptor, could stimulate brown fat in humans."
-  - "Drug Boosts Calorie Burning Without Clear Brown Fat Activation To investigate, the researchers conducted two experiments involving 11 healthy volunteers."
-  - "They compared the effects of mild cold exposure with those of fenoterol, a medication that stimulates beta2 adrenergic receptors."
-
-## 8. This dietary supplement may have an unexpected benefit for the brain
+## 6. This dietary supplement may have an unexpected benefit for the brain
 - 점수 7 · SCALE · ScienceDaily 전체 · 2026-11-27
 - https://www.sciencedaily.com/releases/2026/11/261125045311.htm
 - DOI: 10.1001/jamanetworkopen.2026.38047
@@ -87,7 +67,7 @@
   - "For four weeks, participants took either 1,000 milligrams of urolithin A each day or a placebo."
   - "Study Reveals a Dark Side of Keto Scientists Discover 130-Year-Old Fish Still Swimming in an American River America’s Data Centers Have a Hidden Death Toll, MIT Researchers Warn Scientists Discover a Potential New Way To Treat Diabetes – No Insulin Required"
 
-## 9. Early humans collected strange stones 500,000 years ago. Scientists may know why
+## 7. Early humans collected strange stones 500,000 years ago. Scientists may know why
 - 점수 7 · CUT · ScienceDaily 전체 · 2026-11-29
 - https://www.sciencedaily.com/releases/2026/11/261128014244.htm
 - DOI: 10.1002/evan.70051
@@ -95,7 +75,7 @@
   - "New research from Tel Aviv University suggests that humans may have been collecting souvenirs as early as 500,000 years ago, and that this habit could have played an important role in the evolution of memory."
   - "However, the archaeological record points to a remarkably long history of humans collecting and retaining objects that may have been associated with personal memories, extending from roughly half a million years ago to the present day."
 
-## 10. Vitamin B12 may be far more important for healthy aging than we thought
+## 8. Vitamin B12 may be far more important for healthy aging than we thought
 - 점수 7 · DOSE · ScienceDaily 전체 · 2026-11-30
 - https://www.sciencedaily.com/releases/2026/11/261130004236.htm
 - DOI: 10.1016/j.tjnut.2026.101367
@@ -107,25 +87,25 @@
   - ""This is the first study that shows B12 deficiency affects skeletal muscle mitochondrial energy production," said corresponding author Martha Field, Ph.D. '07, associate professor in the Division of Nutritional Sciences and in the College of Human Ecology."
   - "To investigate these mechanisms, Field worked with a Cornell research team that included two former members of her laboratory, first authors Luisa Castillo, Ph.D. '25, and Katarina Heyden, B.S. '18, Ph.D. '24."
 
-## 11. They aren't looking for diets—weight-loss content on TikTok reaches girls aged 9 to 12
+## 9. They aren't looking for diets—weight-loss content on TikTok reaches girls aged 9 to 12
 - 점수 7 · SCALE · MedicalXpress · 2026-12-01
 - https://medicalxpress.com/news/2026-11-diets-weight-loss-content-tiktok.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Ask a 9- or 10-year-old girl if she watches diet or nutrition videos on TikTok, and she will likely say no. Ask her if she watches What I Eat in a Day vlogs, microwave mug-cake tutorials or competitive fast-food challenges, and the answer is an enthusiastic yes.
 
-## 12. Gut acidity may explain how dietary fiber helps keep blood pressure down
+## 10. Gut acidity may explain how dietary fiber helps keep blood pressure down
 - 점수 7 · SCALE · MedicalXpress · 2026-12-01
 - https://medicalxpress.com/news/2026-11-gut-acidity-dietary-fiber-blood.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: High blood pressure is a leading risk factor for death. Eating more fiber helps reduce the risk. Now, new research has found a surprising reason why: how acidic the gut becomes and how the body listens to this.
 
-## 13. Climate change could make your cup of coffee taste less good
+## 11. Climate change could make your cup of coffee taste less good
 - 점수 7 · SCALE · Phys.org · 2026-12-02
 - https://phys.org/news/2026-12-climate-cup-coffee-good.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The consensus among climate scientists is that limiting human-caused global warming to 1.5°C is no longer feasible, at least in the short term. Climate change is slated to affect many aspects of our daily lives, even the most unexpected. For example, it could worsen the taste of your daily cup of jo
 
-## 14. Popular brain-boosting supplement ingredient linked to shorter lifespan in men
+## 12. Popular brain-boosting supplement ingredient linked to shorter lifespan in men
 - 점수 7 · DOSE · ScienceDaily 전체 · 2026-12-03
 - https://www.sciencedaily.com/releases/2026/11/261130220504.htm
 - DOI: 10.1186/s12986-026-01139-8, 10.18632/aging.206326, 10.3389/fendo.2025.1552752
@@ -138,7 +118,7 @@
   - "After accounting for phenylalanine, the genetic analysis estimated that an increase of one standard deviation in tyrosine levels corresponded to approximately 0.91 fewer years of life in men."
   - "Insulin resistance can develop years before type 2 diabetes becomes apparent and is associated with numerous chronic conditions that become more common with age."
 
-## 15. A nutrient found in red meat and fitness supplements may fuel inflammation
+## 13. A nutrient found in red meat and fitness supplements may fuel inflammation
 - 점수 7 · DOSE · ScienceDaily 전체 · 2026-12-03
 - https://www.sciencedaily.com/releases/2026/11/261130004239.htm
 - DOI: 10.1016/j.cell.2026.09.015
@@ -150,7 +130,7 @@
   - ""What was particularly striking was how detrimental IL-17 was in this model," Elliott says."
   - "The researchers hope to investigate whether interfering with IL-17 activity could improve outcomes for certain patients with sepsis."
 
-## 16. Scientists may have finally solved a 50-year-old mystery about nitrogen
+## 14. Scientists may have finally solved a 50-year-old mystery about nitrogen
 - 점수 7 · PRESS · ScienceDaily 전체 · 2026-12-03
 - https://www.sciencedaily.com/releases/2026/11/261129014730.htm
 - DOI: 10.1063/5.0315313
@@ -161,130 +141,154 @@
   - "In this type of structure, the basic geometric building block of the crystal has three axes of different lengths, with one angle that differs from 90 degrees."
   - "The investigation also uncovered a close structural relationship between gamma nitrogen and another molecular phase known as theta nitrogen, or θ-N 2 ."
 
-## 17. Kids' and teens' blood pressure likely rises after just 1 caffeinated or energy drink
+## 15. This common treatment for achilles tendon pain is no better than a placebo
+- 점수 7 · SCALE · ScienceDaily 전체 · 2026-12-02
+- https://www.sciencedaily.com/releases/2026/11/261128193131.htm
+- DOI: 10.1136/bmj-2026-100807
+- 대상: 192 adults, 192 participants
+- 요약: A new clinical trial suggests that popular injections for persistent Achilles tendon pain may offer far less benefit than previously hoped. Researchers found no meaningful improvement in pain or disability compared with a placebo treatment after one year. Although corticosteroid injections provided 
+  - "Researchers found that high-volume injections, which involve delivering saline, a local anesthetic, and sometimes a low dose of corticosteroid around the Achilles tendon, were no more effective than sham injections at reducing pain and disability after 12 months."
+  - "Achilles tendinopathy is a major cause of persistent lower limb pain, affecting approximately 6% of people at some point in their lives."
+  - "Although exercise-based rehabilitation is recommended, up to 44% of patients fail to recover, prompting many to explore alternative treatments such as injections."
+  - "To investigate these questions, researchers recruited 192 adults (mean age 49; 55% male) with tendinopathy affecting the middle portion of the Achilles tendon."
+  - "Participants were enrolled through a radiology clinic in Melbourne, Australia, between December 2019 and July 2022."
+
+## 16. Kids' and teens' blood pressure likely rises after just 1 caffeinated or energy drink
 - 점수 7 · SCALE · MedicalXpress · 2026-12-04
 - https://medicalxpress.com/news/2026-12-kids-teens-blood-pressure-caffeinated.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A single caffeinated drink probably raises blood pressure for several hours in children and teens, including at levels (3 mg/kg daily) within the recommended limit of the European Food Safety Authority (EFSA), while a single energy drink may do so, finds a systematic review of the available evidence
 
-## 18. Reading the brain's own language: AI model learns to spot diseases and drug effects directly from EEG
+## 17. Reading the brain's own language: AI model learns to spot diseases and drug effects directly from EEG
 - 점수 7 · DOSE · MedicalXpress · 2026-12-04
 - https://medicalxpress.com/news/2026-12-brain-language-ai-diseases-drug.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A routine electroencephalogram (EEG) can tell a neurologist whether someone is having seizures. What it doesn't reveal, however, is whether that person has liver disease or cerebral palsy or whether they take common sleep medications. But a new AI model from MIT's Computer Science and Artificial Int
 
-## 19. Brain organoids in space reveal new clues to Alzheimer's disease
-- 점수 6 · CUT · MedicalXpress · 2026-11-26
-- https://medicalxpress.com/news/2026-11-brain-organoids-space-reveal-clues.html
-- 주의: 세포·시험관, 상관관계
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Researchers at the University of California San Diego have found that spaceflight alters biological processes associated with Alzheimer's disease in different ways depending on genetic background. The study, published on Nov. 25, 2026, in Science Advances, suggests space could reveal changes in brai
+## 18. Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression
+- 점수 7 · DOSE · ScienceDaily 전체 · 2026-12-05
+- https://www.sciencedaily.com/releases/2026/12/261203012316.htm
+- DOI: 10.1038/s42255-026-01538-4
+- 대상: 1,896 individuals
+- 주의: 상관관계
+- 요약: Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could off
+  - ""In the United States, there are about 7 million people living with Alzheimer's and millions more with related dementias such as Lewy body or frontotemporal dementia," said senior author Ramon Sun, Ph.D., director of the Center for Advanced Spatial Biomolecule Research and associate director for innovation of UF's McKnight Brain Institute."
+  - ""A lot of these people actively take an over-the-counter supplement that could be making their disease progression worse." Glucosamine Linked to a 25% Higher Likelihood of Dementia Progression Glucosamine is a naturally occurring compound found in the body that helps form and maintain cartilage, the flexible tissue that cushions joints."
+  - "Working with collaborators Yi Guo, Ph.D., and Jiang Bian, Ph.D., the team used artificial intelligence to analyze anonymized UF Health patient records spanning 2012 to 2024."
+  - "Approximately 8% of patients in each diagnostic group reported using glucosamine."
+  - "This included 1,896 individuals with Alzheimer's disease or related dementias and 2,750 with mild cognitive impairment."
 
-## 20. Gut microbiome may shape blood sugar benefits of whole grains
-- 점수 6 · SCALE · MedicalXpress · 2026-11-26
-- https://medicalxpress.com/news/2026-11-gut-microbiome-blood-sugar-benefits.html
+## 19. 4 shark myths Hollywood keeps swimming back to
+- 점수 7 · WEIGH · Phys.org · 2026-12-05
+- https://phys.org/news/2026-12-shark-myths-hollywood.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: People with prediabetes are at very high risk for developing type 2 diabetes, and improving their diet is one way they can try to fend off advanced disease.
+- 요약: Sharks have been swimming in our oceans for more than 400 million years. They survived mass extinctions and ice ages, but in recent decades sharks have had to deal with Hollywood.
 
-## 21. Study suggests BMI alone may miss obesity-related dementia risk
-- 점수 6 · WEIGH · MedicalXpress · 2026-11-26
-- https://medicalxpress.com/news/2026-11-bmi-obesity-dementia.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: A newer way of defining obesity that looks beyond body mass index (BMI) may identify more older adults with an increased risk of dementia than BMI alone, according to a study published Nov. 25, 2026, in Neurology.
-
-## 22. New evidence suggests heart cells transmit electrical signals through more than direct connections
+## 20. New evidence suggests heart cells transmit electrical signals through more than direct connections
 - 점수 6 · CUT · MedicalXpress · 2026-11-27
 - https://medicalxpress.com/news/2026-11-evidence-heart-cells-transmit-electrical.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Your heart may beat 3 billion times or more over a long lifetime. Across 75 years or longer, it carries on without a thought while you sleep, work and exercise.
 
-## 23. Drug duo clears aging cells and cuts liver tumor rates in preclinical models
+## 21. Drug duo clears aging cells and cuts liver tumor rates in preclinical models
 - 점수 6 · CUT · MedicalXpress · 2026-12-01
 - https://medicalxpress.com/news/2026-11-drug-duo-aging-cells-liver.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Worldwide, liver cancer is the third-leading cause of cancer death, claiming more than 730,000 lives each year. Because the disease is frequently diagnosed at an advanced stage when treatment options are limited, identifying ways to prevent it in high-risk aging adults is a major public health prior
 
-## 24. When ironic brand names backfire
+## 22. When ironic brand names backfire
 - 점수 6 · SCALE · Phys.org · 2026-12-02
 - https://phys.org/news/2026-12-ironic-brand-backfire.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Brands have found success selling water with a name that evokes death and coffee that sounds downright dangerous. Those ironic names may turn heads, but new research suggests they may also leave consumers questioning how healthy the products really are.
 
-## 25. How life recovered from Earth's worst one-day disaster
+## 23. How life recovered from Earth's worst one-day disaster
 - 점수 6 · PRESS · Phys.org · 2026-12-02
 - https://phys.org/news/2026-12-life-recovered-earth-worst-day.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Sixty-six million years ago, an asteroid 6 miles (10 kilometers) wide slammed into the shallow seas off Mexico's Yucatán Peninsula. The cataclysmic impact caused a global mass extinction, marking the end of the reign of the dinosaurs.
 
-## 26. Eating for the gut microbiome could help you stay healthy and prevent chronic diseases
+## 24. Eating for the gut microbiome could help you stay healthy and prevent chronic diseases
 - 점수 6 · SCALE · MedicalXpress · 2026-12-02
 - https://medicalxpress.com/news/2026-12-gut-microbiome-stay-healthy-chronic.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Nutrition advice, especially online, can feel like a battleground. Advocates of ketogenic, carnivore, Mediterranean and vegan diets all sound equally convinced, despite recommending very different foods. But could the microbes living in our gut help us decide what to eat?
 
-## 27. Rat study shows that the effect of caloric restriction on memory preservation varies by sex
+## 25. Rat study shows that the effect of caloric restriction on memory preservation varies by sex
 - 점수 6 · SCALE · MedicalXpress · 2026-12-02
 - https://medicalxpress.com/news/2026-12-rat-effect-caloric-restriction-memory.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Learning new information, remembering it or changing strategies when a situation requires it can become more difficult as we age. These changes are partly associated with alterations in the functioning of the hippocampus, a brain region essential for learning and memory. Certain dietary intervention
 
-## 28. Humans are driving Earth's second‑fastest mass extinction—but could become greatest force for biodiversity recovery
+## 26. Suicide intervention effort fails in tribal communities
+- 점수 6 · PRESS · MedicalXpress · 2026-12-02
+- https://medicalxpress.com/news/2026-12-suicide-intervention-effort-tribal-communities.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Suicide is a leading cause of death among American Indian and Alaska Native people. In a study published on Nov. 2 in JAMA Network Open, researchers report that a test intervention aimed at reducing these deaths failed to diminish the risk of suicide among participants who received the intervention.
+
+## 27. Humans are driving Earth's second‑fastest mass extinction—but could become greatest force for biodiversity recovery
 - 점수 6 · CUT · Phys.org · 2026-12-03
 - https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The disaster movie "Don't Look Up" is based on a catastrophe that has happened before. The fossil record shows that 66 million years ago, an asteroid 10 km (6.2 miles) wide traveling at 20 km a second (12.4 miles a second) slammed into the Gulf of Mexico, killing off the dinosaurs, causing a decades
 
-## 29. Evolution's balancing act—keeping genes in sync after genome duplication
-- 점수 5 · SCALE · Phys.org · 2026-11-26
-- https://phys.org/news/2026-11-evolution-genes-sync-genome-duplication.html
+## 28. AI tool allows doctors to flag antibiotic resistance early from a routine hospital test
+- 점수 6 · DOSE · MedicalXpress · 2026-12-03
+- https://medicalxpress.com/news/2026-12-ai-tool-doctors-flag-antibiotic.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Getting the right balance is important in all walks of life, whether it's a healthy combination of food groups in a balanced diet or a balanced mix of skills that allows a work or sports team to succeed.
+- 요약: When a patient arrives at the emergency department with a serious infection, doctors must choose an antibiotic right away. But the laboratory report that identifies which antibiotics can still kill the bacteria usually takes one to three days. Until then, physicians rely on broad-spectrum drugs and 
 
-## 30. Narwhals may be most vulnerable in Arctic food fight over changing marine ecosystem
-- 점수 5 · SCALE · Phys.org · 2026-11-26
-- https://phys.org/news/2026-11-narwhals-vulnerable-arctic-food-marine.html
+## 29. Health systems must stop evaluating clinical AI in silos to unlock shared learning, new editorial urges
+- 점수 6 · CUT · MedicalXpress · 2026-12-04
+- https://medicalxpress.com/news/2026-12-health-clinical-ai-silos-editorial.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Warming waters are changing the Arctic marine ecosystem, potentially leading to increased competition for food among seals and narwhals, according to a research team at the National Institute of Polar Research in Japan. The group compared diets of the only four marine mammals that inhabit the same f
+- 요약: As clinical artificial intelligence (AI) rapidly enters routine medical care—exemplified by Canada's national AI Scribe Program, which scaled to over 12,000 primary care clinicians and 1.22 million monthly patient encounters by early 2026—individual hospitals and clinics are racing to evaluate wheth
 
-## 31. Dinosaurs likely tore meat like birds of prey
-- 점수 5 · SCALE · Phys.org · 2026-11-26
-- https://phys.org/news/2026-11-dinosaurs-tore-meat-birds-prey.html
-- 주의: 동물 실험
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Meat-eating dinosaurs probably fed by dragging their teeth backward through flesh like a saw rather than biting straight down like a dagger, new experiments suggest.
-
-## 32. European oil and gas firms likely downplayed energy crisis profits, study finds
+## 30. European oil and gas firms likely downplayed energy crisis profits, study finds
 - 점수 5 · WEIGH · Phys.org · 2026-11-28
 - https://phys.org/news/2026-11-european-oil-gas-firms-downplayed.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Following the Russian attack on Ukraine in February 2022, energy costs rose sharply and many households and businesses felt the financial burden immediately. Oil and gas companies, however, were making extraordinary profits during this time. As public criticism of high energy costs grew, how did the
 
-## 33. Could a hidden planet twice Earth's mass explain strange orbits beyond Neptune?
+## 31. Could a hidden planet twice Earth's mass explain strange orbits beyond Neptune?
 - 점수 5 · PRESS · Phys.org · 2026-11-28
 - https://phys.org/news/2026-11-hidden-planet-earth-mass-strange.html
 - 주의: 모델·시뮬레이션
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: In the cold, dark Kuiper belt region beyond Neptune, some icy bodies travel on steeply tilted paths, while others stay far from the giant planets even at their closest approach to the sun. A simulation study suggests that a hidden planet about twice Earth's mass could help explain both populations o
 
-## 34. With more rain, caterpillars may face a fungal onslaught
+## 32. With more rain, caterpillars may face a fungal onslaught
 - 점수 5 · PRESS · Phys.org · 2026-12-02
 - https://phys.org/news/2026-12-caterpillars-fungal-onslaught.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A Dartmouth-led team working in a remote New Hampshire forest discovered that populations of caterpillars—a critical part of the natural food chain—plummeted over the past 50 years as annual rainfall increased, according to a new study.
 
-## 35. Fish were symbols—but rarely supper—for the Picts, archaeologists discover
+## 33. Fish were symbols—but rarely supper—for the Picts, archaeologists discover
 - 점수 5 · SCALE · Phys.org · 2026-12-02
 - https://phys.org/news/2026-12-fish-rarely-supper-picts-archaeologists.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The Picts carved fish, including salmon, into stone but generally favored meat such as pork or mutton in their daily diets, new archaeological analysis has revealed.
 
-## 36. Endangered southern resident killer whales eat a more diverse diet than previously thought, study finds
+## 34. Endangered southern resident killer whales eat a more diverse diet than previously thought, study finds
 - 점수 5 · SCALE · Phys.org · 2026-12-02
 - https://phys.org/news/2026-12-endangered-southern-resident-killer-whales.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Southern resident killer whales may be best known as big consumers of Chinook salmon, but a new study found the whales' diets include significant amounts of coho salmon, chum salmon and such groundfish species as Pacific halibut.
+
+## 35. Hundreds of black holes are revealing secrets of the universe
+- 점수 5 · WEIGH · Phys.org · 2026-12-03
+- https://phys.org/news/2026-12-hundreds-black-holes-revealing-secrets.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Gravitational waves are ripples in spacetime, created by massive accelerating objects. They are particularly powerful when extremely dense objects, like black holes, orbit one another and collide. These waves were long deemed undetectable. They were even dismissed as mathematical coordinate artifact
+
+## 36. How an ancient asteroid cooked interstellar chemicals before crashing onto a UK driveway
+- 점수 5 · WEIGH · Phys.org · 2026-12-04
+- https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html
+- 주의: 동물 실험
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: On Feb. 28, 2021, a massive fireball streaked across the skies of Gloucestershire in the U.K. Flying over such a populated area, it was tracked by 16 dedicated meteor cameras and captured in thousands of doorbell videos before finally crashing to Earth after 4.6 billion years floating through the em
 
 ## 37. New Farmers of America taught Black boys to envision futures in agriculture at a time when racism made it difficult to imagine
 - 점수 4 · CUT · The Conversation · 2026-12-01

@@ -1,6 +1,6 @@
 {
  "week": "2026-11-30",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "status": [
   {
    "feed": "ScienceDaily 전체",
@@ -21,21 +21,21 @@
    "url": "https://www.sciencedaily.com/rss/mind_brain.xml",
    "ok": true,
    "items": 60,
-   "span_days": 27
+   "span_days": 26
   },
   {
    "feed": "ScienceDaily 동식물",
    "url": "https://www.sciencedaily.com/rss/plants_animals.xml",
    "ok": true,
    "items": 60,
-   "span_days": 40
+   "span_days": 39
   },
   {
    "feed": "ScienceDaily 건강",
    "url": "https://www.sciencedaily.com/rss/top/health.xml",
    "ok": true,
    "items": 60,
-   "span_days": 8
+   "span_days": 9
   },
   {
    "feed": "Phys.org",
@@ -56,7 +56,7 @@
    "url": "https://theconversation.com/us/articles.atom",
    "ok": true,
    "items": 50,
-   "span_days": 9
+   "span_days": 5
   }
  ],
  "top": [
@@ -215,6 +215,27 @@
    "date": "2026-12-04",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-12-04",
+   "text": "A plant with a long history in traditional East Asian medicine could provide a promising new tool for reducing binge drinking. Researchers at UC San Francisco (UCSF) found that an herbal supplement derived from kudzu helped people with alcohol use disorder cut back on heavy drinking. Participants who took kudzu before situations in which they anticipated drinking heavily experienced significantly fewer binge-drinking days than those who took a placebo. Even more encouraging, the benefits remained evident three months after participants stopped taking the supplement. Binge drinking represents a serious public health challenge, contributing to more than half of the approximately 80,000 deaths attributed to excessive alcohol consumption in the United States each year. Despite the scale of the problem, fewer than 10% of people with alcohol use disorder have ever received medication to manage the condition. \"Binge drinking is incredibly common, but we don't have many tools to offer people who want to cut back,\" said Glenn-Milo Santos, PhD, MPH, the study's lead author and a UCSF professor of community health systems. \"Our goal is to expand that toolkit. What's exciting about this approach is that people can use it when they know they may be at risk of heavy drinking, rather than taking a medication every day.\" The study, published on November 4 in the American Journal of Psychiatry , enrolled 120 adults with alcohol use disorder who engaged in binge drinking at least once a week. The researchers defined binge drinking as consuming five or more alcoholic drinks on a single occasion for men and four or more for women. The participants were divided into two groups. One received a standardized extract of kudzu, while the other received a placebo. Over the course of 12 weeks, participants were asked to take their assigned treatment approximately 2.5 hours before situations in which they anticipated drinking heavily. Everyone in the study also attended brief counseling sessions each week. The results revealed a substantial difference between the two groups. Participants taking kudzu reduced their average number of weekly binge-drinking days from 2.15 to 1.42, a decline of approximately 34%. In contrast, those receiving the placebo experienced only a slight reduction, from 2.15 to 2.06 days per week. The researchers also examined how frequently participants went an entire week without binge drinking. In the kudzu group, the percentage of weeks involving at least one episode of binge drinking dropped from 88% to 58%. Among participants receiving the placebo, that figure decreased only modestly, from 88% to 81%. One of the most encouraging findings emerged after the treatment period was over. Three months after participants stopped taking their assigned supplements, those in the kudzu group continued to report significantly fewer binge-drinking days than those in the placebo group. The researchers suggest that successfully reducing alcohol consumption during the treatment period may have helped participants develop a different perspective on their drinking habits. Experiencing success in cutting back may also have strengthened their confidence in their ability to control how much they drink. Kudzu was generally well tolerated throughout the study. Participants receiving the herbal extract experienced no more side effects than those taking the placebo, and no serious adverse effects were attributed to the treatment. Although the findings are promising, the researchers emphasize that consumers should not expect every commercially available kudzu supplement to deliver comparable benefits. The clinical trial used a standardized formulation, whereas the composition of over-the-counter products can vary. Further research involving larger and more diverse groups of participants will be necessary to confirm the effectiveness of kudzu and determine whether the findings extend to a broader population. Additional UCSF authors of the study include Phillip Coffin, MD, Allie Dunham, Thomas Hoffmann, PhD, John Walker, NP, Tim Matheson, PhD, and Steven Batki, MD. The National Institutes of Health funded the research (R01AA025930). Santos also receives support through a K24 career development grant from the National Institute on Alcohol Abuse and Alcoholism (NIAAA), which is part of the NIH. Materials provided by University of California - San Francisco . Note: Content may be edited for style and length. Stanford Scientists Discover a Material That Could Revolutionize Computer Chips NASA’s Largest Deep-Space Spacecraft Is About To Slingshot Past Earth Scientists Uncover Recipe for One of the World’s Most Important Cancer Drugs Scientists Are Uncovering the Hidden Origins of Rheumatoid Arthritis",
+   "facts": [
+    "Binge drinking represents a serious public health challenge, contributing to more than half of the approximately 80,000 deaths attributed to excessive alcohol consumption in the United States each year.",
+    "Despite the scale of the problem, fewer than 10% of people with alcohol use disorder have ever received medication to manage the condition.",
+    "What's exciting about this approach is that people can use it when they know they may be at risk of heavy drinking, rather than taking a medication every day.\" The study, published on November 4 in the American Journal of Psychiatry , enrolled 120 adults with alcohol use disorder who engaged in binge drinking at least once a week.",
+    "Over the course of 12 weeks, participants were asked to take their assigned treatment approximately 2.5 hours before situations in which they anticipated drinking heavily.",
+    "Participants taking kudzu reduced their average number of weekly binge-drinking days from 2.15 to 1.42, a decline of approximately 34%.",
+    "In contrast, those receiving the placebo experienced only a slight reduction, from 2.15 to 2.06 days per week.",
+    "In the kudzu group, the percentage of weeks involving at least one episode of binge drinking dropped from 88% to 58%.",
+    "Among participants receiving the placebo, that figure decreased only modestly, from 88% to 81%.",
+    "The National Institutes of Health funded the research (R01AA025930).",
+    "Santos also receives support through a K24 career development grant from the National Institute on Alcohol Abuse and Alcoholism (NIAAA), which is part of the NIH."
+   ],
+   "doi": [
+    "10.1176/appi.ajp.20251354"
+   ],
+   "sample": [
+    "120 adults"
+   ],
+   "journal_ref": "Journal Reference : Glenn-Milo Santos, Phillip Coffin, Allie Dunham, Thomas Hoffmann, John Walker, Tim Matheson, Steven Batki. Targeted Use of Kudzu for Binge Drinking Among Adults With Alcohol Use Disorder: A Phase 2b Randomized Trial . American Journal of Psychiatry , 2026; DOI: 10.1176/appi.ajp.20251354",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -228,97 +249,6 @@
     "형식 SCALE",
     "훅: surpris",
     "생활소재: alcohol"
-   ],
-   "text": "A plant with a long history in traditional East Asian medicine could provide a promising new tool for reducing binge drinking. Researchers at UC San Francisco (UCSF) found that an herbal supplement derived from kudzu helped people with alcohol use disorder cut back on heavy drinking. Participants who took kudzu before situations in which they anticipated drinking heavily experienced significantly fewer binge-drinking days than those who took a placebo. Even more encouraging, the benefits remained evident three months after participants stopped taking the supplement. Binge drinking represents a serious public health challenge, contributing to more than half of the approximately 80,000 deaths attributed to excessive alcohol consumption in the United States each year. Despite the scale of the problem, fewer than 10% of people with alcohol use disorder have ever received medication to manage the condition. \"Binge drinking is incredibly common, but we don't have many tools to offer people who want to cut back,\" said Glenn-Milo Santos, PhD, MPH, the study's lead author and a UCSF professor of community health systems. \"Our goal is to expand that toolkit. What's exciting about this approach is that people can use it when they know they may be at risk of heavy drinking, rather than taking a medication every day.\" The study, published on November 4 in the American Journal of Psychiatry , enrolled 120 adults with alcohol use disorder who engaged in binge drinking at least once a week. The researchers defined binge drinking as consuming five or more alcoholic drinks on a single occasion for men and four or more for women. The participants were divided into two groups. One received a standardized extract of kudzu, while the other received a placebo. Over the course of 12 weeks, participants were asked to take their assigned treatment approximately 2.5 hours before situations in which they anticipated drinking heavily. Everyone in the study also attended brief counseling sessions each week. The results revealed a substantial difference between the two groups. Participants taking kudzu reduced their average number of weekly binge-drinking days from 2.15 to 1.42, a decline of approximately 34%. In contrast, those receiving the placebo experienced only a slight reduction, from 2.15 to 2.06 days per week. The researchers also examined how frequently participants went an entire week without binge drinking. In the kudzu group, the percentage of weeks involving at least one episode of binge drinking dropped from 88% to 58%. Among participants receiving the placebo, that figure decreased only modestly, from 88% to 81%. One of the most encouraging findings emerged after the treatment period was over. Three months after participants stopped taking their assigned supplements, those in the kudzu group continued to report significantly fewer binge-drinking days than those in the placebo group. The researchers suggest that successfully reducing alcohol consumption during the treatment period may have helped participants develop a different perspective on their drinking habits. Experiencing success in cutting back may also have strengthened their confidence in their ability to control how much they drink. Kudzu was generally well tolerated throughout the study. Participants receiving the herbal extract experienced no more side effects than those taking the placebo, and no serious adverse effects were attributed to the treatment. Although the findings are promising, the researchers emphasize that consumers should not expect every commercially available kudzu supplement to deliver comparable benefits. The clinical trial used a standardized formulation, whereas the composition of over-the-counter products can vary. Further research involving larger and more diverse groups of participants will be necessary to confirm the effectiveness of kudzu and determine whether the findings extend to a broader population. Additional UCSF authors of the study include Phillip Coffin, MD, Allie Dunham, Thomas Hoffmann, PhD, John Walker, NP, Tim Matheson, PhD, and Steven Batki, MD. The National Institutes of Health funded the research (R01AA025930). Santos also receives support through a K24 career development grant from the National Institute on Alcohol Abuse and Alcoholism (NIAAA), which is part of the NIH. Materials provided by University of California - San Francisco . Note: Content may be edited for style and length. Stanford Scientists Discover a Material That Could Revolutionize Computer Chips NASA’s Largest Deep-Space Spacecraft Is About To Slingshot Past Earth Scientists Uncover Recipe for One of the World’s Most Important Cancer Drugs Scientists Are Uncovering the Hidden Origins of Rheumatoid Arthritis",
-   "doi": [
-    "10.1176/appi.ajp.20251354"
-   ],
-   "journal_ref": "Journal Reference : Glenn-Milo Santos, Phillip Coffin, Allie Dunham, Thomas Hoffmann, John Walker, Tim Matheson, Steven Batki. Targeted Use of Kudzu for Binge Drinking Among Adults With Alcohol Use Disorder: A Phase 2b Randomized Trial . American Journal of Psychiatry , 2026; DOI: 10.1176/appi.ajp.20251354",
-   "facts": [
-    "Binge drinking represents a serious public health challenge, contributing to more than half of the approximately 80,000 deaths attributed to excessive alcohol consumption in the United States each year.",
-    "Despite the scale of the problem, fewer than 10% of people with alcohol use disorder have ever received medication to manage the condition.",
-    "What's exciting about this approach is that people can use it when they know they may be at risk of heavy drinking, rather than taking a medication every day.\" The study, published on November 4 in the American Journal of Psychiatry , enrolled 120 adults with alcohol use disorder who engaged in binge drinking at least once a week.",
-    "Over the course of 12 weeks, participants were asked to take their assigned treatment approximately 2.5 hours before situations in which they anticipated drinking heavily.",
-    "Participants taking kudzu reduced their average number of weekly binge-drinking days from 2.15 to 1.42, a decline of approximately 34%.",
-    "In contrast, those receiving the placebo experienced only a slight reduction, from 2.15 to 2.06 days per week.",
-    "In the kudzu group, the percentage of weeks involving at least one episode of binge drinking dropped from 88% to 58%.",
-    "Among participants receiving the placebo, that figure decreased only modestly, from 88% to 81%.",
-    "The National Institutes of Health funded the research (R01AA025930).",
-    "Santos also receives support through a K24 career development grant from the National Institute on Alcohol Abuse and Alcoholism (NIAAA), which is part of the NIH."
-   ],
-   "sample": [
-    "120 adults"
-   ]
-  },
-  {
-   "title": "Scientists discover mysterious lakes more than a mile beneath the Red Sea",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261125045259.htm",
-   "key": "https://sciencedaily.com/releases/2026/11/261125045259.htm",
-   "summary": "More than a mile beneath the surface of the Red Sea, scientists have discovered rare underwater lakes that could reveal secrets about Earth's ancient oceans and the possibility of alien life. Known as brine pools, these extremely salty, oxygen-free environments are surprisingly teeming with microbial life, challenging our understanding of where living organisms can survive.",
-   "date": "2026-11-26",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-11-26",
-   "text": "More than a mile below the surface of the Red Sea, researchers from the University of Miami (UM) Rosenstiel School of Marine and Atmospheric Science discovered rare deep-sea brine pools in the Gulf of Aqaba, a northern extension of the Red Sea. These unusually salty underwater lakes could provide clues to how Earth's oceans formed millions of years ago and help guide the search for life on other planets. The discovery was made by Sam Purkis, professor and chair of the UM Department of Marine Geosciences, and his colleagues in collaboration with OceanX. The researchers located the pools at a depth of more than one mile (1,770 meters) using a remotely operated underwater vehicle (ROV) deployed from the OceanXplorer, an advanced research vessel equipped to investigate some of the least accessible environments on Earth. \"Until we understand the limits of life on Earth, it will be difficult to determine if alien planets can host any living beings,\" said Purkis. \"Our discovery of a rich community of microbes that survive in extreme environments can help trace the limits of life on Earth and can be applied to the search for life elsewhere in our solar system and beyond.\" Brine pools rank among the harshest environments on our planet. Their waters contain exceptionally high concentrations of salt, feature unusual chemical conditions, and are completely devoid of oxygen. Despite these seemingly inhospitable conditions, the pools support abundant microbial life. Previous research on microbes inhabiting Red Sea brine pools has even identified biologically active molecules with potential anticancer properties. The findings, published in Communications Earth & Environment , mark the first documented discovery of brine pools in the Gulf of Aqaba. Remarkably, the researchers nearly missed them. \"We were very lucky,\" said Purkis. \"The discovery came in the last five minutes of the ten-hour ROV dive that we could dedicate to this project.\" Beyond their biological significance, the pools serve as natural archives of the region's geological history. Situated relatively close to the coastline, their extremely salty waters and absence of oxygen help preserve evidence of tsunamis, flash floods, and earthquakes that occurred in the Gulf of Aqaba thousands of years ago. Regional tectonic activity has produced numerous faults and fractures across the seabed in this part of the gulf. Earlier in 2022, Purkis and his colleagues uncovered evidence of a 500-year-old underwater landslide that likely generated a substantial tsunami. Understanding the region's history of such events could have important implications for coastal development in Egypt and Saudi Arabia. The study, titled \"Discovery of the deep-sea NEOM Brine Pools in the Gulf of Aqaba, Red Sea,\" was published on June 27, 2022, in Communications Earth & Environment . The research team included Sam J. Purkis, Hannah Shernisky, Peter K. Swart, Arash Sharifi, Amanda Oehlert, Gaëlle Duchâtellier, James Klaus, Gregor P. Eberli, Larry Peterson, and Graham Kolodziej from the UM Rosenstiel School; Fabio Marchese and Francesca Benzoni from King Abdullah University of Science and Technology's Red Sea Research Center; Giovanni Chimienti from the University of Bari Aldo Moro in Italy; Andrew Craig and Mattie Rodrigue from OceanX; Jürgen Titschack from MARUM -- Center for Marine Environmental Sciences in Germany; and Ameer Abdulla from NEOM. NEOM, a company developing the Saudi Arabian coastline, provided funding for the four-week research expedition aboard the OceanXplorer. Watch the NEOM OceanX documentary about the discovery: https://youtu.be/bWNftnYDx9c Materials provided by University of Miami Rosenstiel School of Marine, Atmospheric, and Earth Science . Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
-   "facts": [
-    "The researchers located the pools at a depth of more than one mile (1,770 meters) using a remotely operated underwater vehicle (ROV) deployed from the OceanXplorer, an advanced research vessel equipped to investigate some of the least accessible environments on Earth.",
-    "Earlier in 2022, Purkis and his colleagues uncovered evidence of a 500-year-old underwater landslide that likely generated a substantial tsunami.",
-    "The study, titled \"Discovery of the deep-sea NEOM Brine Pools in the Gulf of Aqaba, Red Sea,\" was published on June 27, 2022, in Communications Earth & Environment .",
-    "Watch the NEOM OceanX documentary about the discovery: https://youtu.be/bWNftnYDx9c Materials provided by University of Miami Rosenstiel School of Marine, Atmospheric, and Earth Science ."
-   ],
-   "doi": [
-    "10.1038/s43247-022-00482-x"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Sam J. Purkis, Hannah Shernisky, Peter K. Swart, Arash Sharifi, Amanda Oehlert, Fabio Marchese, Francesca Benzoni, Giovanni Chimienti, Gaëlle Duchâtellier, James Klaus, Gregor P. Eberli, Larry Peterson, Andrew Craig, Mattie Rodrigue, Jürgen Titschack, Graham Kolodziej, Ameer Abdulla. Discovery of the deep-sea NEOM Brine Pools in the Gulf of Aqaba, Red Sea . Communications Earth",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261125045259.htm"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 7,
-   "why": [
-    "형식 CUT",
-    "훅: surpris, secret"
-   ]
-  },
-  {
-   "title": "Scientists discover a surprising twist in how the body burns calories",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261124055856.htm",
-   "key": "https://sciencedaily.com/releases/2026/11/261124055856.htm",
-   "summary": "Researchers have discovered that a drug can significantly increase the body's energy expenditure without clearly activating calorie-burning brown fat. The unexpected finding reveals a new challenge in developing obesity treatments that harness the body's natural fat-burning machinery.",
-   "date": "2026-11-26",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-11-26",
-   "text": "Unlike ordinary body fat, brown fat burns calories to generate heat, making it an attractive target for future obesity treatments. Researchers at the University of Basel and University Hospital Basel have now investigated whether medication can switch on this energy-burning tissue in humans. Their surprising findings suggest that harnessing brown fat with drugs may be more challenging than anticipated. While white fat primarily serves as an energy reserve, brown adipose tissue uses energy to keep the body warm. People with more active brown fat also tend to be leaner and have better metabolic health. Exposure to cold naturally activates brown fat, prompting scientists to search for medications that could mimic this response. A research team led by Professor Matthias Betz at the University of Basel and University Hospital Basel examined whether activating a specific receptor, known as the beta2 adrenergic receptor, could stimulate brown fat in humans. Their findings were published in the journal Cell Metabolism . Drug Boosts Calorie Burning Without Clear Brown Fat Activation To investigate, the researchers conducted two experiments involving 11 healthy volunteers. They compared the effects of mild cold exposure with those of fenoterol, a medication that stimulates beta2 adrenergic receptors. The scientists measured how much energy the participants expended and used PET/CT scans to monitor brown fat activity. Both interventions caused the body to burn more energy. However, the scans revealed an important difference. Only cold exposure produced clear evidence of brown fat activation, with the tissue absorbing considerably more glucose than it did following fenoterol administration. \"We were surprised that energy expenditure increased strongly with fenoterol even though we could not detect a comparable activation of brown fat,\" says Betz. \"Our study shows that an increase in energy expenditure does not automatically mean that brown fat has been activated.\" Exactly where the additional energy is being consumed remains a mystery. The researchers suspect that fenoterol may increase energy consumption in other tissues, potentially including skeletal muscle or white fat. The findings also suggest that the biological mechanisms controlling brown fat in humans are more complex than previously thought. Analysis of human tissue indicates that fully activating brown fat may require the combined action of multiple receptors or biological signals rather than stimulating a single receptor. Understanding these mechanisms could open new possibilities for treating obesity. Current weight loss medications work by reducing appetite. However, as people shed pounds, their bodies often compensate by burning fewer calories. A treatment that simultaneously reduces appetite and increases calorie burning could help counteract this metabolic adaptation. \"Ideally, we could combine a reduction in appetite with an increase in energy expenditure,\" says Betz. \"But first we need a better understanding of how brown adipose tissue is regulated.\" Materials provided by University of Basel . Note: Content may be edited for style and length. Eagles Hunting Human-Sized Baboons Challenge Long-Held Evolutionary Theory A Black Hole Smaller Than an Atom Could Trigger One of the Universe’s Most Violent Explosions Alzheimer’s Breakthrough? Experimental Nose Drops Restore Youthful Memory in Mice",
-   "facts": [
-    "A research team led by Professor Matthias Betz at the University of Basel and University Hospital Basel examined whether activating a specific receptor, known as the beta2 adrenergic receptor, could stimulate brown fat in humans.",
-    "Drug Boosts Calorie Burning Without Clear Brown Fat Activation To investigate, the researchers conducted two experiments involving 11 healthy volunteers.",
-    "They compared the effects of mild cold exposure with those of fenoterol, a medication that stimulates beta2 adrenergic receptors."
-   ],
-   "doi": [
-    "10.1016/j.cmet.2026.07.012"
-   ],
-   "sample": [
-    "11 volunteers"
-   ],
-   "journal_ref": "Journal Reference : Laila Maria Füchtbauer, Jaël Rut Senn, Carole Stéphanie Baumann, Anninja Lea Isenrich, Taylah Lea Gaynor, Rahel Schläfli, Anand Kumar Sharma, Carla Horvath, Claudia Irene Maushart, Adhideb Ghosh, Kirsi A. Virtanen, Tobias Fromme, Alin Chirindel, Damian Wild, Søren Nielsen, Christian Wolfrum, Matthias Johannes Betz. Beta2-adrenergic stimulation by fenoterol increases energy expe",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261124055856.htm"
-   ],
-   "format": "WEIGH",
-   "catch": [],
-   "score": 7,
-   "why": [
-    "형식 WEIGH",
-    "훅: surpris, unexpected"
    ]
   },
   {
@@ -638,6 +568,50 @@
    ]
   },
   {
+   "title": "This common treatment for achilles tendon pain is no better than a placebo",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128193131.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261128193131.htm",
+   "summary": "A new clinical trial suggests that popular injections for persistent Achilles tendon pain may offer far less benefit than previously hoped. Researchers found no meaningful improvement in pain or disability compared with a placebo treatment after one year. Although corticosteroid injections provided some short-term relief, the benefits did not last.",
+   "date": "2026-12-02",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-03",
+   "text": "A commonly used injection treatment for Achilles tendinopathy offers no meaningful long-term clinical benefit over a placebo (sham) procedure, according to a clinical trial published in The BMJ . The condition causes pain, stiffness, and swelling in the Achilles tendon. Researchers found that high-volume injections, which involve delivering saline, a local anesthetic, and sometimes a low dose of corticosteroid around the Achilles tendon, were no more effective than sham injections at reducing pain and disability after 12 months. The findings do not support the routine use of these treatments. Achilles tendinopathy is a major cause of persistent lower limb pain, affecting approximately 6% of people at some point in their lives. It can interfere with everyday activities, including walking. Although exercise-based rehabilitation is recommended, up to 44% of patients fail to recover, prompting many to explore alternative treatments such as injections. Previous research suggests that injections containing corticosteroids may temporarily relieve symptoms. However, uncertainty has remained about the long-term clinical benefits and cost-effectiveness of high-volume injections, both with and without corticosteroids. To investigate these questions, researchers recruited 192 adults (mean age 49; 55% male) with tendinopathy affecting the middle portion of the Achilles tendon. Participants were enrolled through a radiology clinic in Melbourne, Australia, between December 2019 and July 2022. The researchers randomly allocated participants to one of three treatment groups: sham injection (64), high-volume injection without corticosteroid (63), or high-volume injection with corticosteroid (65). Regardless of their assigned treatment, all participants followed the same exercise program and received identical educational guidance and recommendations for modifying their physical activities. The researchers primarily assessed participants' reported pain and disability after 52 weeks using the Victoria Institute of Sport Assessment-Achilles (VISA_A) scale (0-100, where 100 is no pain or disability). They also evaluated the cost per quality-adjusted life-year (QALY), a measure that accounts for both the length and quality of a person's life. When the study began, participants experienced moderate to severe pain and disability (mean VISA-A score 48.7). They had been living with symptoms for a median of two years. After 12 months, VISA-A scores were available for 181 of the 192 participants (94%). The results revealed no clear differences between the sham treatment and either type of high-volume injection. Neither active injection treatment demonstrated a clear advantage over the other at this point. Injections without corticosteroids failed to provide benefits beyond those of the sham treatment at any stage of the trial. Those containing corticosteroids produced modest improvements compared with the sham procedure at six weeks. However, at 26 weeks, participants who received corticosteroids had worse outcomes than those who received high-volume injections without them. Although corticosteroid-containing high-volume injections were more effective (QALYs gained) and less expensive than the sham treatment, the overall clinical results do not justify their routine use. Researchers recorded no serious adverse events associated with the trial. The study had several limitations. Most participants were recruited through social media, which could limit how broadly the findings apply to other patient populations. The researchers were also unable to prevent those administering the injections from knowing which treatment they were providing. Additionally, some observed effects may have resulted from chance rather than genuine differences between treatments. Nevertheless, the authors say the evidence \"should prompt clinicians to reconsider the rationale for using these injections in people with Achilles tendinopathy.\" In an accompanying editorial, John Orchard of the University of Sydney explains that corticosteroids are neither universally beneficial nor inherently harmful. Their use should be restricted to appropriate circumstances (where short-term needs predominate over longer-term needs). Importantly, Orchard emphasizes that patients should never be led to believe that corticosteroid injections will repair or cure tendinopathy. \"All clinicians recommending or performing corticosteroid injections for tendinopathy need to understand this trade-off and make every effort to explain the broader overview to the patient as part of the informed consent process,\" he concludes. Materials provided by BMJ Group . Note: Content may be edited for style and length. Stanford Scientists Discover a Material That Could Revolutionize Computer Chips NASA’s Largest Deep-Space Spacecraft Is About To Slingshot Past Earth Scientists Uncover Recipe for One of the World’s Most Important Cancer Drugs Scientists Are Uncovering the Hidden Origins of Rheumatoid Arthritis",
+   "facts": [
+    "Researchers found that high-volume injections, which involve delivering saline, a local anesthetic, and sometimes a low dose of corticosteroid around the Achilles tendon, were no more effective than sham injections at reducing pain and disability after 12 months.",
+    "Achilles tendinopathy is a major cause of persistent lower limb pain, affecting approximately 6% of people at some point in their lives.",
+    "Although exercise-based rehabilitation is recommended, up to 44% of patients fail to recover, prompting many to explore alternative treatments such as injections.",
+    "To investigate these questions, researchers recruited 192 adults (mean age 49; 55% male) with tendinopathy affecting the middle portion of the Achilles tendon.",
+    "Participants were enrolled through a radiology clinic in Melbourne, Australia, between December 2019 and July 2022.",
+    "The researchers randomly allocated participants to one of three treatment groups: sham injection (64), high-volume injection without corticosteroid (63), or high-volume injection with corticosteroid (65).",
+    "The researchers primarily assessed participants' reported pain and disability after 52 weeks using the Victoria Institute of Sport Assessment-Achilles (VISA_A) scale (0-100, where 100 is no pain or disability).",
+    "When the study began, participants experienced moderate to severe pain and disability (mean VISA-A score 48.7).",
+    "After 12 months, VISA-A scores were available for 181 of the 192 participants (94%).",
+    "However, at 26 weeks, participants who received corticosteroids had worse outcomes than those who received high-volume injections without them."
+   ],
+   "doi": [
+    "10.1136/bmj-2026-100807"
+   ],
+   "sample": [
+    "192 adults",
+    "192 participants"
+   ],
+   "journal_ref": "Journal Reference : Peter Malliaras, David Connell, Anders Ploug Boesen, Rebecca S Kearney, Hylton B Menz, Dylan Morrissey, Shannon E Munteanu, Karin Gravare Silbernagel, Martin Underwood, Andrew Forbes, Terry P Haines. Efficacy and cost effectiveness of high volume injections with and without corticosteroid compared with sham for midportion Achilles tendinopathy (Inject trial): randomised control",
+   "catch_extra": [],
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261128193131.htm"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 7,
+   "why": [
+    "형식 SCALE",
+    "훅: did not"
+   ]
+  },
+  {
    "title": "Kids' and teens' blood pressure likely rises after just 1 caffeinated or energy drink",
    "link": "https://medicalxpress.com/news/2026-12-kids-teens-blood-pressure-caffeinated.html",
    "key": "https://medicalxpress.com/news/2026-12-kids-teens-blood-pressure-caffeinated.html",
@@ -645,6 +619,8 @@
    "date": "2026-12-04",
    "source": "MedicalXpress",
    "first_seen": "2026-12-04",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-kids-teens-blood-pressure-caffeinated.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -657,8 +633,7 @@
    "why": [
     "형식 SCALE",
     "생활소재: kids, children, teen"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-kids-teens-blood-pressure-caffeinated.html"
+   ]
   },
   {
    "title": "Reading the brain's own language: AI model learns to spot diseases and drug effects directly from EEG",
@@ -668,6 +643,8 @@
    "date": "2026-12-04",
    "source": "MedicalXpress",
    "first_seen": "2026-12-04",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-brain-language-ai-diseases-drug.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -680,83 +657,73 @@
    "why": [
     "형식 DOSE",
     "생활소재: sleep, brain"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-brain-language-ai-diseases-drug.html"
+   ]
   },
   {
-   "title": "Brain organoids in space reveal new clues to Alzheimer's disease",
-   "link": "https://medicalxpress.com/news/2026-11-brain-organoids-space-reveal-clues.html",
-   "key": "https://medicalxpress.com/news/2026-11-brain-organoids-space-reveal-clues.html",
-   "summary": "Researchers at the University of California San Diego have found that spaceflight alters biological processes associated with Alzheimer's disease in different ways depending on genetic background. The study, published on Nov. 25, 2026, in Science Advances, suggests space could reveal changes in brain cells that are difficult to detect on Earth.",
-   "date": "2026-11-26",
-   "source": "MedicalXpress",
-   "first_seen": "2026-11-26",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-brain-organoids-space-reveal-clues.html",
-   "catch_extra": [],
+   "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261203012316.htm",
+   "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
+   "date": "2026-12-05",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-05",
    "sources": [
-    "MedicalXpress"
+    "ScienceDaily 전체"
    ],
    "links": [
-    "https://medicalxpress.com/news/2026-11-brain-organoids-space-reveal-clues.html"
+    "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
    ],
-   "format": "CUT",
+   "format": "DOSE",
    "catch": [
-    "세포·시험관",
     "상관관계"
    ],
-   "score": 6,
+   "score": 7,
    "why": [
-    "형식 CUT",
-    "생활소재: alzheimer, brain"
+    "형식 DOSE",
+    "생활소재: supplement, dementia, alzheimer"
+   ],
+   "text": "A popular supplement that many older adults take to relieve joint pain may have an unexpected downside for brain health. Researchers at the University of Florida have found that glucosamine use is associated with a higher likelihood of progressing from mild cognitive impairment to dementia. The findings come from an extensive analysis of patient health records, combined with laboratory experiments using advanced imaging technology to examine human brain tissue and mouse models of Alzheimer's disease. Together, the results suggest that glucosamine may contribute to an underlying metabolic problem in the Alzheimer's brain. Published in Nature Metabolism , the study offers fresh insight into how disruptions in the body's chemical processes may contribute to neurodegeneration, the gradual deterioration of nerve cells. Although the findings are preliminary and must be confirmed through human clinical trials, they also reveal a potential new avenue for treating Alzheimer's disease. \"In the United States, there are about 7 million people living with Alzheimer's and millions more with related dementias such as Lewy body or frontotemporal dementia,\" said senior author Ramon Sun, Ph.D., director of the Center for Advanced Spatial Biomolecule Research and associate director for innovation of UF's McKnight Brain Institute. \"A lot of these people actively take an over-the-counter supplement that could be making their disease progression worse.\" Glucosamine Linked to a 25% Higher Likelihood of Dementia Progression Glucosamine is a naturally occurring compound found in the body that helps form and maintain cartilage, the flexible tissue that cushions joints. It is widely sold as a dietary supplement, particularly for people experiencing joint pain or osteoarthritis. Given its popularity among older adults, the researchers wanted to determine whether glucosamine might influence the course of Alzheimer's disease and related dementias, collectively known as ADRD. Working with collaborators Yi Guo, Ph.D., and Jiang Bian, Ph.D., the team used artificial intelligence to analyze anonymized UF Health patient records spanning 2012 to 2024. Their investigation focused on individuals diagnosed with ADRD or mild cognitive impairment, also known as MCI. Mild cognitive impairment involves noticeable changes in memory, thinking, or other mental abilities that are greater than those typically associated with aging but do not substantially interfere with everyday independence. Although not everyone with MCI develops dementia, the condition is associated with an elevated risk of Alzheimer's disease. Approximately 8% of patients in each diagnostic group reported using glucosamine. This included 1,896 individuals with Alzheimer's disease or related dementias and 2,750 with mild cognitive impairment. After accounting for factors including age, sex, and demographic characteristics, the researchers found that glucosamine users with mild cognitive impairment were 25% more likely to progress to dementia. The analysis uncovered another concerning association. Among patients already diagnosed with Alzheimer's disease or related dementias, glucosamine use was linked to a 25% higher mortality risk, meaning a greater likelihood of dying within a specified period. The researchers did not observe a corresponding increase in mortality among patients with mild cognitive impairment. This difference suggests that glucosamine may have more pronounced effects when dementia is already established. Importantly, the analysis does not establish that glucosamine directly causes dementia progression or increases the likelihood of death. Observational studies based on medical records can identify associations, but other underlying health conditions and differences between patients may influence the results. However, the team also identified a possible biological explanation for the association. According to Sun, an overactive cellular process that attaches sugar structures to proteins in the Alzheimer's brain could represent a previously underappreciated target for treatment. \"Our results suggest that altered metabolism is a significant contributor to Alzheimer's progression and, in addition, addressing the metabolic defect could be an important complement to approaches focused on Alzheimer's plaques and tangles,\" Sun said. Much of Alzheimer's research has historically focused on two characteristic abnormalities: amyloid plaques, which accumulate between brain cells, and tangles of tau protein, which form inside neurons. Both are associated with disruptions in brain function and the progressive loss of nerve cells. The University of Florida findings suggest that abnormal metabolism may also play an important role in driving the disease. The researchers were able to explore these processes using advanced spatial imaging technology developed in Sun's laboratory. Unlike conventional methods that may measure molecules across an entire tissue sample, spatial imaging can reveal where particular molecules accumulate, helping researchers understand how chemical processes differ across regions of the brain. \"This technology allows us to examine thousands and thousands of molecules created when the body breaks down food or drugs and to uncover intricate pathways that otherwise would stay hidden,\" Sun said. To investigate these metabolic pathways, the team examined glucosamine, a molecule related to sugars that occurs naturally in the body. Commercial glucosamine supplements can be produced from sources such as shellfish shells or corn. Glucosamine can cross the blood-brain barrier, a protective system that regulates which substances circulating in the bloodstream can enter the brain. Once there, it can feed into cellular processes that attach complex sugar structures to proteins. These sugar modifications serve important biological functions. They can influence how proteins behave, where they travel within cells, and how they interact with other molecules. However, problems can arise when these processes become abnormally active. The effects of glucosamine may depend heavily on the biological condition of the brain, according to study co-author Matt Gentry, Ph.D., chair of UF's Department of Biochemistry and Molecular Biology. The findings indicate that brains affected by Alzheimer's disease may be particularly susceptible to disruptions in this metabolic pathway compared with healthy brains. \"The electronic health record data are very provocative,\" Gentry said. \"While it's an association and not proof of causality, it does raise an important clinical question that now deserves much more attention.\" Experiments involving genetically modified mice provided additional evidence of a potential connection. Giving the animals glucosamine significantly increased the attachment of sugar residues to cellular proteins. The treated mice also experienced worsening deficits in \"social memory,\" which refers to the ability to recognize and remember other individuals. In laboratory mice, this ability can be assessed by observing how animals respond to familiar and unfamiliar mice. When the researchers used a chemical intervention to suppress the protein sugar-tagging process, however, the animals' memory improved. This finding suggests that excessive sugar attachment may actively contribute to memory problems rather than simply accompany the disease. Human Brain Tissue Reveals a Potential New Alzheimer's Treatment Target The team then investigated whether similar metabolic abnormalities were present in human brains. Working with Stefan Prokop, M.D., the researchers examined brain specimens obtained from the UF Neuromedicine Brain and Tissue Bank. They discovered significantly greater levels of sugar attachment to proteins in tissue from individuals with Alzheimer's disease than in tissue from individuals without the condition. Combined with the mouse experiments, these observations suggest that abnormal sugar tagging may be more tha",
+   "doi": [
+    "10.1038/s42255-026-01538-4"
+   ],
+   "journal_ref": "Journal Reference : Tara R. Hawkinson, Zizhen Liu, Roberto A. Ribas, Terrymar Medina, Rikke S. Nielsen, Harrison A. Clarke, Xin Ma, Angela C. Mueller, Adrielle F. Plasencia, Alexander L. Sheer, Samantha T. Simpson, Charles M. Soto, Jessica Sudderth, Feng Cai, Alex R. Cantrell, Matthieu G. Colpaert, Cameron J. Shedlock, Lei Wu, Lyndsay E. A. Young, Damon D. Kooser, Li Chen, Alison M. Ryan, Sadi Qui",
+   "facts": [
+    "\"In the United States, there are about 7 million people living with Alzheimer's and millions more with related dementias such as Lewy body or frontotemporal dementia,\" said senior author Ramon Sun, Ph.D., director of the Center for Advanced Spatial Biomolecule Research and associate director for innovation of UF's McKnight Brain Institute.",
+    "\"A lot of these people actively take an over-the-counter supplement that could be making their disease progression worse.\" Glucosamine Linked to a 25% Higher Likelihood of Dementia Progression Glucosamine is a naturally occurring compound found in the body that helps form and maintain cartilage, the flexible tissue that cushions joints.",
+    "Working with collaborators Yi Guo, Ph.D., and Jiang Bian, Ph.D., the team used artificial intelligence to analyze anonymized UF Health patient records spanning 2012 to 2024.",
+    "Approximately 8% of patients in each diagnostic group reported using glucosamine.",
+    "This included 1,896 individuals with Alzheimer's disease or related dementias and 2,750 with mild cognitive impairment.",
+    "After accounting for factors including age, sex, and demographic characteristics, the researchers found that glucosamine users with mild cognitive impairment were 25% more likely to progress to dementia.",
+    "Among patients already diagnosed with Alzheimer's disease or related dementias, glucosamine use was linked to a 25% higher mortality risk, meaning a greater likelihood of dying within a specified period.",
+    "\"Proteins are the cell's molecular machines, and many of them need sugar tags added in just the right way to fold correctly, travel to the right place, and do their jobs,\" Gentry said."
+   ],
+   "sample": [
+    "1,896 individuals"
    ]
   },
   {
-   "title": "Gut microbiome may shape blood sugar benefits of whole grains",
-   "link": "https://medicalxpress.com/news/2026-11-gut-microbiome-blood-sugar-benefits.html",
-   "key": "https://medicalxpress.com/news/2026-11-gut-microbiome-blood-sugar-benefits.html",
-   "summary": "People with prediabetes are at very high risk for developing type 2 diabetes, and improving their diet is one way they can try to fend off advanced disease.",
-   "date": "2026-11-26",
-   "source": "MedicalXpress",
-   "first_seen": "2026-11-26",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-gut-microbiome-blood-sugar-benefits.html",
-   "catch_extra": [],
+   "title": "4 shark myths Hollywood keeps swimming back to",
+   "link": "https://phys.org/news/2026-12-shark-myths-hollywood.html",
+   "key": "https://phys.org/news/2026-12-shark-myths-hollywood.html",
+   "summary": "Sharks have been swimming in our oceans for more than 400 million years. They survived mass extinctions and ice ages, but in recent decades sharks have had to deal with Hollywood.",
+   "date": "2026-12-05",
+   "source": "Phys.org",
+   "first_seen": "2026-12-05",
    "sources": [
-    "MedicalXpress"
+    "Phys.org"
    ],
    "links": [
-    "https://medicalxpress.com/news/2026-11-gut-microbiome-blood-sugar-benefits.html"
-   ],
-   "format": "SCALE",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 SCALE",
-    "생활소재: diet"
-   ]
-  },
-  {
-   "title": "Study suggests BMI alone may miss obesity-related dementia risk",
-   "link": "https://medicalxpress.com/news/2026-11-bmi-obesity-dementia.html",
-   "key": "https://medicalxpress.com/news/2026-11-bmi-obesity-dementia.html",
-   "summary": "A newer way of defining obesity that looks beyond body mass index (BMI) may identify more older adults with an increased risk of dementia than BMI alone, according to a study published Nov. 25, 2026, in Neurology.",
-   "date": "2026-11-26",
-   "source": "MedicalXpress",
-   "first_seen": "2026-11-26",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-bmi-obesity-dementia.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-11-bmi-obesity-dementia.html"
+    "https://phys.org/news/2026-12-shark-myths-hollywood.html"
    ],
    "format": "WEIGH",
    "catch": [],
-   "score": 6,
+   "score": 7,
    "why": [
     "형식 WEIGH",
-    "생활소재: dementia"
-   ]
+    "훅: myth",
+    "생활소재: shark"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-shark-myths-hollywood.html"
   },
   {
    "title": "New evidence suggests heart cells transmit electrical signals through more than direct connections",
@@ -906,6 +873,30 @@
    ]
   },
   {
+   "title": "Suicide intervention effort fails in tribal communities",
+   "link": "https://medicalxpress.com/news/2026-12-suicide-intervention-effort-tribal-communities.html",
+   "key": "https://medicalxpress.com/news/2026-12-suicide-intervention-effort-tribal-communities.html",
+   "summary": "Suicide is a leading cause of death among American Indian and Alaska Native people. In a study published on Nov. 2 in JAMA Network Open, researchers report that a test intervention aimed at reducing these deaths failed to diminish the risk of suicide among participants who received the intervention. The investigators described the project as the largest-ever community-engaged suicide-prevention trial in American Indian and Alaska Native populations. The study was co-led by Kate Comtois, director of the Center for Suicide Prevention and Recovery at UW Medicine, and Lonnie Nelson, a professor at Washington State University.",
+   "date": "2026-12-02",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-02",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-suicide-intervention-effort-tribal-communiti",
+   "catch_extra": [],
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-suicide-intervention-effort-tribal-communities.html"
+   ],
+   "format": "PRESS",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 PRESS",
+    "훅: failed to"
+   ]
+  },
+  {
    "title": "Humans are driving Earth's second‑fastest mass extinction—but could become greatest force for biodiversity recovery",
    "link": "https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html",
    "key": "https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html",
@@ -930,78 +921,51 @@
    ]
   },
   {
-   "title": "Evolution's balancing act—keeping genes in sync after genome duplication",
-   "link": "https://phys.org/news/2026-11-evolution-genes-sync-genome-duplication.html",
-   "key": "https://phys.org/news/2026-11-evolution-genes-sync-genome-duplication.html",
-   "summary": "Getting the right balance is important in all walks of life, whether it's a healthy combination of food groups in a balanced diet or a balanced mix of skills that allows a work or sports team to succeed.",
-   "date": "2026-11-26",
-   "source": "Phys.org",
-   "first_seen": "2026-11-26",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-evolution-genes-sync-genome-duplication.html",
+   "title": "AI tool allows doctors to flag antibiotic resistance early from a routine hospital test",
+   "link": "https://medicalxpress.com/news/2026-12-ai-tool-doctors-flag-antibiotic.html",
+   "key": "https://medicalxpress.com/news/2026-12-ai-tool-doctors-flag-antibiotic.html",
+   "summary": "When a patient arrives at the emergency department with a serious infection, doctors must choose an antibiotic right away. But the laboratory report that identifies which antibiotics can still kill the bacteria usually takes one to three days. Until then, physicians rely on broad-spectrum drugs and educated guesswork, which can mean the wrong drug for the patient and more pressure driving antibiotic resistance.",
+   "date": "2026-12-03",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-03",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-ai-tool-doctors-flag-antibiotic.html",
    "catch_extra": [],
    "sources": [
-    "Phys.org"
+    "MedicalXpress"
    ],
    "links": [
-    "https://phys.org/news/2026-11-evolution-genes-sync-genome-duplication.html"
+    "https://medicalxpress.com/news/2026-12-ai-tool-doctors-flag-antibiotic.html"
    ],
-   "format": "SCALE",
+   "format": "DOSE",
    "catch": [],
-   "score": 5,
+   "score": 6,
    "why": [
-    "형식 SCALE",
-    "생활소재: diet"
+    "형식 DOSE",
+    "훅: wrong"
    ]
   },
   {
-   "title": "Narwhals may be most vulnerable in Arctic food fight over changing marine ecosystem",
-   "link": "https://phys.org/news/2026-11-narwhals-vulnerable-arctic-food-marine.html",
-   "key": "https://phys.org/news/2026-11-narwhals-vulnerable-arctic-food-marine.html",
-   "summary": "Warming waters are changing the Arctic marine ecosystem, potentially leading to increased competition for food among seals and narwhals, according to a research team at the National Institute of Polar Research in Japan. The group compared diets of the only four marine mammals that inhabit the same fjord in Greenland each summer and found significant dietary overlap. Of the mammals, narwhals had the lowest dietary diversity compared to ringed seals, harp seals and bearded seals, suggesting they may be particularly vulnerable to marine ecosystem changes, the team said.",
-   "date": "2026-11-26",
-   "source": "Phys.org",
-   "first_seen": "2026-11-26",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-narwhals-vulnerable-arctic-food-marine.html",
-   "catch_extra": [],
+   "title": "Health systems must stop evaluating clinical AI in silos to unlock shared learning, new editorial urges",
+   "link": "https://medicalxpress.com/news/2026-12-health-clinical-ai-silos-editorial.html",
+   "key": "https://medicalxpress.com/news/2026-12-health-clinical-ai-silos-editorial.html",
+   "summary": "As clinical artificial intelligence (AI) rapidly enters routine medical care—exemplified by Canada's national AI Scribe Program, which scaled to over 12,000 primary care clinicians and 1.22 million monthly patient encounters by early 2026—individual hospitals and clinics are racing to evaluate whether these tools actually work. Yet because organizations measure different outcomes and rarely share negative or mixed results, critical operational lessons remain trapped behind institutional walls.",
+   "date": "2026-12-04",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-04",
    "sources": [
-    "Phys.org"
+    "MedicalXpress"
    ],
    "links": [
-    "https://phys.org/news/2026-11-narwhals-vulnerable-arctic-food-marine.html"
+    "https://medicalxpress.com/news/2026-12-health-clinical-ai-silos-editorial.html"
    ],
-   "format": "SCALE",
+   "format": "CUT",
    "catch": [],
-   "score": 5,
+   "score": 6,
    "why": [
-    "형식 SCALE",
-    "생활소재: diet"
-   ]
-  },
-  {
-   "title": "Dinosaurs likely tore meat like birds of prey",
-   "link": "https://phys.org/news/2026-11-dinosaurs-tore-meat-birds-prey.html",
-   "key": "https://phys.org/news/2026-11-dinosaurs-tore-meat-birds-prey.html",
-   "summary": "Meat-eating dinosaurs probably fed by dragging their teeth backward through flesh like a saw rather than biting straight down like a dagger, new experiments suggest.",
-   "date": "2026-11-26",
-   "source": "Phys.org",
-   "first_seen": "2026-11-26",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-dinosaurs-tore-meat-birds-prey.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
+    "형식 CUT",
+    "훅: actually"
    ],
-   "links": [
-    "https://phys.org/news/2026-11-dinosaurs-tore-meat-birds-prey.html"
-   ],
-   "format": "SCALE",
-   "catch": [
-    "동물 실험"
-   ],
-   "score": 5,
-   "why": [
-    "형식 SCALE",
-    "생활소재: bird, dinosaur"
-   ]
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-health-clinical-ai-silos-editorial.html"
   },
   {
    "title": "European oil and gas firms likely downplayed energy crisis profits, study finds",
@@ -1060,6 +1024,8 @@
    "date": "2026-12-02",
    "source": "Phys.org",
    "first_seen": "2026-12-02",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-caterpillars-fungal-onslaught.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -1072,8 +1038,7 @@
    "why": [
     "형식 PRESS",
     "생활소재: cat"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-caterpillars-fungal-onslaught.html"
+   ]
   },
   {
    "title": "Fish were symbols—but rarely supper—for the Picts, archaeologists discover",
@@ -1083,6 +1048,8 @@
    "date": "2026-12-02",
    "source": "Phys.org",
    "first_seen": "2026-12-02",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-fish-rarely-supper-picts-archaeologists.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -1097,8 +1064,7 @@
    "why": [
     "형식 SCALE",
     "생활소재: diet, fish"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-fish-rarely-supper-picts-archaeologists.html"
+   ]
   },
   {
    "title": "Endangered southern resident killer whales eat a more diverse diet than previously thought, study finds",
@@ -1108,6 +1074,8 @@
    "date": "2026-12-02",
    "source": "Phys.org",
    "first_seen": "2026-12-02",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-endangered-southern-resident-killer-whales.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -1120,8 +1088,55 @@
    "why": [
     "형식 SCALE",
     "생활소재: diet"
+   ]
+  },
+  {
+   "title": "Hundreds of black holes are revealing secrets of the universe",
+   "link": "https://phys.org/news/2026-12-hundreds-black-holes-revealing-secrets.html",
+   "key": "https://phys.org/news/2026-12-hundreds-black-holes-revealing-secrets.html",
+   "summary": "Gravitational waves are ripples in spacetime, created by massive accelerating objects. They are particularly powerful when extremely dense objects, like black holes, orbit one another and collide. These waves were long deemed undetectable. They were even dismissed as mathematical coordinate artifacts and thought to be too weak to measure.",
+   "date": "2026-12-03",
+   "source": "Phys.org",
+   "first_seen": "2026-12-03",
+   "sources": [
+    "Phys.org"
    ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-endangered-southern-resident-killer-whales.html"
+   "links": [
+    "https://phys.org/news/2026-12-hundreds-black-holes-revealing-secrets.html"
+   ],
+   "format": "WEIGH",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 WEIGH",
+    "훅: secret"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-hundreds-black-holes-revealing-secrets.html"
+  },
+  {
+   "title": "How an ancient asteroid cooked interstellar chemicals before crashing onto a UK driveway",
+   "link": "https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html",
+   "key": "https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html",
+   "summary": "On Feb. 28, 2021, a massive fireball streaked across the skies of Gloucestershire in the U.K. Flying over such a populated area, it was tracked by 16 dedicated meteor cameras and captured in thousands of doorbell videos before finally crashing to Earth after 4.6 billion years floating through the emptiness of space. And now new research from Douglas Morrison of the University of Glasgow and his co-authors uses a new, advanced mass spectrometer from Thermo Fisher Scientific to unlock the rock's history more effectively than ever before.",
+   "date": "2026-12-04",
+   "source": "Phys.org",
+   "first_seen": "2026-12-04",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html"
+   ],
+   "format": "WEIGH",
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 5,
+   "why": [
+    "형식 WEIGH",
+    "생활소재: fish"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html"
   },
   {
    "title": "New Farmers of America taught Black boys to envision futures in agriculture at a time when racism made it difficult to imagine",
