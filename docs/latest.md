@@ -1,336 +1,330 @@
-# LAB GOSSIP 후보 2026-11-30
+# LAB GOSSIP 후보 2026-12-07
 
-최근 8일 누적 568건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 494건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
-## 1. LSD and psilocybin leave surprisingly different marks on the brain
-- 점수 8 · DOSE · ScienceDaily 전체 · 2026-11-29
-- https://www.sciencedaily.com/releases/2026/11/261129014716.htm
-- DOI: 10.1038/s41467-026-75890-0
+## 1. People who live to 100 share a surprising gut bacteria trait
+- 점수 7 · CUT · ScienceDaily 전체 · 2026-12-06
+- https://www.sciencedaily.com/releases/2026/12/261202080902.htm
+- DOI: 10.1016/j.cmet.2026.10.016
+- 대상: 107 adults, 48 adults
+- 주의: 상관관계
+- 요약: Scientists have uncovered a potentially protective function of gut bacteria associated with exceptional human longevity. Enhancing this activity with engineered bacteria improved metabolic health in aged mice, pointing toward a promising new strategy for healthier aging.
+  - "The gut bacteria of people who live to 100 and beyond may offer valuable clues to healthier aging."
+  - "The findings, published on November 16, 2026, in the journal Cell Metabolism , challenge the idea that changes in the gut microbiome during aging are necessarily harmful."
+  - "Their analysis examined bile acid measurements from 48 young adults, 107 older adults, and 125 centenarians, people who have reached at least 100 years of age."
+  - "They then administered the bacteria to 82-week-old mice, which are considered aged."
+  - "Approximately 20 weeks after receiving the treatment, the mice showed significantly better insulin sensitivity and modest improvements in glucose tolerance compared with animals given a corresponding control strain of bacteria."
+
+## 2. This anti-aging supplement improved blood vessel function in just 60 minutes
+- 점수 6 · DOSE · ScienceDaily 전체 · 2026-11-30
+- https://www.sciencedaily.com/releases/2026/11/261128014303.htm
+- DOI: 10.1093/ehjopen/oeag157
+- 대상: 61 participants
+- 요약: A nutritional supplement targeting multiple mechanisms of aging improved blood vessel function, reduced arterial stiffness, and lowered blood pressure in a six-month clinical trial. Some improvements appeared within just one hour of the first dose, offering promising clues about how targeting the bi
+  - ""The STAMINA results provide encouraging clinical evidence consistent with that hypothesis, demonstrating improvements across three measures of cardiovascular function, particularly meaningful given that cardiovascular disease remains the leading cause of death worldwide." The clinical trial included 61 participants."
+  - "Of these, 33 received the nutritional supplement, while 28 received a placebo (control group)."
+  - "After six months, the adjusted difference in systolic blood pressure between the two groups was 6.1 mmHg in favor of those taking the supplement."
+  - "To put this finding into perspective, previous large studies have associated a sustained reduction of 5 mmHg in systolic blood pressure with an approximately 10 percent lower risk of major cardiovascular events."
+  - "Participants receiving the supplement had lower pulse wave velocity (indicating softer arteries), with an adjusted difference of 1.18 m/s between the two groups at the end of six months."
+
+## 3. 600 years of collective happiness research points to one surprisingly simple secret
+- 점수 6 · 형식? · ScienceDaily 전체 · 2026-11-30
+- https://www.sciencedaily.com/releases/2026/11/261130004241.htm
+- DOI: 10.1007/s10902-026-01092-6
+- 요약: Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and conscious
+  - "Earlier this year, Aknin joined 12 other internationally recognized experts in well-being science for a virtual discussion over Zoom."
+  - "Together, the researchers brought approximately 600 years of collective experience studying happiness."
+  - "Some influential scientific models of happiness estimate that approximately 10 percent of a person's happiness can be attributed to life circumstances."
+  - "Meanwhile, these models suggest that up to 40 percent of happiness may be associated with what researchers call "volitional activities," meaning the activities people deliberately choose to pursue."
+  - "The scientific study of well-being has expanded considerably since it began to establish itself as a research field in the 1970s."
+
+## 4. New pill lowers stubborn high blood pressure and may protect the kidneys
+- 점수 6 · DOSE · ScienceDaily 전체 · 2026-11-30
+- https://www.sciencedaily.com/releases/2026/11/261130004232.htm
+- DOI: 10.1681/ASN.0000000849
+- 대상: 195 people
+- 요약: An experimental medication called baxdrostat may offer a powerful new way to tackle both stubborn high blood pressure and chronic kidney disease. In a 26-week trial, the drug significantly lowered blood pressure while reducing a key marker of kidney damage by 55% compared with a placebo. It works by
+  - "At the start of the trial, participants had an average systolic (top number) blood pressure of 151 mm Hg, even though they were already receiving medication."
+  - "Participants had an average level of 714 mg/gm of creatinine, far above the threshold of 30, at which elevated urine albumin may indicate chronic kidney disease."
+  - "The average value among participants was 44 mL/min/1.73 m²."
+  - "Values that consistently remain below 60 suggest chronic kidney disease."
+  - "Of the 195 people initially enrolled in the study, 192 were randomly assigned to receive low-dose (0.5 mg-1 mg) or high-dose baxdrostat (2 mg-4 mg) or a placebo alongside their usual treatment."
+
+## 5. New drug burns fat even on a diet packed with fat and sugar
+- 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-01
+- https://www.sciencedaily.com/releases/2026/11/261130230713.htm
+- DOI: 10.1016/j.celrep.2023.112155, 10.1016/j.celrep.2026.117873, 10.1038/s41594-024-01420-5
 - 주의: 동물 실험
-- 요약: Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, discovering that each drug produced a unique pattern of brain activity, with differ
-  - "To better understand how their effects differ, the research team examined three drugs: LSD, psilocybin, and 2C-B, a synthetic substance with psychedelic properties."
-  - "LSD and 2C-B produced the greatest number of changes in brain activity while the substances were active."
-  - "We can also see different traces in the brain afterwards. 2C-B mainly affected areas linked to reward, LSD affected areas linked to habits and motivation, while psilocybin stood out by primarily affecting areas involved in emotions," says Frederik Gudmundsen, first author of the study."
-  - "Despite their shared psychedelic properties, LSD, psilocybin, and 2C-B produce different effects on the brain."
-  - "The scientists used PET scans to compare the effects of LSD, psilocybin, and 2C-B in rats."
+- 요약: Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more effi
+  - "The original findings were published online on February 27, 2023, in the journal Cell Reports , with contributions from researchers at the University of Pennsylvania and Cornell University."
+  - "Subsequent research, including a study published in September 2026, has provided fresh insights into the molecular machinery behind this unusual approach to regulating metabolism."
+  - "The team focused on a gene called MRS2, which produces a protein that forms a channel through which magnesium can enter mitochondria."
+  - "Examination of their liver and adipose (fat) tissues revealed protection against several harmful metabolic changes associated with obesity and fatty liver disease, a condition closely linked to poor diet and type 2 diabetes."
+  - "Mice lacking MRS2 showed pronounced browning of white fat tissue, along with increased activity in biological pathways involved in breaking down sugars and fatty acids."
 
-## 2. Weight-loss drugs linked to reduced risk of death and cancer recurrence in breast cancer survivors with obesity
-- 점수 8 · DOSE · MedicalXpress · 2026-12-01
-- https://medicalxpress.com/news/2026-11-weight-loss-drugs-linked-death.html
-- 주의: 상관관계
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Breast cancer survivors with obesity who took a weight-loss medication from a class including Ozempic, Wegovy and Mounjaro were less likely to die or have their cancer come back than those who did not take a drug, a new study shows.
+## 6. Why some keto diets fuel inflammation instead of fighting it
+- 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-01
+- https://www.sciencedaily.com/releases/2026/11/261128193110.htm
+- DOI: 10.1126/sciadv.aeg5542
+- 요약: Not all ketogenic diets affect the body in the same way. Researchers discovered that certain saturated fats can trigger inflammation, while other types of fat tend to suppress it. The findings could resolve a longstanding mystery surrounding the conflicting health benefits and risks of ketogenic die
+  - "The study, led by Cancer Center Director David Gius, MD, PhD, was published Nov. 13 in the journal Science Advances ."
+  - "Together with the team's earlier findings published in Science Advances (2024) and Cell Reports (2025), the results suggest that achieving the intended health benefits of a ketogenic diet may require consideration of several factors, including the types and dietary sources of fat consumed."
+  - "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
 
-## 3. A hidden cost of weight-loss drugs may have a surprisingly simple solution
-- 점수 8 · WEIGH · ScienceDaily 전체 · 2026-12-02
-- https://www.sciencedaily.com/releases/2026/11/261128193128.htm
-- DOI: 10.1038/s41591-026-04752-5
-- 대상: 120 men
-- 요약: Combining the popular weight-loss drug tirzepatide with resistance training can significantly reduce lean tissue loss while actually increasing muscle strength. The landmark study suggests that lifting weights could be key to unlocking healthier, more functional weight loss.
-  - "Published in Nature Medicine , the Tirzepatide and Resistance Exercise (T-REx) study is the first to investigate how combining a GLP-1 medication with resistance training affects body composition, muscle mass, physical strength, and several indicators of cardiovascular health."
-  - ""With GLP-1 medicines now widely used and reducing body weight by an average of 20-25 percent, and more than that in many people, it's crucial that we understand how best to achieve optimal body composition and health in the weight-reduced state."
-  - ""We now know that muscle loss can be reduced and strength increased when regular resistance training is used alongside tirzepatide treatment." The researchers tracked 120 men and postmenopausal women between the ages of 50 and 70 over a period of 40 weeks."
-  - "None had type 2 diabetes, and all were prescribed tirzepatide to manage their weight."
-  - "Half of the participants completed three sessions of resistance training (weight training) per week."
-
-## 4. Heart stents may not prevent heart attacks or help patients live longer
-- 점수 8 · CUT · ScienceDaily 전체 · 2026-12-03
-- https://www.sciencedaily.com/releases/2026/11/261128014252.htm
-- DOI: 10.1001/jama.2026.23488
-- 대상: 959 participants
-- 요약: Researchers following nearly 1,000 heart disease patients for up to 25 years uncovered a surprising finding: opening blocked arteries did not significantly reduce the risk of heart attack or death compared with medical therapy alone. The results challenge common assumptions about the long-term benef
-  - "Published in JAMA and presented at the 2026 American Heart Association Scientific Sessions, the findings offer a rare look at patient outcomes spanning decades."
-  - "In the latest investigation, researchers used linked health records to track the outcomes of 959 participants from the original COURAGE trial."
-  - "The median follow-up period was 15 years, although some patients were followed for as long as 25 years."
-  - "By 25 years, the estimated cumulative incidence of these outcomes was 93.3% among patients originally assigned to angioplasty plus medical therapy, compared with 91% among those assigned to medical therapy alone."
-
-## 5. This ancient herbal remedy could make it easier to drink less alcohol
-- 점수 8 · SCALE · ScienceDaily 전체 · 2026-12-04
-- https://www.sciencedaily.com/releases/2026/11/261130004228.htm
-- DOI: 10.1176/appi.ajp.20251354
-- 대상: 120 adults
-- 요약: An herbal remedy used for centuries in traditional East Asian medicine could offer a surprisingly effective way to help people cut back on binge drinking. In a study of 120 adults with alcohol use disorder, UC San Francisco researchers found that taking a standardized kudzu extract before anticipate
-  - "Binge drinking represents a serious public health challenge, contributing to more than half of the approximately 80,000 deaths attributed to excessive alcohol consumption in the United States each year."
-  - "Despite the scale of the problem, fewer than 10% of people with alcohol use disorder have ever received medication to manage the condition."
-  - "What's exciting about this approach is that people can use it when they know they may be at risk of heavy drinking, rather than taking a medication every day." The study, published on November 4 in the American Journal of Psychiatry , enrolled 120 adults with alcohol use disorder who engaged in binge drinking at least once a week."
-  - "Over the course of 12 weeks, participants were asked to take their assigned treatment approximately 2.5 hours before situations in which they anticipated drinking heavily."
-  - "Participants taking kudzu reduced their average number of weekly binge-drinking days from 2.15 to 1.42, a decline of approximately 34%."
-
-## 6. Early humans collected strange stones 500,000 years ago. Scientists may know why
-- 점수 7 · CUT · ScienceDaily 전체 · 2026-11-29
-- https://www.sciencedaily.com/releases/2026/11/261128014244.htm
-- DOI: 10.1002/evan.70051
-- 요약: Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolution of human memory, social relationships, and our sense of identity.
-  - "New research from Tel Aviv University suggests that humans may have been collecting souvenirs as early as 500,000 years ago, and that this habit could have played an important role in the evolution of memory."
-  - "However, the archaeological record points to a remarkably long history of humans collecting and retaining objects that may have been associated with personal memories, extending from roughly half a million years ago to the present day."
-
-## 7. Vitamin B12 may be far more important for healthy aging than we thought
-- 점수 7 · DOSE · ScienceDaily 전체 · 2026-11-30
-- https://www.sciencedaily.com/releases/2026/11/261130004236.htm
-- DOI: 10.1016/j.tjnut.2026.101367
+## 7. This popular fermented food could help flush nanoplastics from your body
+- 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-03
+- https://www.sciencedaily.com/releases/2026/12/261202040834.htm
+- DOI: 10.1016/j.biortech.2026.134234
 - 주의: 동물 실험
-- 요약: Scientists at Cornell University have uncovered previously unknown roles of vitamin B12 that could have significant implications for metabolism, muscle health, and aging. Their research reveals that B12 deficiency disrupts energy production in muscle cells, while supplementation improves this functi
-  - "Vitamin B12 has long been recognized as an essential nutrient that helps the body produce red blood cells and maintain healthy nerves."
-  - "The study, published in the Journal of Nutrition , identifies previously unknown ways in which vitamin B12 regulates metabolism within cells."
-  - "Researchers also discovered potential biomarkers, or measurable biological indicators, that could help detect nutritional stress long before the familiar symptoms of vitamin B12 deficiency develop."
-  - ""This is the first study that shows B12 deficiency affects skeletal muscle mitochondrial energy production," said corresponding author Martha Field, Ph.D. '07, associate professor in the Division of Nutritional Sciences and in the College of Human Ecology."
-  - "To investigate these mechanisms, Field worked with a Cornell research team that included two former members of her laboratory, first authors Luisa Castillo, Ph.D. '25, and Katarina Heyden, B.S. '18, Ph.D. '24."
+- 요약: A beneficial bacterium isolated from kimchi may offer an unexpected way to help the body eliminate nanoplastics. The bacterium demonstrated a remarkable ability to capture tiny plastic particles, even under conditions resembling the human intestine. Mice given the probiotic excreted more than twice 
+  - "Among the smallest of these are nanoplastics, which measure less than 1 micrometer (μm; one-thousandth of a millimeter)."
+  - "Se Hee Lee and Tae Woong Whon at WiKim investigated whether a strain of lactic acid bacteria isolated from kimchi, Leuconostoc mesenteroides CBA3656, could capture polystyrene nanoplastics (PS-NPs)."
+  - "In conventional laboratory tests, the kimchi bacterium captured 87% of the nanoplastics."
+  - "A reference bacterial strain, Latilactobacillus sakei CBA3608, performed nearly as well, achieving an adsorption rate of 85%."
+  - "The reference strain's ability to bind nanoplastics dropped to just 3%, while the kimchi bacterium retained a substantial binding rate of 57%."
 
-## 8. They aren't looking for diets—weight-loss content on TikTok reaches girls aged 9 to 12
-- 점수 7 · SCALE · MedicalXpress · 2026-12-01
-- https://medicalxpress.com/news/2026-11-diets-weight-loss-content-tiktok.html
+## 8. This tiny Italian village may hold the secrets to living to 100
+- 점수 6 · PRESS · ScienceDaily 전체 · 2026-12-03
+- https://www.sciencedaily.com/releases/2026/11/261129061056.htm
+- DOI: 10.3389/fragi.2026.1951042
+- 대상: 3,060 individuals
+- 요약: A picturesque Sardinian village could be home to one of the longest-lived female populations on Earth. Researchers estimate that 13.8% of women in Bolotana who reach age 70 will live to 100, compared with just 3.6% in the United States. Extensive historical records provide strong evidence of the com
+  - "Women who reach age 70 in this community are significantly more likely to celebrate their 100th birthday than women in the United States."
+  - "The study, published in the journal Frontiers in Aging , analyzed demographic records from the village, which has approximately 2,300 residents."
+  - "An estimated 13.8% of Bolotana women who reach age 70 will survive to 100, compared with about 3.5% in Italy overall and 3.6% in the United States."
+  - "Bolotana initially caught researchers' attention because of its unusually large number of centenarians, or people who have reached the age of 100."
+  - "In 2024, six residents were at least 100 years old."
+
+## 9. Ultra-processed foods may change your brain in just two weeks
+- 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-02
+- https://www.sciencedaily.com/releases/2026/11/261128193123.htm
+- DOI: 10.1002/oby.70341
+- 대상: 22 adults
+- 요약: Just two weeks of eating ultraprocessed foods may alter how young adults’ brains respond to rewarding foods. Researchers found changes in a brain region involved in reward and self-control among participants aged 18 to 21, who also ate more even when they weren't hungry. These effects were not obser
+  - "Researchers discovered that adults ages 18 to 21 responded differently to an ultra-processed milkshake after following a diet high in ultra-processed foods."
+  - "Surprisingly, no significant changes were detected in adults ages 22 to 25."
+  - "It is also among the last brain regions to reach full maturity, typically doing so in the mid- to late 20s."
+  - "The research team enrolled 22 adults between the ages of 18 and 25, including seven participants who were 21 or younger."
+  - "Ultra-processed foods accounted for 81 percent of the calories in one diet, while the other contained no ultra-processed foods at all."
+
+## 10. Scientists discover a hidden backup power system inside the heart
+- 점수 6 · CUT · ScienceDaily 전체 · 2026-12-05
+- https://www.sciencedaily.com/releases/2026/12/261201005907.htm
+- DOI: 10.1038/s41586-026-11182-3
+- 요약: Researchers have discovered a hidden energy backup system that helps protect the heart from failure during periods of stress. The heart can simultaneously burn glucose and lactate, an unusual ability that keeps its energy supply flowing when it needs it most. A key molecule called MCT1 makes this po
+  - ""In an emergency, we would really, really rely on this." At the center of this unusual energy system is a molecule known as MCT1."
+  - "The researchers discovered that MCT1 transports lactate into the mitochondria, allowing the heart to process glucose and lactate in different parts of its cells."
+  - "When genetic mutations interfere with MCT1, lactate can no longer enter the mitochondria effectively."
+  - "Department of Veterans Affairs (I01 CX002291 and I01BX006306-01), the American Heart Association (16SFRN29020000, 834544, 1019351), and the Burroughs Wellcome Fund."
+  - "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
+
+## 11. Black hole collisions may obey a surprisingly simple law of nature
+- 점수 5 · PRESS · ScienceDaily 전체 · 2026-11-29
+- https://www.sciencedaily.com/releases/2026/11/261126063330.htm
+- DOI: 10.1103/hvp6-ydbq
+- 요약: Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the principle of maximizing entropy could predict the mass and spin of the resulting b
+  - "Johnson-McDaniel, a postdoctoral researcher at the University of Mississippi who earned a doctorate in physics at Penn State in 2011 and an author of the paper."
+  - "But starting in the 1970s, leading physicists found an interesting parallel between the properties of black holes and those of gases."
+  - "The agreement is within a few percent." Despite the extreme complexity of a black hole merger, the object that remains appears to "forget" nearly everything about the event that created it."
+  - "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
+
+## 12. Scientists discover something unexpected in 1,000-year-old melon seeds
+- 점수 5 · CUT · ScienceDaily 전체 · 2026-11-30
+- https://www.sciencedaily.com/releases/2026/11/261128014306.htm
+- DOI: 10.1073/pnas.2610284123
+- 요약: Ancient melon seeds recovered from a medieval Chinese port reveal that melons grown centuries ago were likely far less sweet than modern varieties and originated in South Asia. Their jade-green flesh also hints at a remarkable connection between the evolution of crops and ancient Chinese artistic tr
+  - "Louis analyzed ancient DNA extracted from melon seeds recovered at an archaeological site in southeastern China dating to the Song dynasty (circa 960-1279)."
+  - "Susanne Renner, a biologist in WashU Arts & Sciences and co-author of the new study, has spent more than 25 years investigating the history and evolution of melons."
+  - "In 2010, she published research examining approximately 100 Cucumis samples collected across Africa, Australia, and Asia."
+  - "Scientists now know that humans independently domesticated melons on at least three occasions, once in Northeast Africa and twice in India."
+  - "The earliest melon remains in China have been recovered from Han and pre-Han royal tombs in southern China, predating comparable finds from northern 'Silk Road' sites by approximately 800 to 1,000 years."
+
+## 13. AI can predict a patient's risk of death simply by looking at a photograph
+- 점수 5 · PRESS · MedicalXpress · 2026-12-01
+- https://medicalxpress.com/news/2026-11-ai-patient-death-simply.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Ask a 9- or 10-year-old girl if she watches diet or nutrition videos on TikTok, and she will likely say no. Ask her if she watches What I Eat in a Day vlogs, microwave mug-cake tutorials or competitive fast-food challenges, and the answer is an enthusiastic yes.
+- 요약: A single photograph of a patient's face can contain surprisingly accurate information about their health. In fact, it may reveal enough to predict their risk of death and when they are likely to die.
 
-## 9. Gut acidity may explain how dietary fiber helps keep blood pressure down
-- 점수 7 · SCALE · MedicalXpress · 2026-12-01
-- https://medicalxpress.com/news/2026-11-gut-acidity-dietary-fiber-blood.html
+## 14. New study reveals benefits of lunches provided for young children in day-care and preschools
+- 점수 5 · SCALE · MedicalXpress · 2026-12-01
+- https://medicalxpress.com/news/2026-11-reveals-benefits-lunches-young-children.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: High blood pressure is a leading risk factor for death. Eating more fiber helps reduce the risk. Now, new research has found a surprising reason why: how acidic the gut becomes and how the body listens to this.
+- 요약: Lunches provided by child care centers and preschools in England and Scotland are generally of better nutritional quality than packed lunches brought from home, according to new University of Bristol research. The findings are published in the journal Public Health Nutrition. The study, based on dat
 
-## 10. Climate change could make your cup of coffee taste less good
-- 점수 7 · SCALE · Phys.org · 2026-12-02
-- https://phys.org/news/2026-12-climate-cup-coffee-good.html
+## 15. Combining molecular data reveals hidden tissue structure in brain tumors and Alzheimer's
+- 점수 5 · CUT · MedicalXpress · 2026-12-02
+- https://medicalxpress.com/news/2026-12-combining-molecular-reveals-hidden-tissue.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: The consensus among climate scientists is that limiting human-caused global warming to 1.5°C is no longer feasible, at least in the short term. Climate change is slated to affect many aspects of our daily lives, even the most unexpected. For example, it could worsen the taste of your daily cup of jo
+- 요약: Researchers at the National University of Singapore (NUS) have developed DIRAC, a computational tool that combines different types of molecular information to map cells within tissues, providing new insights into cancer, Alzheimer's disease and immune function.
 
-## 11. Popular brain-boosting supplement ingredient linked to shorter lifespan in men
-- 점수 7 · DOSE · ScienceDaily 전체 · 2026-12-03
-- https://www.sciencedaily.com/releases/2026/11/261130220504.htm
-- DOI: 10.1186/s12986-026-01139-8, 10.18632/aging.206326, 10.3389/fendo.2025.1552752
-- 대상: 270,000 people, 272,475 participants, 724 patients
-- 주의: 상관관계
-- 요약: Higher levels of tyrosine, an amino acid found in protein-rich foods and popular brain-boosting supplements, may shorten men's lifespan by nearly one year. The surprising absence of a similar effect in women points to an overlooked biological difference in how men and women age.
-  - "Research involving more than 270,000 people has linked elevated blood levels of tyrosine to shorter male life expectancy, with genetic evidence suggesting a reduction in lifespan of nearly one year."
-  - "The findings, published in October 2025 in the journal Aging-US , offer a potentially overlooked clue to why women generally live longer than men."
-  - "To investigate whether these amino acids influence longevity, the researchers examined health and genetic information from 272,475 participants in the UK Biobank, a large biomedical database that allows scientists to investigate relationships between genetics, lifestyle, and disease."
-  - "After accounting for phenylalanine, the genetic analysis estimated that an increase of one standard deviation in tyrosine levels corresponded to approximately 0.91 fewer years of life in men."
-  - "Insulin resistance can develop years before type 2 diabetes becomes apparent and is associated with numerous chronic conditions that become more common with age."
-
-## 12. A nutrient found in red meat and fitness supplements may fuel inflammation
-- 점수 7 · DOSE · ScienceDaily 전체 · 2026-12-03
-- https://www.sciencedaily.com/releases/2026/11/261130004239.htm
-- DOI: 10.1016/j.cell.2026.09.015
-- 주의: 동물 실험
-- 요약: Yale researchers have discovered that L-carnitine, a nutrient abundant in red meat and popular fitness supplements, can unexpectedly amplify inflammation. In mice experiencing sepsis-like inflammation, the molecule activated an immune alarm system that worsened outcomes and increased mortality. The 
-  - ""Patients with sepsis can become critically ill, and among patients with sepsis treated in intensive care units, some studies report mortality rates approaching 40%." In many cases, the damage associated with sepsis stems not simply from the body's failure to fight off an infection, but from an excessive or poorly controlled inflammatory response, Elliott explains."
-  - "The activation of the pyrin inflammasome by L-carnitine triggered a chain of events involving an inflammatory signaling molecule called IL-17."
-  - "IL-17 has emerged as a particularly interesting potential therapeutic target."
-  - ""What was particularly striking was how detrimental IL-17 was in this model," Elliott says."
-  - "The researchers hope to investigate whether interfering with IL-17 activity could improve outcomes for certain patients with sepsis."
-
-## 13. Scientists may have finally solved a 50-year-old mystery about nitrogen
-- 점수 7 · PRESS · ScienceDaily 전체 · 2026-12-03
-- https://www.sciencedaily.com/releases/2026/11/261129014730.htm
-- DOI: 10.1063/5.0315313
-- 요약: Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions.
-  - "Nitrogen makes up roughly 78% of Earth's atmosphere and is one of the most familiar elements in nature."
-  - "For more than half a century, scientists have debated the precise crystal structure of a form of solid nitrogen known as gamma nitrogen, or γ-N 2 ."
-  - "Together, the results revealed that γ-N 2 has a monoclinic crystal structure."
-  - "In this type of structure, the basic geometric building block of the crystal has three axes of different lengths, with one angle that differs from 90 degrees."
-  - "The investigation also uncovered a close structural relationship between gamma nitrogen and another molecular phase known as theta nitrogen, or θ-N 2 ."
-
-## 14. This common treatment for achilles tendon pain is no better than a placebo
-- 점수 7 · SCALE · ScienceDaily 전체 · 2026-12-02
-- https://www.sciencedaily.com/releases/2026/11/261128193131.htm
-- DOI: 10.1136/bmj-2026-100807
-- 대상: 192 adults, 192 participants
-- 요약: A new clinical trial suggests that popular injections for persistent Achilles tendon pain may offer far less benefit than previously hoped. Researchers found no meaningful improvement in pain or disability compared with a placebo treatment after one year. Although corticosteroid injections provided 
-  - "Researchers found that high-volume injections, which involve delivering saline, a local anesthetic, and sometimes a low dose of corticosteroid around the Achilles tendon, were no more effective than sham injections at reducing pain and disability after 12 months."
-  - "Achilles tendinopathy is a major cause of persistent lower limb pain, affecting approximately 6% of people at some point in their lives."
-  - "Although exercise-based rehabilitation is recommended, up to 44% of patients fail to recover, prompting many to explore alternative treatments such as injections."
-  - "To investigate these questions, researchers recruited 192 adults (mean age 49; 55% male) with tendinopathy affecting the middle portion of the Achilles tendon."
-  - "Participants were enrolled through a radiology clinic in Melbourne, Australia, between December 2019 and July 2022."
-
-## 15. Kids' and teens' blood pressure likely rises after just 1 caffeinated or energy drink
-- 점수 7 · SCALE · MedicalXpress · 2026-12-04
-- https://medicalxpress.com/news/2026-12-kids-teens-blood-pressure-caffeinated.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: A single caffeinated drink probably raises blood pressure for several hours in children and teens, including at levels (3 mg/kg daily) within the recommended limit of the European Food Safety Authority (EFSA), while a single energy drink may do so, finds a systematic review of the available evidence
-
-## 16. Reading the brain's own language: AI model learns to spot diseases and drug effects directly from EEG
-- 점수 7 · DOSE · MedicalXpress · 2026-12-04
-- https://medicalxpress.com/news/2026-12-brain-language-ai-diseases-drug.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: A routine electroencephalogram (EEG) can tell a neurologist whether someone is having seizures. What it doesn't reveal, however, is whether that person has liver disease or cerebral palsy or whether they take common sleep medications. But a new AI model from MIT's Computer Science and Artificial Int
-
-## 17. Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression
-- 점수 7 · DOSE · ScienceDaily 전체 · 2026-12-05
-- https://www.sciencedaily.com/releases/2026/12/261203012316.htm
-- DOI: 10.1038/s42255-026-01538-4
-- 대상: 1,896 individuals
-- 주의: 상관관계
-- 요약: Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could off
-  - ""In the United States, there are about 7 million people living with Alzheimer's and millions more with related dementias such as Lewy body or frontotemporal dementia," said senior author Ramon Sun, Ph.D., director of the Center for Advanced Spatial Biomolecule Research and associate director for innovation of UF's McKnight Brain Institute."
-  - ""A lot of these people actively take an over-the-counter supplement that could be making their disease progression worse." Glucosamine Linked to a 25% Higher Likelihood of Dementia Progression Glucosamine is a naturally occurring compound found in the body that helps form and maintain cartilage, the flexible tissue that cushions joints."
-  - "Working with collaborators Yi Guo, Ph.D., and Jiang Bian, Ph.D., the team used artificial intelligence to analyze anonymized UF Health patient records spanning 2012 to 2024."
-  - "Approximately 8% of patients in each diagnostic group reported using glucosamine."
-  - "This included 1,896 individuals with Alzheimer's disease or related dementias and 2,750 with mild cognitive impairment."
-
-## 18. 4 shark myths Hollywood keeps swimming back to
-- 점수 7 · WEIGH · Phys.org · 2026-12-05
-- https://phys.org/news/2026-12-shark-myths-hollywood.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Sharks have been swimming in our oceans for more than 400 million years. They survived mass extinctions and ice ages, but in recent decades sharks have had to deal with Hollywood.
-
-## 19. Nearly 10,000 patients reveal what really works for knee arthritis pain
-- 점수 7 · DOSE · ScienceDaily 전체 · 2026-12-06
-- https://www.sciencedaily.com/releases/2026/12/261202040559.htm
-- DOI: 10.1371/journal.pone.0324864
-- 대상: 10,000 participants, 10,000 patients
-- 요약: An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to reli
-  - "A large analysis of nearly 10,000 patients found that knee braces, water-based therapy, and exercise were the most promising treatments that do not involve medication."
-  - "The findings were published on June 18, 2025, in the open-access journal PLOS One by Yuan Luo of the First People's Hospital of Neijiang, China, and colleagues."
-  - "To determine which approaches offer the greatest benefits, the researchers analyzed data from 139 clinical trials involving nearly 10,000 participants."
-  - "Their investigation compared 12 different treatments, including laser therapy, electrical stimulation, knee braces, shoe insoles, kinesiology tape, water-based therapy, exercise, and therapeutic ultrasound."
-  - "Patients and clinicians should prioritize these evidence-based options." "Our analysis of nearly 10,000 patients reveals that simple, accessible therapies like knee bracing and water-based exercise outperform high-tech options like ultrasound."
-
-## 20. Drug duo clears aging cells and cuts liver tumor rates in preclinical models
-- 점수 6 · CUT · MedicalXpress · 2026-12-01
-- https://medicalxpress.com/news/2026-11-drug-duo-aging-cells-liver.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Worldwide, liver cancer is the third-leading cause of cancer death, claiming more than 730,000 lives each year. Because the disease is frequently diagnosed at an advanced stage when treatment options are limited, identifying ways to prevent it in high-risk aging adults is a major public health prior
-
-## 21. When ironic brand names backfire
-- 점수 6 · SCALE · Phys.org · 2026-12-02
-- https://phys.org/news/2026-12-ironic-brand-backfire.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Brands have found success selling water with a name that evokes death and coffee that sounds downright dangerous. Those ironic names may turn heads, but new research suggests they may also leave consumers questioning how healthy the products really are.
-
-## 22. How life recovered from Earth's worst one-day disaster
-- 점수 6 · PRESS · Phys.org · 2026-12-02
-- https://phys.org/news/2026-12-life-recovered-earth-worst-day.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Sixty-six million years ago, an asteroid 6 miles (10 kilometers) wide slammed into the shallow seas off Mexico's Yucatán Peninsula. The cataclysmic impact caused a global mass extinction, marking the end of the reign of the dinosaurs.
-
-## 23. Eating for the gut microbiome could help you stay healthy and prevent chronic diseases
-- 점수 6 · SCALE · MedicalXpress · 2026-12-02
-- https://medicalxpress.com/news/2026-12-gut-microbiome-stay-healthy-chronic.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Nutrition advice, especially online, can feel like a battleground. Advocates of ketogenic, carnivore, Mediterranean and vegan diets all sound equally convinced, despite recommending very different foods. But could the microbes living in our gut help us decide what to eat?
-
-## 24. Rat study shows that the effect of caloric restriction on memory preservation varies by sex
-- 점수 6 · SCALE · MedicalXpress · 2026-12-02
-- https://medicalxpress.com/news/2026-12-rat-effect-caloric-restriction-memory.html
+## 16. Playing sports as a child linked to better heart health and healthier habits into adulthood
+- 점수 5 · CUT · MedicalXpress · 2026-12-03
+- https://medicalxpress.com/news/2026-12-playing-sports-child-linked-heart.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Learning new information, remembering it or changing strategies when a situation requires it can become more difficult as we age. These changes are partly associated with alterations in the functioning of the hippocampus, a brain region essential for learning and memory. Certain dietary intervention
+- 요약: Children who participate in sports tend to have more favorable cardiovascular health as adults and will often follow a more heart-healthy lifestyle. That's the conclusion of new research that tracked thousands of people for more than 20 years in a study looking not only at the health impact of sport
 
-## 25. Suicide intervention effort fails in tribal communities
-- 점수 6 · PRESS · MedicalXpress · 2026-12-02
-- https://medicalxpress.com/news/2026-12-suicide-intervention-effort-tribal-communities.html
+## 17. FDA approves Rinvoq for nonsegmental vitiligo in adults and children aged 12+
+- 점수 5 · DOSE · MedicalXpress · 2026-12-03
+- https://medicalxpress.com/news/2026-12-fda-rinvoq-nonsegmental-vitiligo-adults.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Suicide is a leading cause of death among American Indian and Alaska Native people. In a study published on Nov. 2 in JAMA Network Open, researchers report that a test intervention aimed at reducing these deaths failed to diminish the risk of suicide among participants who received the intervention.
+- 요약: The U.S. Food and Drug Administration has approved AbbVie's Rinvoq (upadacitinib; 15 mg once daily) for the treatment of adult and pediatric patients ages 12 years and older with nonsegmental vitiligo (NSV).
 
-## 26. Humans are driving Earth's second‑fastest mass extinction—but could become greatest force for biodiversity recovery
-- 점수 6 · CUT · Phys.org · 2026-12-03
-- https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html
+## 18. A year of guided exercise linked to lower burden of common heart rhythm disorder
+- 점수 5 · SCALE · MedicalXpress · 2026-12-03
+- https://medicalxpress.com/news/2026-12-year-linked-burden-common-heart.html
+- 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: The disaster movie "Don't Look Up" is based on a catastrophe that has happened before. The fossil record shows that 66 million years ago, an asteroid 10 km (6.2 miles) wide traveling at 20 km a second (12.4 miles a second) slammed into the Gulf of Mexico, killing off the dinosaurs, causing a decades
+- 요약: Structured exercise is associated with a reduced burden of atrial fibrillation (an irregular and often rapid heart rate) compared with usual care, finds a clinical trial from Norway published by The BMJ.
 
-## 27. AI tool allows doctors to flag antibiotic resistance early from a routine hospital test
-- 점수 6 · DOSE · MedicalXpress · 2026-12-03
-- https://medicalxpress.com/news/2026-12-ai-tool-doctors-flag-antibiotic.html
+## 19. Uncovering the structural basis behind the binding site of an anti-arrhythmic therapeutic
+- 점수 5 · CUT · MedicalXpress · 2026-12-04
+- https://medicalxpress.com/news/2026-12-uncovering-basis-site-anti-arrhythmic.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: When a patient arrives at the emergency department with a serious infection, doctors must choose an antibiotic right away. But the laboratory report that identifies which antibiotics can still kill the bacteria usually takes one to three days. Until then, physicians rely on broad-spectrum drugs and 
+- 요약: The sudden, tragic death of a child or young adult from cardiac arrest can result from a rare inherited arrhythmic—irregular heartbeat—disorder known as catecholaminergic polymorphic ventricular tachycardia, or CPVT. In many cases, this disorder is caused by mutations in the cardiac ryanodine recept
 
-## 28. Health systems must stop evaluating clinical AI in silos to unlock shared learning, new editorial urges
-- 점수 6 · CUT · MedicalXpress · 2026-12-04
-- https://medicalxpress.com/news/2026-12-health-clinical-ai-silos-editorial.html
+## 20. A bluebottle sting can ruin an ocean swim. This new AI tool can forecast where bluebottles will be
+- 점수 5 · PRESS · Phys.org · 2026-12-05
+- https://phys.org/news/2026-12-bluebottle-ocean-ai-tool-bluebottles.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: As clinical artificial intelligence (AI) rapidly enters routine medical care—exemplified by Canada's national AI Scribe Program, which scaled to over 12,000 primary care clinicians and 1.22 million monthly patient encounters by early 2026—individual hospitals and clinics are racing to evaluate wheth
+- 요약: A day at the beach in many parts of Australia can come with an unwelcome surprise: bluebottles.
 
-## 29. Report details rare fatal case of alpha-gal syndrome in Missouri man who ate cheesesteak
-- 점수 6 · SCALE · MedicalXpress · 2026-12-04
-- https://medicalxpress.com/news/2026-12-rare-fatal-case-alpha-gal.html
+## 21. Solar gusts can disrupt GPS and power grids. A new model estimates their likely speeds four days ahead
+- 점수 5 · SCALE · Phys.org · 2026-12-05
+- https://phys.org/news/2026-12-solar-gusts-disrupt-gps-power.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: One evening, a Missouri man in his mid-30s enjoyed a cheesesteak sandwich for dinner and went to bed. About six hours after eating, stomach cramps and diarrhea jolted him from sleep, and he headed to the bathroom. In the morning, he was found dead on the bathroom floor.
+- 요약: From electrical power grids to phone signals, from GPS satellites to radio communications, much of the infrastructure we rely on is vulnerable to high-speed solar wind streams. These streams occur when portions of the solar wind—charged particles constantly emitted by the sun in all directions—fly i
 
-## 30. European oil and gas firms likely downplayed energy crisis profits, study finds
-- 점수 5 · WEIGH · Phys.org · 2026-11-28
-- https://phys.org/news/2026-11-european-oil-gas-firms-downplayed.html
+## 22. These 4 superbugs are urgent threats to public health: Q&A with infectious disease expert
+- 점수 5 · DOSE · MedicalXpress · 2026-12-05
+- https://medicalxpress.com/news/2026-12-superbugs-urgent-threats-health-qa.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Following the Russian attack on Ukraine in February 2022, energy costs rose sharply and many households and businesses felt the financial burden immediately. Oil and gas companies, however, were making extraordinary profits during this time. As public criticism of high energy costs grew, how did the
+- 요약: A recent report from the Centers for Disease Control and Prevention (CDC) flagged four superbugs—in this case, three bacteria resistant to antibiotics and a fungus resistant to antifungal drugs—as urgent threats to public health. It's the first Antimicrobial Resistance Threats Report published since
 
-## 31. Could a hidden planet twice Earth's mass explain strange orbits beyond Neptune?
-- 점수 5 · PRESS · Phys.org · 2026-11-28
-- https://phys.org/news/2026-11-hidden-planet-earth-mass-strange.html
+## 23. Lifestyle-linked disease rates are dropping among First Nations people
+- 점수 5 · PRESS · MedicalXpress · 2026-12-05
+- https://medicalxpress.com/news/2026-12-lifestyle-linked-disease-nations-people.html
 - 주의: 모델·시뮬레이션
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: In the cold, dark Kuiper belt region beyond Neptune, some icy bodies travel on steeply tilted paths, while others stay far from the giant planets even at their closest approach to the sun. A simulation study suggests that a hidden planet about twice Earth's mass could help explain both populations o
+- 요약: The rate of disease burden attributable to risk factors among First Nations people fell by 12% between 2011 and 2022, after accounting for population growth and aging, according to new modeling from the Australian Institute of Health and Welfare (AIHW).
 
-## 32. How to save the Congo Basin’s tropical forests from the wildfire fate of the Amazon
-- 점수 5 · PRESS · The Conversation / Phys.org · 2026-12-01
+## 24. Ultra-processed food gets a draft federal definition, and school meals could get more protein
+- 점수 5 · SCALE · MedicalXpress · 2026-12-05
+- https://medicalxpress.com/news/2026-12-ultra-food-federal-definition-school.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: For the first time, the federal government has spelled out what makes a food ultra-processed.
+
+## 25. Why do animals investigate their dead? Horse study suggests a surprising answer
+- 점수 5 · CUT · Phys.org · 2026-12-06
+- https://phys.org/news/2026-12-animals-dead-horse.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: For centuries, accounts of animals' responses to death have captured the public imagination, from elephants investigating the bones of their own kind to primates carrying deceased infants.
+
+## 26. Starting HPV vaccination at age 9 could help more children complete cancer-preventing vaccine series
+- 점수 5 · DOSE · MedicalXpress · 2026-12-06
+- https://medicalxpress.com/news/2026-12-hpv-vaccination-age-children-cancer.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Recommending HPV vaccination at ages 9 to 10 instead of 11 to 12 could significantly improve earlier vaccine completion rates and, in turn, help prevent HPV-related cancers, according to new research from the University of Colorado Anschutz.
+
+## 27. Giraffe skulls reveal a surprising number of clues about their health and social life
+- 점수 5 · CUT · Phys.org · 2026-12-07
+- https://phys.org/news/2026-12-giraffe-skulls-reveal-clues-health.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Giraffes are among Africa's most recognizable animals, with their extraordinary height, long necks and distinctive appearance. But surprisingly little is known about the diseases, injuries and developmental abnormalities that can affect their skulls.
+
+## 28. Engineers uncover how some cancer drugs accidentally help cancer cells survive
+- 점수 5 · CUT · MedicalXpress · 2026-12-07
+- https://medicalxpress.com/news/2026-12-uncover-cancer-drugs-accidentally-cells.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Drug resistance is one of the greatest challenges in treating cancer. Even when targeted therapies successfully block the signals of specific cancer-driving proteins that spur tumor growth, some cancer cells can still find alternate ways to survive.
+
+## 29. A distant galaxy may host two supermassive black holes merging into one
+- 점수 4 · WEIGH · Phys.org · 2026-11-30
+- https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Galaxy mergers are common in the early universe. Many large galaxies that we see now were assembled through mergers. When two galaxies merge, their central supermassive black holes can sink toward the new center and end up in a binary system, orbiting each other. Astronomers have found possible evid
+
+## 30. Tiny black holes could have heated the early universe more quietly than expected
+- 점수 4 · PRESS · Phys.org · 2026-11-30
+- https://phys.org/news/2026-11-tiny-black-holes-early-universe.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: A team of astrophysicists has determined that a population of tiny black holes could have heated the early universe as they evaporated, leaving a much fainter gravitational-wave trace than some models have predicted. The new calculations weaken a constraint that had ruled out some versions of this p
+
+## 31. Archaeologists cast deep net with global look at tuna fishing through time
+- 점수 4 · CUT · Phys.org · 2026-12-01
+- https://phys.org/news/2026-11-archaeologists-deep-net-global-tuna.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: In a recent study published in the Proceedings of the National Academy of Sciences, archaeologists offer the first global look at fishing for tuna and billfish spanning thousands of years. Bones, artwork and historical records of these two groups of predatory fish can tell us about the way people on
+
+## 32. Methane-eating microbes from Black Sea sediments inspire a lab-grown counterpart
+- 점수 4 · CUT · Phys.org · 2026-12-01
+- https://phys.org/news/2026-11-methane-microbes-black-sea-sediments.html
+- 주의: 세포·시험관
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: For billions of years, sediment in the Black Sea was the primary place on Earth to find a protein inside a single-celled organism with the power to turn polluted air into fuel and plastic. Now, there's a second place: a lab at Penn State.
+
+## 33. How cells stabilize blood vessels and prevent abnormal growth
+- 점수 4 · CUT · Phys.org · 2026-12-01
+- https://phys.org/news/2026-11-cells-stabilize-blood-vessels-abnormal.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Researchers at Johns Hopkins Sidney Kimmel Comprehensive Cancer Center and Johns Hopkins All Children's Hospital have discovered a previously unknown mechanism that helps keep small blood vessels stable and prevents excessive growth of new blood vessels. The growth of new blood vessels, known as ang
+
+## 34. Friendly fungus could help protect wheat from disease
+- 점수 4 · CUT · Phys.org · 2026-12-01
+- https://phys.org/news/2026-11-friendly-fungus-wheat-disease.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: A naturally occurring fungus found inside wheat seeds could help protect one of the world's most important food crops from one of its most damaging diseases, researchers say.
+
+## 35. MicroRNAs shape periodontal stem cell fate and influence bone regeneration
+- 점수 4 · CUT · Phys.org · 2026-12-02
+- https://phys.org/news/2026-12-micrornas-periodontal-stem-cell-fate.html
+- 주의: 동물 실험
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Institute of Science Tokyo researchers have identified two microRNAs that regulate periodontal ligament stem cell fate and function, offering new insights into biological processes underlying tissue repair. One promotes osteogenic differentiation and moderates alveolar bone loss in a periodontitis m
+
+## 36. Companies are manufacturing medicines in space and returning them to Earth at 29,000 km/h
+- 점수 4 · DOSE · Phys.org · 2026-12-02
+- https://phys.org/news/2026-12-companies-medicines-space-earth-kmh.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: On Oct. 20, U.S. company Varda Space Industries launched a small capsule into space with a special kind of cargo: a new drug to treat cancer.
+
+## 37. Why a growing number of newborns are missing a vitamin K shot – and what parents should know before delivery day
+- 점수 3 · SCALE · The Conversation · 2026-12-02
+- https://theconversation.com/why-a-growing-number-of-newborns-are-missing-a-vitamin-k-shot-and-what-parents-should-know-before-delivery-day-294865
+- 대상: 420,000 infants, 5 babies
+- 주의: DOI 못 찾음
+- 요약: A vitamin K shot a few hours after birth is a low-risk move that can prevent a devastating outcome.
+  - "It’s a dose of vitamin K1 , which is found in leafy greens and helps blood clot."
+  - "The share of U.S. newborns who didn’t get a vitamin K shot more than doubled between 2017 and 2025 , from about 3% to nearly 7%."
+  - "Babies’ levels remain low during the first weeks and months of life, when their risk for a catastrophic brain bleed is highest, most often between 2 and 8 weeks old."
+  - "That’s why since 1961 the U.S. standard of care has been a single vitamin K shot within hours of birth."
+  - "Serious allergic reactions in newborns are so rare that in 65 years, only one case report has been published ."
+
+## 38. Your brain keeps time not with one internal clock, but with the collective activity of thousands of neurons
+- 점수 3 · 형식? · The Conversation · 2026-12-03
+- https://theconversation.com/your-brain-keeps-time-not-with-one-internal-clock-but-with-the-collective-activity-of-thousands-of-neurons-295812
+- 주의: DOI 못 찾음
+- 요약: Neuroscientists previously thought that the gradual increase in activity they saw in neurons indicated anticipation. Further testing revealed they’re actually tracking time.
+  - "A 2020 review found that relatively few studies on predictive processing have explicitly tested competing explanations, and that the evidence remains mixed ."
+
+## 39. An extinct human species survived where scientists thought it couldn’t
+- 점수 3 · CUT · ScienceDaily 동식물 · 2026-12-05
+- https://www.sciencedaily.com/releases/2026/12/261201200721.htm
+- DOI: 10.1038/s41586-026-11155-6, 10.1038/s41586-026-11271-3
+- 요약: Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution. The discovery suggests that our extinct relatives were remarkably adaptable, highly mobile, and survived in s
+  - "The findings, published in two papers in Nature , establish that Homo erectus inhabited dense tropical forests in southern China between 324,000 and 184,000 years ago."
+  - "Located approximately 9 miles (15 kilometers) apart, the caves sit within a distinctive karst landscape characterized by steep limestone hills, underground caverns, and lush tropical vegetation."
+  - ""While there has been growing recognition that our own species, Homo sapiens , adapted to rainforests around the world between 100,000 and 13,000 years ago, this is the first clear, direct evidence we have for another hominin living within these habitats," said Professor Patrick Roberts of the Max Planck Institute of Geoanthropology, Germany."
+  - "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
+
+## 40. How to save the Congo Basin’s tropical forests from the wildfire fate of the Amazon
+- 점수 1 · PRESS · The Conversation / Phys.org · 2026-12-01
 - https://theconversation.com/how-to-save-the-congo-basins-tropical-forests-from-the-wildfire-fate-of-the-amazon-297532
 - 주의: DOI 못 찾음
+- 이미 본 소재: 2026-11-30 보드에 있었음
 - 요약: The moment you step off the plane in Yaoundé, Cameroon, you smell smoke. Fire is used for almost everything here, from cooking and burning trash in cities to clearing farm fields in villages at the end of the dry seasons.
   - "In fact, most of the Congo Basin’s vast, emerald-green tropical rainforest, stretching across more than 1.1 million square miles (3 million square kilometers) of central Africa, rarely burns."
   - "As 2026-27’s super El Niño continues to dry out the region, thousands of fires are already engulfing parts of the northern Amazon in Brazil, suggesting another bad year."
   - "Scientists estimate that the Cuvette Centrale stores roughly 30 billion metric tons of carbon , the equivalent of almost three years’ worth of all human-caused carbon emissions."
   - "Beyond the peatlands, the Congo Basin is home to nearly 80 million people , whose livelihoods and cultures are deeply intertwined with the forests."
   - "At the 2025 U.N. climate summit in Belém, Brazil, climate experts and policymakers came together to discuss the world’s most pressing environmental issues."
-
-## 33. With more rain, caterpillars may face a fungal onslaught
-- 점수 5 · PRESS · Phys.org · 2026-12-02
-- https://phys.org/news/2026-12-caterpillars-fungal-onslaught.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: A Dartmouth-led team working in a remote New Hampshire forest discovered that populations of caterpillars—a critical part of the natural food chain—plummeted over the past 50 years as annual rainfall increased, according to a new study.
-
-## 34. Fish were symbols—but rarely supper—for the Picts, archaeologists discover
-- 점수 5 · SCALE · Phys.org · 2026-12-02
-- https://phys.org/news/2026-12-fish-rarely-supper-picts-archaeologists.html
-- 주의: 동물 실험
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: The Picts carved fish, including salmon, into stone but generally favored meat such as pork or mutton in their daily diets, new archaeological analysis has revealed.
-
-## 35. Endangered southern resident killer whales eat a more diverse diet than previously thought, study finds
-- 점수 5 · SCALE · Phys.org · 2026-12-02
-- https://phys.org/news/2026-12-endangered-southern-resident-killer-whales.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Southern resident killer whales may be best known as big consumers of Chinook salmon, but a new study found the whales' diets include significant amounts of coho salmon, chum salmon and such groundfish species as Pacific halibut.
-
-## 36. Hundreds of black holes are revealing secrets of the universe
-- 점수 5 · WEIGH · Phys.org · 2026-12-03
-- https://phys.org/news/2026-12-hundreds-black-holes-revealing-secrets.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Gravitational waves are ripples in spacetime, created by massive accelerating objects. They are particularly powerful when extremely dense objects, like black holes, orbit one another and collide. These waves were long deemed undetectable. They were even dismissed as mathematical coordinate artifact
-
-## 37. How an ancient asteroid cooked interstellar chemicals before crashing onto a UK driveway
-- 점수 5 · WEIGH · Phys.org · 2026-12-04
-- https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html
-- 주의: 동물 실험
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: On Feb. 28, 2021, a massive fireball streaked across the skies of Gloucestershire in the U.K. Flying over such a populated area, it was tracked by 16 dedicated meteor cameras and captured in thousands of doorbell videos before finally crashing to Earth after 4.6 billion years floating through the em
-
-## 38. New Farmers of America taught Black boys to envision futures in agriculture at a time when racism made it difficult to imagine
-- 점수 4 · CUT · The Conversation · 2026-12-01
-- https://theconversation.com/new-farmers-of-america-taught-black-boys-to-envision-futures-in-agriculture-at-a-time-when-racism-made-it-difficult-to-imagine-295126
-- 주의: DOI 못 찾음
-- 요약: From 1935 to 1965, the organization offered rural Black boys and young men a chance to reclaim their agricultural heritage, on their own terms.
-  - "Richards were growing up in the rural, segregated South in the 1950s and ’60s, agriculture was widely seen by Black families as a trap – a legacy of slavery and sharecropping to be escaped, not embraced."
-  - "It operated in 18 states – mostly in the South, but it had chapters as far north as New Jersey."
-  - "From 1935 to 1965 it empowered rural Black boys to pursue careers as farmers and agricultural professionals through a customized, hands-on curriculum focused on leadership training, professional development and community outreach."
-  - "At its height, the New Farmers of America had more than 55,000 members."
-  - "In 1965, to comply with the Civil Rights Act of 1964 , it dissolved into the predominantly white National Future Farmers of America Organization , the student leadership development component of the U.S. agricultural education system."
-
-## 39. Money – not journalistic values – is leading newspapers out of the endorsement business
-- 점수 4 · 형식? · The Conversation · 2026-12-02
-- https://theconversation.com/money-not-journalistic-values-is-leading-newspapers-out-of-the-endorsement-business-295200
-- 주의: DOI 못 찾음
-- 요약: In 2026, more than half of the country’s 100 largest newspapers, from the LA Times to The Minneapolis Star Tribune, did not make endorsements for any candidate in the midterms, local or otherwise.
-  - "The New York Times and Chicago Tribune, both run by men who had helped form the Republican Party, endorsed Abraham Lincoln in the 1860 presidential election ."
-  - "Throughout the late 19th century, as advertising revenues grew, newspapers became financially independent from political parties ."
-  - "Louis Post-Dispatch and namesake of the Pulitzer Prizes, wrote in 1907 that newspapers should “never belong to any party” but also should “never be satisfied with merely printing news.” Following his advice, by the 1920s a majority of daily newspapers were politically independent , but they continued to make endorsements."
-  - "Yet the practice of endorsing presidential candidates has diminished swiftly and precipitously in the past 20 years, and that decline has been well documented ."
-  - "In the 2000 presidential election, 93 of the largest 100 newspapers endorsed a candidate in the presidential race."
-
-## 40. US churches are closing at record rates. Some congregations are choosing a ‘good death’
-- 점수 3 · PRESS · The Conversation · 2026-11-30
-- https://theconversation.com/us-churches-are-closing-at-record-rates-some-congregations-are-choosing-a-good-death-293649
-- 주의: DOI 못 찾음
-- 요약: Churches, like people, go through a process of mourning and reflection near the end of their lives. Congregations are closing at historic rates in the United States.
-  - "Lifeway, an evangelical research group, estimates that in 2014, 4,000 Protestant churches opened and 3,700 closed ."
-  - "By 2019, those numbers had flipped : 3,000 Protestant churches opened and 4,500 closed."
-  - "Eileen Lindner, former director of research for the National Council of Churches, has estimated that between 2015 and 2030, 60,000 to 80,000 congregations may close ."
-  - "Once properties like church-owned camps and other buildings are added, the total number sold could be 100,000."
-  - "While churches with 250 or more weekly attendees make up about 10% of all Protestant congregations, they draw 60% of churchgoers ."

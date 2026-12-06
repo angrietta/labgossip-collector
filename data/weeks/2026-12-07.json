@@ -1,0 +1,1239 @@
+{
+ "week": "2026-12-07",
+ "updated": "2026-12-07",
+ "status": [
+  {
+   "feed": "ScienceDaily 전체",
+   "url": "https://www.sciencedaily.com/rss/all.xml",
+   "ok": true,
+   "items": 60,
+   "span_days": 8
+  },
+  {
+   "feed": "ScienceDaily 별난연구",
+   "url": "https://www.sciencedaily.com/rss/strange_offbeat.xml",
+   "ok": true,
+   "items": 60,
+   "span_days": 32
+  },
+  {
+   "feed": "ScienceDaily 뇌·마음",
+   "url": "https://www.sciencedaily.com/rss/mind_brain.xml",
+   "ok": true,
+   "items": 60,
+   "span_days": 27
+  },
+  {
+   "feed": "ScienceDaily 동식물",
+   "url": "https://www.sciencedaily.com/rss/plants_animals.xml",
+   "ok": true,
+   "items": 60,
+   "span_days": 39
+  },
+  {
+   "feed": "ScienceDaily 건강",
+   "url": "https://www.sciencedaily.com/rss/top/health.xml",
+   "ok": true,
+   "items": 60,
+   "span_days": 9
+  },
+  {
+   "feed": "Phys.org",
+   "url": "https://phys.org/rss-feed/",
+   "ok": true,
+   "items": 30,
+   "span_days": 2
+  },
+  {
+   "feed": "MedicalXpress",
+   "url": "https://medicalxpress.com/rss-feed/",
+   "ok": true,
+   "items": 30,
+   "span_days": 2
+  },
+  {
+   "feed": "The Conversation",
+   "url": "https://theconversation.com/us/articles.atom",
+   "ok": true,
+   "items": 50,
+   "span_days": 5
+  }
+ ],
+ "top": [
+  {
+   "title": "People who live to 100 share a surprising gut bacteria trait",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261202080902.htm",
+   "summary": "Scientists have uncovered a potentially protective function of gut bacteria associated with exceptional human longevity. Enhancing this activity with engineered bacteria improved metabolic health in aged mice, pointing toward a promising new strategy for healthier aging.",
+   "date": "2026-12-06",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-07",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261202080902.htm"
+   ],
+   "format": "CUT",
+   "catch": [
+    "상관관계"
+   ],
+   "score": 7,
+   "why": [
+    "형식 CUT",
+    "훅: surpris",
+    "생활소재: aging, mice"
+   ],
+   "text": "The gut bacteria of people who live to 100 and beyond may offer valuable clues to healthier aging. Researchers at the University of California San Diego have identified a distinctive pattern of microbial activity associated with exceptional human longevity. When they used engineered bacteria to strengthen this same activity in older mice, the animals experienced lasting improvements in metabolic health. The findings, published on November 16, 2026, in the journal Cell Metabolism , challenge the idea that changes in the gut microbiome during aging are necessarily harmful. Instead, some of these changes may be natural adaptations that help the body maintain its health later in life. Enhancing these beneficial microbial functions could eventually offer a new strategy for promoting healthier aging. \"Many studies of aging focus on what goes wrong as we get older, but our findings suggest that some changes in the gut microbiome may actually represent the body's attempt to preserve metabolic health,\" said senior author Amir Zarrinpar, MD, PhD, Stuart and Barbara L. Brody Endowed Chair in Circadian Biology and Medicine, and professor of medicine at UC San Diego School of Medicine. \"If we can identify those beneficial functions and safely strengthen them, we may eventually be able to develop new ways to promote healthier aging.\" The digestive tract is home to a vast community of bacteria and other microorganisms collectively known as the gut microbiome. This complex ecosystem changes throughout life and helps regulate numerous biological processes, including metabolism and inflammation. Earlier studies have connected changes in the aging gut microbiome to frailty, persistent inflammation, and chronic disease. However, researchers have also discovered distinctive microbial characteristics in people who remain relatively healthy into exceptionally old age. To better understand these differences, the UC San Diego team examined the relationship between gut bacteria and bile acids. These substances are produced by the liver and are best known for their role in helping the body digest fats. However, bile acids also function as chemical messengers, influencing biological processes throughout the body. Certain gut bacteria produce enzymes known as bile salt hydrolases (BSH), which alter the chemical structure of bile acids. These modifications can affect biological pathways that regulate metabolism, inflammation, and circadian rhythms, the body's internal clock that helps coordinate sleep, energy use, and other daily biological activities. The scientists began by comparing young and older mice. They discovered that aging was accompanied by an increase in microbial activity associated with BSH enzymes, resulting in more extensive modification of bile acids. To investigate whether similar changes occur in humans, the team revisited publicly available data from a human aging study. Their analysis examined bile acid measurements from 48 young adults, 107 older adults, and 125 centenarians, people who have reached at least 100 years of age. The centenarians had higher ratios of certain modified bile acids than either of the younger groups. A separate examination of gut microbiome data revealed that centenarians also had a greater abundance of a bacterial gene associated with BSH activity than the older adults. Together, these findings suggest that increased microbial modification of bile acids may be a biological feature associated with exceptional longevity. After identifying this pattern, the researchers wanted to determine whether deliberately increasing BSH activity could improve health during aging. The team genetically engineered a strain of bacteria that naturally inhabits the gut so that it would continuously produce the enzyme. They then administered the bacteria to 82-week-old mice, which are considered aged. Remarkably, just one treatment allowed the engineered bacteria to establish a stable presence in the digestive tract. Rather than simply passing through the gut, the bacteria remained there and continued producing the enzyme over time. Approximately 20 weeks after receiving the treatment, the mice showed significantly better insulin sensitivity and modest improvements in glucose tolerance compared with animals given a corresponding control strain of bacteria. Insulin sensitivity reflects how effectively the body responds to insulin, the hormone that helps regulate blood sugar. By 32 weeks, the treated mice also displayed changes consistent with reduced body weight and body fat, along with increased lean body mass. Additional results suggested that the animals were using more fat as an energy source and had improved mitochondrial function. Mitochondria are structures within cells that generate much of the energy needed to sustain biological activity. The researchers also detected changes in gene activity associated with inflammation and the regulation of the body's internal clock. Although the results are encouraging, the researchers emphasize that the study does not establish whether these microbial changes are responsible for exceptional human longevity. It also does not demonstrate that treatment with engineered bacteria can extend lifespan. The authors caution that aged mice and human centenarians cannot be directly compared. While the human data support the findings from the animal experiments, they do not provide definitive evidence of a protective effect in people. Further human studies will be necessary to establish whether increased BSH activity is simply a biological marker of healthy aging, actively contributes to it, or serves both functions. Beyond its implications for aging, the research highlights a potentially different way of manipulating the gut microbiome to improve health. Instead of attempting to replace or extensively reshape the entire microbial community, scientists may be able to identify specific beneficial activities and selectively strengthen them. This approach could allow researchers to focus on what gut bacteria do rather than simply which types of bacteria are present. Future investigations will explore how different forms of BSH influence bile acid metabolism, inflammation, energy use, and other biological processes associated with aging. Researchers also plan to determine whether the treatment produces similar effects in females, given well-established biological differences in how aging occurs between the sexes. \"The goal isn't simply to live longer -- it's to understand the biology that allows some people to remain resilient as they age,\" said Zarrinpar. \"The microbiome gives us an intriguing opportunity because, unlike many aspects of aging, it may be something we can modify. This study gives us a starting point for asking whether beneficial microbial functions can be amplified to help preserve metabolic health later in life.\" Additional study authors from UC San Diego School of Medicine include Ana Carolina Dantas Machado, Wuling Zhong, Anand R. Saran, Baylee J. Russell, Erica Maissy, Stephany Flores-Ramos, Juan Pablo Zuniga-Hertz, R. Alexander Richter, Max W. Chang, Alan Saltiel, and Hemal Patel. Other collaborators include Rob Knight from UC San Diego School of Medicine and Jacobs School of Engineering; April L. Lukowski from Scripps Institution of Oceanography and Skaggs School of Pharmacy and Pharmaceutical Sciences; Antonio F.M. Pinto and Alan Saghatelian from the Salk Institute for Biological Studies; and Koji Atarashi and Kenya Honda from Keio University. Machado receives support through National Institutes of Health grant #R01 HL148801-02S1. Zhong receives funding from the Larry L. Hillblom Foundation (2025-D-188-FEL). Maissy is supported by NIH grant #F31 HD106762, while Saltiel receives support through the Glenn Foundation for Medical Research Postdoctoral Fellowships in Aging Research. Zarrinpar receives funding through the AFAR Research Grant for Junior Faculty, VA Merit Award #I01 RD001332, and NIH awards ",
+   "doi": [
+    "10.1016/j.cmet.2026.10.016"
+   ],
+   "journal_ref": "Journal Reference : Ana Carolina Dantas Machado, Wuling Zhong, Anand R. Saran, Baylee J. Russell, Erica Maissy, Stephany Flores Ramos, Antonio F.M. Pinto, Juan Pablo Zuniga-Hertz, R. Alexander Richter, Max W. Chang, April L. Lukowski, Koji Atarashi, Alan R. Saltiel, Kenya Honda, Alan Saghatelian, Rob Knight, Hemal H. Patel, Amir Zarrinpar. Microbial bile acid deconjugation counters metabolic decli",
+   "facts": [
+    "The gut bacteria of people who live to 100 and beyond may offer valuable clues to healthier aging.",
+    "The findings, published on November 16, 2026, in the journal Cell Metabolism , challenge the idea that changes in the gut microbiome during aging are necessarily harmful.",
+    "Their analysis examined bile acid measurements from 48 young adults, 107 older adults, and 125 centenarians, people who have reached at least 100 years of age.",
+    "They then administered the bacteria to 82-week-old mice, which are considered aged.",
+    "Approximately 20 weeks after receiving the treatment, the mice showed significantly better insulin sensitivity and modest improvements in glucose tolerance compared with animals given a corresponding control strain of bacteria.",
+    "By 32 weeks, the treated mice also displayed changes consistent with reduced body weight and body fat, along with increased lean body mass.",
+    "Machado receives support through National Institutes of Health grant #R01 HL148801-02S1.",
+    "Hillblom Foundation (2025-D-188-FEL).",
+    "Maissy is supported by NIH grant #F31 HD106762, while Saltiel receives support through the Glenn Foundation for Medical Research Postdoctoral Fellowships in Aging Research.",
+    "Zarrinpar receives funding through the AFAR Research Grant for Junior Faculty, VA Merit Award #I01 RD001332, and NIH awards R21 MH117780, R21AI194932, R01 EB030134, R01 AI163483, R01 CA310170, and U01 CA265719."
+   ],
+   "sample": [
+    "107 adults",
+    "48 adults"
+   ]
+  },
+  {
+   "title": "This anti-aging supplement improved blood vessel function in just 60 minutes",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128014303.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261128014303.htm",
+   "summary": "A nutritional supplement targeting multiple mechanisms of aging improved blood vessel function, reduced arterial stiffness, and lowered blood pressure in a six-month clinical trial. Some improvements appeared within just one hour of the first dose, offering promising clues about how targeting the biology of aging could support cardiovascular health.",
+   "date": "2026-11-30",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-11-30",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261128014303.htm"
+   ],
+   "format": "DOSE",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 DOSE",
+    "생활소재: aging, supplement"
+   ],
+   "text": "A nutritional supplement designed to target several biological processes associated with aging has shown promising benefits for blood vessel health in a randomized controlled trial led by the University of Surrey. The researchers observed measurable improvements in blood vessel function as early as one hour after participants took their first dose. After six months of daily supplementation, participants taking the formula, known as NOVOS Core, demonstrated better blood vessel function, reduced arterial stiffness, and lower systolic blood pressure compared with those receiving a placebo. The supplement contains a combination of ingredients (vitamins/minerals, amino acids, and plant-derived bioactives) chosen for their potential to influence multiple biological mechanisms involved in aging. The research team wanted to determine whether addressing several aspects of biological aging simultaneously could improve measurable indicators of cardiovascular health. These biomarkers provide insight into different aspects of blood vessel function and are associated with cardiovascular disease risk, although improvements in these measures do not necessarily translate into fewer heart attacks, strokes, or other cardiovascular events. Professor Christian Heiss, Professor of Cardiovascular Medicine at the University of Surrey, said: \"Biological aging is not driven by one pathway, but by a number of interacting molecular and cellular processes. The idea behind this study was to ask whether addressing several of these processes at the same time via a nutritional supplement could produce measurable effects on cardiovascular health biomarkers. \"As a first step, we looked at established biomarkers of vascular health, such as blood pressure and cholesterol levels, rather than clinical outcomes. We found favorable changes in endothelial function, arterial stiffness, and systolic blood pressure after six months. These findings are encouraging. We now need larger studies to understand the mechanisms involved and, importantly, whether these changes translate into longer-term health benefits.\" Diogo Barardo, PhD, Director of R&D at NOVOS and a geroscientist specializing in the biology of aging, said: \"When we began developing NOVOS Core in 2019, our hypothesis was that simultaneously targeting all the hallmarks of aging, the fundamental biological processes underlying aging and age-related diseases, could produce measurable improvements in the organs and systems affected by aging. \"The STAMINA results provide encouraging clinical evidence consistent with that hypothesis, demonstrating improvements across three measures of cardiovascular function, particularly meaningful given that cardiovascular disease remains the leading cause of death worldwide.\" The clinical trial included 61 participants. Of these, 33 received the nutritional supplement, while 28 received a placebo (control group). Both groups were instructed to take their assigned formula once a day for six months. One of the main measurements was flow-mediated dilation, which assesses how effectively blood vessels widen in response to increased blood flow. It provides an indication of endothelial function (regulation of blood vessel tone and blood clotting). The endothelium is a thin layer of cells lining the interior of blood vessels that plays an essential role in maintaining cardiovascular health. Participants taking the supplement showed better flow-mediated dilation than those receiving the placebo. Notably, researchers detected an improvement just one hour after the initial dose, while measurements in the placebo group remained largely unchanged. The researchers also recorded favorable changes in systolic blood pressure, the upper number in a blood pressure reading, which measures the pressure exerted against artery walls when the heart contracts. After six months, the adjusted difference in systolic blood pressure between the two groups was 6.1 mmHg in favor of those taking the supplement. Researchers also detected a difference one hour after the first dose. To put this finding into perspective, previous large studies have associated a sustained reduction of 5 mmHg in systolic blood pressure with an approximately 10 percent lower risk of major cardiovascular events. However, the current trial was not designed to determine whether taking the supplement reduces the incidence of such events. Another encouraging finding involved pulse wave velocity, which measures how quickly pressure waves generated by the heartbeat travel through the arteries. These waves generally travel faster through stiffer arteries. Participants receiving the supplement had lower pulse wave velocity (indicating softer arteries), with an adjusted difference of 1.18 m/s between the two groups at the end of six months. Interestingly, blood tests revealed no significant changes in cholesterol or other lipids. This suggests that the improvements in blood vessel function, arterial stiffness, and blood pressure were not the result of lower blood lipid levels. The researchers also observed a modest reduction in estimated cardiovascular disease risk over the following 10 years. This change was largely attributable to the difference in systolic blood pressure rather than evidence of fewer cardiovascular events. Although the results suggest that targeting multiple biological mechanisms of aging through nutritional supplementation could benefit blood vessel health, further research is needed to establish the underlying mechanisms and determine whether the improvements lead to meaningful long-term health benefits. Professor Juliet Wright, Founding Dean of the School of Medicine at the University of Surrey, said: \"This study is a good example of how ideas emerging from the biology of aging can be tested rigorously in people. The findings provide an interesting proof of concept, but the important next step is to understand the underlying biology and establish whether changes in cardiovascular biomarkers translate into meaningful longer-term health benefits.\" The study was initiated by the investigators and received support from NOVOS Labs, which supplied NOVOS Core and the matching placebo, along with an unrestricted financial contribution toward research expenses. The company was not involved in designing the study, collecting or primarily interpreting the data, or deciding whether to publish the findings. Researchers at the University of Surrey maintained control over the study data. Materials provided by University of Surrey . Note: Content may be edited for style and length. Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
+   "doi": [
+    "10.1093/ehjopen/oeag157"
+   ],
+   "journal_ref": "Journal Reference : Charles Piercy, Jenny Harris, Kenza Sackho, Paola Campagnolo, Diogo Barardo, Ben Creagh-Brown, Christian Heiss. Acute and 6-month vascular effects of a multi-component nutritional supplement: a randomized controlled trial . European Heart Journal Open , 2026; 6 (6) DOI: 10.1093/ehjopen/oeag157",
+   "facts": [
+    "\"The STAMINA results provide encouraging clinical evidence consistent with that hypothesis, demonstrating improvements across three measures of cardiovascular function, particularly meaningful given that cardiovascular disease remains the leading cause of death worldwide.\" The clinical trial included 61 participants.",
+    "Of these, 33 received the nutritional supplement, while 28 received a placebo (control group).",
+    "After six months, the adjusted difference in systolic blood pressure between the two groups was 6.1 mmHg in favor of those taking the supplement.",
+    "To put this finding into perspective, previous large studies have associated a sustained reduction of 5 mmHg in systolic blood pressure with an approximately 10 percent lower risk of major cardiovascular events.",
+    "Participants receiving the supplement had lower pulse wave velocity (indicating softer arteries), with an adjusted difference of 1.18 m/s between the two groups at the end of six months.",
+    "The researchers also observed a modest reduction in estimated cardiovascular disease risk over the following 10 years.",
+    "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
+   ],
+   "sample": [
+    "61 participants"
+   ]
+  },
+  {
+   "title": "600 years of collective happiness research points to one surprisingly simple secret",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261130004241.htm",
+   "summary": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and conscious everyday choices.",
+   "date": "2026-11-30",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-01",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261130004241.htm"
+   ],
+   "format": "",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "훅: surpris, secret",
+    "생활소재: happiness"
+   ],
+   "text": "Some of the world's foremost experts on happiness have changed the way they live because of what they have discovered through decades of research. Among the most important changes is a deliberate effort to spend more time with family, friends, and other loved ones. \"Happiness emerges from a symphony of factors, but if I had to pinpoint one secret to happiness, relationships with other people might be it,\" says Lara Aknin, a professor of social psychology at Simon Fraser University. Earlier this year, Aknin joined 12 other internationally recognized experts in well-being science for a virtual discussion over Zoom. Together, the researchers brought approximately 600 years of collective experience studying happiness. They explored what their scientific discoveries and personal experiences had taught them about leading fulfilling lives, as well as where the research field they helped establish should go next. Their insights were published in a recent paper in the Journal of Happiness Studies . Several common themes emerged from the discussion, offering practical insights into what contributes to a happier, more fulfilling life. \"Having relationships is one of the most reliable predictors of happiness that has emerged from a robust body of evidence spanning the social sciences,\" says Aknin, who co-authored the paper with Harvard University's Säde Stenlund and Kelsey O'Connor, a senior researcher at Luxembourg's National Institute of Statistics and Economic Studies. \"We know that having just one person you can count on is extremely consequential. Having more relationships and more communities that you feel a part of compounds that sense of well-being.\" The researchers also emphasized that happiness is better understood as an ongoing process rather than a permanent emotional state. According to Aknin, even people who are generally satisfied with their lives experience difficult emotions and periods of hardship. A fulfilling life does not depend on having ideal circumstances or being naturally optimistic. People can strengthen their sense of well-being by making deliberate choices, developing greater self-awareness, and learning to adapt when faced with challenges. Some influential scientific models of happiness estimate that approximately 10 percent of a person's happiness can be attributed to life circumstances. These include factors that are often difficult to change, such as age, place of residence, employment status, and relationship status. Meanwhile, these models suggest that up to 40 percent of happiness may be associated with what researchers call \"volitional activities,\" meaning the activities people deliberately choose to pursue. Although these percentages are theoretical estimates rather than fixed proportions that apply to everyone, they highlight the potential importance of everyday behavior. \"That leaves a lot of opportunity for people who may be more innately pessimistic to start practicing research-backed strategies like meditation or gratitude that might help them see the world in a more positive way,\" she says. The scientific study of well-being has expanded considerably since it began to establish itself as a research field in the 1970s. At that time, modern well-being science was \"just a twinkle in the pioneers' eyes,\" says Aknin, who also co-edits the annual World Happiness Report . As more researchers have entered the field and pursued different avenues of investigation, Aknin notes that \"there is a sense among pioneers that the field has become fractured.\" Despite these concerns, the experts shared a common goal: ensuring that discoveries about happiness are subjected to rigorous scientific testing and translated into practical strategies that can improve people's lives. Aknin believes that studying happiness has value far beyond helping individuals feel better. Greater personal well-being may also encourage people to contribute to society and support those around them. \"With many large and threatening realities taking place in the world right now, I sometimes worry that the pursuit of happiness can seem trite. But one reason I remain committed to the scientific study of happiness is that happiness in and of itself predicts a number of valuable outcomes, including the motivation to help other people,\" she explains. \"When people feel they are doing well, they have the ability, the capability, and the motivation to engage in world affairs -- to take care of the people they love and take care of their communities.\" According to Aknin, investing time and energy in the well-being of others can create a positive cycle. People who benefit from kindness and support can extend those benefits to others and reciprocate, strengthening the well-being of everyone involved. Materials provided by Simon Fraser University . Note: Content may be edited for style and length. Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
+   "doi": [
+    "10.1007/s10902-026-01092-6"
+   ],
+   "journal_ref": "Journal Reference : Säde Stenlund, Kelsey J. O’Connor, Lara B. Aknin. Reflections on the Past, Present, and Future of Well-Being Science from Several of Its Pioneers . Journal of Happiness Studies , 2026; 27 (7) DOI: 10.1007/s10902-026-01092-6",
+   "facts": [
+    "Earlier this year, Aknin joined 12 other internationally recognized experts in well-being science for a virtual discussion over Zoom.",
+    "Together, the researchers brought approximately 600 years of collective experience studying happiness.",
+    "Some influential scientific models of happiness estimate that approximately 10 percent of a person's happiness can be attributed to life circumstances.",
+    "Meanwhile, these models suggest that up to 40 percent of happiness may be associated with what researchers call \"volitional activities,\" meaning the activities people deliberately choose to pursue.",
+    "The scientific study of well-being has expanded considerably since it began to establish itself as a research field in the 1970s.",
+    "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
+   ],
+   "sample": []
+  },
+  {
+   "title": "New pill lowers stubborn high blood pressure and may protect the kidneys",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261130004232.htm",
+   "summary": "An experimental medication called baxdrostat may offer a powerful new way to tackle both stubborn high blood pressure and chronic kidney disease. In a 26-week trial, the drug significantly lowered blood pressure while reducing a key marker of kidney damage by 55% compared with a placebo. It works by suppressing a hormone that contributes to high blood pressure and kidney scarring.",
+   "date": "2026-11-30",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-01",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261130004232.htm"
+   ],
+   "format": "DOSE",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 DOSE"
+   ],
+   "text": "An experimental medication called baxdrostat could offer a new way to lower stubborn high blood pressure while potentially slowing the progression of kidney disease. Research published in the Journal of the American Society of Nephrology found that adding the drug to standard treatment improved blood pressure control and substantially reduced a key marker of kidney damage in people with chronic kidney disease and uncontrolled hypertension. Chronic kidney disease and high blood pressure can reinforce each other, creating a dangerous cycle that becomes increasingly difficult to manage. Without effective treatment, both conditions can contribute to serious complications, including heart attack, stroke, heart failure, and eventually kidney failure. One biological factor connecting these conditions is aldosterone, a hormone made by the adrenal glands. Aldosterone signals the body to retain sodium, causing it to hold on to more water and increasing blood pressure. When aldosterone levels are excessive over extended periods, the hormone can also cause blood vessels to thicken and become less flexible, contributing to heart damage and scarring in the kidneys. These changes can further aggravate both high blood pressure and chronic kidney disease. \"These findings are encouraging for people living with chronic kidney disease and high blood pressure, two conditions that often go hand-in-hand and create a dangerous cycle,\" said lead study author Jamie P. Dwyer, M.D., a professor of medicine in the division of nephrology and hypertension at University of Utah Health in Salt Lake City. \"High blood pressure can worsen kidney function and declining kidney function can further elevate blood pressure, and these outcomes can be life-altering for patients.\" Researchers designed the clinical trial to determine whether baxdrostat could safely and effectively reduce blood pressure when added to existing treatments. The study focused on people with chronic kidney disease (serious enough that they are likely to develop kidney failure or require a transplant during their lifetime ) who also had uncontrolled high blood pressure. Despite receiving treatment with either an angiotensin-converting enzyme (ACE) inhibitor or an angiotensin receptor blocker (ARB), participants continued to have elevated blood pressure. Both types of medication target a hormonal system that helps regulate blood pressure and fluid balance throughout the body. At the start of the trial, participants had an average systolic (top number) blood pressure of 151 mm Hg, even though they were already receiving medication. Laboratory tests also revealed considerable impairment of kidney function. One important measurement was the amount of albumin, a protein normally found in the blood, leaking into the urine. Healthy kidneys generally prevent large amounts of albumin from escaping into the urine. Participants had an average level of 714 mg/gm of creatinine, far above the threshold of 30, at which elevated urine albumin may indicate chronic kidney disease. Blood tests were also used to determine the estimated glomerular filtration rate (eGFR, a key indicator of kidney function), which measures how efficiently the kidneys filter waste from the blood. The average value among participants was 44 mL/min/1.73 m². Values that consistently remain below 60 suggest chronic kidney disease. Of the 195 people initially enrolled in the study, 192 were randomly assigned to receive low-dose (0.5 mg-1 mg) or high-dose baxdrostat (2 mg-4 mg) or a placebo alongside their usual treatment. Three participants left the study early because of adverse events, personal decisions, or other reasons. After 26 weeks of treatment, researchers reported the following results: Beyond lowering blood pressure, baxdrostat appeared to offer another potentially important benefit. In an exploratory analysis, researchers examined changes in the amount of albumin escaping into participants' urine. Elevated urine albumin is an important predictor of both cardiovascular disease and worsening kidney disease. Urine albumin levels were 55% lower among participants treated with baxdrostat than among those receiving a placebo. The magnitude of this reduction was similar to that achieved with existing medications known to slow the progression of kidney disease. Although the findings are encouraging, the study did not establish whether baxdrostat can prevent kidney failure or slow the long-term decline in kidney function. Larger clinical trials are investigating whether the improvement in urine albumin translates into lasting protection for the kidneys. \"The reduction in urine albumin gives us hope that baxdrostat may also help delay kidney damage. This potential is now being tested in two large Phase 3 trials to determine if baxdrostat delays the progression of kidney disease,\" said Dwyer. A Potential New Class of Kidney-Protecting Blood Pressure Drugs \"These new findings are reassuring that this new class of antihypertensive medications are likely to have both kidney- and cardio-protective benefits and to be safe and effective for broad patient populations,\" said Jordana B. Cohen, M.D., M.S.C.E., immediate past chair of the American Heart Association's Hypertension and Kidney Cardiovascular Science Committee. \"Patients with chronic kidney disease were historically often excluded from drug studies. It is particularly reassuring to know that patients with chronic kidney disease, who have very high rates of hypertension and elevated renin-angiotensin aldosterone activity, were represented in their own study, tolerated the medication well, and had both blood pressure and albuminuric benefits. This medication class could be a game changer in the management of hypertension in this patient group.\" Cohen was not involved in the research. She serves as deputy director and associate professor of medicine and epidemiology at the University of Pennsylvania's Perelman School of Medicine. Baxdrostat belongs to an emerging class of medications that suppress the production of aldosterone. Researchers are exploring whether these drugs could provide new treatment options for several closely connected conditions, including high blood pressure, chronic kidney disease, and heart failure. At the time of the study report, baxdrostat had not been approved for any use by the U.S. Food and Drug Administration. Materials provided by American Heart Association . Note: Content may be edited for style and length. Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
+   "doi": [
+    "10.1681/ASN.0000000849"
+   ],
+   "journal_ref": "Journal Reference : Jamie P. Dwyer, Noha Maklad, Ola Vedin, John Monyak, Robin Myte, Glenn M. Chertow, Hiddo J.L. Heerspink, Dustin J. Little. Efficacy and Safety of Baxdrostat in Participants with CKD and Uncontrolled Hypertension . Journal of the American Society of Nephrology , 2026; 37 (2): 299 DOI: 10.1681/ASN.0000000849",
+   "facts": [
+    "At the start of the trial, participants had an average systolic (top number) blood pressure of 151 mm Hg, even though they were already receiving medication.",
+    "Participants had an average level of 714 mg/gm of creatinine, far above the threshold of 30, at which elevated urine albumin may indicate chronic kidney disease.",
+    "The average value among participants was 44 mL/min/1.73 m².",
+    "Values that consistently remain below 60 suggest chronic kidney disease.",
+    "Of the 195 people initially enrolled in the study, 192 were randomly assigned to receive low-dose (0.5 mg-1 mg) or high-dose baxdrostat (2 mg-4 mg) or a placebo alongside their usual treatment.",
+    "After 26 weeks of treatment, researchers reported the following results: Beyond lowering blood pressure, baxdrostat appeared to offer another potentially important benefit.",
+    "Urine albumin levels were 55% lower among participants treated with baxdrostat than among those receiving a placebo.",
+    "This potential is now being tested in two large Phase 3 trials to determine if baxdrostat delays the progression of kidney disease,\" said Dwyer.",
+    "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
+   ],
+   "sample": [
+    "195 people"
+   ]
+  },
+  {
+   "title": "New drug burns fat even on a diet packed with fat and sugar",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261130230713.htm",
+   "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more efficiently. The discovery could lead to new treatments for obesity, fatty liver disease, and related metabolic conditions.",
+   "date": "2026-12-01",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-02",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261130230713.htm"
+   ],
+   "format": "SCALE",
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 6,
+   "why": [
+    "형식 SCALE",
+    "생활소재: diet, mice"
+   ],
+   "text": "An experimental drug that changes how magnesium moves through cells could offer an entirely different approach to fighting obesity. In laboratory experiments, the compound helped mice stay lean despite consuming a diet packed with fat and sugar, while also protecting their livers from harmful metabolic changes. Developed by researchers at The University of Texas Health Science Center at San Antonio (UT Health San Antonio), the drug targets a surprisingly important mechanism inside mitochondria, the tiny structures responsible for producing much of the energy our bodies need to function. \"When we give this drug to the mice for a short time, they start losing weight. They all become slim,\" said Madesh Muniswamy, PhD, professor of medicine in the health science center's Joe R. and Teresa Lozano Long School of Medicine. The original findings were published online on February 27, 2023, in the journal Cell Reports , with contributions from researchers at the University of Pennsylvania and Cornell University. Muniswamy, director of the Center for Mitochondrial Medicine at UT Health San Antonio, served as the study's senior author. Subsequent research, including a study published in September 2026, has provided fresh insights into the molecular machinery behind this unusual approach to regulating metabolism. The discovery grew out of an investigation into how magnesium influences the way cells produce and use energy. Magnesium is one of the most abundant mineral elements in the human body, ranking fourth after calcium, potassium, and sodium. It supports hundreds of biological processes, including blood sugar regulation, blood pressure control, muscle and nerve function, and the development of strong bones. It is also essential for the proper functioning of adenosine triphosphate, or ATP, the molecule that supplies energy for countless cellular activities. However, the researchers uncovered an unexpected relationship between magnesium and energy metabolism. When excessive amounts of magnesium accumulate inside mitochondria, they can suppress certain metabolic processes, making these cellular power plants less effective at utilizing fuel. \"It puts the brake on, it just slows down,\" said co-lead author Travis R. Madaris, who was a doctoral student in the Muniswamy laboratory at UT Health San Antonio at the time of the study. The team focused on a gene called MRS2, which produces a protein that forms a channel through which magnesium can enter mitochondria. By deleting this gene in mice, the researchers reduced mitochondrial magnesium uptake and improved the animals' ability to metabolize sugars and fats. The results were striking. Despite prolonged exposure to an unhealthy Western diet, the genetically modified mice remained leaner and showed substantially less fat accumulation in their livers. Examination of their liver and adipose (fat) tissues revealed protection against several harmful metabolic changes associated with obesity and fatty liver disease, a condition closely linked to poor diet and type 2 diabetes. The researchers also discovered changes in the way the animals' fat tissue behaved. White fat, the predominant form of body fat, primarily stores excess energy. Brown fat, by contrast, contains large numbers of mitochondria and specializes in burning energy to produce heat. Under certain conditions, white fat cells can acquire some of the characteristics of brown fat, becoming what scientists call beige fat. This process, known as fat browning or beiging, can increase energy expenditure. Mice lacking MRS2 showed pronounced browning of white fat tissue, along with increased activity in biological pathways involved in breaking down sugars and fatty acids. The findings suggested that restricting magnesium entry into mitochondria could shift the body's metabolism away from energy storage and toward greater energy utilization. Rather than relying on genetic modification, the scientists wanted to determine whether a drug could reproduce these beneficial effects. They developed a small-molecule compound called CPACC, which inhibits the MRS2 channel and limits the movement of magnesium into mitochondria. In laboratory experiments, CPACC produced several of the same metabolic benefits observed in mice lacking the MRS2 gene. The compound reduced the size of fat droplets in liver cells, increased aspects of mitochondrial activity, and promoted the conversion of white fat toward energy-burning beige fat. In one experiment, mice that had already consumed a high-fat diet for several months received CPACC over a six-week period. The treated animals experienced significantly less weight gain than untreated mice and showed lower levels of a blood marker associated with liver injury. The experimental drug offered protection against some of the consequences of prolonged exposure to a calorie-rich Western diet, a dietary pattern associated with obesity, type 2 diabetes, and cardiovascular disease. \"Lowering the mitochondrial magnesium mitigated the adverse effects of prolonged dietary stress,\" said co-lead author Manigandan Venkatesan, PhD, who was a postdoctoral fellow in the Muniswamy lab. Other collaborators included Joseph A. Baur, PhD, of the University of Pennsylvania and Justin J. Wilson, PhD, of Cornell University. \"We came up with the small molecule, and Justin synthesized it,\" Madaris said. UT Health San Antonio filed a patent application covering the experimental compound. Scientists have continued to investigate how MRS2 controls the movement of magnesium into mitochondria and how this process affects cellular metabolism. Two studies published online in late 2024 in Nature Structural & Molecular Biology examined the detailed molecular architecture of MRS2 using cryo-electron microscopy, a technique that allows researchers to visualize biological structures at extremely high resolution. These investigations revealed important features of the channel's structure and regulation, providing researchers with a clearer understanding of the molecular machinery that controls magnesium transport. A particularly relevant advance came in September 2026, when members of the original research team published another study in Cell Reports identifying a protein called prohibitin 1, or PHB1, as an important regulator of MRS2. The researchers discovered that PHB1 interacts with MRS2 and increases its activity, helping magnesium enter mitochondria. When the scientists genetically removed PHB1 from liver cells in mice, mitochondrial magnesium uptake declined, and cellular energy metabolism improved. The discovery adds another layer to the emerging picture of how magnesium influences metabolism. It also identifies an additional molecular mechanism that researchers could investigate as they explore potential treatments for metabolic diseases. However, the follow-up research does not establish that CPACC is safe or effective as a weight loss treatment in humans. Although the findings suggest that reducing magnesium uptake into mitochondria can have metabolic benefits under certain experimental conditions, they do not mean that people should consume less magnesium. There is an important distinction between the amount of magnesium in the body and the amount that enters specific structures within cells. The experimental drug targets a particular cellular transport mechanism rather than restricting magnesium intake through food or supplements. In fact, inadequate magnesium intake can interfere with normal muscle and nerve function, blood sugar regulation, cardiovascular health, and energy production. The potential therapeutic opportunity lies in controlling where magnesium goes within cells, not simply reducing the body's supply of this essential mineral. Could Targeting Magnesium Help Prevent Obesity and Liver Disease? The implications of the research could extend well beyond weight loss. Excess fat accumulation in the liver can lead to metabolic dysfunction-associated steatotic liv",
+   "doi": [
+    "10.1016/j.celrep.2023.112155",
+    "10.1016/j.celrep.2026.117873",
+    "10.1038/s41594-024-01420-5"
+   ],
+   "journal_ref": "Journal References : Travis R. Madaris, Manigandan Venkatesan, Soumya Maity, Miriam C. Stein, Neelanjan Vishnu, Mridula K. Venkateswaran, James G. Davis, Karthik Ramachandran, Sukanthathulse Uthayabalan, Cristel Allen, Ayodeji Osidele, Kristen Stanley, Nicholas P. Bigham, Terry M. Bakewell, Melanie Narkunan, Amy Le, Varsha Karanam, Kang Li, Aum Mhapankar, Luke Norton, Jean Ross, M. Imran Aslam, W.",
+   "facts": [
+    "The original findings were published online on February 27, 2023, in the journal Cell Reports , with contributions from researchers at the University of Pennsylvania and Cornell University.",
+    "Subsequent research, including a study published in September 2026, has provided fresh insights into the molecular machinery behind this unusual approach to regulating metabolism.",
+    "The team focused on a gene called MRS2, which produces a protein that forms a channel through which magnesium can enter mitochondria.",
+    "Examination of their liver and adipose (fat) tissues revealed protection against several harmful metabolic changes associated with obesity and fatty liver disease, a condition closely linked to poor diet and type 2 diabetes.",
+    "Mice lacking MRS2 showed pronounced browning of white fat tissue, along with increased activity in biological pathways involved in breaking down sugars and fatty acids.",
+    "They developed a small-molecule compound called CPACC, which inhibits the MRS2 channel and limits the movement of magnesium into mitochondria.",
+    "In laboratory experiments, CPACC produced several of the same metabolic benefits observed in mice lacking the MRS2 gene.",
+    "The experimental drug offered protection against some of the consequences of prolonged exposure to a calorie-rich Western diet, a dietary pattern associated with obesity, type 2 diabetes, and cardiovascular disease.",
+    "Scientists have continued to investigate how MRS2 controls the movement of magnesium into mitochondria and how this process affects cellular metabolism.",
+    "Two studies published online in late 2024 in Nature Structural & Molecular Biology examined the detailed molecular architecture of MRS2 using cryo-electron microscopy, a technique that allows researchers to visualize biological structures at extremely high resolution."
+   ],
+   "sample": []
+  },
+  {
+   "title": "Why some keto diets fuel inflammation instead of fighting it",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128193110.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261128193110.htm",
+   "summary": "Not all ketogenic diets affect the body in the same way. Researchers discovered that certain saturated fats can trigger inflammation, while other types of fat tend to suppress it. The findings could resolve a longstanding mystery surrounding the conflicting health benefits and risks of ketogenic diets.",
+   "date": "2026-12-01",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-02",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261128193110.htm"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 SCALE",
+    "훅: mystery",
+    "생활소재: diet"
+   ],
+   "text": "A ketogenic diet rich in long-chain saturated fatty acids may promote inflammation rather than reduce it, according to new research from the University of Cincinnati Cancer Center. The study, led by Cancer Center Director David Gius, MD, PhD, was published Nov. 13 in the journal Science Advances . The ketogenic diet involves consuming large amounts of fat while restricting carbohydrates to induce ketosis, a metabolic state in which the body relies on fat and ketones for energy instead of glucose. Although numerous studies have documented the diet's anti-inflammatory properties, others have linked it to increased inflammation and potentially harmful effects. Gius and his colleagues have uncovered a possible explanation for these conflicting findings. \"We followed the research data while studying a different aspect of ketogenic diets and found something unexpected,\" said Gius, who also serves as a professor in the Department of Radiation Oncology in UC's College of Medicine and is a UC Health physician. \"Our previous studies have found that all ketogenic diets are not the same, with different fats causing different metabolic changes.\" To investigate how different fats influence the body's response, the researchers fed mice ketogenic diets containing various types of fatty acids. They also examined the effects of individual fatty acids in tissue culture experiments. \"We found that long-chain saturated fatty acids seem to favor an inflammatory immune response, whereas unsaturated and medium-chain fatty acids tend to favor anti-inflammatory characteristics.\" The researchers traced the increase in inflammation to stress signals originating in mitochondria, the structures responsible for producing much of the energy cells need to function. These signals lead to the activation of immune cells, promoting an inflammatory response. Together with the team's earlier findings published in Science Advances (2024) and Cell Reports (2025), the results suggest that achieving the intended health benefits of a ketogenic diet may require consideration of several factors, including the types and dietary sources of fat consumed. Gius noted that ketogenic diets could potentially change the environment surrounding tumors in ways that make cancer immunotherapy more effective. A clinical trial investigating this possibility is currently underway at UT Health San Antonio, where Gius originally began the research. The trial is also expected to open soon at the University of Cincinnati Cancer Center. Materials provided by University of Cincinnati . Note: Content may be edited for style and length. Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
+   "doi": [
+    "10.1126/sciadv.aeg5542"
+   ],
+   "journal_ref": "Journal Reference : Sung-Jen Wei, Joseph Schell, Maiko Sezaki, Agne Baseviciene, Wei Qian, Wan Hsi Chen, Rolando Trevino, Prethish Sreenivas, Estrella Sandra Chocron, Haiyan Jiang, Felix F. Dong, Jenny Chang, Alia Nazarullah, Gang Huang, Erin Munkácsy, Nobuo Horikoshi, David Gius. Ketogenic diets induce proinflammatory macrophage accumulation through long-chain saturated fatty acids driving cGAS-S",
+   "facts": [
+    "The study, led by Cancer Center Director David Gius, MD, PhD, was published Nov. 13 in the journal Science Advances .",
+    "Together with the team's earlier findings published in Science Advances (2024) and Cell Reports (2025), the results suggest that achieving the intended health benefits of a ketogenic diet may require consideration of several factors, including the types and dietary sources of fat consumed.",
+    "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
+   ],
+   "sample": []
+  },
+  {
+   "title": "This popular fermented food could help flush nanoplastics from your body",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261202040834.htm",
+   "summary": "A beneficial bacterium isolated from kimchi may offer an unexpected way to help the body eliminate nanoplastics. The bacterium demonstrated a remarkable ability to capture tiny plastic particles, even under conditions resembling the human intestine. Mice given the probiotic excreted more than twice as many nanoplastics as untreated mice.",
+   "date": "2026-12-03",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-03",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261202040834.htm"
+   ],
+   "format": "SCALE",
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 6,
+   "why": [
+    "형식 SCALE",
+    "훅: unexpected",
+    "생활소재: mice"
+   ],
+   "text": "A beneficial bacterium found in kimchi, a traditional Korean fermented food, may offer a surprising way to help the body eliminate tiny plastic particles. Researchers discovered that the bacterium can capture nanoplastics in the intestine, potentially allowing them to pass through the digestive system rather than accumulate inside the body. The discovery was announced by the World Institute of Kimchi (WiKim), a government-funded research institute operating under South Korea's Ministry of Science and ICT. The findings point to an unexpected potential health benefit of microorganisms found in fermented foods and open a promising new avenue for addressing plastic pollution as a human health concern. As larger pieces of plastic break down, they release increasingly smaller fragments into the environment. Among the smallest of these are nanoplastics, which measure less than 1 micrometer (μm; one-thousandth of a millimeter). These particles are far too small to see with the naked eye and can enter the human body through contaminated food and drinking water. Their exceptionally small size makes nanoplastics particularly concerning. Some particles may be capable of passing through the intestinal barrier, a protective layer that regulates which substances enter the bloodstream. Once inside the body, nanoplastics may reach and accumulate in organs such as the brain and kidneys. Although researchers are increasingly investigating the potential health consequences of exposure to these particles, biological methods for limiting their accumulation in the digestive tract remain largely unexplored. A research team led by Drs. Se Hee Lee and Tae Woong Whon at WiKim investigated whether a strain of lactic acid bacteria isolated from kimchi, Leuconostoc mesenteroides CBA3656, could capture polystyrene nanoplastics (PS-NPs). Lactic acid bacteria are microorganisms that convert sugars into lactic acid during fermentation. They play an important role in producing foods such as kimchi, yogurt, and sauerkraut, contributing to their distinctive flavors and preservation. The researchers focused on a process known as adsorption, in which particles or molecules attach to the surface of another substance. Unlike absorption, which involves substances entering a material, adsorption involves binding to its exterior. In this case, the scientists wanted to determine whether bacterial surfaces could effectively capture tiny plastic particles. In conventional laboratory tests, the kimchi bacterium captured 87% of the nanoplastics. A reference bacterial strain, Latilactobacillus sakei CBA3608, performed nearly as well, achieving an adsorption rate of 85%. However, when the researchers recreated conditions resembling those inside the human intestine, the two strains behaved dramatically differently. The reference strain's ability to bind nanoplastics dropped to just 3%, while the kimchi bacterium retained a substantial binding rate of 57%. This striking difference suggests that CBA3656 can continue capturing nanoplastics even under the more challenging conditions found within the digestive system. The researchers next investigated whether the bacterium's ability to capture plastic particles could translate into increased elimination from the body. For these experiments, the team used germ-free mice, which are raised under specially controlled conditions without microorganisms. These animals allow scientists to investigate the effects of individual bacterial strains without interference from an existing gut microbiome. Both male and female mice given the CBA3656 strain had more than twice the amount of nanoplastics detected in their feces compared with mice that did not receive the probiotic. The findings suggest that the bacterium may function as a biological trap within the intestine, binding to plastic particles and helping carry them out of the body through normal bowel movements. Importantly, the experiments demonstrated the effects of a specific bacterial strain in mice. Further research is needed to determine whether similar benefits occur in humans, whether the bacterium can reduce plastic accumulation in organs, and whether consuming kimchi itself could produce comparable effects. The discovery expands our understanding of what microorganisms from fermented foods may be capable of doing. Beyond their familiar role in food fermentation, certain lactic acid bacteria may also interact with tiny environmental contaminants, potentially influencing how they move through the digestive system. The research offers fresh insight into biological processes that could help limit nanoplastic accumulation in the gastrointestinal tract. It also raises the possibility of developing specialized probiotics designed to capture and promote the elimination of environmental pollutants. \"Plastic pollution is increasingly recognized not only as an environmental issue but also as a public health concern,\" said Dr. Sehee Lee, the lead researcher of the study. \"Our findings suggest that microorganisms derived from traditional fermented foods could represent a new biological approach to address this emerging challenge. We will continue to expand the scientific value of kimchi microbial resources to contribute to public health and environmental solutions.\" The findings were published in Bioresource Technology , an international scientific journal ranked No. 1 in the field of agricultural engineering. Materials provided by National Research Council of Science & Technology . Note: Content may be edited for style and length. Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
+   "doi": [
+    "10.1016/j.biortech.2026.134234"
+   ],
+   "journal_ref": "Journal Reference : Jisu Lee, Min Ji Lee, Mi-Ja Jung, Yeon Bee Kim, Yujin Kim, Jeong Ui Yun, Sohee Nam, Young Joon Oh, Tae Woong Whon, Se Hee Lee. Efficient biosorption of nanoplastics by food-derived lactic acid bacterium . Bioresource Technology , 2026; 447: 134234 DOI: 10.1016/j.biortech.2026.134234",
+   "facts": [
+    "Among the smallest of these are nanoplastics, which measure less than 1 micrometer (μm; one-thousandth of a millimeter).",
+    "Se Hee Lee and Tae Woong Whon at WiKim investigated whether a strain of lactic acid bacteria isolated from kimchi, Leuconostoc mesenteroides CBA3656, could capture polystyrene nanoplastics (PS-NPs).",
+    "In conventional laboratory tests, the kimchi bacterium captured 87% of the nanoplastics.",
+    "A reference bacterial strain, Latilactobacillus sakei CBA3608, performed nearly as well, achieving an adsorption rate of 85%.",
+    "The reference strain's ability to bind nanoplastics dropped to just 3%, while the kimchi bacterium retained a substantial binding rate of 57%.",
+    "This striking difference suggests that CBA3656 can continue capturing nanoplastics even under the more challenging conditions found within the digestive system.",
+    "Both male and female mice given the CBA3656 strain had more than twice the amount of nanoplastics detected in their feces compared with mice that did not receive the probiotic.",
+    "We will continue to expand the scientific value of kimchi microbial resources to contribute to public health and environmental solutions.\" The findings were published in Bioresource Technology , an international scientific journal ranked No. 1 in the field of agricultural engineering.",
+    "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
+   ],
+   "sample": []
+  },
+  {
+   "title": "This tiny Italian village may hold the secrets to living to 100",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261129061056.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261129061056.htm",
+   "summary": "A picturesque Sardinian village could be home to one of the longest-lived female populations on Earth. Researchers estimate that 13.8% of women in Bolotana who reach age 70 will live to 100, compared with just 3.6% in the United States. Extensive historical records provide strong evidence of the community’s exceptional longevity.",
+   "date": "2026-12-03",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-03",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261129061056.htm"
+   ],
+   "format": "PRESS",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 PRESS",
+    "훅: secret"
+   ],
+   "text": "A small mountain village dotted with terracotta rooftops on the Italian island of Sardinia could help scientists unravel one of the most intriguing mysteries of human aging: why some people live exceptionally long lives. New research co-authored by S. Jay Olshansky, professor emeritus of epidemiology at the University of Illinois Chicago School of Public Health, has identified an extraordinary pattern of longevity in the village of Bolotana. Women who reach age 70 in this community are significantly more likely to celebrate their 100th birthday than women in the United States. The findings suggest that Bolotana could qualify as a newly recognized \"blue zone,\" a region where people live unusually long lives. The study, published in the journal Frontiers in Aging , analyzed demographic records from the village, which has approximately 2,300 residents. The results revealed unusually high survival rates among older adults, with women showing particularly remarkable longevity. An estimated 13.8% of Bolotana women who reach age 70 will survive to 100, compared with about 3.5% in Italy overall and 3.6% in the United States. \"What makes Bolotana extraordinary is that it has an incredible historical record that allows us to definitively evaluate ages at birth and death,\" Olshansky said. \"The municipal and baptismal records date back centuries and allowed us to independently verify ages.\" The research brought together an international team of scientists and received support from National Geographic. The idea of blue zones emerged from research into communities whose inhabitants consistently live longer than people in neighboring regions. Other scientifically recognized examples include Okinawa in Japan and the Nicoya Peninsula in Costa Rica. Bolotana initially caught researchers' attention because of its unusually large number of centenarians, or people who have reached the age of 100. In 2024, six residents were at least 100 years old. Relative to the village's population, researchers estimated that centenarians were approximately 11 times as prevalent as in the United States. To determine whether Bolotana qualifies as a blue zone, the researchers focused on two important indicators of longevity: how many additional years people can expect to live after turning 70 and their probability of surviving from age 70 to 100. The scientists reconstructed residents' life histories spanning more than a century by examining government documents and church archives. They cross-referenced birth, baptismal, and death records to confirm that reported ages were accurate. \"Every single person that has made it past 100, we can validate,\" Olshansky said. \"There is no ambiguity.\" Among the 3,060 individuals born in Bolotana between 1900 and 1925, researchers identified 38 who lived to at least 100. Sardinia has long attracted the attention of scientists investigating human longevity. More than two decades ago, researchers identified the island's original blue zone, which became known for its exceptionally long-lived men. Bolotana, however, stands out for a different reason: the remarkable lifespans of its female residents. Women in Bolotana who reached their 70th birthday were expected to live for nearly another 21 years. When researchers compared the village with international longevity benchmarks, its women ranked behind only Hong Kong in both remaining life expectancy at age 70 and the likelihood of reaching 100. \"Females almost always live longer than males anywhere in the world, but in Sardinia that wasn't the case. It's one of the things that made it so unusual,\" Olshansky said. \"We think this is the longest-lived female population in the world, or close to it.\" The strength of the historical evidence is especially significant given recent criticism of extreme longevity claims. Some critics have suggested that unusually high numbers of centenarians may result from errors in historical documentation. In Bolotana, however, the availability of extensive civil and religious archives enabled scientists to confirm residents' ages using several independent sources. Could Diet, Exercise, and Social Connections Explain the Longevity? Although the research establishes that Bolotana has an exceptional pattern of longevity, it does not reveal what is responsible. Nevertheless, several aspects of everyday life in the village provide promising avenues for future investigation, according to Olshansky. Bolotana's steep streets and mountainous terrain make walking a regular part of daily life. Much of the food consumed by residents is produced locally, including olive oil, which is rich in healthy fats. Family members frequently live near one another, and social isolation appears to be uncommon. \"You've got this close-knit community where people take care of each other,\" Olshansky said. \"Movement is largely done by walking, not by driving.\" Scientists suspect that Bolotana's extraordinary longevity may result from a combination of factors rather than any single habit or characteristic. These could include dietary patterns, regular physical activity, strong family support, meaningful social relationships, and genetic influences. For Olshansky, understanding what makes Bolotana exceptional could ultimately have implications for people far beyond the mountains of Sardinia. \"If we can identify the characteristics behind this longevity and help people adopt them, the rest of the world can benefit from understanding the values practiced by these communities.\" Materials provided by University of Illinois Chicago . Original written by Tess Joosse. Note: Content may be edited for style and length. Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
+   "doi": [
+    "10.3389/fragi.2026.1951042"
+   ],
+   "journal_ref": "Journal Reference : Giovanni Mario Pes, Steven N. Austad, Dan Buettner, Salvatore Pedde, Vittorio Romerio, Hiram Beltrán-Sánchez, S. Jay Olshansky. A new blue zone? exceptional late-life survival in Bolotana, Sardinia . Frontiers in Aging , 2026; 7 DOI: 10.3389/fragi.2026.1951042",
+   "facts": [
+    "Women who reach age 70 in this community are significantly more likely to celebrate their 100th birthday than women in the United States.",
+    "The study, published in the journal Frontiers in Aging , analyzed demographic records from the village, which has approximately 2,300 residents.",
+    "An estimated 13.8% of Bolotana women who reach age 70 will survive to 100, compared with about 3.5% in Italy overall and 3.6% in the United States.",
+    "Bolotana initially caught researchers' attention because of its unusually large number of centenarians, or people who have reached the age of 100.",
+    "In 2024, six residents were at least 100 years old.",
+    "Relative to the village's population, researchers estimated that centenarians were approximately 11 times as prevalent as in the United States.",
+    "To determine whether Bolotana qualifies as a blue zone, the researchers focused on two important indicators of longevity: how many additional years people can expect to live after turning 70 and their probability of surviving from age 70 to 100.",
+    "\"Every single person that has made it past 100, we can validate,\" Olshansky said.",
+    "\"There is no ambiguity.\" Among the 3,060 individuals born in Bolotana between 1900 and 1925, researchers identified 38 who lived to at least 100.",
+    "Women in Bolotana who reached their 70th birthday were expected to live for nearly another 21 years."
+   ],
+   "sample": [
+    "3,060 individuals"
+   ]
+  },
+  {
+   "title": "Ultra-processed foods may change your brain in just two weeks",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128193123.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261128193123.htm",
+   "summary": "Just two weeks of eating ultraprocessed foods may alter how young adults’ brains respond to rewarding foods. Researchers found changes in a brain region involved in reward and self-control among participants aged 18 to 21, who also ate more even when they weren't hungry. These effects were not observed in slightly older adults, despite the brain continuing to mature well into the 20s.",
+   "date": "2026-12-02",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-03",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261128193123.htm"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 SCALE",
+    "생활소재: brain"
+   ],
+   "text": "Eating a diet rich in ultra-processed foods for just two weeks may change how the developing brain responds to food, according to new research from Virginia Tech. The findings suggest that younger adults may be especially sensitive to foods produced through industrial processing or made with ingredients rarely found in home kitchens. Researchers discovered that adults ages 18 to 21 responded differently to an ultra-processed milkshake after following a diet high in ultra-processed foods. Surprisingly, no significant changes were detected in adults ages 22 to 25. The findings, published in the journal Obesity , build on earlier results from the same experiment. That research revealed that younger participants consumed more calories after eating an ultra-processed diet, even when they were already full. \"Among the younger participants, consuming a diet high in ultra-processed foods for just two weeks was associated with decreased brain response to a rewarding food -- a milkshake -- in the orbitofrontal cortex,\" said Emma Leslie, the study's first author. The orbitofrontal cortex helps the brain evaluate rewards, assign value to food, and make decisions. It is also among the last brain regions to reach full maturity, typically doing so in the mid- to late 20s. Leslie carried out the research as a Virginia Tech graduate student under neuroscientist Alex DiFeliceantonio at the university's Fralin Biomedical Research Institute at VTC. When younger participants followed a diet completely free of ultra-processed foods, activity in this brain region increased in response to the milkshake. Participants in the older age group experienced no significant changes following either diet. The research team enrolled 22 adults between the ages of 18 and 25, including seven participants who were 21 or younger. Each participant followed two different diets for two weeks apiece in a randomly assigned order, with a four-week break between the dietary periods. Ultra-processed foods accounted for 81 percent of the calories in one diet, while the other contained no ultra-processed foods at all. Importantly, the researchers carefully matched the nutritional composition of both diets. Carbohydrates supplied 50 percent of the calories, fat provided 35 percent, and protein accounted for the remaining 15 percent. Both diets also contained equivalent amounts of fiber, added sugars, saturated fat, and sodium, along with comparable energy density and overall nutritional quality. Calorie intake was tailored to each participant to maintain a stable body weight. The experiment was a collaborative effort between DiFeliceantonio, an associate professor at the Fralin Biomedical Research Institute, and Brenda Davy, a professor in Virginia Tech's Department of Human Nutrition, Foods, and Exercise. DiFeliceantonio, who serves as interim co-director of the institute's Center for Health Behaviors Research, studies the biological mechanisms that influence food choices. Davy is a registered dietitian whose research focuses on how nutrition and physical activity can help prevent and treat obesity, type 2 diabetes, and related health conditions. Using data from the same feeding experiment, the researchers investigated two separate questions: whether ultra-processed foods influenced how much participants ate and whether they altered the brain's response to food. Their earlier study found that adults ages 18 to 21 consumed more calories following the ultra-processed diet, even in the absence of hunger. Researchers did not observe the same behavior among adults ages 22 to 25. To investigate potential changes in brain function, the team performed functional MRI scans before and after each two-week dietary intervention. While participants were inside the scanner, a pump supplied either a highly processed milkshake or a tasteless liquid through a device resembling a drinking straw. The scientists initially expected that a diet rich in ultra-processed foods would change brain responses across the entire group. Instead, the significant effects emerged among the youngest participants. \"This was especially interesting given our previous findings showing that younger participants also consumed more calories at a buffet-style meal after the ultra-processed diet,\" Leslie said. \"Together, these findings raise interesting questions about whether certain developmental periods may be particularly sensitive to ultra-processed food exposure.\" Ultra-processed foods account for more than half of the diets of young adults in the United States. Their consumption has been linked to metabolic syndrome, poorer cardiovascular health, and several other health problems. Mounting concerns about these associations have prompted scientists to investigate what makes these foods potentially harmful. Federal officials are also working to establish a definition of ultra-processed foods. Over the past year, congressional hearings have explored issues surrounding food ingredients, labeling, and regulatory oversight. Adolescence and early adulthood represent particularly important stages of brain development. Neural regions responsible for evaluating rewards and making decisions are still maturing during these years, just as young people begin taking greater control over their own food choices. \"This study is important because you have this change in an area of the brain known to govern self-control and potentially put a stop to eating,\" DiFeliceantonio said. \"This is giving us insight into how ultra-processed foods are affecting the bodies and brains of younger people, who might be especially vulnerable to their effects. And that's important to know for things like dietary guidelines, doctor recommendations, and policy decisions.\" DiFeliceantonio and Davy hope to investigate more closely how ultra-processed foods influence brain function and eating behavior. However, the current study has several limitations. It involved a relatively small number of participants, and the findings concerning differences between age groups were exploratory. The researchers also found no association between changes in brain responses and changes in how much food participants consumed. \"The orbitofrontal cortex is still undergoing development in all of our participants, but the younger you are, the more rapid the development,\" DiFeliceantonio said. \"It's also an area of the brain that has been shown to be active in people who are dieting or who are trying to reduce their craving for high-calorie foods.\" Additional experiments could help scientists determine which characteristics of ultra-processed foods might explain the observed changes. \"The diets were matched on macronutrients, energy density, and micronutrients, so it's something other than nutrition that is leading to changes in the brain and behavior,\" DiFeliceantonio said. \"Could it be additives? Chemicals produced during the processing itself? It's an open question.\" Could Ultra-processed Foods Have an Even Greater Impact on Teenagers? The researchers plan to expand their investigations to include younger age groups. They want to determine whether people under 18 experience stronger effects and whether the brain becomes particularly sensitive to dietary changes during certain stages of development. \"In the U.S., adolescents have the poorest overall dietary quality and consume more ultra-processed foods than any other age group,\" Davy said. \"Dietary habits are established early in life and typically persist into adulthood. We hope to continue to study how highly processed foods affect young people's eating habits and health, which ultimately could impact dietary guidelines for this age group.\" Another important question is whether the observed changes in brain activity and eating habits disappear once people resume their usual diets or continue long after the dietary intervention ends. \"The intervention lasted only two weeks, so we don't know whether these changes persist over time or translate in",
+   "doi": [
+    "10.1002/oby.70341"
+   ],
+   "journal_ref": "Journal Reference : Emma H. Leslie, Maria L. M. Rego, Monica Ahrens, Wenjing Yu, Mary Elizabeth Baugh, Anastasia Groccia, Rhianna M. Sullivan, Han Lee, Ryann Kolb, Delbert L. Herald, Collin Gregg, Valisa E. Hedrick, Kevin P. Davy, Benjamin Katz, Brenda M. Davy, Alexandra G. DiFeliceantonio. Effects of Controlled Diets High in and Free of Ultraprocessed Food on the Brain of Emerging Adults . Obesit",
+   "facts": [
+    "Researchers discovered that adults ages 18 to 21 responded differently to an ultra-processed milkshake after following a diet high in ultra-processed foods.",
+    "Surprisingly, no significant changes were detected in adults ages 22 to 25.",
+    "It is also among the last brain regions to reach full maturity, typically doing so in the mid- to late 20s.",
+    "The research team enrolled 22 adults between the ages of 18 and 25, including seven participants who were 21 or younger.",
+    "Ultra-processed foods accounted for 81 percent of the calories in one diet, while the other contained no ultra-processed foods at all.",
+    "Carbohydrates supplied 50 percent of the calories, fat provided 35 percent, and protein accounted for the remaining 15 percent.",
+    "Davy is a registered dietitian whose research focuses on how nutrition and physical activity can help prevent and treat obesity, type 2 diabetes, and related health conditions.",
+    "Their earlier study found that adults ages 18 to 21 consumed more calories following the ultra-processed diet, even in the absence of hunger.",
+    "Researchers did not observe the same behavior among adults ages 22 to 25.",
+    "\"Together, these findings raise interesting questions about whether certain developmental periods may be particularly sensitive to ultra-processed food exposure.\" Ultra-processed foods account for more than half of the diets of young adults in the United States."
+   ],
+   "sample": [
+    "22 adults"
+   ]
+  },
+  {
+   "title": "Scientists discover a hidden backup power system inside the heart",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261201005907.htm",
+   "summary": "Researchers have discovered a hidden energy backup system that helps protect the heart from failure during periods of stress. The heart can simultaneously burn glucose and lactate, an unusual ability that keeps its energy supply flowing when it needs it most. A key molecule called MCT1 makes this possible by allowing lactate to fuel the heart’s cellular powerhouses.",
+   "date": "2026-12-05",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-06",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261201005907.htm"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 CUT",
+    "생활소재: stress"
+   ],
+   "text": "Researchers at University of Utah Health have discovered a hidden backup energy system that helps the heart continue beating under stressful conditions. The findings reveal how the heart makes use of an often overlooked fuel source and could pave the way for new treatments that help damaged heart muscle recover. As the hardest-working muscle in the body, the heart must maintain a continuous supply of energy regardless of the body's available fuel reserves. This intricate energy delivery system can become compromised in common but serious cardiovascular conditions such as heart failure. Researchers have long known that the heart possesses an unusual metabolic ability that helps it meet its relentless energy demands. It can use two carbohydrate fuels, glucose and lactate, simultaneously. In most human tissues, increasing the use of one of these fuels limits the ability to use the other. Heart muscle, however, operates differently. The researchers have now identified a distinctive feature of heart cells that explains how they accomplish this metabolic feat. Heart muscle can break down glucose in the cytosol (the main body of the cell) while using lactate to generate energy inside the mitochondria (the powerhouse of the cell). By carrying out these processes in separate cellular compartments, the heart can draw energy from both fuels at the same time. Although this ability is largely unnecessary under normal daily conditions, it becomes critical for protecting the heart from failure during periods of stress. \"This appears to be a critical backup system for heart function,\" says Gregory Ducker, PhD, assistant professor of biochemistry at University of Utah Health and senior author on a paper describing the results. \"In an emergency, we would really, really rely on this.\" At the center of this unusual energy system is a molecule known as MCT1. The researchers discovered that MCT1 transports lactate into the mitochondria, allowing the heart to process glucose and lactate in different parts of its cells. When genetic mutations interfere with MCT1, lactate can no longer enter the mitochondria effectively. This disruption throws the heart's energy metabolism out of balance and leads to heart failure under stressful conditions. The findings reveal a previously unrecognized requirement for lactate metabolism in supporting injured heart muscle. They also identify potential new therapeutic targets that could help restore energy production in failing hearts. \"Our findings help point to new areas in which we could target the heart muscle to benefit and repair itself by allowing it to use lactate better,\" Ducker says. \"That's the long-term goal: to help the heart muscle heal.\" Although lactate was historically regarded as little more than a metabolic waste product, scientists now recognize it as an important source of energy. The discovery of this previously unrecognized pathway for using lactate in heart muscle raises the possibility of developing treatments that improve the heart's access to this valuable fuel. Enhancing the heart's ability to generate energy from lactate could eventually offer new ways to support recovery from serious cardiovascular conditions, including heart failure and heart attacks. \"Rather than simply releasing lactate into the bloodstream as a waste product, we may be able to enhance the heart's ability to use it as a valuable source of energy,\" says Stavros Drakos, MD, PhD, professor of medicine at University of Utah Health and co-senior author of the study. \"By optimizing this process, we could potentially improve heart muscle function in patients suffering from heart failure or heart attacks.\" The study was published in Nature under the title \"MCT1-dependent mitochondrial lactate import sustains cardiac metabolism.\" This work was funded by the National Institutes of Health, including the National Heart, Lung, and Blood Institute (T32HL007576, R01HL135121, 1R01HL166513, K99HL168312, R01HL141353, R01HL165797), the National Institute of Diabetes and Digestive and Kidney Diseases (5T32DK091317), the National Cancer Institute (P30CA042014), and the National Institute of General Medical Sciences (3R35GM131854-04); the U.S. Department of Veterans Affairs (I01 CX002291 and I01BX006306-01), the American Heart Association (16SFRN29020000, 834544, 1019351), and the Burroughs Wellcome Fund. The content is solely the responsibility of the authors and does not necessarily represent the official views of the funders. Materials provided by University of Utah Health . Note: Content may be edited for style and length. Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
+   "doi": [
+    "10.1038/s41586-026-11182-3"
+   ],
+   "journal_ref": "Journal Reference : Ahmad A. Cluntun, Joseph R. Visker, Jesse N. Velasco-Silva, James Carrington, Luis Cedeño-Rosario, Giulia C. Napoli, Ji Eon Kim, Thirupura S. Shankar, Marisa J. Brothwell, Rana Hamouche, Álvaro J. Narbona-Pérez, Jing Ling, Ashish G. Toshniwal, Hayden K. Low, Corey N. Cunningham, David R. Eberhardt, Jing Li, Claire E. Stanley, Queren A. Alcantara, Tarun Yadav, Ryan L. Maves, Woj",
+   "facts": [
+    "\"In an emergency, we would really, really rely on this.\" At the center of this unusual energy system is a molecule known as MCT1.",
+    "The researchers discovered that MCT1 transports lactate into the mitochondria, allowing the heart to process glucose and lactate in different parts of its cells.",
+    "When genetic mutations interfere with MCT1, lactate can no longer enter the mitochondria effectively.",
+    "Department of Veterans Affairs (I01 CX002291 and I01BX006306-01), the American Heart Association (16SFRN29020000, 834544, 1019351), and the Burroughs Wellcome Fund.",
+    "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
+   ],
+   "sample": []
+  },
+  {
+   "title": "Black hole collisions may obey a surprisingly simple law of nature",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261126063330.htm",
+   "summary": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the principle of maximizing entropy could predict the mass and spin of the resulting black hole with remarkable accuracy.",
+   "date": "2026-11-29",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-11-30",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261126063330.htm"
+   ],
+   "format": "PRESS",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 PRESS",
+    "훅: surpris"
+   ],
+   "text": "Black hole collisions are among the most violent events in the universe, yet the physics governing their outcome may be surprisingly simple. A team of researchers led by Penn State physicists has found that a fundamental principle of thermodynamics could offer a shortcut for predicting what happens when two black holes merge. The discovery may also reveal deeper insights into the nature of gravity and the physics underlying Einstein's equations. As two orbiting black holes gradually spiral toward each other, they eventually collide and combine into a single, larger black hole. The immense energy released during the merger distorts spacetime, generating ripples known as gravitational waves. Sensitive instruments on Earth can detect these waves even when the collision occurs billions of light-years away. Scientists analyze gravitational waves to predict the properties of the newly formed black hole, known as a remnant. Making accurate predictions, however, typically requires supercomputers to solve the extraordinarily complicated equations of Einstein's theory of general relativity. The new research suggests that a much simpler approach may be possible. The study was published in the journal Physical Review Letters , where it was selected as an \"editor's suggestion.\" \"The final black hole after a merger is ringing like a struck bell, and it radiates away more gravitational waves until it settles into a calm, stable state described by just two numbers -- its final mass and spin,\" said Monica Rincon-Ramirez, a postdoctoral scholar in physics in the Penn State Eberly College of Science and the first author of the paper. \"The question we asked is: Can we predict what that final state looks like using arguments from thermodynamics?\" An Unexpected Connection Between Black Holes and Thermodynamics Thermodynamics describes how energy, heat, entropy, and other physical quantities govern the collective behavior of systems made up of many interacting particles. Its principles help explain everything from the behavior of atmospheric gases and the operation of engines to what happens when we cook food. General relativity takes a very different approach. It explains gravity in terms of the curvature of spacetime and is essential for understanding many astronomical phenomena. For years, black holes were generally considered beyond the reach of thermodynamics. That understanding changed when Stephen Hawking demonstrated that black holes could emit radiation and lose energy. In a separate recent study from Penn State, researchers addressed a limitation in Hawking's formulation of black hole mechanics, extending its applicability to dynamic black holes that form, merge, and evaporate. \"The concepts and laws of thermodynamics apply to systems with many particles, like gases,\" said Nathan K. Johnson-McDaniel, a postdoctoral researcher at the University of Mississippi who earned a doctorate in physics at Penn State in 2011 and an author of the paper. \"Usually, we are interested in predicting the coarse-grained properties of these gases and not what every molecule is doing. Black holes, on the other hand, are described by the deterministic equations of general relativity and seemingly have no relationship with the gases. But starting in the 1970s, leading physicists found an interesting parallel between the properties of black holes and those of gases. We wanted to extend this analogy to binary black hole systems.\" The researchers found evidence that the outcome of a black hole merger may be governed by a familiar thermodynamic principle: the maximization of entropy. Entropy is often described as a measure of disorder, although more precisely, it reflects how many microscopic arrangements are consistent with a system's overall state. Because disordered states generally have far more possible arrangements than highly ordered ones, physical systems naturally tend toward states of higher entropy. The new findings suggest that after accounting for the energy and angular momentum carried away by gravitational waves, the final black hole appears to settle into a state that maximizes entropy. Angular momentum is a physical quantity that describes rotational motion. \"Entropy is essentially a measure of disorder, or more precisely, of how many ways something can be arranged,\" said Vaishak Prasad, a postdoctoral researcher in astronomy and astrophysics at Penn State and an author of the paper. \"A messy room has high entropy -- there are countless ways things can be strewn about. A perfectly tidy room has low entropy -- there are only a few arrangements that count as 'tidy.' Nature tends to drift toward high entropy states simply because there are more of them. Our results suggest that black hole mergers do something similar.\" Based on their findings, the physicists formulated what they call the \"maximum entropy conjecture for black hole mergers.\" The proposed principle closely resembles the thermodynamic rules that govern much more familiar physical systems. \"When two hot gases are brought into contact, one does not need to track every microscopic interaction of the molecules in the gases to determine the final state of the combined gas,\" said Eugenio Bianchi, professor of physics at Penn State and an author of the paper. \"Maximizing entropy, while accounting for other physical laws, predicts the outcome.\" The new conjecture proposes that a similar approach could predict the outcome of merging black holes without requiring scientists to solve every detail of the extraordinarily complex collision. To investigate this possibility, the researchers examined a series of hypothetical rotating black holes representing possible remnants. They analyzed how the changing mass and angular momentum of the merging black holes corresponded to these potential final states. Remarkably, the state with the highest entropy closely matched the outcome calculated independently using sophisticated numerical relativity simulations. \"The central finding emerged from studying how the merging black holes' evolving mass and angular momentum map onto those of a sequence of hypothetical rotating black hole remnants,\" Rincon-Ramirez said. \"Remarkably, we observe that the entropy of this sequence reaches a maximum at values strikingly close to the mass and angular momentum of the actual final remnant predicted independently by numerical relativity simulations. The agreement is within a few percent.\" Despite the extreme complexity of a black hole merger, the object that remains appears to \"forget\" nearly everything about the event that created it. Once the remnant settles into a stable state, its defining properties are its mass and spin. The researchers suggest that thermodynamics may provide a particularly natural way to understand these remaining properties. More broadly, their findings raise the possibility that entropy maximization could play a fundamental role in governing how black holes interact. \"We found that the most natural way to describe what it does remember can be explained using thermodynamic concepts,\" said B.S. Sathyaprakash, Elsbach Professor of Physics and professor of astronomy and astrophysics in the Penn State Eberly College of Science, the leader of the research team. \"This work explores a surprising possibility at the intersection of gravity, black hole physics and thermodynamics that goes beyond the established laws of black hole mechanics and thermodynamics and raises a potentially transformative question: Could entropy maximization be a fundamental organizing principle governing black hole interactions more generally?\" In addition to Rincon-Ramirez, Johnson-McDaniel, Prasad, Bianchi, and Sathyaprakash, the research team included Ish Gupta, a postdoctoral researcher at the University of California, Berkeley, who received his doctorate in physics from Penn State in 2025. The research was funded by the U.S. National Science Foundation. Materials provided by Penn State . Note: Content may ",
+   "doi": [
+    "10.1103/hvp6-ydbq"
+   ],
+   "journal_ref": "Journal Reference : Monica Rincon-Ramirez, Nathan K. Johnson-McDaniel, Eugenio Bianchi, Ish Gupta, Vaishak Prasad, B. S. Sathyaprakash. Maximum Entropy Conjecture for Black Hole Mergers . Physical Review Letters , 2026; 137 (2) DOI: 10.1103/hvp6-ydbq",
+   "facts": [
+    "Johnson-McDaniel, a postdoctoral researcher at the University of Mississippi who earned a doctorate in physics at Penn State in 2011 and an author of the paper.",
+    "But starting in the 1970s, leading physicists found an interesting parallel between the properties of black holes and those of gases.",
+    "The agreement is within a few percent.\" Despite the extreme complexity of a black hole merger, the object that remains appears to \"forget\" nearly everything about the event that created it.",
+    "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
+   ],
+   "sample": []
+  },
+  {
+   "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+   "key": "https://sciencedaily.com/releases/2026/11/261128014306.htm",
+   "summary": "Ancient melon seeds recovered from a medieval Chinese port reveal that melons grown centuries ago were likely far less sweet than modern varieties and originated in South Asia. Their jade-green flesh also hints at a remarkable connection between the evolution of crops and ancient Chinese artistic traditions.",
+   "date": "2026-11-30",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-11-30",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/11/261128014306.htm"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 CUT",
+    "훅: unexpected"
+   ],
+   "text": "With their abundance of seeds, melons have long symbolized fertility and prosperity in Chinese culture. Yet the story of how these familiar fruits spread across the ancient world and eventually reached modern dinner tables has remained surprisingly complicated. A new study published in Proceedings of the National Academy of Sciences sheds light on this enduring mystery. Researchers at Washington University in St. Louis analyzed ancient DNA extracted from melon seeds recovered at an archaeological site in southeastern China dating to the Song dynasty (circa 960-1279). The genetic evidence places these ancient melons within the East Asian ' agrestis ' lineage and suggests that their ancestors likely originated in South Asia. However, the possibility that melons were independently domesticated in China has not been ruled out. The analysis also revealed that these medieval fruits lacked the sweetness associated with modern dessert melons, pointing to a distinctive East Asian culinary tradition. Even more intriguing, the color of their flesh may have reflected the artistic tastes of the Song dynasty, when artisans frequently crafted ceramics in the shape of melons and decorated them with glazes resembling green jade. The researchers believe their findings offer a rare example of how human cultural preferences and the characteristics of domesticated crops may have influenced one another. They also demonstrate how ancient DNA can answer historical questions that cannot be resolved through archaeological artifacts or visible plant remains alone. Susanne Renner, a biologist in WashU Arts & Sciences and co-author of the new study, has spent more than 25 years investigating the history and evolution of melons. \"At that time, it was assumed that because the genus Cucumis , to which melons belong, has numerous wild African species, that melons originated in Africa,\" she said. Renner, however, questioned that explanation. In 2010, she published research examining approximately 100 Cucumis samples collected across Africa, Australia, and Asia. The analysis uncovered numerous previously unrecognized relatives of melons in Australia and regions surrounding the Indian Ocean. \"Based on biogeographic analysis, we inferred that melons most likely originated in Asia, not Africa,\" Renner said. Scientists now know that humans independently domesticated melons on at least three occasions, once in Northeast Africa and twice in India. Ancient plant remains suggest that a fourth domestication event may have occurred in southeastern China, although more evidence is needed to confirm this possibility. Working with colleagues in Germany and the United Kingdom, Renner found genetic evidence favoring a South Asian origin for the ancestors of the Song dynasty melons rather than local domestication. Nevertheless, older archaeological discoveries in southeastern China make the possibility of independent domestication worthy of further investigation. The researchers identified two potential routes by which melons could have entered China. One was the northern \"Silk Road,\" which followed the foothills of the Inner Asian Mountains and the northern edge of the Tibetan Plateau. The other was the southern \"Tea Horse Road,\" which passed along the southern slopes of the Himalayas and through the valleys of southwestern China. \"Both corridors are historically plausible, as demonstrated by the movement of other food resources,\" said Xinyi Liu, a professor of archaeology in WashU Arts & Sciences. \"Current archaeological evidence points more strongly to a southern route. The earliest melon remains in China have been recovered from Han and pre-Han royal tombs in southern China, predating comparable finds from northern 'Silk Road' sites by approximately 800 to 1,000 years. We therefore consider a southern route connecting southern China with Southeast and South Asia to be a candidate for the early introduction of melon into China.\" The genetic analysis also provided a window into the appearance, flavor, and potential culinary uses of melons grown in China between the 10th and 13th centuries. \"The color-related traits are particularly interesting. They suggest that these ancient melons likely had light-green flesh and yellow peel,\" Liu said. \"Melons with these characteristics are often consumed as vegetables, as mildly sweet fruit, or for their seeds, rather than as high-sugar dessert melons. In the lower Yangtze region today, culinary traditions of consuming melon as pickles or vegetables still persist.\" Recovering ancient DNA and using it to reconstruct the evolution of particular crop characteristics remains an unusual scientific achievement. According to Liu and Renner, researchers have accomplished this for only a small number of crops, including barley, certain varieties of wheat, cotton, corn, and beans, all of which are economically important. One of the major challenges is identifying the relatively small number of genetic changes associated with the selection of desirable characteristics during crop domestication. \"The difficulty lies in the generally very few substitutions that can be attributed to selection on specific traits,\" Renner said. A Surprising Connection Between Melons and Ancient Chinese Art Beyond their role in medieval Chinese cuisine, the pale green flesh of these melons may have carried deeper cultural and symbolic meaning. Liu suggests that their distinctive color aligned closely with the artistic preferences of the Song dynasty. \"The light-green color resonates with the fine-toned color of Chinese jade and with the glazes of celadon porcelain, both highly valued in East Asian aesthetic traditions,\" he said. \"During the Song dynasty, green celadon ceramics produced in the lower Yangtze region and beyond were frequently fashioned in melon-shaped forms, with glazes echoing the jade-green tones of melon flesh.\" Celadon is a type of ceramic distinguished by its characteristic green glaze, which often resembles jade. These ceramics enjoyed widespread popularity throughout East Asia, particularly in China, Korea, and Japan. Archaeologists recovered numerous examples at the Gugang excavation site. Liu suggests that the melon's association with fertility and abundance may help explain the popularity of these artistic forms across the region. The similarities between the fruits and ceramics also raise the intriguing possibility that cultural preferences helped guide the selection of certain characteristics in cultivated melons. \"Taken together, this represents a rare and compelling case of cultural-genetic symbiosis, reflected in the parallel historical selection of melon traits and celadon aesthetics,\" Liu said. The research grew out of a chance encounter between Renner and Liu at an event organized by WashU's Living Earth Collaborative. Seated next to Renner, Liu described a collection of archaeological seeds, including specimens recently discovered during excavations of a medieval port in southeastern China. Situated in what is now Wenzhou, the Gugang port (Shuomen Gugang) was an important maritime gateway during the Song dynasty, connecting continental East Asia with regions across the Pacific and Indian oceans. In 2024, archaeological excavations at the port revealed sunken shipwrecks, extensive quantities of porcelain, and remains of imported fruits, including grapes, olives, lychees, kiwifruits, and melons. For Liu, the discoveries presented an exceptional research opportunity. Plant DNA typically deteriorates over time, and recovering usable genetic material from ancient specimens requires unusually favorable preservation conditions. The waterlogged archaeological deposits at Gugang provided just such an environment, allowing genetic traces of medieval melons to survive for centuries and offering scientists a rare opportunity to explore the intertwined histories of agriculture, trade, cuisine, and art. Materials provided by Washington University in St. Louis . Original wri",
+   "doi": [
+    "10.1073/pnas.2610284123"
+   ],
+   "journal_ref": "Journal Reference : Nathanael Walker-Hale, Yunfei Zheng, Marion Verdenaud, Lara Pereira, Oscar Alejandro Pérez-Escobar, Michaela Preick, Abdelhafid Bendahmane, Michael V. Westbury, Michael Hofreiter, Hanno Schaefer, Xinyi Liu, Guillaume Chomicki, Susanne S. Renner. Ancient DNA reveals early use of melons in China’s Song dynasty . Proceedings of the National Academy of Sciences , 2026; 123 (36) DOI",
+   "facts": [
+    "Louis analyzed ancient DNA extracted from melon seeds recovered at an archaeological site in southeastern China dating to the Song dynasty (circa 960-1279).",
+    "Susanne Renner, a biologist in WashU Arts & Sciences and co-author of the new study, has spent more than 25 years investigating the history and evolution of melons.",
+    "In 2010, she published research examining approximately 100 Cucumis samples collected across Africa, Australia, and Asia.",
+    "Scientists now know that humans independently domesticated melons on at least three occasions, once in Northeast Africa and twice in India.",
+    "The earliest melon remains in China have been recovered from Han and pre-Han royal tombs in southern China, predating comparable finds from northern 'Silk Road' sites by approximately 800 to 1,000 years.",
+    "We therefore consider a southern route connecting southern China with Southeast and South Asia to be a candidate for the early introduction of melon into China.\" The genetic analysis also provided a window into the appearance, flavor, and potential culinary uses of melons grown in China between the 10th and 13th centuries.",
+    "In 2024, archaeological excavations at the port revealed sunken shipwrecks, extensive quantities of porcelain, and remains of imported fruits, including grapes, olives, lychees, kiwifruits, and melons.",
+    "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
+   ],
+   "sample": []
+  },
+  {
+   "title": "AI can predict a patient's risk of death simply by looking at a photograph",
+   "link": "https://medicalxpress.com/news/2026-11-ai-patient-death-simply.html",
+   "key": "https://medicalxpress.com/news/2026-11-ai-patient-death-simply.html",
+   "summary": "A single photograph of a patient's face can contain surprisingly accurate information about their health. In fact, it may reveal enough to predict their risk of death and when they are likely to die.",
+   "date": "2026-12-01",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-01",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-11-ai-patient-death-simply.html"
+   ],
+   "format": "PRESS",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 PRESS",
+    "훅: surpris"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-ai-patient-death-simply.html"
+  },
+  {
+   "title": "New study reveals benefits of lunches provided for young children in day-care and preschools",
+   "link": "https://medicalxpress.com/news/2026-11-reveals-benefits-lunches-young-children.html",
+   "key": "https://medicalxpress.com/news/2026-11-reveals-benefits-lunches-young-children.html",
+   "summary": "Lunches provided by child care centers and preschools in England and Scotland are generally of better nutritional quality than packed lunches brought from home, according to new University of Bristol research. The findings are published in the journal Public Health Nutrition. The study, based on data from the NAPSACC UK study, looked at lunches eaten by 532 children ages 2 to 4 across 52 child care centers and preschools in England and Scotland.",
+   "date": "2026-12-01",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-01",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-11-reveals-benefits-lunches-young-children.html"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 SCALE",
+    "생활소재: children"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-reveals-benefits-lunches-young-children.html"
+  },
+  {
+   "title": "Combining molecular data reveals hidden tissue structure in brain tumors and Alzheimer's",
+   "link": "https://medicalxpress.com/news/2026-12-combining-molecular-reveals-hidden-tissue.html",
+   "key": "https://medicalxpress.com/news/2026-12-combining-molecular-reveals-hidden-tissue.html",
+   "summary": "Researchers at the National University of Singapore (NUS) have developed DIRAC, a computational tool that combines different types of molecular information to map cells within tissues, providing new insights into cancer, Alzheimer's disease and immune function.",
+   "date": "2026-12-02",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-02",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-combining-molecular-reveals-hidden-tissue.html"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 CUT",
+    "생활소재: alzheimer, brain"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-combining-molecular-reveals-hidden-tissue.ht"
+  },
+  {
+   "title": "Playing sports as a child linked to better heart health and healthier habits into adulthood",
+   "link": "https://medicalxpress.com/news/2026-12-playing-sports-child-linked-heart.html",
+   "key": "https://medicalxpress.com/news/2026-12-playing-sports-child-linked-heart.html",
+   "summary": "Children who participate in sports tend to have more favorable cardiovascular health as adults and will often follow a more heart-healthy lifestyle. That's the conclusion of new research that tracked thousands of people for more than 20 years in a study looking not only at the health impact of sports in later life but also at whether playing sports as a child protects against the negative effects of adversity on cardiovascular health in adulthood.",
+   "date": "2026-12-03",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-03",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-playing-sports-child-linked-heart.html"
+   ],
+   "format": "CUT",
+   "catch": [
+    "상관관계"
+   ],
+   "score": 5,
+   "why": [
+    "형식 CUT",
+    "생활소재: children"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-playing-sports-child-linked-heart.html"
+  },
+  {
+   "title": "FDA approves Rinvoq for nonsegmental vitiligo in adults and children aged 12+",
+   "link": "https://medicalxpress.com/news/2026-12-fda-rinvoq-nonsegmental-vitiligo-adults.html",
+   "key": "https://medicalxpress.com/news/2026-12-fda-rinvoq-nonsegmental-vitiligo-adults.html",
+   "summary": "The U.S. Food and Drug Administration has approved AbbVie's Rinvoq (upadacitinib; 15 mg once daily) for the treatment of adult and pediatric patients ages 12 years and older with nonsegmental vitiligo (NSV).",
+   "date": "2026-12-03",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-03",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-fda-rinvoq-nonsegmental-vitiligo-adults.html"
+   ],
+   "format": "DOSE",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 DOSE",
+    "생활소재: children"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-fda-rinvoq-nonsegmental-vitiligo-adults.html"
+  },
+  {
+   "title": "A year of guided exercise linked to lower burden of common heart rhythm disorder",
+   "link": "https://medicalxpress.com/news/2026-12-year-linked-burden-common-heart.html",
+   "key": "https://medicalxpress.com/news/2026-12-year-linked-burden-common-heart.html",
+   "summary": "Structured exercise is associated with a reduced burden of atrial fibrillation (an irregular and often rapid heart rate) compared with usual care, finds a clinical trial from Norway published by The BMJ.",
+   "date": "2026-12-03",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-03",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-year-linked-burden-common-heart.html"
+   ],
+   "format": "SCALE",
+   "catch": [
+    "상관관계"
+   ],
+   "score": 5,
+   "why": [
+    "형식 SCALE",
+    "생활소재: exercise"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-year-linked-burden-common-heart.html"
+  },
+  {
+   "title": "Uncovering the structural basis behind the binding site of an anti-arrhythmic therapeutic",
+   "link": "https://medicalxpress.com/news/2026-12-uncovering-basis-site-anti-arrhythmic.html",
+   "key": "https://medicalxpress.com/news/2026-12-uncovering-basis-site-anti-arrhythmic.html",
+   "summary": "The sudden, tragic death of a child or young adult from cardiac arrest can result from a rare inherited arrhythmic—irregular heartbeat—disorder known as catecholaminergic polymorphic ventricular tachycardia, or CPVT. In many cases, this disorder is caused by mutations in the cardiac ryanodine receptor 2—RyR2—a calcium ion release channel in heart muscle cells. These mutations can induce channel hyperactivation, causing abnormal calcium ion release and triggering life-threatening arrhythmias.",
+   "date": "2026-12-04",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-04",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-uncovering-basis-site-anti-arrhythmic.html"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 CUT",
+    "생활소재: cat"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-uncovering-basis-site-anti-arrhythmic.html"
+  },
+  {
+   "title": "A bluebottle sting can ruin an ocean swim. This new AI tool can forecast where bluebottles will be",
+   "link": "https://phys.org/news/2026-12-bluebottle-ocean-ai-tool-bluebottles.html",
+   "key": "https://phys.org/news/2026-12-bluebottle-ocean-ai-tool-bluebottles.html",
+   "summary": "A day at the beach in many parts of Australia can come with an unwelcome surprise: bluebottles.",
+   "date": "2026-12-05",
+   "source": "Phys.org",
+   "first_seen": "2026-12-05",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-bluebottle-ocean-ai-tool-bluebottles.html"
+   ],
+   "format": "PRESS",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 PRESS",
+    "훅: surpris"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-bluebottle-ocean-ai-tool-bluebottles.html"
+  },
+  {
+   "title": "Solar gusts can disrupt GPS and power grids. A new model estimates their likely speeds four days ahead",
+   "link": "https://phys.org/news/2026-12-solar-gusts-disrupt-gps-power.html",
+   "key": "https://phys.org/news/2026-12-solar-gusts-disrupt-gps-power.html",
+   "summary": "From electrical power grids to phone signals, from GPS satellites to radio communications, much of the infrastructure we rely on is vulnerable to high-speed solar wind streams. These streams occur when portions of the solar wind—charged particles constantly emitted by the sun in all directions—fly into space faster than the surrounding solar wind. They can reach speeds of 800 kilometers per second, compared with more typical speeds of around 400 kilometers per second.",
+   "date": "2026-12-05",
+   "source": "Phys.org",
+   "first_seen": "2026-12-05",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-solar-gusts-disrupt-gps-power.html"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 SCALE",
+    "생활소재: phone"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-solar-gusts-disrupt-gps-power.html"
+  },
+  {
+   "title": "These 4 superbugs are urgent threats to public health: Q&A with infectious disease expert",
+   "link": "https://medicalxpress.com/news/2026-12-superbugs-urgent-threats-health-qa.html",
+   "key": "https://medicalxpress.com/news/2026-12-superbugs-urgent-threats-health-qa.html",
+   "summary": "A recent report from the Centers for Disease Control and Prevention (CDC) flagged four superbugs—in this case, three bacteria resistant to antibiotics and a fungus resistant to antifungal drugs—as urgent threats to public health. It's the first Antimicrobial Resistance Threats Report published since before the COVID-19 pandemic, and it states the pathogens cause 9.7 million infections and more than 50,000 deaths in the U.S. per year.",
+   "date": "2026-12-05",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-05",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-superbugs-urgent-threats-health-qa.html"
+   ],
+   "format": "DOSE",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 DOSE"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-superbugs-urgent-threats-health-qa.html"
+  },
+  {
+   "title": "Lifestyle-linked disease rates are dropping among First Nations people",
+   "link": "https://medicalxpress.com/news/2026-12-lifestyle-linked-disease-nations-people.html",
+   "key": "https://medicalxpress.com/news/2026-12-lifestyle-linked-disease-nations-people.html",
+   "summary": "The rate of disease burden attributable to risk factors among First Nations people fell by 12% between 2011 and 2022, after accounting for population growth and aging, according to new modeling from the Australian Institute of Health and Welfare (AIHW).",
+   "date": "2026-12-05",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-05",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-lifestyle-linked-disease-nations-people.html"
+   ],
+   "format": "PRESS",
+   "catch": [
+    "모델·시뮬레이션"
+   ],
+   "score": 5,
+   "why": [
+    "형식 PRESS",
+    "생활소재: aging"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-lifestyle-linked-disease-nations-people.html"
+  },
+  {
+   "title": "Ultra-processed food gets a draft federal definition, and school meals could get more protein",
+   "link": "https://medicalxpress.com/news/2026-12-ultra-food-federal-definition-school.html",
+   "key": "https://medicalxpress.com/news/2026-12-ultra-food-federal-definition-school.html",
+   "summary": "For the first time, the federal government has spelled out what makes a food ultra-processed.",
+   "date": "2026-12-05",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-05",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-ultra-food-federal-definition-school.html"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 SCALE",
+    "훅: first time"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-ultra-food-federal-definition-school.html"
+  },
+  {
+   "title": "Why do animals investigate their dead? Horse study suggests a surprising answer",
+   "link": "https://phys.org/news/2026-12-animals-dead-horse.html",
+   "key": "https://phys.org/news/2026-12-animals-dead-horse.html",
+   "summary": "For centuries, accounts of animals' responses to death have captured the public imagination, from elephants investigating the bones of their own kind to primates carrying deceased infants.",
+   "date": "2026-12-06",
+   "source": "Phys.org",
+   "first_seen": "2026-12-06",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-animals-dead-horse.html"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 CUT",
+    "훅: surpris"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-animals-dead-horse.html"
+  },
+  {
+   "title": "Starting HPV vaccination at age 9 could help more children complete cancer-preventing vaccine series",
+   "link": "https://medicalxpress.com/news/2026-12-hpv-vaccination-age-children-cancer.html",
+   "key": "https://medicalxpress.com/news/2026-12-hpv-vaccination-age-children-cancer.html",
+   "summary": "Recommending HPV vaccination at ages 9 to 10 instead of 11 to 12 could significantly improve earlier vaccine completion rates and, in turn, help prevent HPV-related cancers, according to new research from the University of Colorado Anschutz.",
+   "date": "2026-12-06",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-06",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-hpv-vaccination-age-children-cancer.html"
+   ],
+   "format": "DOSE",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 DOSE",
+    "생활소재: children"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-hpv-vaccination-age-children-cancer.html"
+  },
+  {
+   "title": "Giraffe skulls reveal a surprising number of clues about their health and social life",
+   "link": "https://phys.org/news/2026-12-giraffe-skulls-reveal-clues-health.html",
+   "key": "https://phys.org/news/2026-12-giraffe-skulls-reveal-clues-health.html",
+   "summary": "Giraffes are among Africa's most recognizable animals, with their extraordinary height, long necks and distinctive appearance. But surprisingly little is known about the diseases, injuries and developmental abnormalities that can affect their skulls.",
+   "date": "2026-12-07",
+   "source": "Phys.org",
+   "first_seen": "2026-12-07",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-giraffe-skulls-reveal-clues-health.html"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 CUT",
+    "훅: surpris"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-giraffe-skulls-reveal-clues-health.html"
+  },
+  {
+   "title": "Engineers uncover how some cancer drugs accidentally help cancer cells survive",
+   "link": "https://medicalxpress.com/news/2026-12-uncover-cancer-drugs-accidentally-cells.html",
+   "key": "https://medicalxpress.com/news/2026-12-uncover-cancer-drugs-accidentally-cells.html",
+   "summary": "Drug resistance is one of the greatest challenges in treating cancer. Even when targeted therapies successfully block the signals of specific cancer-driving proteins that spur tumor growth, some cancer cells can still find alternate ways to survive.",
+   "date": "2026-12-07",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-07",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-uncover-cancer-drugs-accidentally-cells.html"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 CUT",
+    "훅: accidental"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-uncover-cancer-drugs-accidentally-cells.html"
+  },
+  {
+   "title": "A distant galaxy may host two supermassive black holes merging into one",
+   "link": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html",
+   "key": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html",
+   "summary": "Galaxy mergers are common in the early universe. Many large galaxies that we see now were assembled through mergers. When two galaxies merge, their central supermassive black holes can sink toward the new center and end up in a binary system, orbiting each other. Astronomers have found possible evidence for one such pair of supermassive black holes in AzTEC-1, a massive galaxy observed as it appeared about 1.4 billion years after the Big Bang. The paper was published in The Astrophysical Journal Letters on Oct. 30.",
+   "date": "2026-11-30",
+   "source": "Phys.org",
+   "first_seen": "2026-11-30",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html"
+   ],
+   "format": "WEIGH",
+   "catch": [],
+   "score": 4,
+   "why": [
+    "형식 WEIGH"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html"
+  },
+  {
+   "title": "Tiny black holes could have heated the early universe more quietly than expected",
+   "link": "https://phys.org/news/2026-11-tiny-black-holes-early-universe.html",
+   "key": "https://phys.org/news/2026-11-tiny-black-holes-early-universe.html",
+   "summary": "A team of astrophysicists has determined that a population of tiny black holes could have heated the early universe as they evaporated, leaving a much fainter gravitational-wave trace than some models have predicted. The new calculations weaken a constraint that had ruled out some versions of this proposed chapter in cosmic history.",
+   "date": "2026-11-30",
+   "source": "Phys.org",
+   "first_seen": "2026-11-30",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-11-tiny-black-holes-early-universe.html"
+   ],
+   "format": "PRESS",
+   "catch": [],
+   "score": 4,
+   "why": [
+    "형식 PRESS"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-tiny-black-holes-early-universe.html"
+  },
+  {
+   "title": "Archaeologists cast deep net with global look at tuna fishing through time",
+   "link": "https://phys.org/news/2026-11-archaeologists-deep-net-global-tuna.html",
+   "key": "https://phys.org/news/2026-11-archaeologists-deep-net-global-tuna.html",
+   "summary": "In a recent study published in the Proceedings of the National Academy of Sciences, archaeologists offer the first global look at fishing for tuna and billfish spanning thousands of years. Bones, artwork and historical records of these two groups of predatory fish can tell us about the way people once interacted with them, which helps scientists better understand the health of their populations today.",
+   "date": "2026-12-01",
+   "source": "Phys.org",
+   "first_seen": "2026-12-01",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-11-archaeologists-deep-net-global-tuna.html"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 4,
+   "why": [
+    "형식 CUT",
+    "생활소재: fish"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-archaeologists-deep-net-global-tuna.html"
+  },
+  {
+   "title": "Methane-eating microbes from Black Sea sediments inspire a lab-grown counterpart",
+   "link": "https://phys.org/news/2026-11-methane-microbes-black-sea-sediments.html",
+   "key": "https://phys.org/news/2026-11-methane-microbes-black-sea-sediments.html",
+   "summary": "For billions of years, sediment in the Black Sea was the primary place on Earth to find a protein inside a single-celled organism with the power to turn polluted air into fuel and plastic. Now, there's a second place: a lab at Penn State.",
+   "date": "2026-12-01",
+   "source": "Phys.org",
+   "first_seen": "2026-12-01",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-11-methane-microbes-black-sea-sediments.html"
+   ],
+   "format": "CUT",
+   "catch": [
+    "세포·시험관"
+   ],
+   "score": 4,
+   "why": [
+    "형식 CUT"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-methane-microbes-black-sea-sediments.html"
+  },
+  {
+   "title": "How cells stabilize blood vessels and prevent abnormal growth",
+   "link": "https://phys.org/news/2026-11-cells-stabilize-blood-vessels-abnormal.html",
+   "key": "https://phys.org/news/2026-11-cells-stabilize-blood-vessels-abnormal.html",
+   "summary": "Researchers at Johns Hopkins Sidney Kimmel Comprehensive Cancer Center and Johns Hopkins All Children's Hospital have discovered a previously unknown mechanism that helps keep small blood vessels stable and prevents excessive growth of new blood vessels. The growth of new blood vessels, known as angiogenesis, often supports tumor growth.",
+   "date": "2026-12-01",
+   "source": "Phys.org",
+   "first_seen": "2026-12-01",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-11-cells-stabilize-blood-vessels-abnormal.html"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 4,
+   "why": [
+    "형식 CUT",
+    "생활소재: children"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-cells-stabilize-blood-vessels-abnormal.html"
+  },
+  {
+   "title": "Friendly fungus could help protect wheat from disease",
+   "link": "https://phys.org/news/2026-11-friendly-fungus-wheat-disease.html",
+   "key": "https://phys.org/news/2026-11-friendly-fungus-wheat-disease.html",
+   "summary": "A naturally occurring fungus found inside wheat seeds could help protect one of the world's most important food crops from one of its most damaging diseases, researchers say.",
+   "date": "2026-12-01",
+   "source": "Phys.org",
+   "first_seen": "2026-12-01",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-11-friendly-fungus-wheat-disease.html"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 4,
+   "why": [
+    "형식 CUT"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-friendly-fungus-wheat-disease.html"
+  },
+  {
+   "title": "MicroRNAs shape periodontal stem cell fate and influence bone regeneration",
+   "link": "https://phys.org/news/2026-12-micrornas-periodontal-stem-cell-fate.html",
+   "key": "https://phys.org/news/2026-12-micrornas-periodontal-stem-cell-fate.html",
+   "summary": "Institute of Science Tokyo researchers have identified two microRNAs that regulate periodontal ligament stem cell fate and function, offering new insights into biological processes underlying tissue repair. One promotes osteogenic differentiation and moderates alveolar bone loss in a periodontitis mouse model, while the other enhances cellular metabolic activity and migration but restrains osteogenic differentiation in laboratory experiments. These findings reveal distinct molecular pathways governing stem cell behavior and may inform new strategies for periodontal regeneration.",
+   "date": "2026-12-02",
+   "source": "Phys.org",
+   "first_seen": "2026-12-02",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-micrornas-periodontal-stem-cell-fate.html"
+   ],
+   "format": "CUT",
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 4,
+   "why": [
+    "형식 CUT",
+    "생활소재: mouse"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-micrornas-periodontal-stem-cell-fate.html"
+  },
+  {
+   "title": "Companies are manufacturing medicines in space and returning them to Earth at 29,000 km/h",
+   "link": "https://phys.org/news/2026-12-companies-medicines-space-earth-kmh.html",
+   "key": "https://phys.org/news/2026-12-companies-medicines-space-earth-kmh.html",
+   "summary": "On Oct. 20, U.S. company Varda Space Industries launched a small capsule into space with a special kind of cargo: a new drug to treat cancer.",
+   "date": "2026-12-02",
+   "source": "Phys.org",
+   "first_seen": "2026-12-02",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-companies-medicines-space-earth-kmh.html"
+   ],
+   "format": "DOSE",
+   "catch": [],
+   "score": 4,
+   "why": [
+    "형식 DOSE"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-companies-medicines-space-earth-kmh.html"
+  },
+  {
+   "title": "Why a growing number of newborns are missing a vitamin K shot – and what parents should know before delivery day",
+   "link": "https://theconversation.com/why-a-growing-number-of-newborns-are-missing-a-vitamin-k-shot-and-what-parents-should-know-before-delivery-day-294865",
+   "key": "https://theconversation.com/why-a-growing-number-of-newborns-are-missing-a-vitamin-k-shot-and-what-parents-should-know-before-delivery-day-294865",
+   "summary": "A vitamin K shot a few hours after birth is a low-risk move that can prevent a devastating outcome.",
+   "date": "2026-12-02",
+   "source": "The Conversation",
+   "first_seen": "2026-12-03",
+   "sources": [
+    "The Conversation"
+   ],
+   "links": [
+    "https://theconversation.com/why-a-growing-number-of-newborns-are-missing-a-vitamin-k-shot-and-what-parents-should-know-before-delivery-day-294865"
+   ],
+   "format": "SCALE",
+   "catch": [
+    "DOI 못 찾음"
+   ],
+   "score": 3,
+   "why": [
+    "형식 SCALE"
+   ],
+   "text": "As a mom of three and a hospital pediatrician, I know very well how many decisions hit new parents the day their baby is born. One of those decisions is the vitamin K shot , which babies routinely get in the first six hours after birth. It’s a dose of vitamin K1 , which is found in leafy greens and helps blood clot. Babies are born with very little of it, and the shot protects them from rare but dangerous bleeding in the brain or gut. The share of U.S. newborns who didn’t get a vitamin K shot more than doubled between 2017 and 2025 , from about 3% to nearly 7%. Over the same time period, cases of dangerous bleeding from vitamin K deficiency more than quadrupled . I’ve cared for some of these babies myself. But I still understand why parents might feel they are protecting their baby by declining the shot. New parents are buried in conflicting information from friends, family and social media feeds , some of which is rumbling with distrust of vaccines and medicine. Then, short on sleep and hormonally upended, these parents meet me: a pediatrician they didn’t choose, who just happened to be on staff the day their baby was born. My credentials alone often aren’t enough to earn their trust. Asking questions is good parenting. Here’s what I want every parent to know about vitamin K before delivery day. Vitamins are compounds the body needs but cannot make enough of. Very little vitamin K crosses the placenta, so babies are born with low levels. After birth, breast milk doesn’t contain much, and the gut bacteria that make vitamin K take weeks to settle in. Normally, blood clots form with the help of proteins made in the liver. When a blood vessel is damaged, these proteins gather at the leak and form a plug. Without vitamin K, they’re too slippery to hold on. Vitamin K provides the velcro-like grippiness they need to stick and form the clot. Babies’ levels remain low during the first weeks and months of life, when their risk for a catastrophic brain bleed is highest, most often between 2 and 8 weeks old. That’s why since 1961 the U.S. standard of care has been a single vitamin K shot within hours of birth. The World Health Organization recommends the same for every newborn worldwide. This shot is very safe. The most common side effect is a sore thigh. Serious allergic reactions in newborns are so rare that in 65 years, only one case report has been published . When parents ask me what this bleeding looks like, I tell them it can be blood that keeps oozing from the heel poke for the newborn screening or an umbilical cord stump that won’t stop bleeding. Or it can show up as seizures from bleeding in the brain, with no warning at all. Babies who don’t get vitamin K at birth are 81 times more likely to develop late-onset vitamin K deficiency bleeding , which can happen up to 6 months of age. Internal bleeding can progress quickly , with few if any visible signs until the baby is already critically ill. About 1 in 5 babies who develop vitamin K deficiency bleeding will die, and many survivors live with permanent brain damage. This is a situation where parents’ instinct to protect their newborn can work against the baby. It can feel safer to not give something than to give something. Parents often treat “natural” as the safe default for a newborn, but the natural state here is a deficiency. Researchers think the low vitamin K level may help in the womb , where vitamin K affects a baby’s growth, but after birth it leaves the baby vulnerable to bleeding. Psychologists call this omission bias , which is an understandable error in thinking. But inaction is a choice, too, and here it’s the more dangerous one. Without the shot, as many as 1 in 60 newborns have some form of bleeding , usually in the first week. What’s in it? Is it natural? Many hospitals now carry single-dose, preservative-free versions of vitamin K1, the same form found in leafy greens. You may have heard of a form of vitamin K that harmed babies . That was in the 1950s with a different synthetic form called K3 , which in large doses caused severe jaundice. Since 1961, newborns have received K1. What about the leukemia scare? In the early 1990s a British study suggested a possible link between the vitamin K shot and childhood leukemia . Researchers ran several larger, better-designed studies and found no link. But the scare had already done damage: Australia switched to oral vitamin K , and bleeding cases rose until it went back to the shot. What about the black box warning? Vitamin K carries the FDA’s strongest safety alert describing rare, severe allergic reactions. These happen mostly when adults get vitamin K injections into a vein, for example, to reverse a blood thinner in an emergency. Newborns get a small 0.5 mg to 1 mg dose in the thigh muscle, and reactions in that context are nearly nonexistent. For example, Canadian guidelines note that none occurred in 420,000 infants who received the shot. Isn’t delayed cord clamping enough? Delayed cord clamping , which involves waiting at least 30 to 60 seconds to clamp the umbilical cord, lets more blood flow from the placenta to the baby. It’s now standard practice because it boosts babies’ iron stores. Parents might have heard that this extra blood increases babies’ levels of vitamin K, but the extra blood carries very little of it. Can’t doctors just give it by mouth? If oral vitamin K provided the same benefit as the injection, pediatricians would gladly offer it. But a baby’s gut absorbs vitamin K unreliably, so one dose isn’t enough. Babies need several oral doses over their first months of life, on a strict schedule, instead of the one-and-done shot. That leaves room for missed doses – too often, life gets in the way. Some European countries do use oral vitamin K , with approved products and set schedules. Results vary by schedule, and the Netherlands’ health council recommended switching to the injection in 2025. In the U.S. there is no approved oral product for newborns, so the only options are either to give the injectable formulation by mouth or buy supplement drops, which aren’t regulated like medicines, so there’s no guarantee of the dose. What worries me most is the few babies born with liver problems such as biliary atresia , a condition that is undetectable until weeks after birth. Without bile from a healthy liver, these babies’ bodies absorb little or none of an oral dose. They end up with the most severe deficiency and the highest risk of bleeding. Only the shot reliably protects them. I’ve had my own gut check with every one of my kids when it comes time for a recommended shot, and I’ve heard that little voice saying, “I hope I’m doing the right thing.” That’s part of being a parent. If you have questions or concerns, raising them with your OB or your baby’s future pediatrician before delivery day will help you make a decision based on evidence. You can also find resources through the Centers of Disease Control and Prevention and the American Academy of Pediatrics , which provide reliable guidance.",
+   "doi": [],
+   "facts": [
+    "It’s a dose of vitamin K1 , which is found in leafy greens and helps blood clot.",
+    "The share of U.S. newborns who didn’t get a vitamin K shot more than doubled between 2017 and 2025 , from about 3% to nearly 7%.",
+    "Babies’ levels remain low during the first weeks and months of life, when their risk for a catastrophic brain bleed is highest, most often between 2 and 8 weeks old.",
+    "That’s why since 1961 the U.S. standard of care has been a single vitamin K shot within hours of birth.",
+    "Serious allergic reactions in newborns are so rare that in 65 years, only one case report has been published .",
+    "Babies who don’t get vitamin K at birth are 81 times more likely to develop late-onset vitamin K deficiency bleeding , which can happen up to 6 months of age.",
+    "About 1 in 5 babies who develop vitamin K deficiency bleeding will die, and many survivors live with permanent brain damage.",
+    "Without the shot, as many as 1 in 60 newborns have some form of bleeding , usually in the first week.",
+    "Many hospitals now carry single-dose, preservative-free versions of vitamin K1, the same form found in leafy greens.",
+    "That was in the 1950s with a different synthetic form called K3 , which in large doses caused severe jaundice."
+   ],
+   "sample": [
+    "420,000 infants",
+    "5 babies"
+   ]
+  },
+  {
+   "title": "Your brain keeps time not with one internal clock, but with the collective activity of thousands of neurons",
+   "link": "https://theconversation.com/your-brain-keeps-time-not-with-one-internal-clock-but-with-the-collective-activity-of-thousands-of-neurons-295812",
+   "key": "https://theconversation.com/your-brain-keeps-time-not-with-one-internal-clock-but-with-the-collective-activity-of-thousands-of-neurons-295812",
+   "summary": "Neuroscientists previously thought that the gradual increase in activity they saw in neurons indicated anticipation. Further testing revealed they’re actually tracking time.",
+   "date": "2026-12-03",
+   "source": "The Conversation",
+   "first_seen": "2026-12-04",
+   "sources": [
+    "The Conversation"
+   ],
+   "links": [
+    "https://theconversation.com/your-brain-keeps-time-not-with-one-internal-clock-but-with-the-collective-activity-of-thousands-of-neurons-295812"
+   ],
+   "format": "",
+   "catch": [
+    "DOI 못 찾음"
+   ],
+   "score": 3,
+   "why": [
+    "훅: actually",
+    "생활소재: brain"
+   ],
+   "text": "Imagine listening to a familiar song. Since you’ve heard it before, your brain can anticipate not only which note comes next but also when it will occur. If the musician misses a beat, you immediately notice that something went wrong, even though no sound was produced. Scientists have assumed that phenomenon comes from a framework called predictive processing , where the brain continuously generates expectations about the world and compares them with incoming information. When something unexpected happens, the mismatch between what the brain expects and what actually happens can generate a signal that helps the brain update its expectations. Researchers believe this process contributes to learning and adaptation. One observation often used to support this framework is called neural ramping , which is a gradual increase in the activity of neurons – brain cells – before an event, such as a new external stimulus, occurs. Because neural activity builds toward the event, researchers often consider these neurons to be anticipating the event’s arrival. But there is another possible explanation for neural ramps: What if these neurons aren’t predicting when the next event will arrive – such as the next beat of a song – but are instead tracking the time elapsed since the previous event? My work as a systems neuroscientist focuses on understanding how neural circuits generate predictions and guide behavior . When my lab set out to test these differing explanations, we found that neurons that appear to anticipate future events may actually be doing something quite different: keeping track of how much time has passed . If neurons are anticipating future events, their activity should depend on how predictable those events are. My team and I designed a series of experiments to test this idea. We studied mice while they repeatedly viewed striped patterns on a screen accompanied by brief audible tones, both lasting a fifth of a second. We monitored the activity of thousands of individual neurons in two brain regions: the visual cortex , which processes visual information, and the posterior parietal cortex , which combines different types of sensory information and higher-level processing such as decision-making and navigation. Crucially, we varied the time intervals between successive stimuli. These different conditions allowed us to test several hypotheses about whether and how neurons encode timing anticipation and the mismatches between when events are expected to occur and when they actually occur. In some experiments, we presented stimuli at regular intervals, while in others, the timing was unpredictable. This allowed us to test whether neural activity depended on how predictable the timing of the next stimulus was. We also examined how neurons responded when stimuli arrived earlier or later than expected. Finally, by testing mice that had never experienced a regular sequence of stimuli, we could determine whether these neural patterns required prior learning of predictable timing. We found two broad groups of neurons. One group became more active when a stimulus appeared, gradually returning to baseline activity after the stimulus ended. The other group was inhibited when the stimulus appeared, then gradually recovered as time passed. This gradual increase in activity – neural ramping – could look like anticipation of the next event. If these neurons were signaling how unexpected an event was, we would expect two things: first, their activity should differ depending on how predictable the timing of the next stimulus was; and second, these patterns should be absent in mice that had never experienced predictable stimulus timing. But neither was the case. Neurons showed similar activity patterns whether stimuli arrived at predictable or random intervals. We also observed these patterns in mice that had never experienced predictable timing. By comparing neuronal responses across different time intervals, we further showed that the neural ramping reflected a gradual recovery from inhibition triggered by the previous stimulus, rather than anticipation of the next one. This recovery occurred regardless of when the next stimulus arrived . Our results challenge a common interpretation of neural ramping: What appeared to be the brain preparing for the future was instead the lingering effect of a past event. We made another important discovery: The changing activity of these neurons collectively provided information about how much time had passed since the previous stimulus. Different neurons returned to their usual levels of activity at different speeds. Some recovered quickly, while others took longer. As a result, different moments in time were associated with distinct patterns of neural activity. This phenomenon is what neuroscientists call a population code – information represented by the combined activity of a group of neurons rather than by a single neuron. We examined whether we could determine how much time had passed since the previous stimulus based solely on the activity of these neurons. We found that we could successfully estimate elapsed time, demonstrating that information about the passage of time was embedded in the collective activity of neurons. Notably, this neural representation of time was present in both brain regions we studied, even in mice without prior experience of predictable stimuli. This result suggests that the ability to keep track of time may be inherent to neural circuits and does not necessarily need to be learned. Our findings are consistent with the broader idea that the brain can encode time through the changing activity of neurons across different brain regions, rather than relying on a single, centralized internal clock. Our team is now investigating what happens when mice perform tasks that require them to pay attention to timing and use this information to guide their behavior. We suspect that under these conditions, neurons may signal not only how much time has passed, but also when future events are expected to occur. Our study highlights an important principle for neuroscience: Brain activity that is consistent with a theory does not necessarily prove that theory is correct. Across neuroscience, researchers have interpreted many patterns of brain activity as evidence for predictive processing. However, these observations may have alternative explanations. A 2020 review found that relatively few studies on predictive processing have explicitly tested competing explanations, and that the evidence remains mixed . Neural ramps have also been associated with different functions across brain regions and behaviors, such as decision-making and anticipating rewards . Our findings do not challenge these interpretations but demonstrate that similar patterns of neural activity can arise for different reasons. Identifying how these patterns are generated can help us understand what information neurons represent and how the brain performs different computations. An important part of doing science is being willing to change our minds. A finding that initially appears consistent with an influential theory should motivate further testing, not an immediate conclusion. Rather than imposing an existing hypothesis on the data, allowing the data to challenge our assumptions can lead us to discover a new understanding of brain function that we might otherwise overlook.",
+   "doi": [],
+   "facts": [
+    "A 2020 review found that relatively few studies on predictive processing have explicitly tested competing explanations, and that the evidence remains mixed ."
+   ],
+   "sample": []
+  },
+  {
+   "title": "An extinct human species survived where scientists thought it couldn’t",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261201200721.htm",
+   "summary": "Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution. The discovery suggests that our extinct relatives were remarkably adaptable, highly mobile, and survived in southern China far longer than previously believed.",
+   "date": "2026-12-05",
+   "source": "ScienceDaily 동식물",
+   "first_seen": "2026-12-05",
+   "sources": [
+    "ScienceDaily 동식물"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261201200721.htm"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 3,
+   "why": [
+    "형식 CUT"
+   ],
+   "text": "For nearly two million years, Homo erectus managed to survive across a vast and varied world, outlasting the entire existence of our own species, Homo sapiens , so far. These extinct human relatives ventured out of Africa and spread across Asia, reaching regions as distant as China and the Indonesian island of Java. Although they are traditionally associated with open grasslands and wooded savannas, scientists still know relatively little about their environmental preferences, their capacity to adapt, and what ultimately drove them to extinction. Now, an international team of researchers from Australia, China, and Europe has uncovered evidence that challenges conventional thinking about these ancient humans. The findings, published in two papers in Nature , establish that Homo erectus inhabited dense tropical forests in southern China between 324,000 and 184,000 years ago. Such environments were previously considered too demanding for earlier human species, with rainforest adaptation largely regarded as an achievement of modern humans. At the heart of the discovery are eight fossilized human teeth and thousands of additional fossils excavated from Baxian and Naxian, two neighboring caves in southern China's Guangxi province. Located approximately 9 miles (15 kilometers) apart, the caves sit within a distinctive karst landscape characterized by steep limestone hills, underground caverns, and lush tropical vegetation. Researchers confirmed that the teeth belonged to Homo erectus by examining their physical features and ancient genetic signatures. To determine their age, the team employed five independent dating methods, examining both the fossil teeth and the surrounding cave sediments and mineral deposits. The results establish that Homo erectus occupied southern China well after scientists had believed the species disappeared from the region. The teeth now represent the youngest reliably dated evidence of Homo erectus in mainland China. \"This is a fascinating discovery because it confirms the presence of Homo erectus in a location we were not expecting, and at a time we hadn't considered,\" said geochronologist and co-lead author Professor Kira Westaway of Macquarie University, Sydney, Australia. \"This has huge implications for the timeline of Homo erectus as we attempt to understand the causes of its extinction.\" Beyond establishing when these ancient humans lived, the fossilized teeth offered valuable clues about their surroundings and behavior. By examining the chemical composition of both human and animal teeth, researchers were able to reconstruct the environment that existed hundreds of thousands of years ago. Teeth retain chemical signatures from the food and water an individual consumes during its lifetime. These preserved traces allow scientists to investigate ancient diets, habitats, and environmental conditions long after the original landscape has changed. Evidence from Baxian and Naxian indicates that both the ancient humans and the surrounding wildlife depended on a dense tropical rainforest ecosystem. This stands in sharp contrast to the open grasslands and wooded landscapes traditionally associated with Homo erectus . \"Teeth can record the environments in which animals and humans lived,\" said Dr. Nicolas Bourgon of the Max Planck Institute of Geoanthropology, Jena, Germany. \"In this case, the animal teeth and the Homo erectus teeth are telling the same story - these individuals were part of a rainforest ecosystem.\" The chemistry of the human teeth also provided an unexpected glimpse into how these prehistoric populations moved through their surroundings. The researchers examined strontium, a chemical element that becomes incorporated into tooth enamel and carries signatures associated with the geology of the surrounding environment. Because tooth enamel forms during childhood, these signatures can help scientists identify the regions where an individual spent their early years. The findings suggest that some of the individuals discovered in the Chinese caves may have moved across extensive areas of forested karst terrain during childhood, rather than spending their early lives within a small geographic area. \"Some of the chemical signatures in the fossil teeth point well beyond the immediate cave region, potentially towards northern Vietnam and mainland Southeast Asia,\" said Professor Renaud Joannes-Boyau of Southern Cross University in Lismore, co-lead author of the study. \"This suggests these humans were far more mobile than previously recognized, moving across surprisingly large distances through a complex rainforest landscape.\" The expansion of tropical rainforests across Southeast Asia has previously been associated with the disappearance of certain ancient human groups other than Homo sapiens . However, the discoveries in southern China suggest that the relationship between changing forest environments and human extinction was considerably more complicated. Rather than being an insurmountable barrier, tropical forests appear to have provided a viable habitat for some populations of Homo erectus . \"These findings change how we think about Homo erectus ,\" said paleontologist Professor Yingqi Zhang, from the Institute of Vertebrate Palaeontology and Palaeoanthropology at the Chinese Academy of Sciences. \"Finding Homo erectus evidence for the first time amongst a rainforest fauna challenges all our assumptions about their ability to adapt to environmental changes.\" Living in a tropical rainforest presents numerous challenges. Dense vegetation can make travel difficult, while locating and obtaining sufficient food requires the ability to navigate a complex and demanding ecosystem. Successfully inhabiting these environments was long considered an important distinction between modern humans and our earlier relatives. \"While there has been growing recognition that our own species, Homo sapiens , adapted to rainforests around the world between 100,000 and 13,000 years ago, this is the first clear, direct evidence we have for another hominin living within these habitats,\" said Professor Patrick Roberts of the Max Planck Institute of Geoanthropology, Germany. Taken together, the fossil discoveries, multiple dating methods, and chemical evidence preserved in the teeth point to southern China as a potentially important refuge for some of the later populations of Homo erectus . The evidence paints a picture of an ancient human species with a much broader range of survival capabilities than previously recognized. Although these humans are often associated with open landscapes, at least some populations were capable of inhabiting dense tropical forests and traveling across extensive territories beyond the limestone hills where their remains were discovered. The findings place southern China at the center of renewed scientific discussions about the disappearance of Homo erectus from mainland Asia. They also raise a broader question about human evolution: how much have we underestimated the adaptability of our extinct relatives? Materials provided by Macquarie University . Note: Content may be edited for style and length. Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
+   "doi": [
+    "10.1038/s41586-026-11155-6",
+    "10.1038/s41586-026-11271-3"
+   ],
+   "journal_ref": "Journal References : K. E. Westaway, R. Joannes-Boyau, W. Liao, Q. Shao, W. Yu, M. Quinn, A.-M. Bacon, H. Liang, N. Bourgon, J.-x. Zhao, P. Roberts, R. Kono, Y. Pan, L. Yang, Y. Wang, C. Jin, Z. Wu, S. Murray, C. Zanolli, F. Demeter, F. Welker, R. D. Ásmundsdóttir, Q. Fu, V. Balter, W. Wang, Y. Zhang. Rainforest adaptation in late Homo erectus from southern China . Nature , 2026; DOI: 10.1038/s415",
+   "facts": [
+    "The findings, published in two papers in Nature , establish that Homo erectus inhabited dense tropical forests in southern China between 324,000 and 184,000 years ago.",
+    "Located approximately 9 miles (15 kilometers) apart, the caves sit within a distinctive karst landscape characterized by steep limestone hills, underground caverns, and lush tropical vegetation.",
+    "\"While there has been growing recognition that our own species, Homo sapiens , adapted to rainforests around the world between 100,000 and 13,000 years ago, this is the first clear, direct evidence we have for another hominin living within these habitats,\" said Professor Patrick Roberts of the Max Planck Institute of Geoanthropology, Germany.",
+    "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
+   ],
+   "sample": []
+  },
+  {
+   "title": "How to save the Congo Basin’s tropical forests from the wildfire fate of the Amazon",
+   "link": "https://theconversation.com/how-to-save-the-congo-basins-tropical-forests-from-the-wildfire-fate-of-the-amazon-297532",
+   "key": "https://theconversation.com/how-to-save-the-congo-basins-tropical-forests-from-the-wildfire-fate-of-the-amazon-297532",
+   "summary": "The moment you step off the plane in Yaoundé, Cameroon, you smell smoke. Fire is used for almost everything here, from cooking and burning trash in cities to clearing farm fields in villages at the end of the dry seasons.",
+   "date": "2026-12-01",
+   "source": "The Conversation",
+   "first_seen": "2026-12-01",
+   "text": "The moment you step off the plane in Yaoundé, Cameroon , you smell smoke. Fire is used for almost everything here, from cooking and burning trash in cities to clearing farm fields in villages at the end of the dry seasons. Despite the ever-present use of fire, however, Cameroon’s dense, moist tropical forests have not historically had large fires . In fact, most of the Congo Basin’s vast, emerald-green tropical rainforest, stretching across more than 1.1 million square miles (3 million square kilometers) of central Africa, rarely burns. But scientists are beginning to wonder how long that will last. The Amazon rainforest in South America was once very similar. Like the Congo Basin, farmers there had long used fire to clear land, and fires rarely spread in the vast, humid forests. Over the past few decades, however, that has changed. Increasingly, large and intense wildfires have burned in the Amazon, especially during drought years , which are becoming more common with climate change. The Amazon used to be a crucial global carbon sink , storing far more of the planet-warming carbon dioxide taken up by its trees than it emitted. But studies show that in some years the Amazon now emits more carbon than it can absorb . As 2026-27’s super El Niño continues to dry out the region, thousands of fires are already engulfing parts of the northern Amazon in Brazil, suggesting another bad year. In a new study published in the journal Proceedings of the National Academy of Sciences, our team of Earth system scientists , with decades of research on Amazonian fires and deep regional knowledge of the Congo Basin , examined the risks that increased fire activity may pose in the Congo Basin and ways to prevent the same fiery fate there as in the Amazon. After the Amazon, central Africa’s Congo Basin is the second-largest tropical forest on Earth. For now, its forests are the strongest remaining tropical carbon sink . At its heart lies the Cuvette Centrale , the world’s largest tropical peatland. The Cuvette Centrale is a vast wetland with water-logged soils that built up over centuries from slowly decaying plant materials. Scientists estimate that the Cuvette Centrale stores roughly 30 billion metric tons of carbon , the equivalent of almost three years’ worth of all human-caused carbon emissions. If that peat dries enough to burn – as has been happening in Indonesia’s peatlands – huge amounts of carbon dioxide would be rapidly released into the atmosphere. And peatlands and peat soils can take hundreds of years to recover . Beyond the peatlands, the Congo Basin is home to nearly 80 million people , whose livelihoods and cultures are deeply intertwined with the forests. It is also home to incredible biodiversity, including forest elephants and giant pangolins . More broadly, its rainforests help regulate rainfall patterns across Africa and support the production of major export crops, including coffee and cocoa, which is used to make chocolate. Fire has long been an important part of the region’s agriculture . In Cameroon, the farming year typically begins in January. For two months, farmers clear new fields from the forest and reopen old farms from fallow lands where the forest crept back in. They cut trees and brush by hand with machetes. By March, farmers are ready to clean their fields. They wait for the tropical sun to dry out the cut vegetation, then, in the late afternoon when the wind picks up, they set fire to the remaining woody debris. Farmers we spoke with described the many benefits of fire : It makes their work easier, enriches the soil and helps control crop pests. Historically, any flames that escaped into the surrounding forest would be extinguished by the moist plants growing in the understory beneath the canopy. As agriculture expands , Congo Basin forests are fragmented into smaller patches , and more forest edges are exposed to sun and wind. Climate change is bringing steadily hotter temperatures , and the air is drying. Farmers say the rainy seasons, which once arrived like clockwork, have become almost impossible to predict. If the forests’ normally moist understory dries out, farmers’ burning practices that were safe for generations may suddenly become wildfire risks. The consequences of wildfire in the Congo Basin would be far-reaching. It would kill wildlife, harm human health through smoke inhalation, damage livelihoods and increase carbon emissions. But we believe there is still time to prevent a crisis on the scale of what is taking place in Amazonian forests. At the 2025 U.N. climate summit in Belém, Brazil, climate experts and policymakers came together to discuss the world’s most pressing environmental issues. During the summit, the Belém Call to Action for the Congo Basin Forests was launched, with a commitment by wealthy countries to contribute US$2.5 billion for forest conservation and research and a goal to end forest loss in the region by 2030. In Brazil, progress on fire management in the Amazon has come partly from government-led enforcement and temporary burn bans during risky periods. In rural central Africa, however, government enforcement is often weak, and families depend on fire to grow their food and support their livelihoods. The reality on the ground suggests that community-led approaches may be the most effective for avoiding destructive fires. One key improvement to protect the Congo Basin from wildfires would be better fire detection. The forest canopy is so thick and cloud cover fueled by the rainforests’ humidity is so common that satellites have trouble detecting low-intensity fires there. This blind spot may be most serious in the Cuvette Centrale . In tropical peatlands, fires can smolder underground for days, out of sight of satellites, while releasing enormous amounts of greenhouse gases into the atmosphere. Updating fire-detection systems and satellite sensors, paired with training, can help communities find uncontrolled fires and manage them better. Encouraging safer burning practices, rather than banning fires, can help farmers avoid setting fires on the hottest, windiest, riskiest days. Strengthening village fire brigades and building village-level fire-risk warning systems can also help communities be prepared to deal with fires when they do break out. The Amazon shows what can happen in a matter of decades when fire takes hold in a rainforest. The Congo Basin hasn’t reached that point yet. With action now, its next several decades can tell a different story.",
+   "facts": [
+    "In fact, most of the Congo Basin’s vast, emerald-green tropical rainforest, stretching across more than 1.1 million square miles (3 million square kilometers) of central Africa, rarely burns.",
+    "As 2026-27’s super El Niño continues to dry out the region, thousands of fires are already engulfing parts of the northern Amazon in Brazil, suggesting another bad year.",
+    "Scientists estimate that the Cuvette Centrale stores roughly 30 billion metric tons of carbon , the equivalent of almost three years’ worth of all human-caused carbon emissions.",
+    "Beyond the peatlands, the Congo Basin is home to nearly 80 million people , whose livelihoods and cultures are deeply intertwined with the forests.",
+    "At the 2025 U.N. climate summit in Belém, Brazil, climate experts and policymakers came together to discuss the world’s most pressing environmental issues.",
+    "During the summit, the Belém Call to Action for the Congo Basin Forests was launched, with a commitment by wealthy countries to contribute US$2.5 billion for forest conservation and research and a goal to end forest loss in the region by 2030."
+   ],
+   "doi": [],
+   "sample": [],
+   "catch_extra": [
+    "DOI 못 찾음"
+   ],
+   "sources": [
+    "The Conversation",
+    "Phys.org"
+   ],
+   "links": [
+    "https://theconversation.com/how-to-save-the-congo-basins-tropical-forests-from-the-wildfire-fate-of-the-amazon-297532",
+    "https://phys.org/news/2026-12-congo-basin-tropical-forests-wildfire.html"
+   ],
+   "format": "PRESS",
+   "seen": "2026-11-30",
+   "catch": [
+    "DOI 못 찾음"
+   ],
+   "score": 1,
+   "why": [
+    "형식 PRESS",
+    "2곳 보도",
+    "이미 본 소재(2026-11-30)"
+   ]
+  }
+ ]
+}
