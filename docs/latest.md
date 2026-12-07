@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-12-07
 
-최근 8일 누적 494건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 502건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. People who live to 100 share a surprising gut bacteria trait
 - 점수 7 · CUT · ScienceDaily 전체 · 2026-12-06
@@ -238,57 +238,69 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Drug resistance is one of the greatest challenges in treating cancer. Even when targeted therapies successfully block the signals of specific cancer-driving proteins that spur tumor growth, some cancer cells can still find alternate ways to survive.
 
-## 29. A distant galaxy may host two supermassive black holes merging into one
+## 29. Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies
+- 점수 5 · WEIGH · Phys.org · 2026-12-07
+- https://phys.org/news/2026-12-elephant-tracking-birds-bird-flu.html
+- 주의: 동물 실험
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: A new study published in Movement Ecology has drawn on one of the Southern Ocean's longest-running time series to investigate whether southern elephant seals could carry highly pathogenic H5N1 bird flu between breeding colonies. The findings suggest that seals could pass the virus to one another at 
+
+## 30. A distant galaxy may host two supermassive black holes merging into one
 - 점수 4 · WEIGH · Phys.org · 2026-11-30
 - https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Galaxy mergers are common in the early universe. Many large galaxies that we see now were assembled through mergers. When two galaxies merge, their central supermassive black holes can sink toward the new center and end up in a binary system, orbiting each other. Astronomers have found possible evid
 
-## 30. Tiny black holes could have heated the early universe more quietly than expected
+## 31. Tiny black holes could have heated the early universe more quietly than expected
 - 점수 4 · PRESS · Phys.org · 2026-11-30
 - https://phys.org/news/2026-11-tiny-black-holes-early-universe.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A team of astrophysicists has determined that a population of tiny black holes could have heated the early universe as they evaporated, leaving a much fainter gravitational-wave trace than some models have predicted. The new calculations weaken a constraint that had ruled out some versions of this p
 
-## 31. Archaeologists cast deep net with global look at tuna fishing through time
+## 32. Archaeologists cast deep net with global look at tuna fishing through time
 - 점수 4 · CUT · Phys.org · 2026-12-01
 - https://phys.org/news/2026-11-archaeologists-deep-net-global-tuna.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: In a recent study published in the Proceedings of the National Academy of Sciences, archaeologists offer the first global look at fishing for tuna and billfish spanning thousands of years. Bones, artwork and historical records of these two groups of predatory fish can tell us about the way people on
 
-## 32. Methane-eating microbes from Black Sea sediments inspire a lab-grown counterpart
+## 33. Methane-eating microbes from Black Sea sediments inspire a lab-grown counterpart
 - 점수 4 · CUT · Phys.org · 2026-12-01
 - https://phys.org/news/2026-11-methane-microbes-black-sea-sediments.html
 - 주의: 세포·시험관
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: For billions of years, sediment in the Black Sea was the primary place on Earth to find a protein inside a single-celled organism with the power to turn polluted air into fuel and plastic. Now, there's a second place: a lab at Penn State.
 
-## 33. How cells stabilize blood vessels and prevent abnormal growth
+## 34. How cells stabilize blood vessels and prevent abnormal growth
 - 점수 4 · CUT · Phys.org · 2026-12-01
 - https://phys.org/news/2026-11-cells-stabilize-blood-vessels-abnormal.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Researchers at Johns Hopkins Sidney Kimmel Comprehensive Cancer Center and Johns Hopkins All Children's Hospital have discovered a previously unknown mechanism that helps keep small blood vessels stable and prevents excessive growth of new blood vessels. The growth of new blood vessels, known as ang
 
-## 34. Friendly fungus could help protect wheat from disease
+## 35. Friendly fungus could help protect wheat from disease
 - 점수 4 · CUT · Phys.org · 2026-12-01
 - https://phys.org/news/2026-11-friendly-fungus-wheat-disease.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A naturally occurring fungus found inside wheat seeds could help protect one of the world's most important food crops from one of its most damaging diseases, researchers say.
 
-## 35. MicroRNAs shape periodontal stem cell fate and influence bone regeneration
+## 36. MicroRNAs shape periodontal stem cell fate and influence bone regeneration
 - 점수 4 · CUT · Phys.org · 2026-12-02
 - https://phys.org/news/2026-12-micrornas-periodontal-stem-cell-fate.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Institute of Science Tokyo researchers have identified two microRNAs that regulate periodontal ligament stem cell fate and function, offering new insights into biological processes underlying tissue repair. One promotes osteogenic differentiation and moderates alveolar bone loss in a periodontitis m
 
-## 36. Companies are manufacturing medicines in space and returning them to Earth at 29,000 km/h
-- 점수 4 · DOSE · Phys.org · 2026-12-02
-- https://phys.org/news/2026-12-companies-medicines-space-earth-kmh.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: On Oct. 20, U.S. company Varda Space Industries launched a small capsule into space with a special kind of cargo: a new drug to treat cancer.
+## 37. AI is writing police reports, but studies find it doesn’t save time and can introduce errors even when officers review them
+- 점수 3 · 형식? · The Conversation / Phys.org · 2026-12-01
+- https://theconversation.com/ai-is-writing-police-reports-but-studies-find-it-doesnt-save-time-and-can-introduce-errors-even-when-officers-review-them-295389
+- 주의: DOI 못 찾음
+- 요약: In October 2026, Australia's ABC News reported that an AI police report-writing tool claimed that someone with a hidden firearm had "previously made threats against (a woman's) life." On body-camera footage, however, the woman said the opposite: There were "no threats or anything like that," accordi
+  - "In October 2026, Australia’s ABC News reported that an AI police report-writing tool claimed that someone with a hidden firearm had “previously made threats against (a woman’s) life.” On body-camera footage, however, the woman said the opposite: There were “no threats or anything like that,” according to the officer who reviewed it."
+  - "It’s marketed to law enforcement agencies with the promise of producing “high-quality draft report narratives in seconds.” In Warren, Michigan, officers piloting it had to write as little as 10% of police report narratives themselves."
+  - "In 2024, one study of 85 officers and 755 reports noted that officers spent nearly an hour writing each police report."
+  - "Axon says Draft One can cut report-writing time by 50%."
+  - "But that study found no significant reduction in writing time with Draft One, either in the trial or in a yearlong analysis of more than 6,000 reports."
 
-## 37. Why a growing number of newborns are missing a vitamin K shot – and what parents should know before delivery day
+## 38. Why a growing number of newborns are missing a vitamin K shot – and what parents should know before delivery day
 - 점수 3 · SCALE · The Conversation · 2026-12-02
 - https://theconversation.com/why-a-growing-number-of-newborns-are-missing-a-vitamin-k-shot-and-what-parents-should-know-before-delivery-day-294865
 - 대상: 420,000 infants, 5 babies
@@ -300,14 +312,14 @@
   - "That’s why since 1961 the U.S. standard of care has been a single vitamin K shot within hours of birth."
   - "Serious allergic reactions in newborns are so rare that in 65 years, only one case report has been published ."
 
-## 38. Your brain keeps time not with one internal clock, but with the collective activity of thousands of neurons
+## 39. Your brain keeps time not with one internal clock, but with the collective activity of thousands of neurons
 - 점수 3 · 형식? · The Conversation · 2026-12-03
 - https://theconversation.com/your-brain-keeps-time-not-with-one-internal-clock-but-with-the-collective-activity-of-thousands-of-neurons-295812
 - 주의: DOI 못 찾음
 - 요약: Neuroscientists previously thought that the gradual increase in activity they saw in neurons indicated anticipation. Further testing revealed they’re actually tracking time.
   - "A 2020 review found that relatively few studies on predictive processing have explicitly tested competing explanations, and that the evidence remains mixed ."
 
-## 39. An extinct human species survived where scientists thought it couldn’t
+## 40. An extinct human species survived where scientists thought it couldn’t
 - 점수 3 · CUT · ScienceDaily 동식물 · 2026-12-05
 - https://www.sciencedaily.com/releases/2026/12/261201200721.htm
 - DOI: 10.1038/s41586-026-11155-6, 10.1038/s41586-026-11271-3
@@ -316,15 +328,3 @@
   - "Located approximately 9 miles (15 kilometers) apart, the caves sit within a distinctive karst landscape characterized by steep limestone hills, underground caverns, and lush tropical vegetation."
   - ""While there has been growing recognition that our own species, Homo sapiens , adapted to rainforests around the world between 100,000 and 13,000 years ago, this is the first clear, direct evidence we have for another hominin living within these habitats," said Professor Patrick Roberts of the Max Planck Institute of Geoanthropology, Germany."
   - "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
-
-## 40. How to save the Congo Basin’s tropical forests from the wildfire fate of the Amazon
-- 점수 1 · PRESS · The Conversation / Phys.org · 2026-12-01
-- https://theconversation.com/how-to-save-the-congo-basins-tropical-forests-from-the-wildfire-fate-of-the-amazon-297532
-- 주의: DOI 못 찾음
-- 이미 본 소재: 2026-11-30 보드에 있었음
-- 요약: The moment you step off the plane in Yaoundé, Cameroon, you smell smoke. Fire is used for almost everything here, from cooking and burning trash in cities to clearing farm fields in villages at the end of the dry seasons.
-  - "In fact, most of the Congo Basin’s vast, emerald-green tropical rainforest, stretching across more than 1.1 million square miles (3 million square kilometers) of central Africa, rarely burns."
-  - "As 2026-27’s super El Niño continues to dry out the region, thousands of fires are already engulfing parts of the northern Amazon in Brazil, suggesting another bad year."
-  - "Scientists estimate that the Cuvette Centrale stores roughly 30 billion metric tons of carbon , the equivalent of almost three years’ worth of all human-caused carbon emissions."
-  - "Beyond the peatlands, the Congo Basin is home to nearly 80 million people , whose livelihoods and cultures are deeply intertwined with the forests."
-  - "At the 2025 U.N. climate summit in Belém, Brazil, climate experts and policymakers came together to discuss the world’s most pressing environmental issues."
