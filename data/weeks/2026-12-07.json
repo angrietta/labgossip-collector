@@ -1,13 +1,13 @@
 {
  "week": "2026-12-07",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "status": [
   {
    "feed": "ScienceDaily 전체",
    "url": "https://www.sciencedaily.com/rss/all.xml",
    "ok": true,
    "items": 60,
-   "span_days": 8
+   "span_days": 7
   },
   {
    "feed": "ScienceDaily 별난연구",
@@ -28,38 +28,148 @@
    "url": "https://www.sciencedaily.com/rss/plants_animals.xml",
    "ok": true,
    "items": 60,
-   "span_days": 39
+   "span_days": 41
   },
   {
    "feed": "ScienceDaily 건강",
    "url": "https://www.sciencedaily.com/rss/top/health.xml",
    "ok": true,
    "items": 60,
-   "span_days": 9
+   "span_days": 10
   },
   {
    "feed": "Phys.org",
    "url": "https://phys.org/rss-feed/",
    "ok": true,
    "items": 30,
-   "span_days": 3
+   "span_days": 1
   },
   {
    "feed": "MedicalXpress",
    "url": "https://medicalxpress.com/rss-feed/",
    "ok": true,
    "items": 30,
-   "span_days": 3
+   "span_days": 1
   },
   {
    "feed": "The Conversation",
    "url": "https://theconversation.com/us/articles.atom",
    "ok": true,
    "items": 50,
-   "span_days": 7
+   "span_days": 6
   }
  ],
  "top": [
+  {
+   "title": "Keto diets may trigger weight loss for all the wrong reasons",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261201200718.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261201200718.htm",
+   "summary": "The weight-loss effects of ketogenic diets may depend on two overlooked factors: protein intake and genetics. Researchers discovered that an extremely low-protein keto diet triggered liver stress and inflammation in genetically susceptible mice, suppressing their appetite and causing weight loss. Surprisingly, a modest increase in protein content produced dramatically different results.",
+   "date": "2026-12-07",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-08",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261201200718.htm"
+   ],
+   "format": "CUT",
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 11,
+   "why": [
+    "형식 CUT",
+    "훅: surpris, wrong",
+    "생활소재: diet, weight loss, stress"
+   ],
+   "text": "Ketogenic diets have become enormously popular for their potential health benefits, especially weight loss. Yet research into these high-fat, low-carbohydrate eating plans has yielded surprisingly inconsistent results. While some studies report significant improvements in metabolic health, others have found few meaningful benefits. New research published in Cell Metabolism suggests that two frequently overlooked factors, dietary composition and genetics, may help explain these conflicting findings. In experiments with mice, researchers also uncovered a surprising mechanism that may drive weight loss. Among genetically susceptible animals, a ketogenic diet containing extremely little protein triggered stress and inflammation in the liver, generating signals that suppressed appetite. The findings raise an important question about whether weight loss and improved blood sugar regulation on a ketogenic diet necessarily indicate better overall metabolic health. Small Changes in Protein Produce Dramatically Different Results Ketogenic diets are typically characterized by their extremely low carbohydrate content, which shifts the body toward using fat as its primary source of energy. However, Zhaoyue Zhang, the study's first author and a postdoctoral fellow in the Friedman lab at Rockefeller University, noticed considerable variation in the amount of protein included in ketogenic diets. She suspected that this often overlooked difference might help explain why previous studies had reached such different conclusions. To investigate, Zhang and her colleagues fed mice a series of ketogenic diets with varying proportions of protein and fat. The results were remarkably different. After four weeks on a ketogenic diet containing only 5 percent protein, C57Bl/6J mice (the most commonly used strain) were eating approximately 40 percent less food and had lost weight. In contrast, mice consuming a nearly identical diet with 10 percent protein ate more and gained weight. Both groups produced ketones, molecules that the body generates when it relies heavily on fat for energy. The fact that the mice experienced opposite changes in body weight despite both entering ketosis indicated that something beyond ketone production was driving the results. The researchers then turned their attention to understanding why such a low level of dietary protein had such a powerful effect on appetite. Their initial investigation centered on GDF15, a hormone produced in response to cellular stress that can influence the brain and reduce food consumption. However, an experiment involving genetically engineered mice without GDF15 produced a puzzling outcome. Even the control animals, which were expected to respond in the same way as the mice in earlier experiments, did not lose weight on the low-protein ketogenic diet. \"At first, I was a bit panicked,\" Zhang says. \"We had repeated the same experiment many times, and all of a sudden it didn't work.\" After reviewing the experimental details, Zhang discovered a subtle but potentially critical difference. The mice lacking the GDF15 gene belonged to the C57Bl/6N substrain, whose genome is approximately 99.9 percent identical to that of the C57Bl/6J mice used in the earlier experiments. Despite this remarkable genetic similarity, the animals responded very differently to the same diet. The discovery suggested that genetic makeup, along with dietary protein content, could play a major role in determining how the body responds to a ketogenic diet. \"This realization was key, and it became the starting point for the rest of the study,\" Zhang says. To pinpoint the genetic differences responsible for these contrasting responses, the researchers examined variations between the two groups of mice. Their investigation eventually led them to two genes, NNT and NLRP12 . The former helps defend cells against oxidative stress, while the latter plays a role in controlling inflammation. The mice that lost weight, known as B6J mice, carried mutations in both genes. These mutations left the animals particularly vulnerable to the effects of an extremely low-protein ketogenic diet. When the susceptible mice consumed the diet, biological pathways involved in stress and inflammation became activated in their livers. This was accompanied by elevated levels of two proteins, GDF15 and LCN2. GDF15 is released in response to cellular stress, while LCN2 is associated with inflammation. Both proteins can act on the brain to influence appetite. The findings pointed to an unexpected explanation for the weight loss. Rather than being driven by ketosis alone, the reduction in food intake appeared to be linked to signals generated by a stressed and inflamed liver. To test this explanation, the researchers restored normal NNT function in the genetically susceptible B6J mice. The animals subsequently consumed more food and experienced less weight loss. The team then performed the reverse experiment using the closely related B6NJ mice, which had functional versions of both genes and had previously resisted weight loss on the diet. After the researchers disabled both NNT and NLRP12 , these animals began eating less and losing weight, closely mirroring the response observed in the susceptible B6J mice. The researchers also administered N-acetylcysteine, an antioxidant with anti-inflammatory properties. This treatment lowered circulating levels of GDF15 and LCN2, increased food consumption, and reduced weight loss. Together, these experiments provided further evidence that genetic susceptibility, liver stress, and inflammation help drive the appetite-suppressing effects of an extremely low-protein ketogenic diet in mice. Zhang cautions that the experiments were conducted in mice, meaning the results cannot be directly extended to humans. In addition, the diet containing only 5 percent protein provided considerably less protein than most ketogenic diets investigated in human clinical trials. Nevertheless, the findings demonstrate why both dietary composition and individual genetic differences deserve greater attention when evaluating the metabolic effects of ketogenic diets. Zhang suggests that future research, particularly clinical trials involving humans, could benefit from closer examination of protein intake and genetic variation among participants. Perhaps the most concerning discovery was that the apparent metabolic benefits of the diet came with significant drawbacks. Although the susceptible mice consuming the 5 percent protein diet lost weight and demonstrated improved glucose tolerance, they also developed fatty liver. Furthermore, much of the weight they lost came from lean tissue, including muscle. These findings challenge the assumption that a lower body weight or an improved ability to regulate blood sugar necessarily reflects a healthier metabolism. In some circumstances, these seemingly positive changes may occur alongside less desirable physiological effects. The researchers now hope to identify additional genetic factors that influence metabolic responses to ketogenic diets. They also plan to investigate whether the changes observed in the mice can be reversed once the diet is discontinued. Materials provided by Rockefeller University . Note: Content may be edited for style and length. One of Earth’s Toughest Animals Could Survive on Mars for More Than 1,000 Years Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
+   "doi": [
+    "10.1016/j.cmet.2026.10.017"
+   ],
+   "journal_ref": "Journal Reference : Zhaoyue Zhang, Alexandre Moura-Assis, Shanshan Liu, Alon Millet, Jordan Shaked, Divya Rajan, Katelin Chen, Anduena Toci, Chloe Schaefer, Ijeoma Obi, Sebastian Carrasco, Sandra Kelly Atkinson, Francois Marchildon, Hanan Alwaseem, Michael Isay-Del Viscio, Henrik Molina, Paul Cohen, Kivanc Birsoy, Jeffrey Friedman. Macronutrient composition and genetic background determine the res",
+   "facts": [
+    "After four weeks on a ketogenic diet containing only 5 percent protein, C57Bl/6J mice (the most commonly used strain) were eating approximately 40 percent less food and had lost weight.",
+    "In contrast, mice consuming a nearly identical diet with 10 percent protein ate more and gained weight.",
+    "Their initial investigation centered on GDF15, a hormone produced in response to cellular stress that can influence the brain and reduce food consumption.",
+    "However, an experiment involving genetically engineered mice without GDF15 produced a puzzling outcome.",
+    "\"We had repeated the same experiment many times, and all of a sudden it didn't work.\" After reviewing the experimental details, Zhang discovered a subtle but potentially critical difference.",
+    "The mice lacking the GDF15 gene belonged to the C57Bl/6N substrain, whose genome is approximately 99.9 percent identical to that of the C57Bl/6J mice used in the earlier experiments.",
+    "Their investigation eventually led them to two genes, NNT and NLRP12 .",
+    "The mice that lost weight, known as B6J mice, carried mutations in both genes.",
+    "This was accompanied by elevated levels of two proteins, GDF15 and LCN2.",
+    "GDF15 is released in response to cellular stress, while LCN2 is associated with inflammation."
+   ],
+   "sample": []
+  },
+  {
+   "title": "Diabetes drug reveals a surprising way to protect against heart attacks and strokes",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261201010143.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261201010143.htm",
+   "summary": "An FDA-approved diabetes drug may have a remarkable ability to protect against heart attacks and strokes. Scientists discovered that sotagliflozin suppresses excessive platelet activation, reducing blood clot formation by approximately 60% in mice. Its unique mechanism sets it apart from other widely prescribed diabetes medications.",
+   "date": "2026-12-07",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-08",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261201010143.htm"
+   ],
+   "format": "DOSE",
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 8,
+   "why": [
+    "형식 DOSE",
+    "훅: surpris",
+    "생활소재: mice"
+   ],
+   "text": "For millions of people with type 2 diabetes, cardiovascular disease remains one of the most serious threats to their long-term health. Now, researchers have discovered that an existing medication may offer protection against dangerous blood clots in addition to helping control blood sugar. A research team at Michigan Medicine has identified a possible mechanism behind the cardiovascular benefits of sotagliflozin, an FDA-approved medication sold under the brand name Inpefa. Laboratory experiments revealed that the drug suppresses excessive platelet activation, a process that can trigger the formation of blood clots capable of cutting off blood flow to the heart or brain. Published in the Journal of Clinical Investigation , the findings help explain why sotagliflozin may reduce the risk of heart attacks and strokes and offer health benefits that extend well beyond glucose regulation. \"A drug that can both decrease the risk for diabetes along with the risk for having a heart attack or stroke could be a turning point in our ability to safely treat this growing population in the US and abroad,\" said Michael A. Holinstat, Ph.D., M.S., co-senior author and Professor of Pharmacology, Internal Medicine, and Surgery at University of Michigan Medical School. Sotagliflozin is part of a family of medications called sodium-glucose cotransporter (SGLT) inhibitors. These drugs help lower blood sugar by interfering with proteins involved in glucose reabsorption. However, sotagliflozin differs from many other medications in this class because it blocks two types of these proteins rather than one. While conventional SGLT2 inhibitors primarily act in the kidneys, sotagliflozin targets both SGLT2 proteins in the kidneys and SGLT1 proteins found in other organs. Over the past decade, SGLT2 inhibitors have become a cornerstone of type 2 diabetes treatment. Medications such as empagliflozin (Jardiance) and dapagliflozin (Farxiga) are now used by more than 20% of patients with the condition. Clinical trials, however, have revealed a distinctive benefit of sotagliflozin. Unlike medications that exclusively target SGLT2, sotagliflozin has been shown to reduce the risk of ischemic events, including heart attacks and strokes. These events occur when blood flow becomes restricted or blocked, depriving tissues of oxygen. To investigate what might account for this additional protection, the researchers directly compared sotagliflozin with empagliflozin, better known as Jardiance. Experiments using blood samples from healthy volunteers and people with type 2 diabetes showed that sotagliflozin suppressed platelet activation, whereas empagliflozin produced little or no measurable effect. Platelets are tiny cell fragments in the blood that help stop bleeding by gathering at the site of an injury. When they become excessively activated, however, they can form dangerous clots inside blood vessels. The researchers discovered that sotagliflozin also reduced the tendency of platelets to clump together. In mice with blood vessel injuries, the medication decreased clot formation by approximately 60%. By comparison, empagliflozin reduced clot formation by only 5-10%. \"These experiments showed that sotagliflozin has a unique effect, and blocking SGLT2 alone is not enough to inhibit platelet aggregation,\" said Eugene Chen, M.D., Ph.D., co-senior author and Frederick G. L. Huetwell Professor of Cardiovascular Medicine at U-M Medical School. \"Sotagliflozin may offer additional protection against blood clots, potentially lowering the risk of heart attack and stroke.\" What makes sotagliflozin different from other diabetes drugs? The team next investigated whether blocking SGLT1 alone could account for sotagliflozin's ability to suppress blood clot formation. When researchers genetically removed SGLT1 from platelets in mice, clot formation decreased by approximately 40%. However, neither genetically eliminating the protein nor blocking it with mizagliflozin, a medication that selectively targets SGLT1, reproduced the full effect of sotagliflozin. The results indicate that sotagliflozin's ability to prevent excessive clotting may involve additional biological mechanisms beyond its effects on SGLT1 within platelets. One possibility involves endothelial cells, which form the inner lining of blood vessels. The researchers suspect that SGLT1 proteins in these cells could help regulate how platelets interact with blood vessel walls and contribute to clot formation. Further research will be needed to test this idea. \"Sotagliflozin appears to be in the sweet spot because compounds that have higher levels of SGLT1-selective inhibitors can cause gastrointestinal issues,\" said Bertram Pitt, M.D., co-author and Professor Emeritus of Internal Medicine at U-M Medical School. \"We think this could be a wonder drug with potential to offer benefit for many conditions.\" Sotagliflozin is already approved for use in adults with heart failure, as well as adults with type 2 diabetes, chronic kidney disease, and additional cardiovascular risk factors. The research team hopes to investigate the medication's effects in patients with other conditions, including chronic kidney disease and atrial fibrillation, a common heart rhythm disorder associated with an elevated risk of blood clots and stroke. One of the greatest challenges in preventing dangerous blood clots is doing so without compromising the body's natural ability to stop bleeding. Many medications used to prevent clotting can increase the risk of bleeding complications. \"The search for medications that reduce the risk of life-threatening blood clots without increasing the risk of bleeding has continued for decades,\" Holinstat said. \"Sotagliflozin has now been demonstrated to serve both functions and may represent the next advancement in prevention of blood clots, heart failure and stroke in patients with and without diabetes.\" This research received support from the National Heart, Lung, and Blood Institute (F31HL179940, R35HL150784, R01HL109946), the National Institute of General Medical Sciences (T32GM140223), and the National Center for Advancing Translational Sciences (T32TR004371) of the National Institutes of Health. The authors are solely responsible for the content, which does not necessarily reflect the official views of the NIH. Additional funding was provided by the American Heart Association and Lexicon Pharmaceuticals. Michael Holinstat serves as a consultant for Lexicon Pharmaceuticals and receives research funding from the company. Bertram Pitt also serves as a consultant for Lexicon Pharmaceuticals. The other authors reported no conflicts of interest. Materials provided by Michigan Medicine - University of Michigan . Original written by Noah Fromson. Note: Content may be edited for style and length. One of Earth’s Toughest Animals Could Survive on Mars for More Than 1,000 Years Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
+   "doi": [
+    "10.1172/JCI201899"
+   ],
+   "journal_ref": "Journal Reference : Livia Stanger, Krista Goerger, Xu Zhang, Pooja Yalavarthi, Andrew Rickenberg, Adriana Yamaguchi, Mariane Flores Nascimento, Ashleigh Kilgore, Heeseo Kim, Xiaokang Wu, Yanhong Guo, Anna R. Dahlgren, Jifeng Zhang, Jordan A. Shavit, Bertram Pitt, Y. Eugene Chen, Michael Holinstat. SGLT1/2 inhibitor sotagliflozin, but not SGLT2-selective inhibitor empagliflozin, attenuates platelet",
+   "facts": [
+    "For millions of people with type 2 diabetes, cardiovascular disease remains one of the most serious threats to their long-term health.",
+    "While conventional SGLT2 inhibitors primarily act in the kidneys, sotagliflozin targets both SGLT2 proteins in the kidneys and SGLT1 proteins found in other organs.",
+    "Over the past decade, SGLT2 inhibitors have become a cornerstone of type 2 diabetes treatment.",
+    "Medications such as empagliflozin (Jardiance) and dapagliflozin (Farxiga) are now used by more than 20% of patients with the condition.",
+    "Unlike medications that exclusively target SGLT2, sotagliflozin has been shown to reduce the risk of ischemic events, including heart attacks and strokes.",
+    "Experiments using blood samples from healthy volunteers and people with type 2 diabetes showed that sotagliflozin suppressed platelet activation, whereas empagliflozin produced little or no measurable effect.",
+    "In mice with blood vessel injuries, the medication decreased clot formation by approximately 60%.",
+    "By comparison, empagliflozin reduced clot formation by only 5-10%.",
+    "\"These experiments showed that sotagliflozin has a unique effect, and blocking SGLT2 alone is not enough to inhibit platelet aggregation,\" said Eugene Chen, M.D., Ph.D., co-senior author and Frederick G.",
+    "The team next investigated whether blocking SGLT1 alone could account for sotagliflozin's ability to suppress blood clot formation."
+   ],
+   "sample": []
+  },
+  {
+   "title": "Fossil tooth enamel serves as a time capsule for dinosaur diets",
+   "link": "https://phys.org/news/2026-12-fossil-tooth-enamel-capsule-dinosaur.html",
+   "key": "https://phys.org/news/2026-12-fossil-tooth-enamel-capsule-dinosaur.html",
+   "summary": "Researchers have demonstrated that tiny amounts of organic material preserved in dinosaur tooth enamel record clues to diet and can survive for hundreds of millions of years. These remnants contain chemical signatures that provide insights into dinosaur diets and, for the first time, enable reliable geochemical reconstruction of ancient food webs in extinct ecosystems of the Mesozoic Era.",
+   "date": "2026-12-08",
+   "source": "Phys.org",
+   "first_seen": "2026-12-08",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-fossil-tooth-enamel-capsule-dinosaur.html"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 8,
+   "why": [
+    "형식 CUT",
+    "훅: first time",
+    "생활소재: diet, dinosaur"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-fossil-tooth-enamel-capsule-dinosaur.html"
+  },
   {
    "title": "People who live to 100 share a surprising gut bacteria trait",
    "link": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm",
@@ -106,6 +216,75 @@
     "훅: surpris",
     "생활소재: aging, mice"
    ]
+  },
+  {
+   "title": "Popular sleep supplement linked to a 90% higher risk of heart failure",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261203012508.htm",
+   "summary": "Long-term melatonin use has been linked to a substantially higher risk of heart failure, hospitalization, and death in a large preliminary study of adults with chronic insomnia. The surprising findings raise concerns about the long-term safety of one of the world's most popular sleep supplements, although a direct causal link remains unproven.",
+   "date": "2026-12-07",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-08",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261203012508.htm"
+   ],
+   "format": "CUT",
+   "catch": [
+    "상관관계",
+    "DOI 못 찾음"
+   ],
+   "score": 7,
+   "why": [
+    "형식 CUT",
+    "훅: surpris",
+    "생활소재: sleep, supplement"
+   ],
+   "text": "Melatonin is widely regarded as a safe, natural way to get a better night's sleep. However, a large preliminary study involving more than 130,000 adults with chronic insomnia raises unexpected concerns about the supplement's long-term safety, particularly when it comes to heart health. Researchers found that people with documented melatonin use lasting a year or longer had a roughly 90% higher risk of developing heart failure over five years. They were also significantly more likely to be hospitalized for heart failure and nearly twice as likely to die from any cause compared with people who had no documented melatonin use. The findings were presented at the American Heart Association's Scientific Sessions 2025 . Although the study does not establish that melatonin directly causes heart problems, the results challenge common assumptions about one of the most widely available sleep supplements. \"Melatonin supplements may not be as harmless as commonly assumed. If our study is confirmed, this could affect how doctors counsel patients about sleep aids,\" said Ekenedilichukwu Nnadi, M.D., lead author of the study and chief resident in internal medicine at SUNY Downstate/Kings County Primary Care in Brooklyn, New York. Melatonin is a hormone produced naturally by the pineal gland, a small structure deep within the brain. It plays an important role in regulating the body's internal clock, also known as the circadian rhythm, which helps determine when people feel sleepy and when they become alert. Melatonin production typically increases as darkness falls, signaling to the body that it is time to prepare for sleep. Levels decline with exposure to daylight, helping maintain a regular sleep-wake cycle. Synthetic melatonin is chemically identical to the hormone produced by the body and is commonly taken to manage insomnia (difficulty falling and/or staying asleep) and jet lag. In many countries, including the United States, melatonin supplements can be purchased without a prescription. However, dietary supplements in the U.S. are not subject to the same regulatory requirements as prescription medications. As a result, the strength, purity, and consistency of melatonin products may vary considerably among manufacturers. Despite melatonin's widespread reputation as a safe sleep aid, relatively little is known about how taking it for extended periods might affect cardiovascular health. This gap in knowledge prompted researchers to investigate whether prolonged melatonin use was associated with an increased risk of heart failure among people with chronic insomnia. Heart failure occurs when the heart can no longer pump enough oxygen-rich blood to meet the body's needs. Contrary to what its name might suggest, heart failure does not mean that the heart has stopped beating. Instead, the heart's ability to fill with or pump blood becomes impaired, potentially causing symptoms such as fatigue, shortness of breath, and fluid buildup. According to the American Heart Association's 2025 Heart Disease and Stroke Statistics, approximately 6.7 million adults in the United States are living with heart failure. To investigate a possible connection between melatonin and the condition, researchers examined five years of electronic medical records from a large international database (the TriNetX Global Research Network). The researchers divided adults with chronic insomnia into two groups. Patients with documented extended melatonin use (with long-term use defined as a year or more documented in their electronic health records) were assigned to the melatonin group. Those whose medical records contained no mention of melatonin were assigned to the comparison group. The two groups were matched across dozens of health and demographic characteristics to reduce the potential influence of other risk factors. Individuals who had already been diagnosed with heart failure or had been prescribed other sleep medications were excluded from the study. The researchers identified several notable differences in cardiovascular health outcomes between the two groups. Although the relative increase in risk was substantial, the absolute difference in new heart failure diagnoses was 1.9 percentage points. Approximately 46 out of every 1,000 people in the melatonin group developed heart failure, compared with 27 out of every 1,000 people in the comparison group. Additional analyses uncovered other potentially concerning associations: People in the melatonin group were nearly 3.5 times as likely to experience a heart failure-related hospitalization as those without documented melatonin use (19.0% vs. 6.6%, respectively). Over five years, participants with documented melatonin use were nearly twice as likely to die from any cause as those in the comparison group (7.8% vs. 4.3%, respectively). \"Melatonin supplements are widely thought of as a safe and 'natural' option to support better sleep, so it was striking to see such consistent and significant increases in serious health outcomes, even after balancing for many other risk factors,\" Nnadi said. The findings highlight the need to better understand the potential health consequences of relying on melatonin for extended periods. Although melatonin is naturally produced by the body, taking it as a supplement is not necessarily equivalent to the body's own carefully timed hormone production. The amount taken, timing of supplementation, and duration of use are all relevant considerations when evaluating its effects. \"I'm surprised that physicians would prescribe melatonin for insomnia and have patients use it for more than 365 days, since melatonin, at least in the U.S., is not indicated for the treatment of insomnia. In the U.S., melatonin can be taken as an over-the-counter supplement and people should be aware that it should not be taken chronically without a proper indication,\" said Marie-Pierre St-Onge, Ph.D., C.C.S.H., FAHA, chair of the writing group for the American Heart Association's 2025 scientific statement, Multidimensional Sleep Health: Definitions and Implications for Cardiometabolic Health. St-Onge was not involved in the research. She is a professor of nutritional medicine in the Division of General Medicine and director of the Center of Excellence for Sleep & Circadian Research at Columbia University Irving Medical Center's Department of Medicine in New York City. Despite the size of the study and the consistency of its findings, several important limitations prevent researchers from determining whether melatonin itself was responsible for the observed increase in heart failure risk. One major complication involved differences in how countries regulate and distribute melatonin. The international database contained records from countries where melatonin must be prescribed (such as the United Kingdom) and countries where it is readily available without a prescription (such as the United States). However, the anonymized patient records available to researchers did not identify where individual participants lived. Because the study relied exclusively on documented medication entries to identify melatonin users, people who purchased supplements without a prescription and whose use was not recorded would have been incorrectly classified as nonusers. This could have affected the accuracy of the results. Another limitation involved how heart failure hospitalizations were recorded. Hospitals may enter several different diagnostic codes related to heart failure, and these records do not necessarily indicate that a patient has received a first-time diagnosis. This helps explain why the reported percentages of heart failure-related hospitalizations were higher than those for newly diagnosed heart failure. Researchers also lacked information about how severe each patient's insomnia was and whether participants had additional psychiatric conditions that might have influenced their cardiovascular health. The study was observational, meaning researchers a",
+   "doi": [],
+   "facts": [
+    "However, a large preliminary study involving more than 130,000 adults with chronic insomnia raises unexpected concerns about the supplement's long-term safety, particularly when it comes to heart health.",
+    "Researchers found that people with documented melatonin use lasting a year or longer had a roughly 90% higher risk of developing heart failure over five years.",
+    "They were also significantly more likely to be hospitalized for heart failure and nearly twice as likely to die from any cause compared with people who had no documented melatonin use.",
+    "The findings were presented at the American Heart Association's Scientific Sessions 2025 .",
+    "According to the American Heart Association's 2025 Heart Disease and Stroke Statistics, approximately 6.7 million adults in the United States are living with heart failure.",
+    "Although the relative increase in risk was substantial, the absolute difference in new heart failure diagnoses was 1.9 percentage points.",
+    "Approximately 46 out of every 1,000 people in the melatonin group developed heart failure, compared with 27 out of every 1,000 people in the comparison group.",
+    "Additional analyses uncovered other potentially concerning associations: People in the melatonin group were nearly 3.5 times as likely to experience a heart failure-related hospitalization as those without documented melatonin use (19.0% vs. 6.6%, respectively).",
+    "Over five years, participants with documented melatonin use were nearly twice as likely to die from any cause as those in the comparison group (7.8% vs. 4.3%, respectively).",
+    "\"I'm surprised that physicians would prescribe melatonin for insomnia and have patients use it for more than 365 days, since melatonin, at least in the U.S., is not indicated for the treatment of insomnia."
+   ],
+   "sample": [
+    "1,000 people",
+    "130,000 adults"
+   ]
+  },
+  {
+   "title": "Studies reveal nearly 10-fold higher neurodegeneration risk in sleep behavior disorder",
+   "link": "https://medicalxpress.com/news/2026-12-reveal-higher-neurodegeneration-behavior-disorder.html",
+   "key": "https://medicalxpress.com/news/2026-12-reveal-higher-neurodegeneration-behavior-disorder.html",
+   "summary": "The Faculty of Medicine (CU Medicine) at The Chinese University of Hong Kong (CUHK) has revealed in its latest prospective study that patients with \"idiopathic/isolated rapid eye movement sleep behavior disorder\" (iRBD) face a nearly 10-fold higher risk of developing neurodegenerative diseases—such as Parkinson's disease (PD) and dementia. Nearly 80% of iRBD patients developed a neurodegenerative disease after 13 years of follow-up. Further research also found that changes in the gut microbiome and dietary habits in iRBD patients are associated with neurodegenerative disease progression.",
+   "date": "2026-12-08",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-08",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-reveal-higher-neurodegeneration-behavior-disorder.html"
+   ],
+   "format": "CUT",
+   "catch": [
+    "상관관계"
+   ],
+   "score": 7,
+   "why": [
+    "형식 CUT",
+    "생활소재: sleep, diet, dementia"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-reveal-higher-neurodegeneration-behavior-dis"
   },
   {
    "title": "This anti-aging supplement improved blood vessel function in just 60 minutes",
@@ -432,116 +611,6 @@
    "why": [
     "형식 SCALE",
     "생활소재: brain"
-   ]
-  },
-  {
-   "title": "Scientists discover a hidden backup power system inside the heart",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261201005907.htm",
-   "summary": "Researchers have discovered a hidden energy backup system that helps protect the heart from failure during periods of stress. The heart can simultaneously burn glucose and lactate, an unusual ability that keeps its energy supply flowing when it needs it most. A key molecule called MCT1 makes this possible by allowing lactate to fuel the heart’s cellular powerhouses.",
-   "date": "2026-12-05",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-06",
-   "text": "Researchers at University of Utah Health have discovered a hidden backup energy system that helps the heart continue beating under stressful conditions. The findings reveal how the heart makes use of an often overlooked fuel source and could pave the way for new treatments that help damaged heart muscle recover. As the hardest-working muscle in the body, the heart must maintain a continuous supply of energy regardless of the body's available fuel reserves. This intricate energy delivery system can become compromised in common but serious cardiovascular conditions such as heart failure. Researchers have long known that the heart possesses an unusual metabolic ability that helps it meet its relentless energy demands. It can use two carbohydrate fuels, glucose and lactate, simultaneously. In most human tissues, increasing the use of one of these fuels limits the ability to use the other. Heart muscle, however, operates differently. The researchers have now identified a distinctive feature of heart cells that explains how they accomplish this metabolic feat. Heart muscle can break down glucose in the cytosol (the main body of the cell) while using lactate to generate energy inside the mitochondria (the powerhouse of the cell). By carrying out these processes in separate cellular compartments, the heart can draw energy from both fuels at the same time. Although this ability is largely unnecessary under normal daily conditions, it becomes critical for protecting the heart from failure during periods of stress. \"This appears to be a critical backup system for heart function,\" says Gregory Ducker, PhD, assistant professor of biochemistry at University of Utah Health and senior author on a paper describing the results. \"In an emergency, we would really, really rely on this.\" At the center of this unusual energy system is a molecule known as MCT1. The researchers discovered that MCT1 transports lactate into the mitochondria, allowing the heart to process glucose and lactate in different parts of its cells. When genetic mutations interfere with MCT1, lactate can no longer enter the mitochondria effectively. This disruption throws the heart's energy metabolism out of balance and leads to heart failure under stressful conditions. The findings reveal a previously unrecognized requirement for lactate metabolism in supporting injured heart muscle. They also identify potential new therapeutic targets that could help restore energy production in failing hearts. \"Our findings help point to new areas in which we could target the heart muscle to benefit and repair itself by allowing it to use lactate better,\" Ducker says. \"That's the long-term goal: to help the heart muscle heal.\" Although lactate was historically regarded as little more than a metabolic waste product, scientists now recognize it as an important source of energy. The discovery of this previously unrecognized pathway for using lactate in heart muscle raises the possibility of developing treatments that improve the heart's access to this valuable fuel. Enhancing the heart's ability to generate energy from lactate could eventually offer new ways to support recovery from serious cardiovascular conditions, including heart failure and heart attacks. \"Rather than simply releasing lactate into the bloodstream as a waste product, we may be able to enhance the heart's ability to use it as a valuable source of energy,\" says Stavros Drakos, MD, PhD, professor of medicine at University of Utah Health and co-senior author of the study. \"By optimizing this process, we could potentially improve heart muscle function in patients suffering from heart failure or heart attacks.\" The study was published in Nature under the title \"MCT1-dependent mitochondrial lactate import sustains cardiac metabolism.\" This work was funded by the National Institutes of Health, including the National Heart, Lung, and Blood Institute (T32HL007576, R01HL135121, 1R01HL166513, K99HL168312, R01HL141353, R01HL165797), the National Institute of Diabetes and Digestive and Kidney Diseases (5T32DK091317), the National Cancer Institute (P30CA042014), and the National Institute of General Medical Sciences (3R35GM131854-04); the U.S. Department of Veterans Affairs (I01 CX002291 and I01BX006306-01), the American Heart Association (16SFRN29020000, 834544, 1019351), and the Burroughs Wellcome Fund. The content is solely the responsibility of the authors and does not necessarily represent the official views of the funders. Materials provided by University of Utah Health . Note: Content may be edited for style and length. Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
-   "facts": [
-    "\"In an emergency, we would really, really rely on this.\" At the center of this unusual energy system is a molecule known as MCT1.",
-    "The researchers discovered that MCT1 transports lactate into the mitochondria, allowing the heart to process glucose and lactate in different parts of its cells.",
-    "When genetic mutations interfere with MCT1, lactate can no longer enter the mitochondria effectively.",
-    "Department of Veterans Affairs (I01 CX002291 and I01BX006306-01), the American Heart Association (16SFRN29020000, 834544, 1019351), and the Burroughs Wellcome Fund.",
-    "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
-   ],
-   "doi": [
-    "10.1038/s41586-026-11182-3"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Ahmad A. Cluntun, Joseph R. Visker, Jesse N. Velasco-Silva, James Carrington, Luis Cedeño-Rosario, Giulia C. Napoli, Ji Eon Kim, Thirupura S. Shankar, Marisa J. Brothwell, Rana Hamouche, Álvaro J. Narbona-Pérez, Jing Ling, Ashish G. Toshniwal, Hayden K. Low, Corey N. Cunningham, David R. Eberhardt, Jing Li, Claire E. Stanley, Queren A. Alcantara, Tarun Yadav, Ryan L. Maves, Woj",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261201005907.htm"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 CUT",
-    "생활소재: stress"
-   ]
-  },
-  {
-   "title": "Black hole collisions may obey a surprisingly simple law of nature",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
-   "key": "https://sciencedaily.com/releases/2026/11/261126063330.htm",
-   "summary": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the principle of maximizing entropy could predict the mass and spin of the resulting black hole with remarkable accuracy.",
-   "date": "2026-11-29",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-11-30",
-   "text": "Black hole collisions are among the most violent events in the universe, yet the physics governing their outcome may be surprisingly simple. A team of researchers led by Penn State physicists has found that a fundamental principle of thermodynamics could offer a shortcut for predicting what happens when two black holes merge. The discovery may also reveal deeper insights into the nature of gravity and the physics underlying Einstein's equations. As two orbiting black holes gradually spiral toward each other, they eventually collide and combine into a single, larger black hole. The immense energy released during the merger distorts spacetime, generating ripples known as gravitational waves. Sensitive instruments on Earth can detect these waves even when the collision occurs billions of light-years away. Scientists analyze gravitational waves to predict the properties of the newly formed black hole, known as a remnant. Making accurate predictions, however, typically requires supercomputers to solve the extraordinarily complicated equations of Einstein's theory of general relativity. The new research suggests that a much simpler approach may be possible. The study was published in the journal Physical Review Letters , where it was selected as an \"editor's suggestion.\" \"The final black hole after a merger is ringing like a struck bell, and it radiates away more gravitational waves until it settles into a calm, stable state described by just two numbers -- its final mass and spin,\" said Monica Rincon-Ramirez, a postdoctoral scholar in physics in the Penn State Eberly College of Science and the first author of the paper. \"The question we asked is: Can we predict what that final state looks like using arguments from thermodynamics?\" An Unexpected Connection Between Black Holes and Thermodynamics Thermodynamics describes how energy, heat, entropy, and other physical quantities govern the collective behavior of systems made up of many interacting particles. Its principles help explain everything from the behavior of atmospheric gases and the operation of engines to what happens when we cook food. General relativity takes a very different approach. It explains gravity in terms of the curvature of spacetime and is essential for understanding many astronomical phenomena. For years, black holes were generally considered beyond the reach of thermodynamics. That understanding changed when Stephen Hawking demonstrated that black holes could emit radiation and lose energy. In a separate recent study from Penn State, researchers addressed a limitation in Hawking's formulation of black hole mechanics, extending its applicability to dynamic black holes that form, merge, and evaporate. \"The concepts and laws of thermodynamics apply to systems with many particles, like gases,\" said Nathan K. Johnson-McDaniel, a postdoctoral researcher at the University of Mississippi who earned a doctorate in physics at Penn State in 2011 and an author of the paper. \"Usually, we are interested in predicting the coarse-grained properties of these gases and not what every molecule is doing. Black holes, on the other hand, are described by the deterministic equations of general relativity and seemingly have no relationship with the gases. But starting in the 1970s, leading physicists found an interesting parallel between the properties of black holes and those of gases. We wanted to extend this analogy to binary black hole systems.\" The researchers found evidence that the outcome of a black hole merger may be governed by a familiar thermodynamic principle: the maximization of entropy. Entropy is often described as a measure of disorder, although more precisely, it reflects how many microscopic arrangements are consistent with a system's overall state. Because disordered states generally have far more possible arrangements than highly ordered ones, physical systems naturally tend toward states of higher entropy. The new findings suggest that after accounting for the energy and angular momentum carried away by gravitational waves, the final black hole appears to settle into a state that maximizes entropy. Angular momentum is a physical quantity that describes rotational motion. \"Entropy is essentially a measure of disorder, or more precisely, of how many ways something can be arranged,\" said Vaishak Prasad, a postdoctoral researcher in astronomy and astrophysics at Penn State and an author of the paper. \"A messy room has high entropy -- there are countless ways things can be strewn about. A perfectly tidy room has low entropy -- there are only a few arrangements that count as 'tidy.' Nature tends to drift toward high entropy states simply because there are more of them. Our results suggest that black hole mergers do something similar.\" Based on their findings, the physicists formulated what they call the \"maximum entropy conjecture for black hole mergers.\" The proposed principle closely resembles the thermodynamic rules that govern much more familiar physical systems. \"When two hot gases are brought into contact, one does not need to track every microscopic interaction of the molecules in the gases to determine the final state of the combined gas,\" said Eugenio Bianchi, professor of physics at Penn State and an author of the paper. \"Maximizing entropy, while accounting for other physical laws, predicts the outcome.\" The new conjecture proposes that a similar approach could predict the outcome of merging black holes without requiring scientists to solve every detail of the extraordinarily complex collision. To investigate this possibility, the researchers examined a series of hypothetical rotating black holes representing possible remnants. They analyzed how the changing mass and angular momentum of the merging black holes corresponded to these potential final states. Remarkably, the state with the highest entropy closely matched the outcome calculated independently using sophisticated numerical relativity simulations. \"The central finding emerged from studying how the merging black holes' evolving mass and angular momentum map onto those of a sequence of hypothetical rotating black hole remnants,\" Rincon-Ramirez said. \"Remarkably, we observe that the entropy of this sequence reaches a maximum at values strikingly close to the mass and angular momentum of the actual final remnant predicted independently by numerical relativity simulations. The agreement is within a few percent.\" Despite the extreme complexity of a black hole merger, the object that remains appears to \"forget\" nearly everything about the event that created it. Once the remnant settles into a stable state, its defining properties are its mass and spin. The researchers suggest that thermodynamics may provide a particularly natural way to understand these remaining properties. More broadly, their findings raise the possibility that entropy maximization could play a fundamental role in governing how black holes interact. \"We found that the most natural way to describe what it does remember can be explained using thermodynamic concepts,\" said B.S. Sathyaprakash, Elsbach Professor of Physics and professor of astronomy and astrophysics in the Penn State Eberly College of Science, the leader of the research team. \"This work explores a surprising possibility at the intersection of gravity, black hole physics and thermodynamics that goes beyond the established laws of black hole mechanics and thermodynamics and raises a potentially transformative question: Could entropy maximization be a fundamental organizing principle governing black hole interactions more generally?\" In addition to Rincon-Ramirez, Johnson-McDaniel, Prasad, Bianchi, and Sathyaprakash, the research team included Ish Gupta, a postdoctoral researcher at the University of California, Berkeley, who received his doctorate in physics from Penn State in 2025. The research was funded by the U.S. National Science Foundation. Materials provided by Penn State . Note: Content may ",
-   "facts": [
-    "Johnson-McDaniel, a postdoctoral researcher at the University of Mississippi who earned a doctorate in physics at Penn State in 2011 and an author of the paper.",
-    "But starting in the 1970s, leading physicists found an interesting parallel between the properties of black holes and those of gases.",
-    "The agreement is within a few percent.\" Despite the extreme complexity of a black hole merger, the object that remains appears to \"forget\" nearly everything about the event that created it.",
-    "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
-   ],
-   "doi": [
-    "10.1103/hvp6-ydbq"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Monica Rincon-Ramirez, Nathan K. Johnson-McDaniel, Eugenio Bianchi, Ish Gupta, Vaishak Prasad, B. S. Sathyaprakash. Maximum Entropy Conjecture for Black Hole Mergers . Physical Review Letters , 2026; 137 (2) DOI: 10.1103/hvp6-ydbq",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261126063330.htm"
-   ],
-   "format": "PRESS",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 PRESS",
-    "훅: surpris"
-   ]
-  },
-  {
-   "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
-   "key": "https://sciencedaily.com/releases/2026/11/261128014306.htm",
-   "summary": "Ancient melon seeds recovered from a medieval Chinese port reveal that melons grown centuries ago were likely far less sweet than modern varieties and originated in South Asia. Their jade-green flesh also hints at a remarkable connection between the evolution of crops and ancient Chinese artistic traditions.",
-   "date": "2026-11-30",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-11-30",
-   "text": "With their abundance of seeds, melons have long symbolized fertility and prosperity in Chinese culture. Yet the story of how these familiar fruits spread across the ancient world and eventually reached modern dinner tables has remained surprisingly complicated. A new study published in Proceedings of the National Academy of Sciences sheds light on this enduring mystery. Researchers at Washington University in St. Louis analyzed ancient DNA extracted from melon seeds recovered at an archaeological site in southeastern China dating to the Song dynasty (circa 960-1279). The genetic evidence places these ancient melons within the East Asian ' agrestis ' lineage and suggests that their ancestors likely originated in South Asia. However, the possibility that melons were independently domesticated in China has not been ruled out. The analysis also revealed that these medieval fruits lacked the sweetness associated with modern dessert melons, pointing to a distinctive East Asian culinary tradition. Even more intriguing, the color of their flesh may have reflected the artistic tastes of the Song dynasty, when artisans frequently crafted ceramics in the shape of melons and decorated them with glazes resembling green jade. The researchers believe their findings offer a rare example of how human cultural preferences and the characteristics of domesticated crops may have influenced one another. They also demonstrate how ancient DNA can answer historical questions that cannot be resolved through archaeological artifacts or visible plant remains alone. Susanne Renner, a biologist in WashU Arts & Sciences and co-author of the new study, has spent more than 25 years investigating the history and evolution of melons. \"At that time, it was assumed that because the genus Cucumis , to which melons belong, has numerous wild African species, that melons originated in Africa,\" she said. Renner, however, questioned that explanation. In 2010, she published research examining approximately 100 Cucumis samples collected across Africa, Australia, and Asia. The analysis uncovered numerous previously unrecognized relatives of melons in Australia and regions surrounding the Indian Ocean. \"Based on biogeographic analysis, we inferred that melons most likely originated in Asia, not Africa,\" Renner said. Scientists now know that humans independently domesticated melons on at least three occasions, once in Northeast Africa and twice in India. Ancient plant remains suggest that a fourth domestication event may have occurred in southeastern China, although more evidence is needed to confirm this possibility. Working with colleagues in Germany and the United Kingdom, Renner found genetic evidence favoring a South Asian origin for the ancestors of the Song dynasty melons rather than local domestication. Nevertheless, older archaeological discoveries in southeastern China make the possibility of independent domestication worthy of further investigation. The researchers identified two potential routes by which melons could have entered China. One was the northern \"Silk Road,\" which followed the foothills of the Inner Asian Mountains and the northern edge of the Tibetan Plateau. The other was the southern \"Tea Horse Road,\" which passed along the southern slopes of the Himalayas and through the valleys of southwestern China. \"Both corridors are historically plausible, as demonstrated by the movement of other food resources,\" said Xinyi Liu, a professor of archaeology in WashU Arts & Sciences. \"Current archaeological evidence points more strongly to a southern route. The earliest melon remains in China have been recovered from Han and pre-Han royal tombs in southern China, predating comparable finds from northern 'Silk Road' sites by approximately 800 to 1,000 years. We therefore consider a southern route connecting southern China with Southeast and South Asia to be a candidate for the early introduction of melon into China.\" The genetic analysis also provided a window into the appearance, flavor, and potential culinary uses of melons grown in China between the 10th and 13th centuries. \"The color-related traits are particularly interesting. They suggest that these ancient melons likely had light-green flesh and yellow peel,\" Liu said. \"Melons with these characteristics are often consumed as vegetables, as mildly sweet fruit, or for their seeds, rather than as high-sugar dessert melons. In the lower Yangtze region today, culinary traditions of consuming melon as pickles or vegetables still persist.\" Recovering ancient DNA and using it to reconstruct the evolution of particular crop characteristics remains an unusual scientific achievement. According to Liu and Renner, researchers have accomplished this for only a small number of crops, including barley, certain varieties of wheat, cotton, corn, and beans, all of which are economically important. One of the major challenges is identifying the relatively small number of genetic changes associated with the selection of desirable characteristics during crop domestication. \"The difficulty lies in the generally very few substitutions that can be attributed to selection on specific traits,\" Renner said. A Surprising Connection Between Melons and Ancient Chinese Art Beyond their role in medieval Chinese cuisine, the pale green flesh of these melons may have carried deeper cultural and symbolic meaning. Liu suggests that their distinctive color aligned closely with the artistic preferences of the Song dynasty. \"The light-green color resonates with the fine-toned color of Chinese jade and with the glazes of celadon porcelain, both highly valued in East Asian aesthetic traditions,\" he said. \"During the Song dynasty, green celadon ceramics produced in the lower Yangtze region and beyond were frequently fashioned in melon-shaped forms, with glazes echoing the jade-green tones of melon flesh.\" Celadon is a type of ceramic distinguished by its characteristic green glaze, which often resembles jade. These ceramics enjoyed widespread popularity throughout East Asia, particularly in China, Korea, and Japan. Archaeologists recovered numerous examples at the Gugang excavation site. Liu suggests that the melon's association with fertility and abundance may help explain the popularity of these artistic forms across the region. The similarities between the fruits and ceramics also raise the intriguing possibility that cultural preferences helped guide the selection of certain characteristics in cultivated melons. \"Taken together, this represents a rare and compelling case of cultural-genetic symbiosis, reflected in the parallel historical selection of melon traits and celadon aesthetics,\" Liu said. The research grew out of a chance encounter between Renner and Liu at an event organized by WashU's Living Earth Collaborative. Seated next to Renner, Liu described a collection of archaeological seeds, including specimens recently discovered during excavations of a medieval port in southeastern China. Situated in what is now Wenzhou, the Gugang port (Shuomen Gugang) was an important maritime gateway during the Song dynasty, connecting continental East Asia with regions across the Pacific and Indian oceans. In 2024, archaeological excavations at the port revealed sunken shipwrecks, extensive quantities of porcelain, and remains of imported fruits, including grapes, olives, lychees, kiwifruits, and melons. For Liu, the discoveries presented an exceptional research opportunity. Plant DNA typically deteriorates over time, and recovering usable genetic material from ancient specimens requires unusually favorable preservation conditions. The waterlogged archaeological deposits at Gugang provided just such an environment, allowing genetic traces of medieval melons to survive for centuries and offering scientists a rare opportunity to explore the intertwined histories of agriculture, trade, cuisine, and art. Materials provided by Washington University in St. Louis . Original wri",
-   "facts": [
-    "Louis analyzed ancient DNA extracted from melon seeds recovered at an archaeological site in southeastern China dating to the Song dynasty (circa 960-1279).",
-    "Susanne Renner, a biologist in WashU Arts & Sciences and co-author of the new study, has spent more than 25 years investigating the history and evolution of melons.",
-    "In 2010, she published research examining approximately 100 Cucumis samples collected across Africa, Australia, and Asia.",
-    "Scientists now know that humans independently domesticated melons on at least three occasions, once in Northeast Africa and twice in India.",
-    "The earliest melon remains in China have been recovered from Han and pre-Han royal tombs in southern China, predating comparable finds from northern 'Silk Road' sites by approximately 800 to 1,000 years.",
-    "We therefore consider a southern route connecting southern China with Southeast and South Asia to be a candidate for the early introduction of melon into China.\" The genetic analysis also provided a window into the appearance, flavor, and potential culinary uses of melons grown in China between the 10th and 13th centuries.",
-    "In 2024, archaeological excavations at the port revealed sunken shipwrecks, extensive quantities of porcelain, and remains of imported fruits, including grapes, olives, lychees, kiwifruits, and melons.",
-    "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
-   ],
-   "doi": [
-    "10.1073/pnas.2610284123"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Nathanael Walker-Hale, Yunfei Zheng, Marion Verdenaud, Lara Pereira, Oscar Alejandro Pérez-Escobar, Michaela Preick, Abdelhafid Bendahmane, Michael V. Westbury, Michael Hofreiter, Hanno Schaefer, Xinyi Liu, Guillaume Chomicki, Susanne S. Renner. Ancient DNA reveals early use of melons in China’s Song dynasty . Proceedings of the National Academy of Sciences , 2026; 123 (36) DOI",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261128014306.htm"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 CUT",
-    "훅: unexpected"
    ]
   },
   {
@@ -910,30 +979,6 @@
    ]
   },
   {
-   "title": "Engineers uncover how some cancer drugs accidentally help cancer cells survive",
-   "link": "https://medicalxpress.com/news/2026-12-uncover-cancer-drugs-accidentally-cells.html",
-   "key": "https://medicalxpress.com/news/2026-12-uncover-cancer-drugs-accidentally-cells.html",
-   "summary": "Drug resistance is one of the greatest challenges in treating cancer. Even when targeted therapies successfully block the signals of specific cancer-driving proteins that spur tumor growth, some cancer cells can still find alternate ways to survive.",
-   "date": "2026-12-07",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-07",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-uncover-cancer-drugs-accidentally-cells.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-uncover-cancer-drugs-accidentally-cells.html"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 CUT",
-    "훅: accidental"
-   ]
-  },
-  {
    "title": "Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies",
    "link": "https://phys.org/news/2026-12-elephant-tracking-birds-bird-flu.html",
    "key": "https://phys.org/news/2026-12-elephant-tracking-birds-bird-flu.html",
@@ -941,6 +986,8 @@
    "date": "2026-12-07",
    "source": "Phys.org",
    "first_seen": "2026-12-07",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-elephant-tracking-birds-bird-flu.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -955,8 +1002,30 @@
    "why": [
     "형식 WEIGH",
     "생활소재: bird"
+   ]
+  },
+  {
+   "title": "Q&A: How will 23-hour trading affect the US stock market?",
+   "link": "https://phys.org/news/2026-12-qa-hour-affect-stock.html",
+   "key": "https://phys.org/news/2026-12-qa-hour-affect-stock.html",
+   "summary": "Desk traders and retail investors alike may want to brew up a fresh pot of coffee, because the markets are staying open late. On Dec. 6, several of the largest U.S. stock exchanges, including the New York Stock Exchange (NYSE) and the Nasdaq, extended their workweek hours to allow trading 23 hours a day, from 9 p.m. Sunday to 8 p.m. Friday (ET).",
+   "date": "2026-12-08",
+   "source": "Phys.org",
+   "first_seen": "2026-12-08",
+   "sources": [
+    "Phys.org"
    ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-elephant-tracking-birds-bird-flu.html"
+   "links": [
+    "https://phys.org/news/2026-12-qa-hour-affect-stock.html"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 SCALE",
+    "생활소재: coffee"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-qa-hour-affect-stock.html"
   },
   {
    "title": "A distant galaxy may host two supermassive black holes merging into one",
@@ -1078,55 +1147,6 @@
    ]
   },
   {
-   "title": "Friendly fungus could help protect wheat from disease",
-   "link": "https://phys.org/news/2026-11-friendly-fungus-wheat-disease.html",
-   "key": "https://phys.org/news/2026-11-friendly-fungus-wheat-disease.html",
-   "summary": "A naturally occurring fungus found inside wheat seeds could help protect one of the world's most important food crops from one of its most damaging diseases, researchers say.",
-   "date": "2026-12-01",
-   "source": "Phys.org",
-   "first_seen": "2026-12-01",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-friendly-fungus-wheat-disease.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
-   ],
-   "links": [
-    "https://phys.org/news/2026-11-friendly-fungus-wheat-disease.html"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 4,
-   "why": [
-    "형식 CUT"
-   ]
-  },
-  {
-   "title": "MicroRNAs shape periodontal stem cell fate and influence bone regeneration",
-   "link": "https://phys.org/news/2026-12-micrornas-periodontal-stem-cell-fate.html",
-   "key": "https://phys.org/news/2026-12-micrornas-periodontal-stem-cell-fate.html",
-   "summary": "Institute of Science Tokyo researchers have identified two microRNAs that regulate periodontal ligament stem cell fate and function, offering new insights into biological processes underlying tissue repair. One promotes osteogenic differentiation and moderates alveolar bone loss in a periodontitis mouse model, while the other enhances cellular metabolic activity and migration but restrains osteogenic differentiation in laboratory experiments. These findings reveal distinct molecular pathways governing stem cell behavior and may inform new strategies for periodontal regeneration.",
-   "date": "2026-12-02",
-   "source": "Phys.org",
-   "first_seen": "2026-12-02",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-micrornas-periodontal-stem-cell-fate.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
-   ],
-   "links": [
-    "https://phys.org/news/2026-12-micrornas-periodontal-stem-cell-fate.html"
-   ],
-   "format": "CUT",
-   "catch": [
-    "동물 실험"
-   ],
-   "score": 4,
-   "why": [
-    "형식 CUT",
-    "생활소재: mouse"
-   ]
-  },
-  {
    "title": "AI is writing police reports, but studies find it doesn’t save time and can introduce errors even when officers review them",
    "link": "https://theconversation.com/ai-is-writing-police-reports-but-studies-find-it-doesnt-save-time-and-can-introduce-errors-even-when-officers-review-them-295389",
    "key": "https://theconversation.com/ai-is-writing-police-reports-but-studies-find-it-doesnt-save-time-and-can-introduce-errors-even-when-officers-review-them-295389",
@@ -1134,6 +1154,24 @@
    "date": "2026-12-01",
    "source": "The Conversation",
    "first_seen": "2026-12-02",
+   "text": "In October 2026, Australia’s ABC News reported that an AI police report-writing tool claimed that someone with a hidden firearm had “previously made threats against (a woman’s) life.” On body-camera footage, however, the woman said the opposite: There were “no threats or anything like that,” according to the officer who reviewed it. They caught the error while testing the tool on a past case. The tool, Axon’s Draft One, is already in use by hundreds of police departments across the U.S. Police reports – officers’ written accounts of what happened during an incident – guide charges and plea negotiations and provide a baseline for assessing officers’ testimony. Because nearly all criminal convictions come from guilty pleas , the police report is often the main account used to resolve a case. Draft One transcribes body-worn camera audio and then writes a report, which officers then edit and approve. It’s marketed to law enforcement agencies with the promise of producing “high-quality draft report narratives in seconds.” In Warren, Michigan, officers piloting it had to write as little as 10% of police report narratives themselves. As professors of criminology and criminal justice , we study what happens when new technologies collide with courtroom evidence rules. We find the early evidence on the effectiveness of AI report writing unpromising and the risks significant. In 2024, one study of 85 officers and 755 reports noted that officers spent nearly an hour writing each police report. Axon says Draft One can cut report-writing time by 50%. But that study found no significant reduction in writing time with Draft One, either in the trial or in a yearlong analysis of more than 6,000 reports. Instead, officers spent time correcting AI-generated drafts. Two law enforcement agencies that had tried the product – Manchester, New Hampshire, and Anchorage, Alaska – dropped it, citing no time savings . Even if it did save time, we believe speed is the wrong measure. A police report is evidence that shapes who is charged, jailed and convicted. Quality is a bigger concern when justice is the goal. Supervisors believe they can spot AI-assisted reports , but research shows they cannot. In a recent study, 92 experienced supervisors evaluated 80 reports , 20 of them written with Draft One. They could not tell which had been written with artificial intelligence but rated the AI-assisted reports significantly lower for accuracy. Axon’s safeguard against inaccuracy is to insert deliberate absurdities into drafts for officers to delete, such as a spy ring “revealed to be a group of highly trained squirrels.” In our view, a tool that must trick users into reading their own reports assumes they otherwise would not. Axon did not respond to The Conversation’s requests for comment. The danger is plausible prose that contradicts the recording or lacks support , which some researchers call “confabulation .” An error like Australia’s phantom threat against a woman’s life can reshape the perception of an encounter and go undetected until someone checks the recording. People tend to place blind trust in automated systems, a problem known as automation bias. In one study, participants performed computer tasks modeled on flying, with or without help from a reliable but imperfect automated aid. Without the aid, they responded to 97% of events that needed attention. With the aid, if it failed to flag an event, participants often missed it too, responding to only 59%. Officers reviewing AI-drafted reports face the same risk. One officer said he would “feel 100% comfortable testifying” after reviewing an AI-generated report . But requiring an officer to review and sign an AI-generated report before filing it does not guarantee a thorough review . One of us worked on a team that conducted 35 focus group interviews with 78 officers and 15 sergeants at three Arizona law enforcement agencies that use Truleo, a competing AI tool. They reported that the system omitted or misheard words, misidentified speakers and produced other discrepancies between transcripts and recordings. Some stopped using the transcript feature altogether because errors eroded their trust. Truleo did not respond to The Conversation’s requests for comment. In a 2025 study of seven U.S. law enforcement agencies that have piloted these products, none had ongoing training or a set schedule for auditing report accuracy. Nevertheless, five adopted the technology. Draft One and Truleo build reports of encounters from transcripts of recorded audio, albeit with errors , but they do not process video . Unless officers describe them aloud, bruises, drawn weapons, scene layout and movements – details critical to assessing the legality of a search or the use of force – may be absent from the resulting drafts. AI-generated transcripts pose another risk : Proposed wording can prime what a listener hears in unclear audio . This makes it crucial for officers to listen to ambiguous passages and record their own assessment before reading an AI transcript – not after. King County, Washington, rejects AI-drafted reports ; Connecticut’s chief prosecutor paused them statewide ; and Utah requires officer certification and disclosure . Disclosure alone simply tells a defendant that a machine was involved , not what it said . As Andrew Guthrie Ferguson, a law professor who studies policing and surveillance, documented in his analysis of AI-assisted police reports , Axon’s audit trail records that generated a draft, not what the software wrote. California goes further , requiring disclosure, an audit trail identifying both the user and source footage, and retention of the original draft. Police reports help supply the facts included in a search warrant affidavit, a sworn statement explaining why police believe a search will uncover evidence of a crime. An AI-generated error in a report, then, could help justify searching someone’s home. Under the 1978 Supreme Court ruling in Franks v. Delaware , a defendant who asks a court to throw out evidence from a search must show that the officer who signed the search warrant affidavit included false information deliberately or with reckless disregard for the truth, and that the warrant depended on that false information. An officer who reviews a draft but misses a subtle fabrication may have been merely negligent, which would not justify throwing out the evidence found in that search. However, an officer who ignores obvious reasons for doubt can cross into reckless disregard . Draft One’s own warnings – about false statements and incorrect timelines, for example – may supply those reasons for doubt. In the 2009 Supreme Court case Herring v. United States, the court allowed evidence found during an arrest based on an outdated warrant record. Its reasoning was that throwing it out would do little to deter similar negligence. But it distinguished that isolated mistake from deliberate or reckless conduct, gross negligence and, in some circumstances, recurring or systemic negligence. In our view, an agency that adopts software known to invent details, weaken review and discard drafts produces systemic errors, not isolated ones. Under that ruling, such systemic failures could justify excluding evidence from trial. To reduce the risk that fabricated details or omissions influence criminal cases, law enforcement agencies can evaluate accuracy before deployment of such systems. Documented problems with transcription, officer review and automation bias also support developing safeguards with prosecutors, defense attorneys, courts and IT staff. Clear policies defining permissible uses and consequences for violations, recurring training on detecting errors, and regular accuracy audits can help agencies identify and address these problems. Preserving the first draft, editing history, original transcript and recording, and model version and settings allows reviewers to trace errors and distinguish AI-generated content f",
+   "facts": [
+    "In October 2026, Australia’s ABC News reported that an AI police report-writing tool claimed that someone with a hidden firearm had “previously made threats against (a woman’s) life.” On body-camera footage, however, the woman said the opposite: There were “no threats or anything like that,” according to the officer who reviewed it.",
+    "It’s marketed to law enforcement agencies with the promise of producing “high-quality draft report narratives in seconds.” In Warren, Michigan, officers piloting it had to write as little as 10% of police report narratives themselves.",
+    "In 2024, one study of 85 officers and 755 reports noted that officers spent nearly an hour writing each police report.",
+    "Axon says Draft One can cut report-writing time by 50%.",
+    "But that study found no significant reduction in writing time with Draft One, either in the trial or in a yearlong analysis of more than 6,000 reports.",
+    "In a recent study, 92 experienced supervisors evaluated 80 reports , 20 of them written with Draft One.",
+    "Without the aid, they responded to 97% of events that needed attention.",
+    "With the aid, if it failed to flag an event, participants often missed it too, responding to only 59%.",
+    "One officer said he would “feel 100% comfortable testifying” after reviewing an AI-generated report .",
+    "One of us worked on a team that conducted 35 focus group interviews with 78 officers and 15 sergeants at three Arizona law enforcement agencies that use Truleo, a competing AI tool."
+   ],
+   "doi": [],
+   "sample": [],
+   "catch_extra": [
+    "DOI 못 찾음"
+   ],
    "sources": [
     "The Conversation",
     "Phys.org"
@@ -1149,22 +1187,7 @@
    "score": 3,
    "why": [
     "2곳 보도"
-   ],
-   "text": "In October 2026, Australia’s ABC News reported that an AI police report-writing tool claimed that someone with a hidden firearm had “previously made threats against (a woman’s) life.” On body-camera footage, however, the woman said the opposite: There were “no threats or anything like that,” according to the officer who reviewed it. They caught the error while testing the tool on a past case. The tool, Axon’s Draft One, is already in use by hundreds of police departments across the U.S. Police reports – officers’ written accounts of what happened during an incident – guide charges and plea negotiations and provide a baseline for assessing officers’ testimony. Because nearly all criminal convictions come from guilty pleas , the police report is often the main account used to resolve a case. Draft One transcribes body-worn camera audio and then writes a report, which officers then edit and approve. It’s marketed to law enforcement agencies with the promise of producing “high-quality draft report narratives in seconds.” In Warren, Michigan, officers piloting it had to write as little as 10% of police report narratives themselves. As professors of criminology and criminal justice , we study what happens when new technologies collide with courtroom evidence rules. We find the early evidence on the effectiveness of AI report writing unpromising and the risks significant. In 2024, one study of 85 officers and 755 reports noted that officers spent nearly an hour writing each police report. Axon says Draft One can cut report-writing time by 50%. But that study found no significant reduction in writing time with Draft One, either in the trial or in a yearlong analysis of more than 6,000 reports. Instead, officers spent time correcting AI-generated drafts. Two law enforcement agencies that had tried the product – Manchester, New Hampshire, and Anchorage, Alaska – dropped it, citing no time savings . Even if it did save time, we believe speed is the wrong measure. A police report is evidence that shapes who is charged, jailed and convicted. Quality is a bigger concern when justice is the goal. Supervisors believe they can spot AI-assisted reports , but research shows they cannot. In a recent study, 92 experienced supervisors evaluated 80 reports , 20 of them written with Draft One. They could not tell which had been written with artificial intelligence but rated the AI-assisted reports significantly lower for accuracy. Axon’s safeguard against inaccuracy is to insert deliberate absurdities into drafts for officers to delete, such as a spy ring “revealed to be a group of highly trained squirrels.” In our view, a tool that must trick users into reading their own reports assumes they otherwise would not. Axon did not respond to The Conversation’s requests for comment. The danger is plausible prose that contradicts the recording or lacks support , which some researchers call “confabulation .” An error like Australia’s phantom threat against a woman’s life can reshape the perception of an encounter and go undetected until someone checks the recording. People tend to place blind trust in automated systems, a problem known as automation bias. In one study, participants performed computer tasks modeled on flying, with or without help from a reliable but imperfect automated aid. Without the aid, they responded to 97% of events that needed attention. With the aid, if it failed to flag an event, participants often missed it too, responding to only 59%. Officers reviewing AI-drafted reports face the same risk. One officer said he would “feel 100% comfortable testifying” after reviewing an AI-generated report . But requiring an officer to review and sign an AI-generated report before filing it does not guarantee a thorough review . One of us worked on a team that conducted 35 focus group interviews with 78 officers and 15 sergeants at three Arizona law enforcement agencies that use Truleo, a competing AI tool. They reported that the system omitted or misheard words, misidentified speakers and produced other discrepancies between transcripts and recordings. Some stopped using the transcript feature altogether because errors eroded their trust. Truleo did not respond to The Conversation’s requests for comment. In a 2025 study of seven U.S. law enforcement agencies that have piloted these products, none had ongoing training or a set schedule for auditing report accuracy. Nevertheless, five adopted the technology. Draft One and Truleo build reports of encounters from transcripts of recorded audio, albeit with errors , but they do not process video . Unless officers describe them aloud, bruises, drawn weapons, scene layout and movements – details critical to assessing the legality of a search or the use of force – may be absent from the resulting drafts. AI-generated transcripts pose another risk : Proposed wording can prime what a listener hears in unclear audio . This makes it crucial for officers to listen to ambiguous passages and record their own assessment before reading an AI transcript – not after. King County, Washington, rejects AI-drafted reports ; Connecticut’s chief prosecutor paused them statewide ; and Utah requires officer certification and disclosure . Disclosure alone simply tells a defendant that a machine was involved , not what it said . As Andrew Guthrie Ferguson, a law professor who studies policing and surveillance, documented in his analysis of AI-assisted police reports , Axon’s audit trail records that generated a draft, not what the software wrote. California goes further , requiring disclosure, an audit trail identifying both the user and source footage, and retention of the original draft. Police reports help supply the facts included in a search warrant affidavit, a sworn statement explaining why police believe a search will uncover evidence of a crime. An AI-generated error in a report, then, could help justify searching someone’s home. Under the 1978 Supreme Court ruling in Franks v. Delaware , a defendant who asks a court to throw out evidence from a search must show that the officer who signed the search warrant affidavit included false information deliberately or with reckless disregard for the truth, and that the warrant depended on that false information. An officer who reviews a draft but misses a subtle fabrication may have been merely negligent, which would not justify throwing out the evidence found in that search. However, an officer who ignores obvious reasons for doubt can cross into reckless disregard . Draft One’s own warnings – about false statements and incorrect timelines, for example – may supply those reasons for doubt. In the 2009 Supreme Court case Herring v. United States, the court allowed evidence found during an arrest based on an outdated warrant record. Its reasoning was that throwing it out would do little to deter similar negligence. But it distinguished that isolated mistake from deliberate or reckless conduct, gross negligence and, in some circumstances, recurring or systemic negligence. In our view, an agency that adopts software known to invent details, weaken review and discard drafts produces systemic errors, not isolated ones. Under that ruling, such systemic failures could justify excluding evidence from trial. To reduce the risk that fabricated details or omissions influence criminal cases, law enforcement agencies can evaluate accuracy before deployment of such systems. Documented problems with transcription, officer review and automation bias also support developing safeguards with prosecutors, defense attorneys, courts and IT staff. Clear policies defining permissible uses and consequences for violations, recurring training on detecting errors, and regular accuracy audits can help agencies identify and address these problems. Preserving the first draft, editing history, original transcript and recording, and model version and settings allows reviewers to trace errors and distinguish AI-generated content f",
-   "doi": [],
-   "facts": [
-    "In October 2026, Australia’s ABC News reported that an AI police report-writing tool claimed that someone with a hidden firearm had “previously made threats against (a woman’s) life.” On body-camera footage, however, the woman said the opposite: There were “no threats or anything like that,” according to the officer who reviewed it.",
-    "It’s marketed to law enforcement agencies with the promise of producing “high-quality draft report narratives in seconds.” In Warren, Michigan, officers piloting it had to write as little as 10% of police report narratives themselves.",
-    "In 2024, one study of 85 officers and 755 reports noted that officers spent nearly an hour writing each police report.",
-    "Axon says Draft One can cut report-writing time by 50%.",
-    "But that study found no significant reduction in writing time with Draft One, either in the trial or in a yearlong analysis of more than 6,000 reports.",
-    "In a recent study, 92 experienced supervisors evaluated 80 reports , 20 of them written with Draft One.",
-    "Without the aid, they responded to 97% of events that needed attention.",
-    "With the aid, if it failed to flag an event, participants often missed it too, responding to only 59%.",
-    "One officer said he would “feel 100% comfortable testifying” after reviewing an AI-generated report .",
-    "One of us worked on a team that conducted 35 focus group interviews with 78 officers and 15 sergeants at three Arizona law enforcement agencies that use Truleo, a competing AI tool."
-   ],
-   "sample": []
+   ]
   },
   {
    "title": "Why a growing number of newborns are missing a vitamin K shot – and what parents should know before delivery day",
