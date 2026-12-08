@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-12-07
 
-최근 8일 누적 559건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 621건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. Keto diets may trigger weight loss for all the wrong reasons
 - 점수 11 · CUT · ScienceDaily 전체 · 2026-12-07
@@ -14,7 +14,19 @@
   - "However, an experiment involving genetically engineered mice without GDF15 produced a puzzling outcome."
   - ""We had repeated the same experiment many times, and all of a sudden it didn't work." After reviewing the experimental details, Zhang discovered a subtle but potentially critical difference."
 
-## 2. Diabetes drug reveals a surprising way to protect against heart attacks and strokes
+## 2. People with dementia who carry extra weight may live longer
+- 점수 9 · WEIGH · ScienceDaily 전체 · 2026-12-08
+- https://www.sciencedaily.com/releases/2026/12/261202080925.htm
+- DOI: 10.1177/13872877261491694
+- 대상: 4,523 people
+- 요약: People who are overweight or obese when diagnosed with dementia may live longer than those of normal weight, with researchers finding up to a 27% lower risk of death. Extra energy reserves and muscle mass could help explain this surprising survival advantage.
+  - "In an earlier study , Chang and her collaborator Yuan Zhang found that people can begin losing weight as early as 10 years before receiving a dementia diagnosis, with the decline becoming more rapid in the years immediately preceding disease onset."
+  - "To investigate these possibilities, Chang, Zhang, and their colleagues analyzed information from the Health and Retirement Study, a nationally representative, ongoing research project conducted by the University of Michigan that follows American adults aged 51 and older."
+  - "The researchers examined data collected between 1998 and 2022, focusing on 4,523 people who did not have dementia when they enrolled but subsequently developed the condition."
+  - "The research received funding from the National Institutes of Health (grant numbers R00AG070274, R00AG075317)."
+  - "One of Earth’s Toughest Animals Could Survive on Mars for More Than 1,000 Years Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
+
+## 3. Diabetes drug reveals a surprising way to protect against heart attacks and strokes
 - 점수 8 · DOSE · ScienceDaily 전체 · 2026-12-07
 - https://www.sciencedaily.com/releases/2026/12/261201010143.htm
 - DOI: 10.1172/JCI201899
@@ -26,13 +38,19 @@
   - "Medications such as empagliflozin (Jardiance) and dapagliflozin (Farxiga) are now used by more than 20% of patients with the condition."
   - "Unlike medications that exclusively target SGLT2, sotagliflozin has been shown to reduce the risk of ischemic events, including heart attacks and strokes."
 
-## 3. Fossil tooth enamel serves as a time capsule for dinosaur diets
+## 4. Fossil tooth enamel serves as a time capsule for dinosaur diets
 - 점수 8 · CUT · Phys.org · 2026-12-08
 - https://phys.org/news/2026-12-fossil-tooth-enamel-capsule-dinosaur.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Researchers have demonstrated that tiny amounts of organic material preserved in dinosaur tooth enamel record clues to diet and can survive for hundreds of millions of years. These remnants contain chemical signatures that provide insights into dinosaur diets and, for the first time, enable reliable
 
-## 4. People who live to 100 share a surprising gut bacteria trait
+## 5. Searching for the parents of complex cells: Reanalysis finds bacterial contribution was underestimated
+- 점수 8 · CUT · Phys.org · 2026-12-09
+- https://phys.org/news/2026-12-parents-complex-cells-reanalysis-bacterial.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Genome comparisons allow scientists to look billions of years back into evolutionary time, into the days when the first eukaryotes—complex cells with energy-producing organelles and a nucleus—emerged. Studying eukaryote origin through the lens of genes, biologists from Heinrich Heine University Düss
+
+## 6. People who live to 100 share a surprising gut bacteria trait
 - 점수 7 · CUT · ScienceDaily 전체 · 2026-12-06
 - https://www.sciencedaily.com/releases/2026/12/261202080902.htm
 - DOI: 10.1016/j.cmet.2026.10.016
@@ -45,7 +63,7 @@
   - "They then administered the bacteria to 82-week-old mice, which are considered aged."
   - "Approximately 20 weeks after receiving the treatment, the mice showed significantly better insulin sensitivity and modest improvements in glucose tolerance compared with animals given a corresponding control strain of bacteria."
 
-## 5. Popular sleep supplement linked to a 90% higher risk of heart failure
+## 7. Popular sleep supplement linked to a 90% higher risk of heart failure
 - 점수 7 · CUT · ScienceDaily 전체 · 2026-12-07
 - https://www.sciencedaily.com/releases/2026/12/261203012508.htm
 - 대상: 1,000 people, 130,000 adults
@@ -57,49 +75,32 @@
   - "The findings were presented at the American Heart Association's Scientific Sessions 2025 ."
   - "According to the American Heart Association's 2025 Heart Disease and Stroke Statistics, approximately 6.7 million adults in the United States are living with heart failure."
 
-## 6. Studies reveal nearly 10-fold higher neurodegeneration risk in sleep behavior disorder
+## 8. Studies reveal nearly 10-fold higher neurodegeneration risk in sleep behavior disorder
 - 점수 7 · CUT · MedicalXpress · 2026-12-08
 - https://medicalxpress.com/news/2026-12-reveal-higher-neurodegeneration-behavior-disorder.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The Faculty of Medicine (CU Medicine) at The Chinese University of Hong Kong (CUHK) has revealed in its latest prospective study that patients with "idiopathic/isolated rapid eye movement sleep behavior disorder" (iRBD) face a nearly 10-fold higher risk of developing neurodegenerative diseases—such 
 
-## 7. This anti-aging supplement improved blood vessel function in just 60 minutes
-- 점수 6 · DOSE · ScienceDaily 전체 · 2026-11-30
-- https://www.sciencedaily.com/releases/2026/11/261128014303.htm
-- DOI: 10.1093/ehjopen/oeag157
-- 대상: 61 participants
-- 요약: A nutritional supplement targeting multiple mechanisms of aging improved blood vessel function, reduced arterial stiffness, and lowered blood pressure in a six-month clinical trial. Some improvements appeared within just one hour of the first dose, offering promising clues about how targeting the bi
-  - ""The STAMINA results provide encouraging clinical evidence consistent with that hypothesis, demonstrating improvements across three measures of cardiovascular function, particularly meaningful given that cardiovascular disease remains the leading cause of death worldwide." The clinical trial included 61 participants."
-  - "Of these, 33 received the nutritional supplement, while 28 received a placebo (control group)."
-  - "After six months, the adjusted difference in systolic blood pressure between the two groups was 6.1 mmHg in favor of those taking the supplement."
-  - "To put this finding into perspective, previous large studies have associated a sustained reduction of 5 mmHg in systolic blood pressure with an approximately 10 percent lower risk of major cardiovascular events."
-  - "Participants receiving the supplement had lower pulse wave velocity (indicating softer arteries), with an adjusted difference of 1.18 m/s between the two groups at the end of six months."
+## 9. This little-known green fruit could help lower blood pressure
+- 점수 7 · SCALE · ScienceDaily 전체 · 2026-12-08
+- https://www.sciencedaily.com/releases/2026/12/261201200729.htm
+- DOI: 10.1111/dom.71270
+- 대상: 97 people
+- 요약: A six-month clinical trial has revealed an unexpected potential health benefit of feijoa, a fruit packed with biologically active compounds. Although researchers found no meaningful improvements in weight loss or blood sugar control, participants consuming feijoa powder experienced greater reduction
+  - "Researchers at the University of Auckland were originally investigating whether feijoa could help prevent type 2 diabetes when they stumbled upon the surprising finding, explains Dr."
+  - "However, the trial involved only 97 people, and the blood pressure findings were not consistent across all statistical analyses."
+  - "An earlier short-term clinical trial conducted in Iran had also suggested that feijoa might offer health benefits for people with type 2 diabetes."
+  - "One of Earth’s Toughest Animals Could Survive on Mars for More Than 1,000 Years Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
 
-## 8. 600 years of collective happiness research points to one surprisingly simple secret
-- 점수 6 · 형식? · ScienceDaily 전체 · 2026-11-30
-- https://www.sciencedaily.com/releases/2026/11/261130004241.htm
-- DOI: 10.1007/s10902-026-01092-6
-- 요약: Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and conscious
-  - "Earlier this year, Aknin joined 12 other internationally recognized experts in well-being science for a virtual discussion over Zoom."
-  - "Together, the researchers brought approximately 600 years of collective experience studying happiness."
-  - "Some influential scientific models of happiness estimate that approximately 10 percent of a person's happiness can be attributed to life circumstances."
-  - "Meanwhile, these models suggest that up to 40 percent of happiness may be associated with what researchers call "volitional activities," meaning the activities people deliberately choose to pursue."
-  - "The scientific study of well-being has expanded considerably since it began to establish itself as a research field in the 1970s."
+## 10. A Jell-O-like scaffold helps lab-grown tissue better mimic early human brain development
+- 점수 7 · CUT · MedicalXpress · 2026-12-09
+- https://medicalxpress.com/news/2026-12-jell-scaffold-lab-grown-tissue.html
+- 주의: 세포·시험관, 모델·시뮬레이션
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: UC Irvine researchers have moved one step closer to modeling how the human brain develops using engineered cerebral organoids. These 3D "mini-brains" are grown in the lab from human stem cells and immersed in engineered soft matrix environments that aid in their organized growth. The goal of the new
 
-## 9. New pill lowers stubborn high blood pressure and may protect the kidneys
-- 점수 6 · DOSE · ScienceDaily 전체 · 2026-11-30
-- https://www.sciencedaily.com/releases/2026/11/261130004232.htm
-- DOI: 10.1681/ASN.0000000849
-- 대상: 195 people
-- 요약: An experimental medication called baxdrostat may offer a powerful new way to tackle both stubborn high blood pressure and chronic kidney disease. In a 26-week trial, the drug significantly lowered blood pressure while reducing a key marker of kidney damage by 55% compared with a placebo. It works by
-  - "At the start of the trial, participants had an average systolic (top number) blood pressure of 151 mm Hg, even though they were already receiving medication."
-  - "Participants had an average level of 714 mg/gm of creatinine, far above the threshold of 30, at which elevated urine albumin may indicate chronic kidney disease."
-  - "The average value among participants was 44 mL/min/1.73 m²."
-  - "Values that consistently remain below 60 suggest chronic kidney disease."
-  - "Of the 195 people initially enrolled in the study, 192 were randomly assigned to receive low-dose (0.5 mg-1 mg) or high-dose baxdrostat (2 mg-4 mg) or a placebo alongside their usual treatment."
-
-## 10. New drug burns fat even on a diet packed with fat and sugar
+## 11. New drug burns fat even on a diet packed with fat and sugar
 - 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-01
 - https://www.sciencedaily.com/releases/2026/11/261130230713.htm
 - DOI: 10.1016/j.celrep.2023.112155, 10.1016/j.celrep.2026.117873, 10.1038/s41594-024-01420-5
@@ -111,7 +112,7 @@
   - "Examination of their liver and adipose (fat) tissues revealed protection against several harmful metabolic changes associated with obesity and fatty liver disease, a condition closely linked to poor diet and type 2 diabetes."
   - "Mice lacking MRS2 showed pronounced browning of white fat tissue, along with increased activity in biological pathways involved in breaking down sugars and fatty acids."
 
-## 11. Why some keto diets fuel inflammation instead of fighting it
+## 12. Why some keto diets fuel inflammation instead of fighting it
 - 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-01
 - https://www.sciencedaily.com/releases/2026/11/261128193110.htm
 - DOI: 10.1126/sciadv.aeg5542
@@ -120,7 +121,7 @@
   - "Together with the team's earlier findings published in Science Advances (2024) and Cell Reports (2025), the results suggest that achieving the intended health benefits of a ketogenic diet may require consideration of several factors, including the types and dietary sources of fat consumed."
   - "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
 
-## 12. This popular fermented food could help flush nanoplastics from your body
+## 13. This popular fermented food could help flush nanoplastics from your body
 - 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-03
 - https://www.sciencedaily.com/releases/2026/12/261202040834.htm
 - DOI: 10.1016/j.biortech.2026.134234
@@ -132,7 +133,7 @@
   - "A reference bacterial strain, Latilactobacillus sakei CBA3608, performed nearly as well, achieving an adsorption rate of 85%."
   - "The reference strain's ability to bind nanoplastics dropped to just 3%, while the kimchi bacterium retained a substantial binding rate of 57%."
 
-## 13. This tiny Italian village may hold the secrets to living to 100
+## 14. This tiny Italian village may hold the secrets to living to 100
 - 점수 6 · PRESS · ScienceDaily 전체 · 2026-12-03
 - https://www.sciencedaily.com/releases/2026/11/261129061056.htm
 - DOI: 10.3389/fragi.2026.1951042
@@ -144,7 +145,7 @@
   - "Bolotana initially caught researchers' attention because of its unusually large number of centenarians, or people who have reached the age of 100."
   - "In 2024, six residents were at least 100 years old."
 
-## 14. Ultra-processed foods may change your brain in just two weeks
+## 15. Ultra-processed foods may change your brain in just two weeks
 - 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-02
 - https://www.sciencedaily.com/releases/2026/11/261128193123.htm
 - DOI: 10.1002/oby.70341
@@ -156,144 +157,155 @@
   - "The research team enrolled 22 adults between the ages of 18 and 25, including seven participants who were 21 or younger."
   - "Ultra-processed foods accounted for 81 percent of the calories in one diet, while the other contained no ultra-processed foods at all."
 
-## 15. AI can predict a patient's risk of death simply by looking at a photograph
+## 16. Scientists discover a hidden backup power system inside the heart
+- 점수 6 · CUT · ScienceDaily 전체 · 2026-12-05
+- https://www.sciencedaily.com/releases/2026/12/261201005907.htm
+- DOI: 10.1038/s41586-026-11182-3
+- 요약: Researchers have discovered a hidden energy backup system that helps protect the heart from failure during periods of stress. The heart can simultaneously burn glucose and lactate, an unusual ability that keeps its energy supply flowing when it needs it most. A key molecule called MCT1 makes this po
+  - ""In an emergency, we would really, really rely on this." At the center of this unusual energy system is a molecule known as MCT1."
+  - "The researchers discovered that MCT1 transports lactate into the mitochondria, allowing the heart to process glucose and lactate in different parts of its cells."
+  - "When genetic mutations interfere with MCT1, lactate can no longer enter the mitochondria effectively."
+  - "Department of Veterans Affairs (I01 CX002291 and I01BX006306-01), the American Heart Association (16SFRN29020000, 834544, 1019351), and the Burroughs Wellcome Fund."
+  - "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
+
+## 17. An enzyme drug could stave off a deadly brain disease in children
+- 점수 6 · DOSE · MedicalXpress · 2026-12-09
+- https://medicalxpress.com/news/2026-12-enzyme-drug-stave-deadly-brain.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Aicardi-Goutières syndrome is a rare neurologic disease that affects 1 in 500,000 infants. Most children with the disease never sit independently or speak. Many of them require lifelong care or die before the age of 10. In a study published recently in Molecular Therapy, researchers at Yale School o
+
+## 18. Activating a cancer-linked protein sets off an unexpected immune response against brain tumors
+- 점수 6 · CUT · MedicalXpress · 2026-12-09
+- https://medicalxpress.com/news/2026-12-cancer-linked-protein-unexpected-immune.html
+- 주의: 상관관계
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Activating a protein commonly associated with cancer growth triggered an immune response that made preclinical glioblastoma tumors more responsive to immunotherapy, according to a study led by UT Southwestern Medical Center researchers. The findings, published in Neuro-Oncology, could potentially op
+
+## 19. MFGM-enriched baby formula linked to lower rate of developmental delay
+- 점수 6 · DOSE · MedicalXpress · 2026-12-09
+- https://medicalxpress.com/news/2026-12-mfgm-enriched-baby-formula-linked.html
+- 주의: 상관관계
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: A new paper in JAMA Network Open reports on a large-scale clinical trial of infants who received formula supplemented with milk fat globule membrane. While the study found no significant difference in the primary outcome the trial was designed to investigate (average cognitive scores at 12 months of
+
+## 20. Gene sequencing finds what standard cystic fibrosis carrier screening misses
+- 점수 6 · CUT · MedicalXpress · 2026-12-09
+- https://medicalxpress.com/news/2026-12-gene-sequencing-standard-cystic-fibrosis.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: A defect in the cystic fibrosis transmembrane conductance regulator (CFTR) gene, located on chromosome 7, is the origin point of cystic fibrosis (CF). This inherited genetic disorder causes body secretions to become unusually thick and sticky, leading to blockages and tissue damage across several or
+
+## 21. AI can predict a patient's risk of death simply by looking at a photograph
 - 점수 5 · PRESS · MedicalXpress · 2026-12-01
 - https://medicalxpress.com/news/2026-11-ai-patient-death-simply.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A single photograph of a patient's face can contain surprisingly accurate information about their health. In fact, it may reveal enough to predict their risk of death and when they are likely to die.
 
-## 16. New study reveals benefits of lunches provided for young children in day-care and preschools
+## 22. New study reveals benefits of lunches provided for young children in day-care and preschools
 - 점수 5 · SCALE · MedicalXpress · 2026-12-01
 - https://medicalxpress.com/news/2026-11-reveals-benefits-lunches-young-children.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Lunches provided by child care centers and preschools in England and Scotland are generally of better nutritional quality than packed lunches brought from home, according to new University of Bristol research. The findings are published in the journal Public Health Nutrition. The study, based on dat
 
-## 17. Combining molecular data reveals hidden tissue structure in brain tumors and Alzheimer's
+## 23. Combining molecular data reveals hidden tissue structure in brain tumors and Alzheimer's
 - 점수 5 · CUT · MedicalXpress · 2026-12-02
 - https://medicalxpress.com/news/2026-12-combining-molecular-reveals-hidden-tissue.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Researchers at the National University of Singapore (NUS) have developed DIRAC, a computational tool that combines different types of molecular information to map cells within tissues, providing new insights into cancer, Alzheimer's disease and immune function.
 
-## 18. Playing sports as a child linked to better heart health and healthier habits into adulthood
+## 24. Playing sports as a child linked to better heart health and healthier habits into adulthood
 - 점수 5 · CUT · MedicalXpress · 2026-12-03
 - https://medicalxpress.com/news/2026-12-playing-sports-child-linked-heart.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Children who participate in sports tend to have more favorable cardiovascular health as adults and will often follow a more heart-healthy lifestyle. That's the conclusion of new research that tracked thousands of people for more than 20 years in a study looking not only at the health impact of sport
 
-## 19. FDA approves Rinvoq for nonsegmental vitiligo in adults and children aged 12+
+## 25. FDA approves Rinvoq for nonsegmental vitiligo in adults and children aged 12+
 - 점수 5 · DOSE · MedicalXpress · 2026-12-03
 - https://medicalxpress.com/news/2026-12-fda-rinvoq-nonsegmental-vitiligo-adults.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The U.S. Food and Drug Administration has approved AbbVie's Rinvoq (upadacitinib; 15 mg once daily) for the treatment of adult and pediatric patients ages 12 years and older with nonsegmental vitiligo (NSV).
 
-## 20. A year of guided exercise linked to lower burden of common heart rhythm disorder
+## 26. A year of guided exercise linked to lower burden of common heart rhythm disorder
 - 점수 5 · SCALE · MedicalXpress · 2026-12-03
 - https://medicalxpress.com/news/2026-12-year-linked-burden-common-heart.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Structured exercise is associated with a reduced burden of atrial fibrillation (an irregular and often rapid heart rate) compared with usual care, finds a clinical trial from Norway published by The BMJ.
 
-## 21. Uncovering the structural basis behind the binding site of an anti-arrhythmic therapeutic
-- 점수 5 · CUT · MedicalXpress · 2026-12-04
-- https://medicalxpress.com/news/2026-12-uncovering-basis-site-anti-arrhythmic.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: The sudden, tragic death of a child or young adult from cardiac arrest can result from a rare inherited arrhythmic—irregular heartbeat—disorder known as catecholaminergic polymorphic ventricular tachycardia, or CPVT. In many cases, this disorder is caused by mutations in the cardiac ryanodine recept
-
-## 22. A bluebottle sting can ruin an ocean swim. This new AI tool can forecast where bluebottles will be
+## 27. A bluebottle sting can ruin an ocean swim. This new AI tool can forecast where bluebottles will be
 - 점수 5 · PRESS · Phys.org · 2026-12-05
 - https://phys.org/news/2026-12-bluebottle-ocean-ai-tool-bluebottles.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A day at the beach in many parts of Australia can come with an unwelcome surprise: bluebottles.
 
-## 23. Solar gusts can disrupt GPS and power grids. A new model estimates their likely speeds four days ahead
+## 28. Solar gusts can disrupt GPS and power grids. A new model estimates their likely speeds four days ahead
 - 점수 5 · SCALE · Phys.org · 2026-12-05
 - https://phys.org/news/2026-12-solar-gusts-disrupt-gps-power.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: From electrical power grids to phone signals, from GPS satellites to radio communications, much of the infrastructure we rely on is vulnerable to high-speed solar wind streams. These streams occur when portions of the solar wind—charged particles constantly emitted by the sun in all directions—fly i
 
-## 24. These 4 superbugs are urgent threats to public health: Q&A with infectious disease expert
-- 점수 5 · DOSE · MedicalXpress · 2026-12-05
-- https://medicalxpress.com/news/2026-12-superbugs-urgent-threats-health-qa.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: A recent report from the Centers for Disease Control and Prevention (CDC) flagged four superbugs—in this case, three bacteria resistant to antibiotics and a fungus resistant to antifungal drugs—as urgent threats to public health. It's the first Antimicrobial Resistance Threats Report published since
+## 29. Is Tamiflu safe for kids? A pediatrician answers parents’ most common questions
+- 점수 5 · 형식? · The Conversation / MedicalXpress · 2026-12-04
+- https://theconversation.com/is-tamiflu-safe-for-kids-a-pediatrician-answers-parents-most-common-questions-298102
+- 주의: DOI 못 찾음
+- 요약: Flu cases spiked earlier than usual in 2026, and families are going to their doctors with lots of questions about Tamiflu. It's a safe and widely used flu antiviral prescribed for both adults and children as young as 2 weeks old.
+  - "Flu cases spiked earlier than usual in 2026, and families are going to their doctor with lots of questions about Tamiflu."
+  - "It’s a safe and widely used flu antiviral prescribed for both adults and children as young as 2 weeks old."
+  - "For healthy kids, it’s a reasonable choice either way , so it’s a conversation I have with families to weigh the benefit of decreasing the duration of illness by 12 to 24 hours against the risk of side effects and the likely battleground of giving a child a medicine for five days."
+  - "This means kids under 2 and those with chronic health conditions like asthma, a weakened immune system or a neurological disorder, which make complications more likely."
+  - "Tamiflu works best if taken within 48 hours of the onset of symptoms."
 
-## 25. Lifestyle-linked disease rates are dropping among First Nations people
-- 점수 5 · PRESS · MedicalXpress · 2026-12-05
-- https://medicalxpress.com/news/2026-12-lifestyle-linked-disease-nations-people.html
-- 주의: 모델·시뮬레이션
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: The rate of disease burden attributable to risk factors among First Nations people fell by 12% between 2011 and 2022, after accounting for population growth and aging, according to new modeling from the Australian Institute of Health and Welfare (AIHW).
-
-## 26. Ultra-processed food gets a draft federal definition, and school meals could get more protein
-- 점수 5 · SCALE · MedicalXpress · 2026-12-05
-- https://medicalxpress.com/news/2026-12-ultra-food-federal-definition-school.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: For the first time, the federal government has spelled out what makes a food ultra-processed.
-
-## 27. Why do animals investigate their dead? Horse study suggests a surprising answer
+## 30. Why do animals investigate their dead? Horse study suggests a surprising answer
 - 점수 5 · CUT · Phys.org · 2026-12-06
 - https://phys.org/news/2026-12-animals-dead-horse.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: For centuries, accounts of animals' responses to death have captured the public imagination, from elephants investigating the bones of their own kind to primates carrying deceased infants.
 
-## 28. Starting HPV vaccination at age 9 could help more children complete cancer-preventing vaccine series
-- 점수 5 · DOSE · MedicalXpress · 2026-12-06
-- https://medicalxpress.com/news/2026-12-hpv-vaccination-age-children-cancer.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Recommending HPV vaccination at ages 9 to 10 instead of 11 to 12 could significantly improve earlier vaccine completion rates and, in turn, help prevent HPV-related cancers, according to new research from the University of Colorado Anschutz.
-
-## 29. Giraffe skulls reveal a surprising number of clues about their health and social life
+## 31. Giraffe skulls reveal a surprising number of clues about their health and social life
 - 점수 5 · CUT · Phys.org · 2026-12-07
 - https://phys.org/news/2026-12-giraffe-skulls-reveal-clues-health.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Giraffes are among Africa's most recognizable animals, with their extraordinary height, long necks and distinctive appearance. But surprisingly little is known about the diseases, injuries and developmental abnormalities that can affect their skulls.
 
-## 30. Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies
+## 32. Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies
 - 점수 5 · WEIGH · Phys.org · 2026-12-07
 - https://phys.org/news/2026-12-elephant-tracking-birds-bird-flu.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A new study published in Movement Ecology has drawn on one of the Southern Ocean's longest-running time series to investigate whether southern elephant seals could carry highly pathogenic H5N1 bird flu between breeding colonies. The findings suggest that seals could pass the virus to one another at 
 
-## 31. Q&A: How will 23-hour trading affect the US stock market?
+## 33. Q&A: How will 23-hour trading affect the US stock market?
 - 점수 5 · SCALE · Phys.org · 2026-12-08
 - https://phys.org/news/2026-12-qa-hour-affect-stock.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Desk traders and retail investors alike may want to brew up a fresh pot of coffee, because the markets are staying open late. On Dec. 6, several of the largest U.S. stock exchanges, including the New York Stock Exchange (NYSE) and the Nasdaq, extended their workweek hours to allow trading 23 hours a
 
-## 32. A distant galaxy may host two supermassive black holes merging into one
-- 점수 4 · WEIGH · Phys.org · 2026-11-30
-- https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html
+## 34. In the 'tree of life,' some branches might be impossible to untangle
+- 점수 5 · CUT · Phys.org · 2026-12-09
+- https://phys.org/news/2026-12-tree-life-impossible-untangle.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Galaxy mergers are common in the early universe. Many large galaxies that we see now were assembled through mergers. When two galaxies merge, their central supermassive black holes can sink toward the new center and end up in a binary system, orbiting each other. Astronomers have found possible evid
+- 요약: A new Yale study into the evolutionary lineage of the world's vertebrate species finds that some branches of the so-called "tree of life," the conceptual framework that maps the ancestry of all living and extinct organisms, may remain forever shrouded in mystery.
 
-## 33. Tiny black holes could have heated the early universe more quietly than expected
-- 점수 4 · PRESS · Phys.org · 2026-11-30
-- https://phys.org/news/2026-11-tiny-black-holes-early-universe.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: A team of astrophysicists has determined that a population of tiny black holes could have heated the early universe as they evaporated, leaving a much fainter gravitational-wave trace than some models have predicted. The new calculations weaken a constraint that had ruled out some versions of this p
-
-## 34. Archaeologists cast deep net with global look at tuna fishing through time
+## 35. Archaeologists cast deep net with global look at tuna fishing through time
 - 점수 4 · CUT · Phys.org · 2026-12-01
 - https://phys.org/news/2026-11-archaeologists-deep-net-global-tuna.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: In a recent study published in the Proceedings of the National Academy of Sciences, archaeologists offer the first global look at fishing for tuna and billfish spanning thousands of years. Bones, artwork and historical records of these two groups of predatory fish can tell us about the way people on
 
-## 35. Methane-eating microbes from Black Sea sediments inspire a lab-grown counterpart
+## 36. Methane-eating microbes from Black Sea sediments inspire a lab-grown counterpart
 - 점수 4 · CUT · Phys.org · 2026-12-01
 - https://phys.org/news/2026-11-methane-microbes-black-sea-sediments.html
 - 주의: 세포·시험관
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: For billions of years, sediment in the Black Sea was the primary place on Earth to find a protein inside a single-celled organism with the power to turn polluted air into fuel and plastic. Now, there's a second place: a lab at Penn State.
 
-## 36. How cells stabilize blood vessels and prevent abnormal growth
+## 37. How cells stabilize blood vessels and prevent abnormal growth
 - 점수 4 · CUT · Phys.org · 2026-12-01
 - https://phys.org/news/2026-11-cells-stabilize-blood-vessels-abnormal.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Researchers at Johns Hopkins Sidney Kimmel Comprehensive Cancer Center and Johns Hopkins All Children's Hospital have discovered a previously unknown mechanism that helps keep small blood vessels stable and prevents excessive growth of new blood vessels. The growth of new blood vessels, known as ang
 
-## 37. AI is writing police reports, but studies find it doesn’t save time and can introduce errors even when officers review them
+## 38. AI is writing police reports, but studies find it doesn’t save time and can introduce errors even when officers review them
 - 점수 3 · 형식? · The Conversation / Phys.org · 2026-12-01
 - https://theconversation.com/ai-is-writing-police-reports-but-studies-find-it-doesnt-save-time-and-can-introduce-errors-even-when-officers-review-them-295389
 - 주의: DOI 못 찾음
@@ -304,7 +316,7 @@
   - "Axon says Draft One can cut report-writing time by 50%."
   - "But that study found no significant reduction in writing time with Draft One, either in the trial or in a yearlong analysis of more than 6,000 reports."
 
-## 38. Why a growing number of newborns are missing a vitamin K shot – and what parents should know before delivery day
+## 39. Why a growing number of newborns are missing a vitamin K shot – and what parents should know before delivery day
 - 점수 3 · SCALE · The Conversation · 2026-12-02
 - https://theconversation.com/why-a-growing-number-of-newborns-are-missing-a-vitamin-k-shot-and-what-parents-should-know-before-delivery-day-294865
 - 대상: 420,000 infants, 5 babies
@@ -316,19 +328,9 @@
   - "That’s why since 1961 the U.S. standard of care has been a single vitamin K shot within hours of birth."
   - "Serious allergic reactions in newborns are so rare that in 65 years, only one case report has been published ."
 
-## 39. Your brain keeps time not with one internal clock, but with the collective activity of thousands of neurons
+## 40. Your brain keeps time not with one internal clock, but with the collective activity of thousands of neurons
 - 점수 3 · 형식? · The Conversation · 2026-12-03
 - https://theconversation.com/your-brain-keeps-time-not-with-one-internal-clock-but-with-the-collective-activity-of-thousands-of-neurons-295812
 - 주의: DOI 못 찾음
 - 요약: Neuroscientists previously thought that the gradual increase in activity they saw in neurons indicated anticipation. Further testing revealed they’re actually tracking time.
   - "A 2020 review found that relatively few studies on predictive processing have explicitly tested competing explanations, and that the evidence remains mixed ."
-
-## 40. An extinct human species survived where scientists thought it couldn’t
-- 점수 3 · CUT · ScienceDaily 동식물 · 2026-12-05
-- https://www.sciencedaily.com/releases/2026/12/261201200721.htm
-- DOI: 10.1038/s41586-026-11155-6, 10.1038/s41586-026-11271-3
-- 요약: Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution. The discovery suggests that our extinct relatives were remarkably adaptable, highly mobile, and survived in s
-  - "The findings, published in two papers in Nature , establish that Homo erectus inhabited dense tropical forests in southern China between 324,000 and 184,000 years ago."
-  - "Located approximately 9 miles (15 kilometers) apart, the caves sit within a distinctive karst landscape characterized by steep limestone hills, underground caverns, and lush tropical vegetation."
-  - ""While there has been growing recognition that our own species, Homo sapiens , adapted to rainforests around the world between 100,000 and 13,000 years ago, this is the first clear, direct evidence we have for another hominin living within these habitats," said Professor Patrick Roberts of the Max Planck Institute of Geoanthropology, Germany."
-  - "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
