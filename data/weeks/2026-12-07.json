@@ -14,14 +14,14 @@
    "url": "https://www.sciencedaily.com/rss/strange_offbeat.xml",
    "ok": true,
    "items": 60,
-   "span_days": 32
+   "span_days": 35
   },
   {
    "feed": "ScienceDaily 뇌·마음",
    "url": "https://www.sciencedaily.com/rss/mind_brain.xml",
    "ok": true,
    "items": 60,
-   "span_days": 28
+   "span_days": 27
   },
   {
    "feed": "ScienceDaily 동식물",
@@ -112,6 +112,22 @@
    "date": "2026-12-08",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-12-09",
+   "text": "People who are overweight or obese at the time of a dementia diagnosis tend to live longer than those whose weight falls within the normal range, according to a new study published in the Journal of Alzheimer's Disease . Although scientists have yet to determine exactly why this survival advantage exists, the findings suggest that body weight at the time of diagnosis could help predict how long someone with dementia is likely to live. The results also highlight the importance of nutrition in maintaining the health of people living with the condition. \"This doesn't mean that patients with dementia should attempt to become overweight or obese, as our study was not designed to test that question. But our findings do suggest that weight status may serve as a useful prognostic signal for survival at the time of dementia diagnosis. They also support the notion that nutrition is a key factor in the health and survival of people with dementia,\" said Virginia Chang, associate professor of social and behavioral sciences at NYU School of Global Public Health and the study's lead author. Obesity is a well-established risk factor for numerous health conditions, including heart disease and diabetes. Research has also linked being overweight or obese during middle age to a greater likelihood of developing dementia later in life. Once dementia develops, however, the relationship appears to change. Several studies have found that people with obesity tend to survive longer following a dementia diagnosis. This apparent contradiction has raised an important question among scientists. Could carrying extra weight provide a genuine biological advantage, perhaps by giving the body larger energy reserves, or could statistical biases be creating the appearance of a survival benefit? One possible explanation involves the weight loss that frequently occurs as dementia develops. In an earlier study , Chang and her collaborator Yuan Zhang found that people can begin losing weight as early as 10 years before receiving a dementia diagnosis, with the decline becoming more rapid in the years immediately preceding disease onset. Studies that measure body weight at only one point in time may therefore overlook an important part of a patient's medical history. Some people classified as having a normal weight at diagnosis may have previously weighed considerably more and lost weight as their condition progressed. Their higher risk of death could reflect more advanced disease rather than a disadvantage associated with having a lower body weight. Other statistical factors could also distort the relationship between body weight and survival. For example, restricting an analysis to people who have developed dementia can introduce misleading associations between obesity and the risk of death. Another concern is known as \"survivor\" bias. Because obesity increases the risk of dying prematurely from several other health conditions, people with obesity who survive long enough to develop dementia may represent a relatively healthy subset of the wider population with obesity. To investigate these possibilities, Chang, Zhang, and their colleagues analyzed information from the Health and Retirement Study, a nationally representative, ongoing research project conducted by the University of Michigan that follows American adults aged 51 and older. The researchers examined data collected between 1998 and 2022, focusing on 4,523 people who did not have dementia when they enrolled but subsequently developed the condition. The extensive observation period allowed the team to reconstruct changes in participants' body weight before diagnosis, determine their weight status at diagnosis, and track their subsequent survival. The analysis revealed that individuals who were overweight or obese when diagnosed with dementia had a significantly lower risk of death than those in the normal weight category. This association remained even after the researchers took into account demographic characteristics, smoking habits, and the presence of other chronic health conditions. The researchers also conducted additional analyses to determine whether several potential sources of bias could account for these differences. Their results indicated that the biases examined were unlikely to be major drivers of the observed survival advantage. There are several biological reasons why a higher body weight might be beneficial in the context of dementia. People carrying extra weight may have larger reserves of stored energy or greater muscle mass, which could help them withstand periods of inadequate nutrition and physical deterioration. These reserves may become particularly important as dementia progresses and patients struggle to consume enough food to meet their bodies' energy needs. \"Nutrition can be a big problem for people with dementia,\" said Chang. \"They may experience wasting and an inability to eat, which can be due to changes in the brain's central drive, leading to loss of appetite and initiative, increased energy expenditure, and difficulties feeding themselves.\" The combination of reduced food intake and increased energy demands can cause the body to break down its own tissues, including fat and muscle. Having greater reserves could potentially help patients cope with this decline, although the study did not establish whether this mechanism explains the differences in survival. \"Because this finding is somewhat counterintuitive, an important question is whether it could simply be an artifact of bias. Our analyses suggest that the major sources of bias we examined do not explain the survival advantage associated with higher weight,\" said Yuan Zhang, assistant professor of sociomedical sciences at Columbia University's Mailman School of Public Health. Further research will be needed to establish whether higher body weight directly contributes to longer survival or whether other factors are responsible for the association. Nevertheless, the findings suggest that assessing body weight and paying closer attention to patients' nutritional needs could be valuable components of dementia care. \"While our analysis examined several forms of bias, and there are very plausible physiological reasons for the potential benefits of a little extra weight in this context, we still don't know exactly why people who were overweight or obese had a lower risk of death. Regardless of the underlying mechanism, however, weight status at the time of a dementia diagnosis can still serve as a meaningful prognostic signal,\" noted Chang. Additional authors of the study include Eleanor Hayes-Larson of the University of Southern California and Hui Zheng of the University of Toronto. The research received funding from the National Institutes of Health (grant numbers R00AG070274, R00AG075317). The content is solely the responsibility of the authors and does not necessarily represent the official views of the National Institutes of Health. Materials provided by NYU . Note: Content may be edited for style and length. One of Earth’s Toughest Animals Could Survive on Mars for More Than 1,000 Years Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
+   "facts": [
+    "In an earlier study , Chang and her collaborator Yuan Zhang found that people can begin losing weight as early as 10 years before receiving a dementia diagnosis, with the decline becoming more rapid in the years immediately preceding disease onset.",
+    "To investigate these possibilities, Chang, Zhang, and their colleagues analyzed information from the Health and Retirement Study, a nationally representative, ongoing research project conducted by the University of Michigan that follows American adults aged 51 and older.",
+    "The researchers examined data collected between 1998 and 2022, focusing on 4,523 people who did not have dementia when they enrolled but subsequently developed the condition.",
+    "The research received funding from the National Institutes of Health (grant numbers R00AG070274, R00AG075317).",
+    "One of Earth’s Toughest Animals Could Survive on Mars for More Than 1,000 Years Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
+   ],
+   "doi": [
+    "10.1177/13872877261491694"
+   ],
+   "sample": [
+    "4,523 people"
+   ],
+   "journal_ref": "Journal Reference : Virginia W. Chang, Eleanor Hayes-Larson, Hui Zheng, Yuan S. Zhang. Body mass index and mortality in incident dementia . Journal of Alzheimer’s Disease , 2026; 114 (3): 1085 DOI: 10.1177/13872877261491694",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -125,21 +141,6 @@
     "형식 WEIGH",
     "훅: surpris",
     "생활소재: dementia"
-   ],
-   "text": "People who are overweight or obese at the time of a dementia diagnosis tend to live longer than those whose weight falls within the normal range, according to a new study published in the Journal of Alzheimer's Disease . Although scientists have yet to determine exactly why this survival advantage exists, the findings suggest that body weight at the time of diagnosis could help predict how long someone with dementia is likely to live. The results also highlight the importance of nutrition in maintaining the health of people living with the condition. \"This doesn't mean that patients with dementia should attempt to become overweight or obese, as our study was not designed to test that question. But our findings do suggest that weight status may serve as a useful prognostic signal for survival at the time of dementia diagnosis. They also support the notion that nutrition is a key factor in the health and survival of people with dementia,\" said Virginia Chang, associate professor of social and behavioral sciences at NYU School of Global Public Health and the study's lead author. Obesity is a well-established risk factor for numerous health conditions, including heart disease and diabetes. Research has also linked being overweight or obese during middle age to a greater likelihood of developing dementia later in life. Once dementia develops, however, the relationship appears to change. Several studies have found that people with obesity tend to survive longer following a dementia diagnosis. This apparent contradiction has raised an important question among scientists. Could carrying extra weight provide a genuine biological advantage, perhaps by giving the body larger energy reserves, or could statistical biases be creating the appearance of a survival benefit? One possible explanation involves the weight loss that frequently occurs as dementia develops. In an earlier study , Chang and her collaborator Yuan Zhang found that people can begin losing weight as early as 10 years before receiving a dementia diagnosis, with the decline becoming more rapid in the years immediately preceding disease onset. Studies that measure body weight at only one point in time may therefore overlook an important part of a patient's medical history. Some people classified as having a normal weight at diagnosis may have previously weighed considerably more and lost weight as their condition progressed. Their higher risk of death could reflect more advanced disease rather than a disadvantage associated with having a lower body weight. Other statistical factors could also distort the relationship between body weight and survival. For example, restricting an analysis to people who have developed dementia can introduce misleading associations between obesity and the risk of death. Another concern is known as \"survivor\" bias. Because obesity increases the risk of dying prematurely from several other health conditions, people with obesity who survive long enough to develop dementia may represent a relatively healthy subset of the wider population with obesity. To investigate these possibilities, Chang, Zhang, and their colleagues analyzed information from the Health and Retirement Study, a nationally representative, ongoing research project conducted by the University of Michigan that follows American adults aged 51 and older. The researchers examined data collected between 1998 and 2022, focusing on 4,523 people who did not have dementia when they enrolled but subsequently developed the condition. The extensive observation period allowed the team to reconstruct changes in participants' body weight before diagnosis, determine their weight status at diagnosis, and track their subsequent survival. The analysis revealed that individuals who were overweight or obese when diagnosed with dementia had a significantly lower risk of death than those in the normal weight category. This association remained even after the researchers took into account demographic characteristics, smoking habits, and the presence of other chronic health conditions. The researchers also conducted additional analyses to determine whether several potential sources of bias could account for these differences. Their results indicated that the biases examined were unlikely to be major drivers of the observed survival advantage. There are several biological reasons why a higher body weight might be beneficial in the context of dementia. People carrying extra weight may have larger reserves of stored energy or greater muscle mass, which could help them withstand periods of inadequate nutrition and physical deterioration. These reserves may become particularly important as dementia progresses and patients struggle to consume enough food to meet their bodies' energy needs. \"Nutrition can be a big problem for people with dementia,\" said Chang. \"They may experience wasting and an inability to eat, which can be due to changes in the brain's central drive, leading to loss of appetite and initiative, increased energy expenditure, and difficulties feeding themselves.\" The combination of reduced food intake and increased energy demands can cause the body to break down its own tissues, including fat and muscle. Having greater reserves could potentially help patients cope with this decline, although the study did not establish whether this mechanism explains the differences in survival. \"Because this finding is somewhat counterintuitive, an important question is whether it could simply be an artifact of bias. Our analyses suggest that the major sources of bias we examined do not explain the survival advantage associated with higher weight,\" said Yuan Zhang, assistant professor of sociomedical sciences at Columbia University's Mailman School of Public Health. Further research will be needed to establish whether higher body weight directly contributes to longer survival or whether other factors are responsible for the association. Nevertheless, the findings suggest that assessing body weight and paying closer attention to patients' nutritional needs could be valuable components of dementia care. \"While our analysis examined several forms of bias, and there are very plausible physiological reasons for the potential benefits of a little extra weight in this context, we still don't know exactly why people who were overweight or obese had a lower risk of death. Regardless of the underlying mechanism, however, weight status at the time of a dementia diagnosis can still serve as a meaningful prognostic signal,\" noted Chang. Additional authors of the study include Eleanor Hayes-Larson of the University of Southern California and Hui Zheng of the University of Toronto. The research received funding from the National Institutes of Health (grant numbers R00AG070274, R00AG075317). The content is solely the responsibility of the authors and does not necessarily represent the official views of the National Institutes of Health. Materials provided by NYU . Note: Content may be edited for style and length. One of Earth’s Toughest Animals Could Survive on Mars for More Than 1,000 Years Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
-   "doi": [
-    "10.1177/13872877261491694"
-   ],
-   "journal_ref": "Journal Reference : Virginia W. Chang, Eleanor Hayes-Larson, Hui Zheng, Yuan S. Zhang. Body mass index and mortality in incident dementia . Journal of Alzheimer’s Disease , 2026; 114 (3): 1085 DOI: 10.1177/13872877261491694",
-   "facts": [
-    "In an earlier study , Chang and her collaborator Yuan Zhang found that people can begin losing weight as early as 10 years before receiving a dementia diagnosis, with the decline becoming more rapid in the years immediately preceding disease onset.",
-    "To investigate these possibilities, Chang, Zhang, and their colleagues analyzed information from the Health and Retirement Study, a nationally representative, ongoing research project conducted by the University of Michigan that follows American adults aged 51 and older.",
-    "The researchers examined data collected between 1998 and 2022, focusing on 4,523 people who did not have dementia when they enrolled but subsequently developed the condition.",
-    "The research received funding from the National Institutes of Health (grant numbers R00AG070274, R00AG075317).",
-    "One of Earth’s Toughest Animals Could Survive on Mars for More Than 1,000 Years Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
-   ],
-   "sample": [
-    "4,523 people"
    ]
   },
   {
@@ -219,6 +220,8 @@
    "date": "2026-12-09",
    "source": "Phys.org",
    "first_seen": "2026-12-09",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-parents-complex-cells-reanalysis-bacterial.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -231,8 +234,49 @@
    "why": [
     "형식 CUT",
     "훅: unexpected, underestimat"
+   ]
+  },
+  {
+   "title": "Taking fish oil? A simple switch could help you absorb 25% more omega-3s",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005149.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261208005149.htm",
+   "summary": "A clinical trial found that chewable fish oil supplements delivered 25% greater overall omega-3 absorption and 50% higher peak blood levels than conventional soft-gel capsules. The findings suggest that a simple change in supplement format could help the body absorb omega-3s faster and more efficiently.",
+   "date": "2026-12-09",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-09",
+   "sources": [
+    "ScienceDaily 전체"
    ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-parents-complex-cells-reanalysis-bacterial.html"
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261208005149.htm"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 8,
+   "why": [
+    "형식 SCALE",
+    "생활소재: supplement, fish"
+   ],
+   "text": "The type of fish oil supplement you take could make a substantial difference in how much omega-3 your body absorbs. A clinical trial published in the European Journal of Lipid Science and Technology found that a chewable fish oil emulsion delivered omega-3 fatty acids into the bloodstream more quickly and efficiently than conventional soft-gel capsules. Omega-3 fatty acids are important dietary fats that help maintain cell membranes and support normal brain and cardiovascular function. Although fatty fish such as salmon, sardines, and mackerel are rich sources of omega-3s, many people rely on supplements to increase their intake. However, the amount of omega-3 listed on a supplement label does not necessarily reflect how much the body absorbs. The way fish oil is formulated may influence how efficiently these beneficial fats become available to the body. The study involved 12 healthy adults who received a single dose containing a combined 1.1 grams of eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA), two major omega-3 fatty acids found in fish oil. Each participant took the same dose in two different forms: a chewable emulsion and a traditional soft-gel capsule. The researchers allowed one week between treatments to minimize the possibility that the first dose would influence the results of the second. Known as a crossover clinical trial, this approach allows researchers to compare the effects of different treatments in the same individuals, reducing the influence of natural differences in absorption and metabolism between participants. The results revealed a notable advantage for the chewable formulation. Overall omega-3 uptake was 25% higher than with conventional capsules, while peak concentrations of EPA and DHA in the bloodstream were 50% higher. Participants also reached these peak levels more quickly. An emulsion is a mixture in which one liquid is dispersed as tiny droplets throughout another liquid that it would not ordinarily mix with, such as oil and water. Because fish oil does not naturally mix with water, breaking it into smaller droplets can increase the surface area available to digestive enzymes. This may help the body break down and absorb the fats more efficiently. The findings suggest that people may be able to increase their omega-3 absorption without necessarily increasing the amount of fish oil they consume. \"The findings strengthen the evidence that omega-3 emulsions provide faster and more efficient absorption than standard soft-gel capsules,\" said corresponding author Professor Renger Witkamp, PhD, from Wageningen University, in the Netherlands. \"Because the study used a dose similar to what people normally take, these results are considered highly relevant.\" Although the results are promising, the trial involved only a small number of healthy adults and examined absorption following a single dose. Further research will be needed to determine whether the improved absorption translates into greater health benefits over time and whether other emulsified fish oil products offer similar advantages. Materials provided by Wiley . Note: Content may be edited for style and length. Rare 4.1-Billion-Year-Old Meteorite Reveals a Surprisingly Earth-Like Mars Unexpected Fish Are Appearing in the Arctic and Scientists Are Worried About Narwhals Just Four Days of High-Fat Eating Can Send the Immune System Into Overdrive The Parts of Fruits and Vegetables You Throw Away Could Improve Your Health and Help Save the Planet",
+   "doi": [
+    "10.1002/ejlt.70163"
+   ],
+   "journal_ref": "Journal Reference : Lonneke JanssenDuijghuijsen, Morten J. Dille, Magnus N. Hattrem, Kurt I. Draget, Bart‐Jan van Rossum, Renger Witkamp. A Chewable Emulsion Fish‐Oil Supplement Shows Superior Bioavailability of Omega‐3 Polyunsaturated Fatty Acids Compared to Conventional Soft‐Gel Capsules in Healthy Adults: A Randomized Controlled Trial . European Journal of Lipid Science and Technology , 2026; 1",
+   "facts": [
+    "The type of fish oil supplement you take could make a substantial difference in how much omega-3 your body absorbs.",
+    "A clinical trial published in the European Journal of Lipid Science and Technology found that a chewable fish oil emulsion delivered omega-3 fatty acids into the bloodstream more quickly and efficiently than conventional soft-gel capsules.",
+    "Omega-3 fatty acids are important dietary fats that help maintain cell membranes and support normal brain and cardiovascular function.",
+    "Although fatty fish such as salmon, sardines, and mackerel are rich sources of omega-3s, many people rely on supplements to increase their intake.",
+    "However, the amount of omega-3 listed on a supplement label does not necessarily reflect how much the body absorbs.",
+    "The study involved 12 healthy adults who received a single dose containing a combined 1.1 grams of eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA), two major omega-3 fatty acids found in fish oil.",
+    "Overall omega-3 uptake was 25% higher than with conventional capsules, while peak concentrations of EPA and DHA in the bloodstream were 50% higher.",
+    "The findings suggest that people may be able to increase their omega-3 absorption without necessarily increasing the amount of fish oil they consume.",
+    "\"The findings strengthen the evidence that omega-3 emulsions provide faster and more efficient absorption than standard soft-gel capsules,\" said corresponding author Professor Renger Witkamp, PhD, from Wageningen University, in the Netherlands.",
+    "Rare 4.1-Billion-Year-Old Meteorite Reveals a Surprisingly Earth-Like Mars Unexpected Fish Are Appearing in the Arctic and Scientists Are Worried About Narwhals Just Four Days of High-Fat Eating Can Send the Immune System Into Overdrive The Parts of Fruits and Vegetables You Throw Away Could Improve Your Health and Help Save the Planet"
+   ],
+   "sample": [
+    "12 adults"
+   ]
   },
   {
    "title": "People who live to 100 share a surprising gut bacteria trait",
@@ -362,6 +406,21 @@
    "date": "2026-12-08",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-12-09",
+   "text": "The world's first long-term clinical trial of feijoa powder in humans has uncovered an unexpected potential health benefit. The antioxidant-rich fruit may help lower blood pressure during weight loss, although further research is needed to confirm the effect. Researchers at the University of Auckland were originally investigating whether feijoa could help prevent type 2 diabetes when they stumbled upon the surprising finding, explains Dr. Ibrahim Mohamed of the university's Human Nutrition Unit. \"It's not what we set out to find but it's interesting and certainly warrants more research,\" says Mohamed. Known as FERDINAND, the study examined whether consuming feijoa powder could enhance weight loss or improve blood sugar levels, an important indicator of diabetes risk. Participants with prediabetes followed a six-month weight loss program. The project received government funding through the High-Value Nutrition National Science Challenge (Ko Ngā Kai Whai Painga), an initiative designed to strengthen New Zealand's health food exports by establishing scientific evidence for the health benefits of food products. Anagenix Ltd. provided Feiolix, a powder made from whole feijoa fruit, for the trial. Although feijoa supplementation produced no meaningful improvements in weight loss or blood sugar control, researchers noticed an intriguing difference in blood pressure. Participants who consumed feijoa powder experienced greater improvements in systolic blood pressure, the upper number in a blood pressure reading, than those who received a placebo. However, the trial involved only 97 people, and the blood pressure findings were not consistent across all statistical analyses. Larger clinical trials will be necessary to determine whether feijoa reliably produces this benefit. \"Further studies in larger cohorts are warranted to fully evaluate the contribution that whole fruit feijoa powder may make to improved blood pressure,\" Mohamed and his co-authors wrote in the paper published in the journal Diabetes, Obesity and Metabolism . The research represents the first long-term clinical investigation anywhere in the world to examine the effects of feijoa powder supplementation in humans. Feijoa has attracted scientific interest because it naturally contains a variety of biologically active substances. These include polyphenols, flavonoids, vitamin C, and abscisic acid (ABA), compounds associated with antioxidant, anti-inflammatory, and potentially beneficial metabolic effects. An earlier short-term clinical trial conducted in Iran had also suggested that feijoa might offer health benefits for people with type 2 diabetes. In the University of Auckland trial, adults with elevated blood sugar consumed approximately one gram of feijoa powder (or a placebo) daily for six months. They took the supplement at breakfast, either dissolving it in a glass of water or mixing it into their food. During the initial two months, participants followed a meal replacement program provided at no cost to help them lose weight. The remaining four months focused on helping participants maintain their reduced weight. The unexpected blood pressure findings suggest that feijoa's potential health benefits may extend beyond blood sugar regulation. However, additional research is needed to establish whether the fruit itself contributed to the observed improvements. The study was carried out in collaboration with AgResearch, the Malaghan Institute, and Plant and Food Research. Materials provided by University of Auckland . Note: Content may be edited for style and length. One of Earth’s Toughest Animals Could Survive on Mars for More Than 1,000 Years Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
+   "facts": [
+    "Researchers at the University of Auckland were originally investigating whether feijoa could help prevent type 2 diabetes when they stumbled upon the surprising finding, explains Dr.",
+    "However, the trial involved only 97 people, and the blood pressure findings were not consistent across all statistical analyses.",
+    "An earlier short-term clinical trial conducted in Iran had also suggested that feijoa might offer health benefits for people with type 2 diabetes.",
+    "One of Earth’s Toughest Animals Could Survive on Mars for More Than 1,000 Years Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
+   ],
+   "doi": [
+    "10.1111/dom.71270"
+   ],
+   "sample": [
+    "97 people"
+   ],
+   "journal_ref": "Journal Reference : I. A. Mohamed, I. R. Sequeira‐Bisson, J. J. Lim, L. D. Plank, R. Murphy, S. D. Poppitt, J. L. Miles‐Chan. Evaluating Whole Fruit Feijoa Powder for Type 2 Diabetes Risk Prevention: A Randomised Controlled Trial . Diabetes, Obesity and Metabolism , 2026; 28 (11): 10709 DOI: 10.1111/dom.71270",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -375,20 +434,6 @@
     "형식 SCALE",
     "훅: unexpected",
     "생활소재: weight loss"
-   ],
-   "text": "The world's first long-term clinical trial of feijoa powder in humans has uncovered an unexpected potential health benefit. The antioxidant-rich fruit may help lower blood pressure during weight loss, although further research is needed to confirm the effect. Researchers at the University of Auckland were originally investigating whether feijoa could help prevent type 2 diabetes when they stumbled upon the surprising finding, explains Dr. Ibrahim Mohamed of the university's Human Nutrition Unit. \"It's not what we set out to find but it's interesting and certainly warrants more research,\" says Mohamed. Known as FERDINAND, the study examined whether consuming feijoa powder could enhance weight loss or improve blood sugar levels, an important indicator of diabetes risk. Participants with prediabetes followed a six-month weight loss program. The project received government funding through the High-Value Nutrition National Science Challenge (Ko Ngā Kai Whai Painga), an initiative designed to strengthen New Zealand's health food exports by establishing scientific evidence for the health benefits of food products. Anagenix Ltd. provided Feiolix, a powder made from whole feijoa fruit, for the trial. Although feijoa supplementation produced no meaningful improvements in weight loss or blood sugar control, researchers noticed an intriguing difference in blood pressure. Participants who consumed feijoa powder experienced greater improvements in systolic blood pressure, the upper number in a blood pressure reading, than those who received a placebo. However, the trial involved only 97 people, and the blood pressure findings were not consistent across all statistical analyses. Larger clinical trials will be necessary to determine whether feijoa reliably produces this benefit. \"Further studies in larger cohorts are warranted to fully evaluate the contribution that whole fruit feijoa powder may make to improved blood pressure,\" Mohamed and his co-authors wrote in the paper published in the journal Diabetes, Obesity and Metabolism . The research represents the first long-term clinical investigation anywhere in the world to examine the effects of feijoa powder supplementation in humans. Feijoa has attracted scientific interest because it naturally contains a variety of biologically active substances. These include polyphenols, flavonoids, vitamin C, and abscisic acid (ABA), compounds associated with antioxidant, anti-inflammatory, and potentially beneficial metabolic effects. An earlier short-term clinical trial conducted in Iran had also suggested that feijoa might offer health benefits for people with type 2 diabetes. In the University of Auckland trial, adults with elevated blood sugar consumed approximately one gram of feijoa powder (or a placebo) daily for six months. They took the supplement at breakfast, either dissolving it in a glass of water or mixing it into their food. During the initial two months, participants followed a meal replacement program provided at no cost to help them lose weight. The remaining four months focused on helping participants maintain their reduced weight. The unexpected blood pressure findings suggest that feijoa's potential health benefits may extend beyond blood sugar regulation. However, additional research is needed to establish whether the fruit itself contributed to the observed improvements. The study was carried out in collaboration with AgResearch, the Malaghan Institute, and Plant and Food Research. Materials provided by University of Auckland . Note: Content may be edited for style and length. One of Earth’s Toughest Animals Could Survive on Mars for More Than 1,000 Years Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
-   "doi": [
-    "10.1111/dom.71270"
-   ],
-   "journal_ref": "Journal Reference : I. A. Mohamed, I. R. Sequeira‐Bisson, J. J. Lim, L. D. Plank, R. Murphy, S. D. Poppitt, J. L. Miles‐Chan. Evaluating Whole Fruit Feijoa Powder for Type 2 Diabetes Risk Prevention: A Randomised Controlled Trial . Diabetes, Obesity and Metabolism , 2026; 28 (11): 10709 DOI: 10.1111/dom.71270",
-   "facts": [
-    "Researchers at the University of Auckland were originally investigating whether feijoa could help prevent type 2 diabetes when they stumbled upon the surprising finding, explains Dr.",
-    "However, the trial involved only 97 people, and the blood pressure findings were not consistent across all statistical analyses.",
-    "An earlier short-term clinical trial conducted in Iran had also suggested that feijoa might offer health benefits for people with type 2 diabetes.",
-    "One of Earth’s Toughest Animals Could Survive on Mars for More Than 1,000 Years Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
-   ],
-   "sample": [
-    "97 people"
    ]
   },
   {
@@ -399,6 +444,8 @@
    "date": "2026-12-09",
    "source": "MedicalXpress",
    "first_seen": "2026-12-09",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-jell-scaffold-lab-grown-tissue.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -415,8 +462,32 @@
     "형식 CUT",
     "훅: wrong",
     "생활소재: brain"
+   ]
+  },
+  {
+   "title": "Food insecurity linked to increased dementia risk in older Australians",
+   "link": "https://medicalxpress.com/news/2026-12-food-insecurity-linked-dementia-older.html",
+   "key": "https://medicalxpress.com/news/2026-12-food-insecurity-linked-dementia-older.html",
+   "summary": "New research has found that people experiencing food insecurity have significantly higher levels of modifiable dementia risk, raising concerns that rising living costs and unequal access to nutritious food could have long-term consequences for brain health. The study, a collaboration between UNSW Sydney's Center for Healthy Brain Aging (CHeBA) and the UNSW Aging Futures Institute, found that Australians aged 50 and over experiencing higher-severity food insecurity had greater dementia risk, even after accounting for income, housing circumstances and socioeconomic disadvantage.",
+   "date": "2026-12-09",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-09",
+   "sources": [
+    "MedicalXpress"
    ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-jell-scaffold-lab-grown-tissue.html"
+   "links": [
+    "https://medicalxpress.com/news/2026-12-food-insecurity-linked-dementia-older.html"
+   ],
+   "format": "SCALE",
+   "catch": [
+    "상관관계"
+   ],
+   "score": 7,
+   "why": [
+    "형식 SCALE",
+    "생활소재: aging, dementia, brain"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-food-insecurity-linked-dementia-older.html"
   },
   {
    "title": "New drug burns fat even on a diet packed with fat and sugar",
@@ -628,42 +699,6 @@
    ]
   },
   {
-   "title": "Scientists discover a hidden backup power system inside the heart",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261201005907.htm",
-   "summary": "Researchers have discovered a hidden energy backup system that helps protect the heart from failure during periods of stress. The heart can simultaneously burn glucose and lactate, an unusual ability that keeps its energy supply flowing when it needs it most. A key molecule called MCT1 makes this possible by allowing lactate to fuel the heart’s cellular powerhouses.",
-   "date": "2026-12-05",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-06",
-   "text": "Researchers at University of Utah Health have discovered a hidden backup energy system that helps the heart continue beating under stressful conditions. The findings reveal how the heart makes use of an often overlooked fuel source and could pave the way for new treatments that help damaged heart muscle recover. As the hardest-working muscle in the body, the heart must maintain a continuous supply of energy regardless of the body's available fuel reserves. This intricate energy delivery system can become compromised in common but serious cardiovascular conditions such as heart failure. Researchers have long known that the heart possesses an unusual metabolic ability that helps it meet its relentless energy demands. It can use two carbohydrate fuels, glucose and lactate, simultaneously. In most human tissues, increasing the use of one of these fuels limits the ability to use the other. Heart muscle, however, operates differently. The researchers have now identified a distinctive feature of heart cells that explains how they accomplish this metabolic feat. Heart muscle can break down glucose in the cytosol (the main body of the cell) while using lactate to generate energy inside the mitochondria (the powerhouse of the cell). By carrying out these processes in separate cellular compartments, the heart can draw energy from both fuels at the same time. Although this ability is largely unnecessary under normal daily conditions, it becomes critical for protecting the heart from failure during periods of stress. \"This appears to be a critical backup system for heart function,\" says Gregory Ducker, PhD, assistant professor of biochemistry at University of Utah Health and senior author on a paper describing the results. \"In an emergency, we would really, really rely on this.\" At the center of this unusual energy system is a molecule known as MCT1. The researchers discovered that MCT1 transports lactate into the mitochondria, allowing the heart to process glucose and lactate in different parts of its cells. When genetic mutations interfere with MCT1, lactate can no longer enter the mitochondria effectively. This disruption throws the heart's energy metabolism out of balance and leads to heart failure under stressful conditions. The findings reveal a previously unrecognized requirement for lactate metabolism in supporting injured heart muscle. They also identify potential new therapeutic targets that could help restore energy production in failing hearts. \"Our findings help point to new areas in which we could target the heart muscle to benefit and repair itself by allowing it to use lactate better,\" Ducker says. \"That's the long-term goal: to help the heart muscle heal.\" Although lactate was historically regarded as little more than a metabolic waste product, scientists now recognize it as an important source of energy. The discovery of this previously unrecognized pathway for using lactate in heart muscle raises the possibility of developing treatments that improve the heart's access to this valuable fuel. Enhancing the heart's ability to generate energy from lactate could eventually offer new ways to support recovery from serious cardiovascular conditions, including heart failure and heart attacks. \"Rather than simply releasing lactate into the bloodstream as a waste product, we may be able to enhance the heart's ability to use it as a valuable source of energy,\" says Stavros Drakos, MD, PhD, professor of medicine at University of Utah Health and co-senior author of the study. \"By optimizing this process, we could potentially improve heart muscle function in patients suffering from heart failure or heart attacks.\" The study was published in Nature under the title \"MCT1-dependent mitochondrial lactate import sustains cardiac metabolism.\" This work was funded by the National Institutes of Health, including the National Heart, Lung, and Blood Institute (T32HL007576, R01HL135121, 1R01HL166513, K99HL168312, R01HL141353, R01HL165797), the National Institute of Diabetes and Digestive and Kidney Diseases (5T32DK091317), the National Cancer Institute (P30CA042014), and the National Institute of General Medical Sciences (3R35GM131854-04); the U.S. Department of Veterans Affairs (I01 CX002291 and I01BX006306-01), the American Heart Association (16SFRN29020000, 834544, 1019351), and the Burroughs Wellcome Fund. The content is solely the responsibility of the authors and does not necessarily represent the official views of the funders. Materials provided by University of Utah Health . Note: Content may be edited for style and length. Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
-   "facts": [
-    "\"In an emergency, we would really, really rely on this.\" At the center of this unusual energy system is a molecule known as MCT1.",
-    "The researchers discovered that MCT1 transports lactate into the mitochondria, allowing the heart to process glucose and lactate in different parts of its cells.",
-    "When genetic mutations interfere with MCT1, lactate can no longer enter the mitochondria effectively.",
-    "Department of Veterans Affairs (I01 CX002291 and I01BX006306-01), the American Heart Association (16SFRN29020000, 834544, 1019351), and the Burroughs Wellcome Fund.",
-    "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
-   ],
-   "doi": [
-    "10.1038/s41586-026-11182-3"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Ahmad A. Cluntun, Joseph R. Visker, Jesse N. Velasco-Silva, James Carrington, Luis Cedeño-Rosario, Giulia C. Napoli, Ji Eon Kim, Thirupura S. Shankar, Marisa J. Brothwell, Rana Hamouche, Álvaro J. Narbona-Pérez, Jing Ling, Ashish G. Toshniwal, Hayden K. Low, Corey N. Cunningham, David R. Eberhardt, Jing Li, Claire E. Stanley, Queren A. Alcantara, Tarun Yadav, Ryan L. Maves, Woj",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261201005907.htm"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 CUT",
-    "생활소재: stress"
-   ]
-  },
-  {
    "title": "An enzyme drug could stave off a deadly brain disease in children",
    "link": "https://medicalxpress.com/news/2026-12-enzyme-drug-stave-deadly-brain.html",
    "key": "https://medicalxpress.com/news/2026-12-enzyme-drug-stave-deadly-brain.html",
@@ -671,6 +706,8 @@
    "date": "2026-12-09",
    "source": "MedicalXpress",
    "first_seen": "2026-12-09",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-enzyme-drug-stave-deadly-brain.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -683,8 +720,7 @@
    "why": [
     "형식 DOSE",
     "생활소재: children, brain"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-enzyme-drug-stave-deadly-brain.html"
+   ]
   },
   {
    "title": "Activating a cancer-linked protein sets off an unexpected immune response against brain tumors",
@@ -694,6 +730,8 @@
    "date": "2026-12-09",
    "source": "MedicalXpress",
    "first_seen": "2026-12-09",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-cancer-linked-protein-unexpected-immune.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -709,8 +747,7 @@
     "형식 CUT",
     "훅: unexpected",
     "생활소재: brain"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-cancer-linked-protein-unexpected-immune.html"
+   ]
   },
   {
    "title": "MFGM-enriched baby formula linked to lower rate of developmental delay",
@@ -720,6 +757,8 @@
    "date": "2026-12-09",
    "source": "MedicalXpress",
    "first_seen": "2026-12-09",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-mfgm-enriched-baby-formula-linked.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -734,8 +773,7 @@
    "why": [
     "형식 DOSE",
     "생활소재: supplement, baby"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-mfgm-enriched-baby-formula-linked.html"
+   ]
   },
   {
    "title": "Gene sequencing finds what standard cystic fibrosis carrier screening misses",
@@ -745,6 +783,8 @@
    "date": "2026-12-09",
    "source": "MedicalXpress",
    "first_seen": "2026-12-09",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-gene-sequencing-standard-cystic-fibrosis.htm",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -757,8 +797,73 @@
    "why": [
     "형식 CUT",
     "훅: secret"
+   ]
+  },
+  {
+   "title": "Measuring seafood waste not by dollars but by nutrients could encourage more sustainable food systems",
+   "link": "https://theconversation.com/measuring-seafood-waste-not-by-dollars-but-by-nutrients-could-encourage-more-sustainable-food-systems-297950",
+   "key": "https://theconversation.com/measuring-seafood-waste-not-by-dollars-but-by-nutrients-could-encourage-more-sustainable-food-systems-297950",
+   "summary": "A cod caught off the coast of Iceland could end up on two dinner tables thousands of miles apart—its filet served in a restaurant in the United States and its dried head used in a pot of soup in Nigeria. For Nordic fish processors, these heads are as much an exportable product with an established market as filets.",
+   "date": "2026-12-08",
+   "source": "The Conversation",
+   "first_seen": "2026-12-09",
+   "sources": [
+    "The Conversation",
+    "Phys.org"
    ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-gene-sequencing-standard-cystic-fibrosis.htm"
+   "links": [
+    "https://theconversation.com/measuring-seafood-waste-not-by-dollars-but-by-nutrients-could-encourage-more-sustainable-food-systems-297950",
+    "https://phys.org/news/2026-12-seafood-dollars-nutrients-sustainable-food.html"
+   ],
+   "format": "SCALE",
+   "catch": [
+    "동물 실험",
+    "DOI 못 찾음"
+   ],
+   "score": 6,
+   "why": [
+    "형식 SCALE",
+    "생활소재: fish",
+    "2곳 보도"
+   ],
+   "text": "A cod caught off the coast of Iceland could end up on two dinner tables thousands of miles apart – its fillet served in a restaurant in the United States and its dried head used in a pot of soup in Nigeria. For Nordic fish processors, these heads are as much an exportable product with an established market as fillets . Growing up in Nigeria, I was familiar with egusi and edikang ikong : soups that made use of small fish, and more than just the fillet . When I moved to Maine, where commercial fishing is an important part of the state’s economy , I noticed that small fish I had grown up sometimes eating as part of everyday meals, such as herring, mackerel and alewives, were primarily valued as bait. As a seafood systems researcher at the University of Maine, the contrast between seafood consumption in Maine and Nigeria made me curious about how different food cultures shape which fish and which parts of a fish end up on people’s plates. The differences are about more than matters of taste and preference. When edible seafood is thrown away, valuable protein, omega-3 fats and other nutrients are lost from the human food supply. In a newly published paper in the journal Nutrition and Health that I co-authored with colleagues David Love and Willow Grinnell , we explored what else is lost when people in the U.S. toss their seafood. We hoped to understand these losses in terms of nutrients rather than just pounds or dollars. A 2023 study estimated that 22.7% of edible seafood supply in the U.S. was lost or wasted between 2014 and 2018. Food loss generally occurs before food reaches retailers , while food waste occurs at stores, restaurants and in people’s homes. About a third of this loss and waste occurred during production, including fish caught and discarded at sea and farmed fish that died after reaching harvestable size. Another third came from consumers – such as people throwing away leftovers or leaving seafood uneaten on their plates. The estimate excluded fish-processing byproducts that were not sold as food. Fish can provide protein, vitamin D, vitamin B12, iron and omega-3 fats , all of which play important roles in health. But losing a pound of one type of fish as waste may not mean losing the same amount of nutrients from a pound of another. It also matters which parts of the fish are lost. In a study of five fish species farmed in Europe , researchers found that fillets made up about 30% to 56% of a fish’s total weight , depending on the species. Including other potentially edible parts could raise that proportion to between 64% and 77%. Different fish parts also contain different amounts of nutrients . In the same study, 100 grams, or about 3.5 ounces, of the trimmings left over from processing Atlantic salmon contained 1.74 grams (0.06 ounces) of EPA and DHA, two important omega-3 fats. The same weight of Atlantic salmon heads contained 1.53 grams (0.05 ounces) of these fats. That does not mean everything left after filleting goes to waste. In fact, a study of seven fisheries and fish-farming sectors in Norway, Vietnam and the United States found that 72% of production losses and processing byproducts, by weight, were processed into products such as fish meal – a protein-rich powder made from fish or fish parts – and fish oil. Both are widely used in animal feed, particularly for farmed fish. The type of fish people eat also influences how much nutrition they get for their money. A study using U.S. retail data from 2017 to 2019 found that fresh or frozen herring and mackerel cost about half as much as salmon, while providing more EPA and DHA per ounce . Although prices and availability vary, the findings illustrate that more expensive seafood does not necessarily provide more of every nutrient. In Bangladesh, researchers studying 55 types of fish and shellfish found that some small fish, eaten with their heads and bones, could provide good amounts of several nutrients at once . Other countries have found ways to prevent losses before fish reaches consumers. In West Africa, the Food and Agriculture Organization of the United Nations helped develop improved fish-smoking and drying equipment. In 2015 the organization reported that losses during the drying process, which previously ranged from 10% to 50%, had fallen to nearly zero with the new technology. These approaches may not translate directly to the United States, as different countries have different cultural practices and expectations around food. People may not switch from salmon to herring or fish heads overnight simply because herring can be cheaper and richer in omega-3 fats. But these examples illustrate how food traditions, markets and processing technology can help retain more of the fish people harvest. Reducing seafood waste starts with preventing it. At home, consumers can buy only what they need and freeze seafood they don’t plan to cook within two days of purchase. Retailers and processors could also explore packaging and selling smaller portions, developing better storage and finding ways to turn usable fish trimmings into food , such as minced fish for patties. But making better use of seafood should not come at the expense of food safety. When certain fish, such as tuna, are not properly chilled, bacteria can cause histamine to accumulate in the fish. This accumulation can trigger symptoms resembling an allergic reaction . Once formed, histamine cannot be removed by cooking or freezing . Even closely related fish can present different risks. Atlantic mackerel, for example, is lower in mercury – a contaminant that can harm the nervous system at high levels of exposure – than king mackerel. One potential approach is to measure not only how much seafood is lost or wasted but also how much protein, omega-3 fats and other nutrients are lost with it. By combining food loss estimates with information on nutrient content , researchers could identify which losses represent the greatest nutritional opportunities. This framing could help guide decisions about where to focus waste prevention and which seafood products are worth developing. Of course, recovering nutrients is not the same as improving people’s nutrition. To work, the recovered food must be safe, accessible, affordable and something people want to eat . Seafood recovery alone cannot solve food insecurity, but it could help make better use of an important source of nutrition. The goal is to get more nourishment from fish we already harvest, not simply to find a new destination for every leftover part.",
+   "doi": [],
+   "facts": [
+    "When edible seafood is thrown away, valuable protein, omega-3 fats and other nutrients are lost from the human food supply.",
+    "A 2023 study estimated that 22.7% of edible seafood supply in the U.S. was lost or wasted between 2014 and 2018.",
+    "About a third of this loss and waste occurred during production, including fish caught and discarded at sea and farmed fish that died after reaching harvestable size.",
+    "Another third came from consumers – such as people throwing away leftovers or leaving seafood uneaten on their plates.",
+    "Fish can provide protein, vitamin D, vitamin B12, iron and omega-3 fats , all of which play important roles in health.",
+    "In a study of five fish species farmed in Europe , researchers found that fillets made up about 30% to 56% of a fish’s total weight , depending on the species.",
+    "Including other potentially edible parts could raise that proportion to between 64% and 77%.",
+    "In the same study, 100 grams, or about 3.5 ounces, of the trimmings left over from processing Atlantic salmon contained 1.74 grams (0.06 ounces) of EPA and DHA, two important omega-3 fats.",
+    "The same weight of Atlantic salmon heads contained 1.53 grams (0.05 ounces) of these fats.",
+    "In fact, a study of seven fisheries and fish-farming sectors in Norway, Vietnam and the United States found that 72% of production losses and processing byproducts, by weight, were processed into products such as fish meal – a protein-rich powder made from fish or fish parts – and fish oil."
+   ],
+   "sample": []
+  },
+  {
+   "title": "Why dividing poverty up into categories could slow the search for solutions",
+   "link": "https://phys.org/news/2026-12-poverty-categories-solutions.html",
+   "key": "https://phys.org/news/2026-12-poverty-categories-solutions.html",
+   "summary": "A parent skips dinner so their children can eat. The money saved helps cover an energy bill that was higher than expected. But there's still the cost of the bus fare to work, replacing a worn-out school uniform, adding credit to a cellphone and paying for internet access. Every item is an ordinary necessity. Every expense competes with the others.",
+   "date": "2026-12-09",
+   "source": "Phys.org",
+   "first_seen": "2026-12-09",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-poverty-categories-solutions.html"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 SCALE",
+    "생활소재: cat, money, children"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-poverty-categories-solutions.html"
   },
   {
    "title": "AI can predict a patient's risk of death simply by looking at a photograph",
@@ -883,32 +988,6 @@
    ]
   },
   {
-   "title": "A year of guided exercise linked to lower burden of common heart rhythm disorder",
-   "link": "https://medicalxpress.com/news/2026-12-year-linked-burden-common-heart.html",
-   "key": "https://medicalxpress.com/news/2026-12-year-linked-burden-common-heart.html",
-   "summary": "Structured exercise is associated with a reduced burden of atrial fibrillation (an irregular and often rapid heart rate) compared with usual care, finds a clinical trial from Norway published by The BMJ.",
-   "date": "2026-12-03",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-03",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-year-linked-burden-common-heart.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-year-linked-burden-common-heart.html"
-   ],
-   "format": "SCALE",
-   "catch": [
-    "상관관계"
-   ],
-   "score": 5,
-   "why": [
-    "형식 SCALE",
-    "생활소재: exercise"
-   ]
-  },
-  {
    "title": "A bluebottle sting can ruin an ocean swim. This new AI tool can forecast where bluebottles will be",
    "link": "https://phys.org/news/2026-12-bluebottle-ocean-ai-tool-bluebottles.html",
    "key": "https://phys.org/news/2026-12-bluebottle-ocean-ai-tool-bluebottles.html",
@@ -964,6 +1043,24 @@
    "date": "2026-12-04",
    "source": "The Conversation",
    "first_seen": "2026-12-05",
+   "text": "Flu cases spiked earlier than usual in 2026, and families are going to their doctor with lots of questions about Tamiflu. It’s a safe and widely used flu antiviral prescribed for both adults and children as young as 2 weeks old. As a pediatrician who takes care of kids in the hospital during flu season, my answer to “Does my child need Tamiflu?” is usually: It depends. For some kids who are at risk of severe illness, Tamiflu can truly be a lifesaver . For healthy kids, it’s a reasonable choice either way , so it’s a conversation I have with families to weigh the benefit of decreasing the duration of illness by 12 to 24 hours against the risk of side effects and the likely battleground of giving a child a medicine for five days. Here’s how I help parents navigate that choice, and what to make of the worries that circulate every season: Influenza viruses infect cells in the nose, throat and lungs and make thousands of copies of themselves inside those cells. The copies then squeeze out of these airway cells and use an enzyme called neuraminidase to cut themselves free. Tamiflu, or oseltamivir, blocks that enzyme , slowing the spread of the flu virus inside your body. It works differently from antibiotics given for a bacterial infection like strep throat or pneumonia. Antibiotics wipe out bacteria and cure the infection, while antiviral medicines slow the virus’s spread in the body, giving your child’s immune system a head start in clearing the infection. That translates to an illness that is about one day shorter. Symptoms can also be less severe , with hospitalizations and intensive care unit stays less likely. Tamiflu is not the only antiviral for influenza , but it is the go-to antiviral for kids because it comes in a liquid, works for infants and is the one recommended for children in the hospital. I recommend Tamiflu for children who are at high risk for complications from influenza. This means kids under 2 and those with chronic health conditions like asthma, a weakened immune system or a neurological disorder, which make complications more likely. Tamiflu is also recommended when kids are hospitalized with influenza or have a particularly severe case where their body is struggling to keep up. Flu can cause complications like pneumonia, dehydration, asthma flares and, in the sickest kids, swelling of the lungs or brain. For kids who are otherwise healthy, not having trouble breathing and are not hospitalized, taking Tamiflu is still an option . The decision often comes down to what your family prefers: how much a shorter illness is worth, how your child does with taking medicine, and how you feel about potential side effects like nausea and vomiting. Tamiflu works best if taken within 48 hours of the onset of symptoms. It works by limiting the spread of viral copies between airway cells. After 48 hours have passed, enough cells are infected that Tamiflu can’t make much of a dent anymore. The exception is high-risk kids or kids who are severely ill and in the hospital. Doctors recommend Tamiflu even after 48 hours for these kids because in these situations, even a little bit of help is important. Tamiflu can be used to prevent influenza infection after exposure in kids as young as 1 year old. The American Academy of Pediatrics says giving it for prevention is an option for exposed high-risk kids who have not yet been immunized for influenza. When someone in the house gets sick with influenza, parents often ask if the healthy kids in the family should take Tamiflu to prevent catching it. The benefit here is pretty modest: 1 in 12 kids given Tamiflu for prevention avoid the illness. The flu shot provides better protection . The most common side effect of Tamiflu is vomiting, but the flu itself can also cause an upset stomach. In the clinical trials on the drug’s label, 16% of kids who took Tamiflu vomited, compared with 8% of kids who got a placebo. It can help to take Tamiflu with food. If your child detests the bitter aftertaste, try to aim the syringe toward the cheek instead of the tongue. And if capsules are an option, opening those capsules and mixing them with chocolate syrup is my favorite hack. There are rare reports of allergic reactions to Tamiflu, so new rashes or breathing concerns warrant a call to your doctor. Tamiflu’s label carries a warning about confusion and abnormal behavior as possible side effects and tells families to watch for it. The reports of behavior change as a possible side effect came mostly from Japan in the early 2000s . But high fevers and flu infections themselves can cause confusion, delirium and seizures in kids, even without any medicine. A 2025 study followed nearly 700,000 kids and compared kids with the flu who got Tamiflu versus those who did not, as well as kids who didn’t have the flu. Notably, the risk of serious brain and behavior problems like seizures or hallucinations was highest in kids who had the flu and didn’t get Tamiflu . Kids taking Tamiflu were about half as likely to have symptoms like unusual behavior or seizures. So the medicine may actually help protect against these problems. That study was a review of medical records and not a directly observed experiment. Those studies have their limits, so the standard label warning remains on Tamiflu, and it’s a reasonable reminder to keep a close eye on any child with the flu, whether or not they get this medication. You may have come across “tamiflu tea” on social media. It’s made with star anise, a common cooking spice and long-standing home remedy. Star anise does contain shikimic acid , a starting ingredient used to make Tamiflu. But drinking the raw ingredient doesn’t give you the medicine, and there’s no evidence the tea treats or prevents flu in people. Teas or supplements containing star anise may be contaminated with Japanese star anise, which, when brewed into a tea, delivers a concentrated dose of a known neurotoxin called anisatin . Cooking with star anise is generally safe, but the U.S. Food and Drug Administration warns people to avoid consuming herbal teas containing star anise, and infants should never be given these teas. What does help when you or your child gets the flu is to rest, drink plenty of fluids and take fever reducers like acetaminophen and ibuprofen. Kids with flu should not take aspirin because it can cause a serious disease called Reye’s syndrome . Honey can ease coughs and soothe sore throats, but because of the risk of infant botulism, never give honey to a child who’s under the age of 1. Popular supplements like elderberry , vitamin C , and zinc haven’t been shown to affect the course of an influenza infection at all. Whatever families decide on Tamiflu, a child with influenza who is struggling to breathe, is not drinking or peeing, or is too sleepy to wake needs medical care right away.",
+   "facts": [
+    "Flu cases spiked earlier than usual in 2026, and families are going to their doctor with lots of questions about Tamiflu.",
+    "It’s a safe and widely used flu antiviral prescribed for both adults and children as young as 2 weeks old.",
+    "For healthy kids, it’s a reasonable choice either way , so it’s a conversation I have with families to weigh the benefit of decreasing the duration of illness by 12 to 24 hours against the risk of side effects and the likely battleground of giving a child a medicine for five days.",
+    "This means kids under 2 and those with chronic health conditions like asthma, a weakened immune system or a neurological disorder, which make complications more likely.",
+    "Tamiflu works best if taken within 48 hours of the onset of symptoms.",
+    "After 48 hours have passed, enough cells are infected that Tamiflu can’t make much of a dent anymore.",
+    "Doctors recommend Tamiflu even after 48 hours for these kids because in these situations, even a little bit of help is important.",
+    "Tamiflu can be used to prevent influenza infection after exposure in kids as young as 1 year old.",
+    "The benefit here is pretty modest: 1 in 12 kids given Tamiflu for prevention avoid the illness.",
+    "In the clinical trials on the drug’s label, 16% of kids who took Tamiflu vomited, compared with 8% of kids who got a placebo."
+   ],
+   "doi": [],
+   "sample": [],
+   "catch_extra": [
+    "DOI 못 찾음"
+   ],
    "sources": [
     "The Conversation",
     "MedicalXpress"
@@ -980,22 +1077,7 @@
    "why": [
     "생활소재: kids, children",
     "2곳 보도"
-   ],
-   "text": "Flu cases spiked earlier than usual in 2026, and families are going to their doctor with lots of questions about Tamiflu. It’s a safe and widely used flu antiviral prescribed for both adults and children as young as 2 weeks old. As a pediatrician who takes care of kids in the hospital during flu season, my answer to “Does my child need Tamiflu?” is usually: It depends. For some kids who are at risk of severe illness, Tamiflu can truly be a lifesaver . For healthy kids, it’s a reasonable choice either way , so it’s a conversation I have with families to weigh the benefit of decreasing the duration of illness by 12 to 24 hours against the risk of side effects and the likely battleground of giving a child a medicine for five days. Here’s how I help parents navigate that choice, and what to make of the worries that circulate every season: Influenza viruses infect cells in the nose, throat and lungs and make thousands of copies of themselves inside those cells. The copies then squeeze out of these airway cells and use an enzyme called neuraminidase to cut themselves free. Tamiflu, or oseltamivir, blocks that enzyme , slowing the spread of the flu virus inside your body. It works differently from antibiotics given for a bacterial infection like strep throat or pneumonia. Antibiotics wipe out bacteria and cure the infection, while antiviral medicines slow the virus’s spread in the body, giving your child’s immune system a head start in clearing the infection. That translates to an illness that is about one day shorter. Symptoms can also be less severe , with hospitalizations and intensive care unit stays less likely. Tamiflu is not the only antiviral for influenza , but it is the go-to antiviral for kids because it comes in a liquid, works for infants and is the one recommended for children in the hospital. I recommend Tamiflu for children who are at high risk for complications from influenza. This means kids under 2 and those with chronic health conditions like asthma, a weakened immune system or a neurological disorder, which make complications more likely. Tamiflu is also recommended when kids are hospitalized with influenza or have a particularly severe case where their body is struggling to keep up. Flu can cause complications like pneumonia, dehydration, asthma flares and, in the sickest kids, swelling of the lungs or brain. For kids who are otherwise healthy, not having trouble breathing and are not hospitalized, taking Tamiflu is still an option . The decision often comes down to what your family prefers: how much a shorter illness is worth, how your child does with taking medicine, and how you feel about potential side effects like nausea and vomiting. Tamiflu works best if taken within 48 hours of the onset of symptoms. It works by limiting the spread of viral copies between airway cells. After 48 hours have passed, enough cells are infected that Tamiflu can’t make much of a dent anymore. The exception is high-risk kids or kids who are severely ill and in the hospital. Doctors recommend Tamiflu even after 48 hours for these kids because in these situations, even a little bit of help is important. Tamiflu can be used to prevent influenza infection after exposure in kids as young as 1 year old. The American Academy of Pediatrics says giving it for prevention is an option for exposed high-risk kids who have not yet been immunized for influenza. When someone in the house gets sick with influenza, parents often ask if the healthy kids in the family should take Tamiflu to prevent catching it. The benefit here is pretty modest: 1 in 12 kids given Tamiflu for prevention avoid the illness. The flu shot provides better protection . The most common side effect of Tamiflu is vomiting, but the flu itself can also cause an upset stomach. In the clinical trials on the drug’s label, 16% of kids who took Tamiflu vomited, compared with 8% of kids who got a placebo. It can help to take Tamiflu with food. If your child detests the bitter aftertaste, try to aim the syringe toward the cheek instead of the tongue. And if capsules are an option, opening those capsules and mixing them with chocolate syrup is my favorite hack. There are rare reports of allergic reactions to Tamiflu, so new rashes or breathing concerns warrant a call to your doctor. Tamiflu’s label carries a warning about confusion and abnormal behavior as possible side effects and tells families to watch for it. The reports of behavior change as a possible side effect came mostly from Japan in the early 2000s . But high fevers and flu infections themselves can cause confusion, delirium and seizures in kids, even without any medicine. A 2025 study followed nearly 700,000 kids and compared kids with the flu who got Tamiflu versus those who did not, as well as kids who didn’t have the flu. Notably, the risk of serious brain and behavior problems like seizures or hallucinations was highest in kids who had the flu and didn’t get Tamiflu . Kids taking Tamiflu were about half as likely to have symptoms like unusual behavior or seizures. So the medicine may actually help protect against these problems. That study was a review of medical records and not a directly observed experiment. Those studies have their limits, so the standard label warning remains on Tamiflu, and it’s a reasonable reminder to keep a close eye on any child with the flu, whether or not they get this medication. You may have come across “tamiflu tea” on social media. It’s made with star anise, a common cooking spice and long-standing home remedy. Star anise does contain shikimic acid , a starting ingredient used to make Tamiflu. But drinking the raw ingredient doesn’t give you the medicine, and there’s no evidence the tea treats or prevents flu in people. Teas or supplements containing star anise may be contaminated with Japanese star anise, which, when brewed into a tea, delivers a concentrated dose of a known neurotoxin called anisatin . Cooking with star anise is generally safe, but the U.S. Food and Drug Administration warns people to avoid consuming herbal teas containing star anise, and infants should never be given these teas. What does help when you or your child gets the flu is to rest, drink plenty of fluids and take fever reducers like acetaminophen and ibuprofen. Kids with flu should not take aspirin because it can cause a serious disease called Reye’s syndrome . Honey can ease coughs and soothe sore throats, but because of the risk of infant botulism, never give honey to a child who’s under the age of 1. Popular supplements like elderberry , vitamin C , and zinc haven’t been shown to affect the course of an influenza infection at all. Whatever families decide on Tamiflu, a child with influenza who is struggling to breathe, is not drinking or peeing, or is too sleepy to wake needs medical care right away.",
-   "doi": [],
-   "facts": [
-    "Flu cases spiked earlier than usual in 2026, and families are going to their doctor with lots of questions about Tamiflu.",
-    "It’s a safe and widely used flu antiviral prescribed for both adults and children as young as 2 weeks old.",
-    "For healthy kids, it’s a reasonable choice either way , so it’s a conversation I have with families to weigh the benefit of decreasing the duration of illness by 12 to 24 hours against the risk of side effects and the likely battleground of giving a child a medicine for five days.",
-    "This means kids under 2 and those with chronic health conditions like asthma, a weakened immune system or a neurological disorder, which make complications more likely.",
-    "Tamiflu works best if taken within 48 hours of the onset of symptoms.",
-    "After 48 hours have passed, enough cells are infected that Tamiflu can’t make much of a dent anymore.",
-    "Doctors recommend Tamiflu even after 48 hours for these kids because in these situations, even a little bit of help is important.",
-    "Tamiflu can be used to prevent influenza infection after exposure in kids as young as 1 year old.",
-    "The benefit here is pretty modest: 1 in 12 kids given Tamiflu for prevention avoid the illness.",
-    "In the clinical trials on the drug’s label, 16% of kids who took Tamiflu vomited, compared with 8% of kids who got a placebo."
-   ],
-   "sample": []
+   ]
   },
   {
    "title": "Why do animals investigate their dead? Horse study suggests a surprising answer",
@@ -1103,6 +1185,8 @@
    "date": "2026-12-09",
    "source": "Phys.org",
    "first_seen": "2026-12-09",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-tree-life-impossible-untangle.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -1115,81 +1199,53 @@
    "why": [
     "형식 CUT",
     "훅: mystery"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-tree-life-impossible-untangle.html"
+   ]
   },
   {
-   "title": "Archaeologists cast deep net with global look at tuna fishing through time",
-   "link": "https://phys.org/news/2026-11-archaeologists-deep-net-global-tuna.html",
-   "key": "https://phys.org/news/2026-11-archaeologists-deep-net-global-tuna.html",
-   "summary": "In a recent study published in the Proceedings of the National Academy of Sciences, archaeologists offer the first global look at fishing for tuna and billfish spanning thousands of years. Bones, artwork and historical records of these two groups of predatory fish can tell us about the way people once interacted with them, which helps scientists better understand the health of their populations today.",
-   "date": "2026-12-01",
+   "title": "Why do we think red wine is good for our health? It started with the 'French paradox'",
+   "link": "https://phys.org/news/2026-12-red-wine-good-health-french.html",
+   "key": "https://phys.org/news/2026-12-red-wine-good-health-french.html",
+   "summary": "Red wine contains antioxidants. The French drink it and apparently have healthy hearts. Surely there's something in that?",
+   "date": "2026-12-09",
    "source": "Phys.org",
-   "first_seen": "2026-12-01",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-archaeologists-deep-net-global-tuna.html",
-   "catch_extra": [],
+   "first_seen": "2026-12-09",
    "sources": [
     "Phys.org"
    ],
    "links": [
-    "https://phys.org/news/2026-11-archaeologists-deep-net-global-tuna.html"
+    "https://phys.org/news/2026-12-red-wine-good-health-french.html"
    ],
    "format": "CUT",
    "catch": [],
-   "score": 4,
+   "score": 5,
    "why": [
     "형식 CUT",
-    "생활소재: fish"
-   ]
+    "훅: paradox"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-red-wine-good-health-french.html"
   },
   {
-   "title": "Methane-eating microbes from Black Sea sediments inspire a lab-grown counterpart",
-   "link": "https://phys.org/news/2026-11-methane-microbes-black-sea-sediments.html",
-   "key": "https://phys.org/news/2026-11-methane-microbes-black-sea-sediments.html",
-   "summary": "For billions of years, sediment in the Black Sea was the primary place on Earth to find a protein inside a single-celled organism with the power to turn polluted air into fuel and plastic. Now, there's a second place: a lab at Penn State.",
-   "date": "2026-12-01",
+   "title": "Using computer science to help predict the perfect pitch",
+   "link": "https://phys.org/news/2026-12-science-pitch.html",
+   "key": "https://phys.org/news/2026-12-science-pitch.html",
+   "summary": "Computer science graduate student Sreeya Batta's willingness to explore new fields took her, unexpectedly, onto the baseball field.",
+   "date": "2026-12-09",
    "source": "Phys.org",
-   "first_seen": "2026-12-01",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-methane-microbes-black-sea-sediments.html",
-   "catch_extra": [],
+   "first_seen": "2026-12-09",
    "sources": [
     "Phys.org"
    ],
    "links": [
-    "https://phys.org/news/2026-11-methane-microbes-black-sea-sediments.html"
+    "https://phys.org/news/2026-12-science-pitch.html"
    ],
-   "format": "CUT",
-   "catch": [
-    "세포·시험관"
-   ],
-   "score": 4,
-   "why": [
-    "형식 CUT"
-   ]
-  },
-  {
-   "title": "How cells stabilize blood vessels and prevent abnormal growth",
-   "link": "https://phys.org/news/2026-11-cells-stabilize-blood-vessels-abnormal.html",
-   "key": "https://phys.org/news/2026-11-cells-stabilize-blood-vessels-abnormal.html",
-   "summary": "Researchers at Johns Hopkins Sidney Kimmel Comprehensive Cancer Center and Johns Hopkins All Children's Hospital have discovered a previously unknown mechanism that helps keep small blood vessels stable and prevents excessive growth of new blood vessels. The growth of new blood vessels, known as angiogenesis, often supports tumor growth.",
-   "date": "2026-12-01",
-   "source": "Phys.org",
-   "first_seen": "2026-12-01",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-cells-stabilize-blood-vessels-abnormal.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
-   ],
-   "links": [
-    "https://phys.org/news/2026-11-cells-stabilize-blood-vessels-abnormal.html"
-   ],
-   "format": "CUT",
+   "format": "PRESS",
    "catch": [],
-   "score": 4,
+   "score": 5,
    "why": [
-    "형식 CUT",
-    "생활소재: children"
-   ]
+    "형식 PRESS",
+    "훅: unexpected"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-science-pitch.html"
   },
   {
    "title": "AI is writing police reports, but studies find it doesn’t save time and can introduce errors even when officers review them",
@@ -1276,39 +1332,6 @@
    "score": 3,
    "why": [
     "형식 SCALE"
-   ]
-  },
-  {
-   "title": "Your brain keeps time not with one internal clock, but with the collective activity of thousands of neurons",
-   "link": "https://theconversation.com/your-brain-keeps-time-not-with-one-internal-clock-but-with-the-collective-activity-of-thousands-of-neurons-295812",
-   "key": "https://theconversation.com/your-brain-keeps-time-not-with-one-internal-clock-but-with-the-collective-activity-of-thousands-of-neurons-295812",
-   "summary": "Neuroscientists previously thought that the gradual increase in activity they saw in neurons indicated anticipation. Further testing revealed they’re actually tracking time.",
-   "date": "2026-12-03",
-   "source": "The Conversation",
-   "first_seen": "2026-12-04",
-   "text": "Imagine listening to a familiar song. Since you’ve heard it before, your brain can anticipate not only which note comes next but also when it will occur. If the musician misses a beat, you immediately notice that something went wrong, even though no sound was produced. Scientists have assumed that phenomenon comes from a framework called predictive processing , where the brain continuously generates expectations about the world and compares them with incoming information. When something unexpected happens, the mismatch between what the brain expects and what actually happens can generate a signal that helps the brain update its expectations. Researchers believe this process contributes to learning and adaptation. One observation often used to support this framework is called neural ramping , which is a gradual increase in the activity of neurons – brain cells – before an event, such as a new external stimulus, occurs. Because neural activity builds toward the event, researchers often consider these neurons to be anticipating the event’s arrival. But there is another possible explanation for neural ramps: What if these neurons aren’t predicting when the next event will arrive – such as the next beat of a song – but are instead tracking the time elapsed since the previous event? My work as a systems neuroscientist focuses on understanding how neural circuits generate predictions and guide behavior . When my lab set out to test these differing explanations, we found that neurons that appear to anticipate future events may actually be doing something quite different: keeping track of how much time has passed . If neurons are anticipating future events, their activity should depend on how predictable those events are. My team and I designed a series of experiments to test this idea. We studied mice while they repeatedly viewed striped patterns on a screen accompanied by brief audible tones, both lasting a fifth of a second. We monitored the activity of thousands of individual neurons in two brain regions: the visual cortex , which processes visual information, and the posterior parietal cortex , which combines different types of sensory information and higher-level processing such as decision-making and navigation. Crucially, we varied the time intervals between successive stimuli. These different conditions allowed us to test several hypotheses about whether and how neurons encode timing anticipation and the mismatches between when events are expected to occur and when they actually occur. In some experiments, we presented stimuli at regular intervals, while in others, the timing was unpredictable. This allowed us to test whether neural activity depended on how predictable the timing of the next stimulus was. We also examined how neurons responded when stimuli arrived earlier or later than expected. Finally, by testing mice that had never experienced a regular sequence of stimuli, we could determine whether these neural patterns required prior learning of predictable timing. We found two broad groups of neurons. One group became more active when a stimulus appeared, gradually returning to baseline activity after the stimulus ended. The other group was inhibited when the stimulus appeared, then gradually recovered as time passed. This gradual increase in activity – neural ramping – could look like anticipation of the next event. If these neurons were signaling how unexpected an event was, we would expect two things: first, their activity should differ depending on how predictable the timing of the next stimulus was; and second, these patterns should be absent in mice that had never experienced predictable stimulus timing. But neither was the case. Neurons showed similar activity patterns whether stimuli arrived at predictable or random intervals. We also observed these patterns in mice that had never experienced predictable timing. By comparing neuronal responses across different time intervals, we further showed that the neural ramping reflected a gradual recovery from inhibition triggered by the previous stimulus, rather than anticipation of the next one. This recovery occurred regardless of when the next stimulus arrived . Our results challenge a common interpretation of neural ramping: What appeared to be the brain preparing for the future was instead the lingering effect of a past event. We made another important discovery: The changing activity of these neurons collectively provided information about how much time had passed since the previous stimulus. Different neurons returned to their usual levels of activity at different speeds. Some recovered quickly, while others took longer. As a result, different moments in time were associated with distinct patterns of neural activity. This phenomenon is what neuroscientists call a population code – information represented by the combined activity of a group of neurons rather than by a single neuron. We examined whether we could determine how much time had passed since the previous stimulus based solely on the activity of these neurons. We found that we could successfully estimate elapsed time, demonstrating that information about the passage of time was embedded in the collective activity of neurons. Notably, this neural representation of time was present in both brain regions we studied, even in mice without prior experience of predictable stimuli. This result suggests that the ability to keep track of time may be inherent to neural circuits and does not necessarily need to be learned. Our findings are consistent with the broader idea that the brain can encode time through the changing activity of neurons across different brain regions, rather than relying on a single, centralized internal clock. Our team is now investigating what happens when mice perform tasks that require them to pay attention to timing and use this information to guide their behavior. We suspect that under these conditions, neurons may signal not only how much time has passed, but also when future events are expected to occur. Our study highlights an important principle for neuroscience: Brain activity that is consistent with a theory does not necessarily prove that theory is correct. Across neuroscience, researchers have interpreted many patterns of brain activity as evidence for predictive processing. However, these observations may have alternative explanations. A 2020 review found that relatively few studies on predictive processing have explicitly tested competing explanations, and that the evidence remains mixed . Neural ramps have also been associated with different functions across brain regions and behaviors, such as decision-making and anticipating rewards . Our findings do not challenge these interpretations but demonstrate that similar patterns of neural activity can arise for different reasons. Identifying how these patterns are generated can help us understand what information neurons represent and how the brain performs different computations. An important part of doing science is being willing to change our minds. A finding that initially appears consistent with an influential theory should motivate further testing, not an immediate conclusion. Rather than imposing an existing hypothesis on the data, allowing the data to challenge our assumptions can lead us to discover a new understanding of brain function that we might otherwise overlook.",
-   "facts": [
-    "A 2020 review found that relatively few studies on predictive processing have explicitly tested competing explanations, and that the evidence remains mixed ."
-   ],
-   "doi": [],
-   "sample": [],
-   "catch_extra": [
-    "DOI 못 찾음"
-   ],
-   "sources": [
-    "The Conversation"
-   ],
-   "links": [
-    "https://theconversation.com/your-brain-keeps-time-not-with-one-internal-clock-but-with-the-collective-activity-of-thousands-of-neurons-295812"
-   ],
-   "format": "",
-   "catch": [
-    "DOI 못 찾음"
-   ],
-   "score": 3,
-   "why": [
-    "훅: actually",
-    "생활소재: brain"
    ]
   }
  ]
