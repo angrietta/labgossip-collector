@@ -1,6 +1,6 @@
 {
  "week": "2026-12-07",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "status": [
   {
    "feed": "ScienceDaily 전체",
@@ -28,14 +28,14 @@
    "url": "https://www.sciencedaily.com/rss/plants_animals.xml",
    "ok": true,
    "items": 60,
-   "span_days": 40
+   "span_days": 41
   },
   {
    "feed": "ScienceDaily 건강",
    "url": "https://www.sciencedaily.com/rss/top/health.xml",
    "ok": true,
    "items": 60,
-   "span_days": 10
+   "span_days": 11
   },
   {
    "feed": "Phys.org",
@@ -244,24 +244,7 @@
    "date": "2026-12-09",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-12-09",
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261208005149.htm"
-   ],
-   "format": "SCALE",
-   "catch": [],
-   "score": 8,
-   "why": [
-    "형식 SCALE",
-    "생활소재: supplement, fish"
-   ],
    "text": "The type of fish oil supplement you take could make a substantial difference in how much omega-3 your body absorbs. A clinical trial published in the European Journal of Lipid Science and Technology found that a chewable fish oil emulsion delivered omega-3 fatty acids into the bloodstream more quickly and efficiently than conventional soft-gel capsules. Omega-3 fatty acids are important dietary fats that help maintain cell membranes and support normal brain and cardiovascular function. Although fatty fish such as salmon, sardines, and mackerel are rich sources of omega-3s, many people rely on supplements to increase their intake. However, the amount of omega-3 listed on a supplement label does not necessarily reflect how much the body absorbs. The way fish oil is formulated may influence how efficiently these beneficial fats become available to the body. The study involved 12 healthy adults who received a single dose containing a combined 1.1 grams of eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA), two major omega-3 fatty acids found in fish oil. Each participant took the same dose in two different forms: a chewable emulsion and a traditional soft-gel capsule. The researchers allowed one week between treatments to minimize the possibility that the first dose would influence the results of the second. Known as a crossover clinical trial, this approach allows researchers to compare the effects of different treatments in the same individuals, reducing the influence of natural differences in absorption and metabolism between participants. The results revealed a notable advantage for the chewable formulation. Overall omega-3 uptake was 25% higher than with conventional capsules, while peak concentrations of EPA and DHA in the bloodstream were 50% higher. Participants also reached these peak levels more quickly. An emulsion is a mixture in which one liquid is dispersed as tiny droplets throughout another liquid that it would not ordinarily mix with, such as oil and water. Because fish oil does not naturally mix with water, breaking it into smaller droplets can increase the surface area available to digestive enzymes. This may help the body break down and absorb the fats more efficiently. The findings suggest that people may be able to increase their omega-3 absorption without necessarily increasing the amount of fish oil they consume. \"The findings strengthen the evidence that omega-3 emulsions provide faster and more efficient absorption than standard soft-gel capsules,\" said corresponding author Professor Renger Witkamp, PhD, from Wageningen University, in the Netherlands. \"Because the study used a dose similar to what people normally take, these results are considered highly relevant.\" Although the results are promising, the trial involved only a small number of healthy adults and examined absorption following a single dose. Further research will be needed to determine whether the improved absorption translates into greater health benefits over time and whether other emulsified fish oil products offer similar advantages. Materials provided by Wiley . Note: Content may be edited for style and length. Rare 4.1-Billion-Year-Old Meteorite Reveals a Surprisingly Earth-Like Mars Unexpected Fish Are Appearing in the Arctic and Scientists Are Worried About Narwhals Just Four Days of High-Fat Eating Can Send the Immune System Into Overdrive The Parts of Fruits and Vegetables You Throw Away Could Improve Your Health and Help Save the Planet",
-   "doi": [
-    "10.1002/ejlt.70163"
-   ],
-   "journal_ref": "Journal Reference : Lonneke JanssenDuijghuijsen, Morten J. Dille, Magnus N. Hattrem, Kurt I. Draget, Bart‐Jan van Rossum, Renger Witkamp. A Chewable Emulsion Fish‐Oil Supplement Shows Superior Bioavailability of Omega‐3 Polyunsaturated Fatty Acids Compared to Conventional Soft‐Gel Capsules in Healthy Adults: A Randomized Controlled Trial . European Journal of Lipid Science and Technology , 2026; 1",
    "facts": [
     "The type of fish oil supplement you take could make a substantial difference in how much omega-3 your body absorbs.",
     "A clinical trial published in the European Journal of Lipid Science and Technology found that a chewable fish oil emulsion delivered omega-3 fatty acids into the bloodstream more quickly and efficiently than conventional soft-gel capsules.",
@@ -274,8 +257,26 @@
     "\"The findings strengthen the evidence that omega-3 emulsions provide faster and more efficient absorption than standard soft-gel capsules,\" said corresponding author Professor Renger Witkamp, PhD, from Wageningen University, in the Netherlands.",
     "Rare 4.1-Billion-Year-Old Meteorite Reveals a Surprisingly Earth-Like Mars Unexpected Fish Are Appearing in the Arctic and Scientists Are Worried About Narwhals Just Four Days of High-Fat Eating Can Send the Immune System Into Overdrive The Parts of Fruits and Vegetables You Throw Away Could Improve Your Health and Help Save the Planet"
    ],
+   "doi": [
+    "10.1002/ejlt.70163"
+   ],
    "sample": [
     "12 adults"
+   ],
+   "journal_ref": "Journal Reference : Lonneke JanssenDuijghuijsen, Morten J. Dille, Magnus N. Hattrem, Kurt I. Draget, Bart‐Jan van Rossum, Renger Witkamp. A Chewable Emulsion Fish‐Oil Supplement Shows Superior Bioavailability of Omega‐3 Polyunsaturated Fatty Acids Compared to Conventional Soft‐Gel Capsules in Healthy Adults: A Randomized Controlled Trial . European Journal of Lipid Science and Technology , 2026; 1",
+   "catch_extra": [],
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261208005149.htm"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 8,
+   "why": [
+    "형식 SCALE",
+    "생활소재: supplement, fish"
    ]
   },
   {
@@ -472,6 +473,8 @@
    "date": "2026-12-09",
    "source": "MedicalXpress",
    "first_seen": "2026-12-09",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-food-insecurity-linked-dementia-older.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -486,88 +489,101 @@
    "why": [
     "형식 SCALE",
     "생활소재: aging, dementia, brain"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-food-insecurity-linked-dementia-older.html"
+   ]
   },
   {
-   "title": "New drug burns fat even on a diet packed with fat and sugar",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
-   "key": "https://sciencedaily.com/releases/2026/11/261130230713.htm",
-   "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more efficiently. The discovery could lead to new treatments for obesity, fatty liver disease, and related metabolic conditions.",
-   "date": "2026-12-01",
+   "title": "Popular salty snacks linked to 32% higher risk of chronic bowel disease",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005144.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261208005144.htm",
+   "summary": "Teenagers who frequently eat salty snacks may face a substantially higher risk of developing inflammatory bowel disease in young adulthood. Meanwhile, diets rich in fruit and fish during certain stages of childhood and adolescence were linked to a dramatically lower risk of Crohn’s disease.",
+   "date": "2026-12-09",
    "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-02",
-   "text": "An experimental drug that changes how magnesium moves through cells could offer an entirely different approach to fighting obesity. In laboratory experiments, the compound helped mice stay lean despite consuming a diet packed with fat and sugar, while also protecting their livers from harmful metabolic changes. Developed by researchers at The University of Texas Health Science Center at San Antonio (UT Health San Antonio), the drug targets a surprisingly important mechanism inside mitochondria, the tiny structures responsible for producing much of the energy our bodies need to function. \"When we give this drug to the mice for a short time, they start losing weight. They all become slim,\" said Madesh Muniswamy, PhD, professor of medicine in the health science center's Joe R. and Teresa Lozano Long School of Medicine. The original findings were published online on February 27, 2023, in the journal Cell Reports , with contributions from researchers at the University of Pennsylvania and Cornell University. Muniswamy, director of the Center for Mitochondrial Medicine at UT Health San Antonio, served as the study's senior author. Subsequent research, including a study published in September 2026, has provided fresh insights into the molecular machinery behind this unusual approach to regulating metabolism. The discovery grew out of an investigation into how magnesium influences the way cells produce and use energy. Magnesium is one of the most abundant mineral elements in the human body, ranking fourth after calcium, potassium, and sodium. It supports hundreds of biological processes, including blood sugar regulation, blood pressure control, muscle and nerve function, and the development of strong bones. It is also essential for the proper functioning of adenosine triphosphate, or ATP, the molecule that supplies energy for countless cellular activities. However, the researchers uncovered an unexpected relationship between magnesium and energy metabolism. When excessive amounts of magnesium accumulate inside mitochondria, they can suppress certain metabolic processes, making these cellular power plants less effective at utilizing fuel. \"It puts the brake on, it just slows down,\" said co-lead author Travis R. Madaris, who was a doctoral student in the Muniswamy laboratory at UT Health San Antonio at the time of the study. The team focused on a gene called MRS2, which produces a protein that forms a channel through which magnesium can enter mitochondria. By deleting this gene in mice, the researchers reduced mitochondrial magnesium uptake and improved the animals' ability to metabolize sugars and fats. The results were striking. Despite prolonged exposure to an unhealthy Western diet, the genetically modified mice remained leaner and showed substantially less fat accumulation in their livers. Examination of their liver and adipose (fat) tissues revealed protection against several harmful metabolic changes associated with obesity and fatty liver disease, a condition closely linked to poor diet and type 2 diabetes. The researchers also discovered changes in the way the animals' fat tissue behaved. White fat, the predominant form of body fat, primarily stores excess energy. Brown fat, by contrast, contains large numbers of mitochondria and specializes in burning energy to produce heat. Under certain conditions, white fat cells can acquire some of the characteristics of brown fat, becoming what scientists call beige fat. This process, known as fat browning or beiging, can increase energy expenditure. Mice lacking MRS2 showed pronounced browning of white fat tissue, along with increased activity in biological pathways involved in breaking down sugars and fatty acids. The findings suggested that restricting magnesium entry into mitochondria could shift the body's metabolism away from energy storage and toward greater energy utilization. Rather than relying on genetic modification, the scientists wanted to determine whether a drug could reproduce these beneficial effects. They developed a small-molecule compound called CPACC, which inhibits the MRS2 channel and limits the movement of magnesium into mitochondria. In laboratory experiments, CPACC produced several of the same metabolic benefits observed in mice lacking the MRS2 gene. The compound reduced the size of fat droplets in liver cells, increased aspects of mitochondrial activity, and promoted the conversion of white fat toward energy-burning beige fat. In one experiment, mice that had already consumed a high-fat diet for several months received CPACC over a six-week period. The treated animals experienced significantly less weight gain than untreated mice and showed lower levels of a blood marker associated with liver injury. The experimental drug offered protection against some of the consequences of prolonged exposure to a calorie-rich Western diet, a dietary pattern associated with obesity, type 2 diabetes, and cardiovascular disease. \"Lowering the mitochondrial magnesium mitigated the adverse effects of prolonged dietary stress,\" said co-lead author Manigandan Venkatesan, PhD, who was a postdoctoral fellow in the Muniswamy lab. Other collaborators included Joseph A. Baur, PhD, of the University of Pennsylvania and Justin J. Wilson, PhD, of Cornell University. \"We came up with the small molecule, and Justin synthesized it,\" Madaris said. UT Health San Antonio filed a patent application covering the experimental compound. Scientists have continued to investigate how MRS2 controls the movement of magnesium into mitochondria and how this process affects cellular metabolism. Two studies published online in late 2024 in Nature Structural & Molecular Biology examined the detailed molecular architecture of MRS2 using cryo-electron microscopy, a technique that allows researchers to visualize biological structures at extremely high resolution. These investigations revealed important features of the channel's structure and regulation, providing researchers with a clearer understanding of the molecular machinery that controls magnesium transport. A particularly relevant advance came in September 2026, when members of the original research team published another study in Cell Reports identifying a protein called prohibitin 1, or PHB1, as an important regulator of MRS2. The researchers discovered that PHB1 interacts with MRS2 and increases its activity, helping magnesium enter mitochondria. When the scientists genetically removed PHB1 from liver cells in mice, mitochondrial magnesium uptake declined, and cellular energy metabolism improved. The discovery adds another layer to the emerging picture of how magnesium influences metabolism. It also identifies an additional molecular mechanism that researchers could investigate as they explore potential treatments for metabolic diseases. However, the follow-up research does not establish that CPACC is safe or effective as a weight loss treatment in humans. Although the findings suggest that reducing magnesium uptake into mitochondria can have metabolic benefits under certain experimental conditions, they do not mean that people should consume less magnesium. There is an important distinction between the amount of magnesium in the body and the amount that enters specific structures within cells. The experimental drug targets a particular cellular transport mechanism rather than restricting magnesium intake through food or supplements. In fact, inadequate magnesium intake can interfere with normal muscle and nerve function, blood sugar regulation, cardiovascular health, and energy production. The potential therapeutic opportunity lies in controlling where magnesium goes within cells, not simply reducing the body's supply of this essential mineral. Could Targeting Magnesium Help Prevent Obesity and Liver Disease? The implications of the research could extend well beyond weight loss. Excess fat accumulation in the liver can lead to metabolic dysfunction-associated steatotic liv",
-   "facts": [
-    "The original findings were published online on February 27, 2023, in the journal Cell Reports , with contributions from researchers at the University of Pennsylvania and Cornell University.",
-    "Subsequent research, including a study published in September 2026, has provided fresh insights into the molecular machinery behind this unusual approach to regulating metabolism.",
-    "The team focused on a gene called MRS2, which produces a protein that forms a channel through which magnesium can enter mitochondria.",
-    "Examination of their liver and adipose (fat) tissues revealed protection against several harmful metabolic changes associated with obesity and fatty liver disease, a condition closely linked to poor diet and type 2 diabetes.",
-    "Mice lacking MRS2 showed pronounced browning of white fat tissue, along with increased activity in biological pathways involved in breaking down sugars and fatty acids.",
-    "They developed a small-molecule compound called CPACC, which inhibits the MRS2 channel and limits the movement of magnesium into mitochondria.",
-    "In laboratory experiments, CPACC produced several of the same metabolic benefits observed in mice lacking the MRS2 gene.",
-    "The experimental drug offered protection against some of the consequences of prolonged exposure to a calorie-rich Western diet, a dietary pattern associated with obesity, type 2 diabetes, and cardiovascular disease.",
-    "Scientists have continued to investigate how MRS2 controls the movement of magnesium into mitochondria and how this process affects cellular metabolism.",
-    "Two studies published online in late 2024 in Nature Structural & Molecular Biology examined the detailed molecular architecture of MRS2 using cryo-electron microscopy, a technique that allows researchers to visualize biological structures at extremely high resolution."
-   ],
-   "doi": [
-    "10.1016/j.celrep.2023.112155",
-    "10.1016/j.celrep.2026.117873",
-    "10.1038/s41594-024-01420-5"
-   ],
-   "sample": [],
-   "journal_ref": "Journal References : Travis R. Madaris, Manigandan Venkatesan, Soumya Maity, Miriam C. Stein, Neelanjan Vishnu, Mridula K. Venkateswaran, James G. Davis, Karthik Ramachandran, Sukanthathulse Uthayabalan, Cristel Allen, Ayodeji Osidele, Kristen Stanley, Nicholas P. Bigham, Terry M. Bakewell, Melanie Narkunan, Amy Le, Varsha Karanam, Kang Li, Aum Mhapankar, Luke Norton, Jean Ross, M. Imran Aslam, W.",
-   "catch_extra": [],
+   "first_seen": "2026-12-10",
    "sources": [
     "ScienceDaily 전체"
    ],
    "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261130230713.htm"
+    "https://www.sciencedaily.com/releases/2026/12/261208005144.htm"
+   ],
+   "format": "SCALE",
+   "catch": [
+    "동물 실험",
+    "상관관계"
+   ],
+   "score": 7,
+   "why": [
+    "형식 SCALE",
+    "생활소재: diet, teen, fish"
+   ],
+   "text": "Teenagers who eat large amounts of salty snacks may be more likely to develop inflammatory bowel disease (IBD), which includes Crohn's disease, ulcerative colitis, or a combination of the two, in early adulthood, according to a large, long-term study published online in the journal Gut . Conversely, eating plenty of fruit and fish during childhood was associated with a lower risk of disease, particularly Crohn's disease. Inflammatory bowel disease is becoming increasingly common worldwide, a trend that has coincided with the growing adoption of Western lifestyles and dietary habits, the researchers point out. Earlier studies have suggested that diets high in sugar and low in fruits and vegetables during the first years of life may alter the composition of gut bacteria and influence immune system development, potentially leaving individuals more susceptible to IBD. However, much less is known about how eating habits during later childhood and adolescence might contribute to this risk. To investigate, the researchers combined data from three large prospective population-based birth cohort studies: the Norwegian Mother, Father and Child Cohort Study (MoBa ); the Danish National Birth Cohort (DNBC); and All Babies in Southeast Sweden (ABIS). The researchers followed participants (111,999) beginning either during pregnancy (Norway and Denmark;1999-2008 and 1996-2002) or at birth (Sweden 1997-9). Dietary information was collected using detailed food frequency questionnaires administered twice between the ages of 7 and 15. Participants in Norway completed questionnaires at ages 7 and 13 to 15, those in Denmark at ages 7 and 14, and those in Sweden at ages 8 and 11. The questionnaires assessed consumption of fruits, vegetables, dairy products, meat, fish, sugary drinks, and snacks. Questions specifically addressing salty snacks, including potato chips, corn chips, and popcorn, were included only in the assessments conducted during the teenage years. The researchers used national patient registries to identify diagnoses of IBD, including Crohn's disease and ulcerative colitis, through 2024. Over average follow-up periods ranging from 12 to 17 years, they documented 653 cases of IBD. The combined data from all three groups revealed several notable relationships between food consumption and the likelihood of developing IBD. These associations emerged after the researchers accounted for potentially influential demographic and socioeconomic characteristics, factors surrounding birth, and early-life exposures, including a parental history of IBD and maternal smoking. Compared with children who ate relatively little fruit, those with high fruit consumption had a 34% lower risk of Crohn's disease. Unexpectedly, however, they also had a 54% higher risk of ulcerative colitis. The association between fruit consumption and Crohn's disease was even more pronounced during adolescence. Teenagers who ate large amounts of fruit had a 64% lower risk of developing Crohn's disease, with no significant association between fruit intake and ulcerative colitis risk. Eating more fish during childhood was also associated with a potential health benefit. Children with high fish consumption had a 35% lower risk of Crohn's disease than those who ate relatively little fish. However, researchers did not find a similar association with fish consumption during adolescence. Salty Snacks Linked to Higher Inflammatory Bowel Disease Risk A different pattern emerged among teenagers who consumed large quantities of salty snacks. Compared with those who ate fewer of these foods, teenagers with high consumption had a 32% higher risk of developing any form of IBD. Their risk of ulcerative colitis was 51% higher. The researchers found no statistically significant relationships between IBD risk and consumption of the other food groups examined. Additional analyses produced largely consistent results, even after accounting for factors that could influence the development of gut bacteria early in life, such as antibiotic exposure during infancy and the duration of breastfeeding. Because the research was observational, it cannot establish whether particular foods directly increase or decrease the risk of developing IBD. The researchers also acknowledge that they could not account for several potentially important factors, including physical activity and antibiotic use beyond early childhood. Furthermore, the study examined individual food categories rather than overall dietary patterns. As a result, it remains unclear whether the associations reflect the independent influence of particular foods or the broader eating habits and lifestyle choices of people who consume them. Nevertheless, the researchers note that their results are consistent with findings from studies involving adults and that several biological mechanisms could potentially explain the observed relationships. For example, \"Fruits are thought to exert favorable effects on the gut microbiome by promoting microbial diversity and increasing the production of short-chain fatty acids, which have been proposed to have anti-inflammatory effects,\" they explain. \"The inverse association between higher fruit intake and [Crohn's disease] risk may therefore be partly explained by its high dietary fiber content,\" they add. People with Crohn's disease appear to be more susceptible to disruptions in the balance of gut microorganisms than those with ulcerative colitis. Dietary fiber could be particularly relevant in this context because it is known to encourage greater microbial diversity in the digestive system. However, different forms of dietary fiber may have different effects. The researchers emphasize that additional studies are needed to establish which types offer the greatest potential benefits. The relationship between childhood fish consumption and lower Crohn's disease risk may be connected to the healthy fats found in certain fish. Discussing this potentially protective association, the researchers explain that \"polyunsaturated fatty acids play a central role in regulating inflammatory pathways, and the long-chain omega-3 fatty acids abundant in fatty fish may therefore contribute to [this],\" they write. Although further investigation is needed, the findings raise the possibility that establishing healthier eating habits during childhood and adolescence could help reduce the likelihood of developing inflammatory bowel disease later in life. They conclude: \"If our findings are confirmed in other cohorts and by other study designs, promoting healthy dietary habits could be a potential strategy for IBD prevention.\" Materials provided by BMJ Group . Note: Content may be edited for style and length. Rare 4.1-Billion-Year-Old Meteorite Reveals a Surprisingly Earth-Like Mars Unexpected Fish Are Appearing in the Arctic and Scientists Are Worried About Narwhals Just Four Days of High-Fat Eating Can Send the Immune System Into Overdrive The Parts of Fruits and Vegetables You Throw Away Could Improve Your Health and Help Save the Planet",
+   "doi": [
+    "10.1136/gutjnl-2026-339600"
+   ],
+   "journal_ref": "Journal Reference : Annie Guo, Ida Sigvardsson, Sabine Jansson, Henrik Imberg, Anne Lise Brantsæter, Vibeke Wewer, Johnny Ludvigsson, Mikkel Malham, Ketil Størdal, Karl Mårild. Food group intake during childhood and adolescence and risk of IBD: a pooled study of three Scandinavian birth cohorts . Gut , 2026; gutjnl-2026-339600 DOI: 10.1136/gutjnl-2026-339600",
+   "facts": [
+    "The researchers followed participants (111,999) beginning either during pregnancy (Norway and Denmark;1999-2008 and 1996-2002) or at birth (Sweden 1997-9).",
+    "Dietary information was collected using detailed food frequency questionnaires administered twice between the ages of 7 and 15.",
+    "Participants in Norway completed questionnaires at ages 7 and 13 to 15, those in Denmark at ages 7 and 14, and those in Sweden at ages 8 and 11.",
+    "The researchers used national patient registries to identify diagnoses of IBD, including Crohn's disease and ulcerative colitis, through 2024.",
+    "Over average follow-up periods ranging from 12 to 17 years, they documented 653 cases of IBD.",
+    "Compared with children who ate relatively little fruit, those with high fruit consumption had a 34% lower risk of Crohn's disease.",
+    "Unexpectedly, however, they also had a 54% higher risk of ulcerative colitis.",
+    "Teenagers who ate large amounts of fruit had a 64% lower risk of developing Crohn's disease, with no significant association between fruit intake and ulcerative colitis risk.",
+    "Children with high fish consumption had a 35% lower risk of Crohn's disease than those who ate relatively little fish.",
+    "Compared with those who ate fewer of these foods, teenagers with high consumption had a 32% higher risk of developing any form of IBD."
+   ],
+   "sample": []
+  },
+  {
+   "title": "Nationwide deer study could aid conservation, wildlife crime investigations and disease research",
+   "link": "https://phys.org/news/2026-12-nationwide-deer-aid-wildlife-crime.html",
+   "key": "https://phys.org/news/2026-12-nationwide-deer-aid-wildlife-crime.html",
+   "summary": "In the late 1800s, white-tailed deer were hunted to just 1% of their current population. Thanks to conservation efforts, including interstate translocations, the animals are once again widespread across the U.S. But that population decline and subsequent rapid growth led to some unexpected genetic patterns, according to new research from the University of Illinois Urbana-Champaign and the U.S. Fish and Wildlife Service Office of Law Enforcement's Clark R. Bavin National Fish and Wildlife Forensics Laboratory.",
+   "date": "2026-12-10",
+   "source": "Phys.org",
+   "first_seen": "2026-12-10",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-nationwide-deer-aid-wildlife-crime.html"
+   ],
+   "format": "PRESS",
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 7,
+   "why": [
+    "형식 PRESS",
+    "훅: unexpected",
+    "생활소재: fish"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-nationwide-deer-aid-wildlife-crime.html"
+  },
+  {
+   "title": "Lipid tail shape determines how fats affect cellular stress",
+   "link": "https://phys.org/news/2026-12-lipid-tail-fats-affect-cellular.html",
+   "key": "https://phys.org/news/2026-12-lipid-tail-fats-affect-cellular.html",
+   "summary": "The dietary fats we consume can have a large effect on our health, providing essential energy and support for various functions, while also contributing to obesity, cardiovascular disease and metabolic conditions. But not all fats—a type of lipid—are created equal: Saturated fats, like those found in red meat and whole dairy products, tend to have negative effects on health, while unsaturated fats, from sources like olive oil, fish and nuts, have been shown to reduce the incidence of cardiovascular disease in clinical studies.",
+   "date": "2026-12-10",
+   "source": "Phys.org",
+   "first_seen": "2026-12-10",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-lipid-tail-fats-affect-cellular.html"
    ],
    "format": "SCALE",
    "catch": [
     "동물 실험"
    ],
-   "score": 6,
+   "score": 7,
    "why": [
     "형식 SCALE",
-    "생활소재: diet, mice"
-   ]
-  },
-  {
-   "title": "Why some keto diets fuel inflammation instead of fighting it",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261128193110.htm",
-   "key": "https://sciencedaily.com/releases/2026/11/261128193110.htm",
-   "summary": "Not all ketogenic diets affect the body in the same way. Researchers discovered that certain saturated fats can trigger inflammation, while other types of fat tend to suppress it. The findings could resolve a longstanding mystery surrounding the conflicting health benefits and risks of ketogenic diets.",
-   "date": "2026-12-01",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-02",
-   "text": "A ketogenic diet rich in long-chain saturated fatty acids may promote inflammation rather than reduce it, according to new research from the University of Cincinnati Cancer Center. The study, led by Cancer Center Director David Gius, MD, PhD, was published Nov. 13 in the journal Science Advances . The ketogenic diet involves consuming large amounts of fat while restricting carbohydrates to induce ketosis, a metabolic state in which the body relies on fat and ketones for energy instead of glucose. Although numerous studies have documented the diet's anti-inflammatory properties, others have linked it to increased inflammation and potentially harmful effects. Gius and his colleagues have uncovered a possible explanation for these conflicting findings. \"We followed the research data while studying a different aspect of ketogenic diets and found something unexpected,\" said Gius, who also serves as a professor in the Department of Radiation Oncology in UC's College of Medicine and is a UC Health physician. \"Our previous studies have found that all ketogenic diets are not the same, with different fats causing different metabolic changes.\" To investigate how different fats influence the body's response, the researchers fed mice ketogenic diets containing various types of fatty acids. They also examined the effects of individual fatty acids in tissue culture experiments. \"We found that long-chain saturated fatty acids seem to favor an inflammatory immune response, whereas unsaturated and medium-chain fatty acids tend to favor anti-inflammatory characteristics.\" The researchers traced the increase in inflammation to stress signals originating in mitochondria, the structures responsible for producing much of the energy cells need to function. These signals lead to the activation of immune cells, promoting an inflammatory response. Together with the team's earlier findings published in Science Advances (2024) and Cell Reports (2025), the results suggest that achieving the intended health benefits of a ketogenic diet may require consideration of several factors, including the types and dietary sources of fat consumed. Gius noted that ketogenic diets could potentially change the environment surrounding tumors in ways that make cancer immunotherapy more effective. A clinical trial investigating this possibility is currently underway at UT Health San Antonio, where Gius originally began the research. The trial is also expected to open soon at the University of Cincinnati Cancer Center. Materials provided by University of Cincinnati . Note: Content may be edited for style and length. Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
-   "facts": [
-    "The study, led by Cancer Center Director David Gius, MD, PhD, was published Nov. 13 in the journal Science Advances .",
-    "Together with the team's earlier findings published in Science Advances (2024) and Cell Reports (2025), the results suggest that achieving the intended health benefits of a ketogenic diet may require consideration of several factors, including the types and dietary sources of fat consumed.",
-    "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
+    "생활소재: diet, stress, fish"
    ],
-   "doi": [
-    "10.1126/sciadv.aeg5542"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Sung-Jen Wei, Joseph Schell, Maiko Sezaki, Agne Baseviciene, Wei Qian, Wan Hsi Chen, Rolando Trevino, Prethish Sreenivas, Estrella Sandra Chocron, Haiyan Jiang, Felix F. Dong, Jenny Chang, Alia Nazarullah, Gang Huang, Erin Munkácsy, Nobuo Horikoshi, David Gius. Ketogenic diets induce proinflammatory macrophage accumulation through long-chain saturated fatty acids driving cGAS-S",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261128193110.htm"
-   ],
-   "format": "SCALE",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 SCALE",
-    "훅: mystery",
-    "생활소재: diet"
-   ]
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-lipid-tail-fats-affect-cellular.html"
   },
   {
    "title": "This popular fermented food could help flush nanoplastics from your body",
@@ -699,6 +715,42 @@
    ]
   },
   {
+   "title": "Scientists discover a hidden backup power system inside the heart",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261201005907.htm",
+   "summary": "Researchers have discovered a hidden energy backup system that helps protect the heart from failure during periods of stress. The heart can simultaneously burn glucose and lactate, an unusual ability that keeps its energy supply flowing when it needs it most. A key molecule called MCT1 makes this possible by allowing lactate to fuel the heart’s cellular powerhouses.",
+   "date": "2026-12-05",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-06",
+   "text": "Researchers at University of Utah Health have discovered a hidden backup energy system that helps the heart continue beating under stressful conditions. The findings reveal how the heart makes use of an often overlooked fuel source and could pave the way for new treatments that help damaged heart muscle recover. As the hardest-working muscle in the body, the heart must maintain a continuous supply of energy regardless of the body's available fuel reserves. This intricate energy delivery system can become compromised in common but serious cardiovascular conditions such as heart failure. Researchers have long known that the heart possesses an unusual metabolic ability that helps it meet its relentless energy demands. It can use two carbohydrate fuels, glucose and lactate, simultaneously. In most human tissues, increasing the use of one of these fuels limits the ability to use the other. Heart muscle, however, operates differently. The researchers have now identified a distinctive feature of heart cells that explains how they accomplish this metabolic feat. Heart muscle can break down glucose in the cytosol (the main body of the cell) while using lactate to generate energy inside the mitochondria (the powerhouse of the cell). By carrying out these processes in separate cellular compartments, the heart can draw energy from both fuels at the same time. Although this ability is largely unnecessary under normal daily conditions, it becomes critical for protecting the heart from failure during periods of stress. \"This appears to be a critical backup system for heart function,\" says Gregory Ducker, PhD, assistant professor of biochemistry at University of Utah Health and senior author on a paper describing the results. \"In an emergency, we would really, really rely on this.\" At the center of this unusual energy system is a molecule known as MCT1. The researchers discovered that MCT1 transports lactate into the mitochondria, allowing the heart to process glucose and lactate in different parts of its cells. When genetic mutations interfere with MCT1, lactate can no longer enter the mitochondria effectively. This disruption throws the heart's energy metabolism out of balance and leads to heart failure under stressful conditions. The findings reveal a previously unrecognized requirement for lactate metabolism in supporting injured heart muscle. They also identify potential new therapeutic targets that could help restore energy production in failing hearts. \"Our findings help point to new areas in which we could target the heart muscle to benefit and repair itself by allowing it to use lactate better,\" Ducker says. \"That's the long-term goal: to help the heart muscle heal.\" Although lactate was historically regarded as little more than a metabolic waste product, scientists now recognize it as an important source of energy. The discovery of this previously unrecognized pathway for using lactate in heart muscle raises the possibility of developing treatments that improve the heart's access to this valuable fuel. Enhancing the heart's ability to generate energy from lactate could eventually offer new ways to support recovery from serious cardiovascular conditions, including heart failure and heart attacks. \"Rather than simply releasing lactate into the bloodstream as a waste product, we may be able to enhance the heart's ability to use it as a valuable source of energy,\" says Stavros Drakos, MD, PhD, professor of medicine at University of Utah Health and co-senior author of the study. \"By optimizing this process, we could potentially improve heart muscle function in patients suffering from heart failure or heart attacks.\" The study was published in Nature under the title \"MCT1-dependent mitochondrial lactate import sustains cardiac metabolism.\" This work was funded by the National Institutes of Health, including the National Heart, Lung, and Blood Institute (T32HL007576, R01HL135121, 1R01HL166513, K99HL168312, R01HL141353, R01HL165797), the National Institute of Diabetes and Digestive and Kidney Diseases (5T32DK091317), the National Cancer Institute (P30CA042014), and the National Institute of General Medical Sciences (3R35GM131854-04); the U.S. Department of Veterans Affairs (I01 CX002291 and I01BX006306-01), the American Heart Association (16SFRN29020000, 834544, 1019351), and the Burroughs Wellcome Fund. The content is solely the responsibility of the authors and does not necessarily represent the official views of the funders. Materials provided by University of Utah Health . Note: Content may be edited for style and length. Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
+   "facts": [
+    "\"In an emergency, we would really, really rely on this.\" At the center of this unusual energy system is a molecule known as MCT1.",
+    "The researchers discovered that MCT1 transports lactate into the mitochondria, allowing the heart to process glucose and lactate in different parts of its cells.",
+    "When genetic mutations interfere with MCT1, lactate can no longer enter the mitochondria effectively.",
+    "Department of Veterans Affairs (I01 CX002291 and I01BX006306-01), the American Heart Association (16SFRN29020000, 834544, 1019351), and the Burroughs Wellcome Fund.",
+    "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
+   ],
+   "doi": [
+    "10.1038/s41586-026-11182-3"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Ahmad A. Cluntun, Joseph R. Visker, Jesse N. Velasco-Silva, James Carrington, Luis Cedeño-Rosario, Giulia C. Napoli, Ji Eon Kim, Thirupura S. Shankar, Marisa J. Brothwell, Rana Hamouche, Álvaro J. Narbona-Pérez, Jing Ling, Ashish G. Toshniwal, Hayden K. Low, Corey N. Cunningham, David R. Eberhardt, Jing Li, Claire E. Stanley, Queren A. Alcantara, Tarun Yadav, Ryan L. Maves, Woj",
+   "catch_extra": [],
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261201005907.htm"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 CUT",
+    "생활소재: stress"
+   ]
+  },
+  {
    "title": "An enzyme drug could stave off a deadly brain disease in children",
    "link": "https://medicalxpress.com/news/2026-12-enzyme-drug-stave-deadly-brain.html",
    "key": "https://medicalxpress.com/news/2026-12-enzyme-drug-stave-deadly-brain.html",
@@ -807,6 +859,24 @@
    "date": "2026-12-08",
    "source": "The Conversation",
    "first_seen": "2026-12-09",
+   "text": "A cod caught off the coast of Iceland could end up on two dinner tables thousands of miles apart – its fillet served in a restaurant in the United States and its dried head used in a pot of soup in Nigeria. For Nordic fish processors, these heads are as much an exportable product with an established market as fillets . Growing up in Nigeria, I was familiar with egusi and edikang ikong : soups that made use of small fish, and more than just the fillet . When I moved to Maine, where commercial fishing is an important part of the state’s economy , I noticed that small fish I had grown up sometimes eating as part of everyday meals, such as herring, mackerel and alewives, were primarily valued as bait. As a seafood systems researcher at the University of Maine, the contrast between seafood consumption in Maine and Nigeria made me curious about how different food cultures shape which fish and which parts of a fish end up on people’s plates. The differences are about more than matters of taste and preference. When edible seafood is thrown away, valuable protein, omega-3 fats and other nutrients are lost from the human food supply. In a newly published paper in the journal Nutrition and Health that I co-authored with colleagues David Love and Willow Grinnell , we explored what else is lost when people in the U.S. toss their seafood. We hoped to understand these losses in terms of nutrients rather than just pounds or dollars. A 2023 study estimated that 22.7% of edible seafood supply in the U.S. was lost or wasted between 2014 and 2018. Food loss generally occurs before food reaches retailers , while food waste occurs at stores, restaurants and in people’s homes. About a third of this loss and waste occurred during production, including fish caught and discarded at sea and farmed fish that died after reaching harvestable size. Another third came from consumers – such as people throwing away leftovers or leaving seafood uneaten on their plates. The estimate excluded fish-processing byproducts that were not sold as food. Fish can provide protein, vitamin D, vitamin B12, iron and omega-3 fats , all of which play important roles in health. But losing a pound of one type of fish as waste may not mean losing the same amount of nutrients from a pound of another. It also matters which parts of the fish are lost. In a study of five fish species farmed in Europe , researchers found that fillets made up about 30% to 56% of a fish’s total weight , depending on the species. Including other potentially edible parts could raise that proportion to between 64% and 77%. Different fish parts also contain different amounts of nutrients . In the same study, 100 grams, or about 3.5 ounces, of the trimmings left over from processing Atlantic salmon contained 1.74 grams (0.06 ounces) of EPA and DHA, two important omega-3 fats. The same weight of Atlantic salmon heads contained 1.53 grams (0.05 ounces) of these fats. That does not mean everything left after filleting goes to waste. In fact, a study of seven fisheries and fish-farming sectors in Norway, Vietnam and the United States found that 72% of production losses and processing byproducts, by weight, were processed into products such as fish meal – a protein-rich powder made from fish or fish parts – and fish oil. Both are widely used in animal feed, particularly for farmed fish. The type of fish people eat also influences how much nutrition they get for their money. A study using U.S. retail data from 2017 to 2019 found that fresh or frozen herring and mackerel cost about half as much as salmon, while providing more EPA and DHA per ounce . Although prices and availability vary, the findings illustrate that more expensive seafood does not necessarily provide more of every nutrient. In Bangladesh, researchers studying 55 types of fish and shellfish found that some small fish, eaten with their heads and bones, could provide good amounts of several nutrients at once . Other countries have found ways to prevent losses before fish reaches consumers. In West Africa, the Food and Agriculture Organization of the United Nations helped develop improved fish-smoking and drying equipment. In 2015 the organization reported that losses during the drying process, which previously ranged from 10% to 50%, had fallen to nearly zero with the new technology. These approaches may not translate directly to the United States, as different countries have different cultural practices and expectations around food. People may not switch from salmon to herring or fish heads overnight simply because herring can be cheaper and richer in omega-3 fats. But these examples illustrate how food traditions, markets and processing technology can help retain more of the fish people harvest. Reducing seafood waste starts with preventing it. At home, consumers can buy only what they need and freeze seafood they don’t plan to cook within two days of purchase. Retailers and processors could also explore packaging and selling smaller portions, developing better storage and finding ways to turn usable fish trimmings into food , such as minced fish for patties. But making better use of seafood should not come at the expense of food safety. When certain fish, such as tuna, are not properly chilled, bacteria can cause histamine to accumulate in the fish. This accumulation can trigger symptoms resembling an allergic reaction . Once formed, histamine cannot be removed by cooking or freezing . Even closely related fish can present different risks. Atlantic mackerel, for example, is lower in mercury – a contaminant that can harm the nervous system at high levels of exposure – than king mackerel. One potential approach is to measure not only how much seafood is lost or wasted but also how much protein, omega-3 fats and other nutrients are lost with it. By combining food loss estimates with information on nutrient content , researchers could identify which losses represent the greatest nutritional opportunities. This framing could help guide decisions about where to focus waste prevention and which seafood products are worth developing. Of course, recovering nutrients is not the same as improving people’s nutrition. To work, the recovered food must be safe, accessible, affordable and something people want to eat . Seafood recovery alone cannot solve food insecurity, but it could help make better use of an important source of nutrition. The goal is to get more nourishment from fish we already harvest, not simply to find a new destination for every leftover part.",
+   "facts": [
+    "When edible seafood is thrown away, valuable protein, omega-3 fats and other nutrients are lost from the human food supply.",
+    "A 2023 study estimated that 22.7% of edible seafood supply in the U.S. was lost or wasted between 2014 and 2018.",
+    "About a third of this loss and waste occurred during production, including fish caught and discarded at sea and farmed fish that died after reaching harvestable size.",
+    "Another third came from consumers – such as people throwing away leftovers or leaving seafood uneaten on their plates.",
+    "Fish can provide protein, vitamin D, vitamin B12, iron and omega-3 fats , all of which play important roles in health.",
+    "In a study of five fish species farmed in Europe , researchers found that fillets made up about 30% to 56% of a fish’s total weight , depending on the species.",
+    "Including other potentially edible parts could raise that proportion to between 64% and 77%.",
+    "In the same study, 100 grams, or about 3.5 ounces, of the trimmings left over from processing Atlantic salmon contained 1.74 grams (0.06 ounces) of EPA and DHA, two important omega-3 fats.",
+    "The same weight of Atlantic salmon heads contained 1.53 grams (0.05 ounces) of these fats.",
+    "In fact, a study of seven fisheries and fish-farming sectors in Norway, Vietnam and the United States found that 72% of production losses and processing byproducts, by weight, were processed into products such as fish meal – a protein-rich powder made from fish or fish parts – and fish oil."
+   ],
+   "doi": [],
+   "sample": [],
+   "catch_extra": [
+    "DOI 못 찾음"
+   ],
    "sources": [
     "The Conversation",
     "Phys.org"
@@ -825,22 +895,7 @@
     "형식 SCALE",
     "생활소재: fish",
     "2곳 보도"
-   ],
-   "text": "A cod caught off the coast of Iceland could end up on two dinner tables thousands of miles apart – its fillet served in a restaurant in the United States and its dried head used in a pot of soup in Nigeria. For Nordic fish processors, these heads are as much an exportable product with an established market as fillets . Growing up in Nigeria, I was familiar with egusi and edikang ikong : soups that made use of small fish, and more than just the fillet . When I moved to Maine, where commercial fishing is an important part of the state’s economy , I noticed that small fish I had grown up sometimes eating as part of everyday meals, such as herring, mackerel and alewives, were primarily valued as bait. As a seafood systems researcher at the University of Maine, the contrast between seafood consumption in Maine and Nigeria made me curious about how different food cultures shape which fish and which parts of a fish end up on people’s plates. The differences are about more than matters of taste and preference. When edible seafood is thrown away, valuable protein, omega-3 fats and other nutrients are lost from the human food supply. In a newly published paper in the journal Nutrition and Health that I co-authored with colleagues David Love and Willow Grinnell , we explored what else is lost when people in the U.S. toss their seafood. We hoped to understand these losses in terms of nutrients rather than just pounds or dollars. A 2023 study estimated that 22.7% of edible seafood supply in the U.S. was lost or wasted between 2014 and 2018. Food loss generally occurs before food reaches retailers , while food waste occurs at stores, restaurants and in people’s homes. About a third of this loss and waste occurred during production, including fish caught and discarded at sea and farmed fish that died after reaching harvestable size. Another third came from consumers – such as people throwing away leftovers or leaving seafood uneaten on their plates. The estimate excluded fish-processing byproducts that were not sold as food. Fish can provide protein, vitamin D, vitamin B12, iron and omega-3 fats , all of which play important roles in health. But losing a pound of one type of fish as waste may not mean losing the same amount of nutrients from a pound of another. It also matters which parts of the fish are lost. In a study of five fish species farmed in Europe , researchers found that fillets made up about 30% to 56% of a fish’s total weight , depending on the species. Including other potentially edible parts could raise that proportion to between 64% and 77%. Different fish parts also contain different amounts of nutrients . In the same study, 100 grams, or about 3.5 ounces, of the trimmings left over from processing Atlantic salmon contained 1.74 grams (0.06 ounces) of EPA and DHA, two important omega-3 fats. The same weight of Atlantic salmon heads contained 1.53 grams (0.05 ounces) of these fats. That does not mean everything left after filleting goes to waste. In fact, a study of seven fisheries and fish-farming sectors in Norway, Vietnam and the United States found that 72% of production losses and processing byproducts, by weight, were processed into products such as fish meal – a protein-rich powder made from fish or fish parts – and fish oil. Both are widely used in animal feed, particularly for farmed fish. The type of fish people eat also influences how much nutrition they get for their money. A study using U.S. retail data from 2017 to 2019 found that fresh or frozen herring and mackerel cost about half as much as salmon, while providing more EPA and DHA per ounce . Although prices and availability vary, the findings illustrate that more expensive seafood does not necessarily provide more of every nutrient. In Bangladesh, researchers studying 55 types of fish and shellfish found that some small fish, eaten with their heads and bones, could provide good amounts of several nutrients at once . Other countries have found ways to prevent losses before fish reaches consumers. In West Africa, the Food and Agriculture Organization of the United Nations helped develop improved fish-smoking and drying equipment. In 2015 the organization reported that losses during the drying process, which previously ranged from 10% to 50%, had fallen to nearly zero with the new technology. These approaches may not translate directly to the United States, as different countries have different cultural practices and expectations around food. People may not switch from salmon to herring or fish heads overnight simply because herring can be cheaper and richer in omega-3 fats. But these examples illustrate how food traditions, markets and processing technology can help retain more of the fish people harvest. Reducing seafood waste starts with preventing it. At home, consumers can buy only what they need and freeze seafood they don’t plan to cook within two days of purchase. Retailers and processors could also explore packaging and selling smaller portions, developing better storage and finding ways to turn usable fish trimmings into food , such as minced fish for patties. But making better use of seafood should not come at the expense of food safety. When certain fish, such as tuna, are not properly chilled, bacteria can cause histamine to accumulate in the fish. This accumulation can trigger symptoms resembling an allergic reaction . Once formed, histamine cannot be removed by cooking or freezing . Even closely related fish can present different risks. Atlantic mackerel, for example, is lower in mercury – a contaminant that can harm the nervous system at high levels of exposure – than king mackerel. One potential approach is to measure not only how much seafood is lost or wasted but also how much protein, omega-3 fats and other nutrients are lost with it. By combining food loss estimates with information on nutrient content , researchers could identify which losses represent the greatest nutritional opportunities. This framing could help guide decisions about where to focus waste prevention and which seafood products are worth developing. Of course, recovering nutrients is not the same as improving people’s nutrition. To work, the recovered food must be safe, accessible, affordable and something people want to eat . Seafood recovery alone cannot solve food insecurity, but it could help make better use of an important source of nutrition. The goal is to get more nourishment from fish we already harvest, not simply to find a new destination for every leftover part.",
-   "doi": [],
-   "facts": [
-    "When edible seafood is thrown away, valuable protein, omega-3 fats and other nutrients are lost from the human food supply.",
-    "A 2023 study estimated that 22.7% of edible seafood supply in the U.S. was lost or wasted between 2014 and 2018.",
-    "About a third of this loss and waste occurred during production, including fish caught and discarded at sea and farmed fish that died after reaching harvestable size.",
-    "Another third came from consumers – such as people throwing away leftovers or leaving seafood uneaten on their plates.",
-    "Fish can provide protein, vitamin D, vitamin B12, iron and omega-3 fats , all of which play important roles in health.",
-    "In a study of five fish species farmed in Europe , researchers found that fillets made up about 30% to 56% of a fish’s total weight , depending on the species.",
-    "Including other potentially edible parts could raise that proportion to between 64% and 77%.",
-    "In the same study, 100 grams, or about 3.5 ounces, of the trimmings left over from processing Atlantic salmon contained 1.74 grams (0.06 ounces) of EPA and DHA, two important omega-3 fats.",
-    "The same weight of Atlantic salmon heads contained 1.53 grams (0.05 ounces) of these fats.",
-    "In fact, a study of seven fisheries and fish-farming sectors in Norway, Vietnam and the United States found that 72% of production losses and processing byproducts, by weight, were processed into products such as fish meal – a protein-rich powder made from fish or fish parts – and fish oil."
-   ],
-   "sample": []
+   ]
   },
   {
    "title": "Why dividing poverty up into categories could slow the search for solutions",
@@ -850,6 +905,8 @@
    "date": "2026-12-09",
    "source": "Phys.org",
    "first_seen": "2026-12-09",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-poverty-categories-solutions.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -862,56 +919,31 @@
    "why": [
     "형식 SCALE",
     "생활소재: cat, money, children"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-poverty-categories-solutions.html"
-  },
-  {
-   "title": "AI can predict a patient's risk of death simply by looking at a photograph",
-   "link": "https://medicalxpress.com/news/2026-11-ai-patient-death-simply.html",
-   "key": "https://medicalxpress.com/news/2026-11-ai-patient-death-simply.html",
-   "summary": "A single photograph of a patient's face can contain surprisingly accurate information about their health. In fact, it may reveal enough to predict their risk of death and when they are likely to die.",
-   "date": "2026-12-01",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-01",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-ai-patient-death-simply.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-11-ai-patient-death-simply.html"
-   ],
-   "format": "PRESS",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 PRESS",
-    "훅: surpris"
    ]
   },
   {
-   "title": "New study reveals benefits of lunches provided for young children in day-care and preschools",
-   "link": "https://medicalxpress.com/news/2026-11-reveals-benefits-lunches-young-children.html",
-   "key": "https://medicalxpress.com/news/2026-11-reveals-benefits-lunches-young-children.html",
-   "summary": "Lunches provided by child care centers and preschools in England and Scotland are generally of better nutritional quality than packed lunches brought from home, according to new University of Bristol research. The findings are published in the journal Public Health Nutrition. The study, based on data from the NAPSACC UK study, looked at lunches eaten by 532 children ages 2 to 4 across 52 child care centers and preschools in England and Scotland.",
-   "date": "2026-12-01",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-01",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-11-reveals-benefits-lunches-young-children.html",
-   "catch_extra": [],
+   "title": "Sleep hacks have kept people awake for centuries, global study suggests",
+   "link": "https://phys.org/news/2026-12-hacks-people-centuries-global.html",
+   "key": "https://phys.org/news/2026-12-hacks-people-centuries-global.html",
+   "summary": "From \"good rulers don't sleep\" myths to deadly drugs, humans have been meddling with sleep for centuries. Today's viral sleep hacks are part of a long, troubled history explored by a major new global cultural history of sleep and dreaming.",
+   "date": "2026-12-10",
+   "source": "Phys.org",
+   "first_seen": "2026-12-10",
    "sources": [
-    "MedicalXpress"
+    "Phys.org"
    ],
    "links": [
-    "https://medicalxpress.com/news/2026-11-reveals-benefits-lunches-young-children.html"
+    "https://phys.org/news/2026-12-hacks-people-centuries-global.html"
    ],
-   "format": "SCALE",
+   "format": "DOSE",
    "catch": [],
-   "score": 5,
+   "score": 6,
    "why": [
-    "형식 SCALE",
-    "생활소재: children"
-   ]
+    "형식 DOSE",
+    "훅: myth",
+    "생활소재: sleep"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-hacks-people-centuries-global.html"
   },
   {
    "title": "Combining molecular data reveals hidden tissue structure in brain tumors and Alzheimer's",
@@ -985,6 +1017,56 @@
    "why": [
     "형식 DOSE",
     "생활소재: children"
+   ]
+  },
+  {
+   "title": "A year of guided exercise linked to lower burden of common heart rhythm disorder",
+   "link": "https://medicalxpress.com/news/2026-12-year-linked-burden-common-heart.html",
+   "key": "https://medicalxpress.com/news/2026-12-year-linked-burden-common-heart.html",
+   "summary": "Structured exercise is associated with a reduced burden of atrial fibrillation (an irregular and often rapid heart rate) compared with usual care, finds a clinical trial from Norway published by The BMJ.",
+   "date": "2026-12-03",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-03",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-year-linked-burden-common-heart.html",
+   "catch_extra": [],
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-year-linked-burden-common-heart.html"
+   ],
+   "format": "SCALE",
+   "catch": [
+    "상관관계"
+   ],
+   "score": 5,
+   "why": [
+    "형식 SCALE",
+    "생활소재: exercise"
+   ]
+  },
+  {
+   "title": "Uncovering the structural basis behind the binding site of an anti-arrhythmic therapeutic",
+   "link": "https://medicalxpress.com/news/2026-12-uncovering-basis-site-anti-arrhythmic.html",
+   "key": "https://medicalxpress.com/news/2026-12-uncovering-basis-site-anti-arrhythmic.html",
+   "summary": "The sudden, tragic death of a child or young adult from cardiac arrest can result from a rare inherited arrhythmic—irregular heartbeat—disorder known as catecholaminergic polymorphic ventricular tachycardia, or CPVT. In many cases, this disorder is caused by mutations in the cardiac ryanodine receptor 2—RyR2—a calcium ion release channel in heart muscle cells. These mutations can induce channel hyperactivation, causing abnormal calcium ion release and triggering life-threatening arrhythmias.",
+   "date": "2026-12-04",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-04",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-uncovering-basis-site-anti-arrhythmic.html",
+   "catch_extra": [],
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-uncovering-basis-site-anti-arrhythmic.html"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 CUT",
+    "생활소재: cat"
    ]
   },
   {
@@ -1178,119 +1260,6 @@
    ]
   },
   {
-   "title": "In the 'tree of life,' some branches might be impossible to untangle",
-   "link": "https://phys.org/news/2026-12-tree-life-impossible-untangle.html",
-   "key": "https://phys.org/news/2026-12-tree-life-impossible-untangle.html",
-   "summary": "A new Yale study into the evolutionary lineage of the world's vertebrate species finds that some branches of the so-called \"tree of life,\" the conceptual framework that maps the ancestry of all living and extinct organisms, may remain forever shrouded in mystery.",
-   "date": "2026-12-09",
-   "source": "Phys.org",
-   "first_seen": "2026-12-09",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-tree-life-impossible-untangle.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
-   ],
-   "links": [
-    "https://phys.org/news/2026-12-tree-life-impossible-untangle.html"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 CUT",
-    "훅: mystery"
-   ]
-  },
-  {
-   "title": "Why do we think red wine is good for our health? It started with the 'French paradox'",
-   "link": "https://phys.org/news/2026-12-red-wine-good-health-french.html",
-   "key": "https://phys.org/news/2026-12-red-wine-good-health-french.html",
-   "summary": "Red wine contains antioxidants. The French drink it and apparently have healthy hearts. Surely there's something in that?",
-   "date": "2026-12-09",
-   "source": "Phys.org",
-   "first_seen": "2026-12-09",
-   "sources": [
-    "Phys.org"
-   ],
-   "links": [
-    "https://phys.org/news/2026-12-red-wine-good-health-french.html"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 CUT",
-    "훅: paradox"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-red-wine-good-health-french.html"
-  },
-  {
-   "title": "Using computer science to help predict the perfect pitch",
-   "link": "https://phys.org/news/2026-12-science-pitch.html",
-   "key": "https://phys.org/news/2026-12-science-pitch.html",
-   "summary": "Computer science graduate student Sreeya Batta's willingness to explore new fields took her, unexpectedly, onto the baseball field.",
-   "date": "2026-12-09",
-   "source": "Phys.org",
-   "first_seen": "2026-12-09",
-   "sources": [
-    "Phys.org"
-   ],
-   "links": [
-    "https://phys.org/news/2026-12-science-pitch.html"
-   ],
-   "format": "PRESS",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 PRESS",
-    "훅: unexpected"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-science-pitch.html"
-  },
-  {
-   "title": "AI is writing police reports, but studies find it doesn’t save time and can introduce errors even when officers review them",
-   "link": "https://theconversation.com/ai-is-writing-police-reports-but-studies-find-it-doesnt-save-time-and-can-introduce-errors-even-when-officers-review-them-295389",
-   "key": "https://theconversation.com/ai-is-writing-police-reports-but-studies-find-it-doesnt-save-time-and-can-introduce-errors-even-when-officers-review-them-295389",
-   "summary": "In October 2026, Australia's ABC News reported that an AI police report-writing tool claimed that someone with a hidden firearm had \"previously made threats against (a woman's) life.\" On body-camera footage, however, the woman said the opposite: There were \"no threats or anything like that,\" according to the officer who reviewed it. They caught the error while testing the tool on a past case.",
-   "date": "2026-12-01",
-   "source": "The Conversation",
-   "first_seen": "2026-12-02",
-   "text": "In October 2026, Australia’s ABC News reported that an AI police report-writing tool claimed that someone with a hidden firearm had “previously made threats against (a woman’s) life.” On body-camera footage, however, the woman said the opposite: There were “no threats or anything like that,” according to the officer who reviewed it. They caught the error while testing the tool on a past case. The tool, Axon’s Draft One, is already in use by hundreds of police departments across the U.S. Police reports – officers’ written accounts of what happened during an incident – guide charges and plea negotiations and provide a baseline for assessing officers’ testimony. Because nearly all criminal convictions come from guilty pleas , the police report is often the main account used to resolve a case. Draft One transcribes body-worn camera audio and then writes a report, which officers then edit and approve. It’s marketed to law enforcement agencies with the promise of producing “high-quality draft report narratives in seconds.” In Warren, Michigan, officers piloting it had to write as little as 10% of police report narratives themselves. As professors of criminology and criminal justice , we study what happens when new technologies collide with courtroom evidence rules. We find the early evidence on the effectiveness of AI report writing unpromising and the risks significant. In 2024, one study of 85 officers and 755 reports noted that officers spent nearly an hour writing each police report. Axon says Draft One can cut report-writing time by 50%. But that study found no significant reduction in writing time with Draft One, either in the trial or in a yearlong analysis of more than 6,000 reports. Instead, officers spent time correcting AI-generated drafts. Two law enforcement agencies that had tried the product – Manchester, New Hampshire, and Anchorage, Alaska – dropped it, citing no time savings . Even if it did save time, we believe speed is the wrong measure. A police report is evidence that shapes who is charged, jailed and convicted. Quality is a bigger concern when justice is the goal. Supervisors believe they can spot AI-assisted reports , but research shows they cannot. In a recent study, 92 experienced supervisors evaluated 80 reports , 20 of them written with Draft One. They could not tell which had been written with artificial intelligence but rated the AI-assisted reports significantly lower for accuracy. Axon’s safeguard against inaccuracy is to insert deliberate absurdities into drafts for officers to delete, such as a spy ring “revealed to be a group of highly trained squirrels.” In our view, a tool that must trick users into reading their own reports assumes they otherwise would not. Axon did not respond to The Conversation’s requests for comment. The danger is plausible prose that contradicts the recording or lacks support , which some researchers call “confabulation .” An error like Australia’s phantom threat against a woman’s life can reshape the perception of an encounter and go undetected until someone checks the recording. People tend to place blind trust in automated systems, a problem known as automation bias. In one study, participants performed computer tasks modeled on flying, with or without help from a reliable but imperfect automated aid. Without the aid, they responded to 97% of events that needed attention. With the aid, if it failed to flag an event, participants often missed it too, responding to only 59%. Officers reviewing AI-drafted reports face the same risk. One officer said he would “feel 100% comfortable testifying” after reviewing an AI-generated report . But requiring an officer to review and sign an AI-generated report before filing it does not guarantee a thorough review . One of us worked on a team that conducted 35 focus group interviews with 78 officers and 15 sergeants at three Arizona law enforcement agencies that use Truleo, a competing AI tool. They reported that the system omitted or misheard words, misidentified speakers and produced other discrepancies between transcripts and recordings. Some stopped using the transcript feature altogether because errors eroded their trust. Truleo did not respond to The Conversation’s requests for comment. In a 2025 study of seven U.S. law enforcement agencies that have piloted these products, none had ongoing training or a set schedule for auditing report accuracy. Nevertheless, five adopted the technology. Draft One and Truleo build reports of encounters from transcripts of recorded audio, albeit with errors , but they do not process video . Unless officers describe them aloud, bruises, drawn weapons, scene layout and movements – details critical to assessing the legality of a search or the use of force – may be absent from the resulting drafts. AI-generated transcripts pose another risk : Proposed wording can prime what a listener hears in unclear audio . This makes it crucial for officers to listen to ambiguous passages and record their own assessment before reading an AI transcript – not after. King County, Washington, rejects AI-drafted reports ; Connecticut’s chief prosecutor paused them statewide ; and Utah requires officer certification and disclosure . Disclosure alone simply tells a defendant that a machine was involved , not what it said . As Andrew Guthrie Ferguson, a law professor who studies policing and surveillance, documented in his analysis of AI-assisted police reports , Axon’s audit trail records that generated a draft, not what the software wrote. California goes further , requiring disclosure, an audit trail identifying both the user and source footage, and retention of the original draft. Police reports help supply the facts included in a search warrant affidavit, a sworn statement explaining why police believe a search will uncover evidence of a crime. An AI-generated error in a report, then, could help justify searching someone’s home. Under the 1978 Supreme Court ruling in Franks v. Delaware , a defendant who asks a court to throw out evidence from a search must show that the officer who signed the search warrant affidavit included false information deliberately or with reckless disregard for the truth, and that the warrant depended on that false information. An officer who reviews a draft but misses a subtle fabrication may have been merely negligent, which would not justify throwing out the evidence found in that search. However, an officer who ignores obvious reasons for doubt can cross into reckless disregard . Draft One’s own warnings – about false statements and incorrect timelines, for example – may supply those reasons for doubt. In the 2009 Supreme Court case Herring v. United States, the court allowed evidence found during an arrest based on an outdated warrant record. Its reasoning was that throwing it out would do little to deter similar negligence. But it distinguished that isolated mistake from deliberate or reckless conduct, gross negligence and, in some circumstances, recurring or systemic negligence. In our view, an agency that adopts software known to invent details, weaken review and discard drafts produces systemic errors, not isolated ones. Under that ruling, such systemic failures could justify excluding evidence from trial. To reduce the risk that fabricated details or omissions influence criminal cases, law enforcement agencies can evaluate accuracy before deployment of such systems. Documented problems with transcription, officer review and automation bias also support developing safeguards with prosecutors, defense attorneys, courts and IT staff. Clear policies defining permissible uses and consequences for violations, recurring training on detecting errors, and regular accuracy audits can help agencies identify and address these problems. Preserving the first draft, editing history, original transcript and recording, and model version and settings allows reviewers to trace errors and distinguish AI-generated content f",
-   "facts": [
-    "In October 2026, Australia’s ABC News reported that an AI police report-writing tool claimed that someone with a hidden firearm had “previously made threats against (a woman’s) life.” On body-camera footage, however, the woman said the opposite: There were “no threats or anything like that,” according to the officer who reviewed it.",
-    "It’s marketed to law enforcement agencies with the promise of producing “high-quality draft report narratives in seconds.” In Warren, Michigan, officers piloting it had to write as little as 10% of police report narratives themselves.",
-    "In 2024, one study of 85 officers and 755 reports noted that officers spent nearly an hour writing each police report.",
-    "Axon says Draft One can cut report-writing time by 50%.",
-    "But that study found no significant reduction in writing time with Draft One, either in the trial or in a yearlong analysis of more than 6,000 reports.",
-    "In a recent study, 92 experienced supervisors evaluated 80 reports , 20 of them written with Draft One.",
-    "Without the aid, they responded to 97% of events that needed attention.",
-    "With the aid, if it failed to flag an event, participants often missed it too, responding to only 59%.",
-    "One officer said he would “feel 100% comfortable testifying” after reviewing an AI-generated report .",
-    "One of us worked on a team that conducted 35 focus group interviews with 78 officers and 15 sergeants at three Arizona law enforcement agencies that use Truleo, a competing AI tool."
-   ],
-   "doi": [],
-   "sample": [],
-   "catch_extra": [
-    "DOI 못 찾음"
-   ],
-   "sources": [
-    "The Conversation",
-    "Phys.org"
-   ],
-   "links": [
-    "https://theconversation.com/ai-is-writing-police-reports-but-studies-find-it-doesnt-save-time-and-can-introduce-errors-even-when-officers-review-them-295389",
-    "https://phys.org/news/2026-12-ai-police-doesnt-errors.html"
-   ],
-   "format": "",
-   "catch": [
-    "DOI 못 찾음"
-   ],
-   "score": 3,
-   "why": [
-    "2곳 보도"
-   ]
-  },
-  {
    "title": "Why a growing number of newborns are missing a vitamin K shot – and what parents should know before delivery day",
    "link": "https://theconversation.com/why-a-growing-number-of-newborns-are-missing-a-vitamin-k-shot-and-what-parents-should-know-before-delivery-day-294865",
    "key": "https://theconversation.com/why-a-growing-number-of-newborns-are-missing-a-vitamin-k-shot-and-what-parents-should-know-before-delivery-day-294865",
@@ -1332,6 +1301,39 @@
    "score": 3,
    "why": [
     "형식 SCALE"
+   ]
+  },
+  {
+   "title": "Your brain keeps time not with one internal clock, but with the collective activity of thousands of neurons",
+   "link": "https://theconversation.com/your-brain-keeps-time-not-with-one-internal-clock-but-with-the-collective-activity-of-thousands-of-neurons-295812",
+   "key": "https://theconversation.com/your-brain-keeps-time-not-with-one-internal-clock-but-with-the-collective-activity-of-thousands-of-neurons-295812",
+   "summary": "Neuroscientists previously thought that the gradual increase in activity they saw in neurons indicated anticipation. Further testing revealed they’re actually tracking time.",
+   "date": "2026-12-03",
+   "source": "The Conversation",
+   "first_seen": "2026-12-04",
+   "text": "Imagine listening to a familiar song. Since you’ve heard it before, your brain can anticipate not only which note comes next but also when it will occur. If the musician misses a beat, you immediately notice that something went wrong, even though no sound was produced. Scientists have assumed that phenomenon comes from a framework called predictive processing , where the brain continuously generates expectations about the world and compares them with incoming information. When something unexpected happens, the mismatch between what the brain expects and what actually happens can generate a signal that helps the brain update its expectations. Researchers believe this process contributes to learning and adaptation. One observation often used to support this framework is called neural ramping , which is a gradual increase in the activity of neurons – brain cells – before an event, such as a new external stimulus, occurs. Because neural activity builds toward the event, researchers often consider these neurons to be anticipating the event’s arrival. But there is another possible explanation for neural ramps: What if these neurons aren’t predicting when the next event will arrive – such as the next beat of a song – but are instead tracking the time elapsed since the previous event? My work as a systems neuroscientist focuses on understanding how neural circuits generate predictions and guide behavior . When my lab set out to test these differing explanations, we found that neurons that appear to anticipate future events may actually be doing something quite different: keeping track of how much time has passed . If neurons are anticipating future events, their activity should depend on how predictable those events are. My team and I designed a series of experiments to test this idea. We studied mice while they repeatedly viewed striped patterns on a screen accompanied by brief audible tones, both lasting a fifth of a second. We monitored the activity of thousands of individual neurons in two brain regions: the visual cortex , which processes visual information, and the posterior parietal cortex , which combines different types of sensory information and higher-level processing such as decision-making and navigation. Crucially, we varied the time intervals between successive stimuli. These different conditions allowed us to test several hypotheses about whether and how neurons encode timing anticipation and the mismatches between when events are expected to occur and when they actually occur. In some experiments, we presented stimuli at regular intervals, while in others, the timing was unpredictable. This allowed us to test whether neural activity depended on how predictable the timing of the next stimulus was. We also examined how neurons responded when stimuli arrived earlier or later than expected. Finally, by testing mice that had never experienced a regular sequence of stimuli, we could determine whether these neural patterns required prior learning of predictable timing. We found two broad groups of neurons. One group became more active when a stimulus appeared, gradually returning to baseline activity after the stimulus ended. The other group was inhibited when the stimulus appeared, then gradually recovered as time passed. This gradual increase in activity – neural ramping – could look like anticipation of the next event. If these neurons were signaling how unexpected an event was, we would expect two things: first, their activity should differ depending on how predictable the timing of the next stimulus was; and second, these patterns should be absent in mice that had never experienced predictable stimulus timing. But neither was the case. Neurons showed similar activity patterns whether stimuli arrived at predictable or random intervals. We also observed these patterns in mice that had never experienced predictable timing. By comparing neuronal responses across different time intervals, we further showed that the neural ramping reflected a gradual recovery from inhibition triggered by the previous stimulus, rather than anticipation of the next one. This recovery occurred regardless of when the next stimulus arrived . Our results challenge a common interpretation of neural ramping: What appeared to be the brain preparing for the future was instead the lingering effect of a past event. We made another important discovery: The changing activity of these neurons collectively provided information about how much time had passed since the previous stimulus. Different neurons returned to their usual levels of activity at different speeds. Some recovered quickly, while others took longer. As a result, different moments in time were associated with distinct patterns of neural activity. This phenomenon is what neuroscientists call a population code – information represented by the combined activity of a group of neurons rather than by a single neuron. We examined whether we could determine how much time had passed since the previous stimulus based solely on the activity of these neurons. We found that we could successfully estimate elapsed time, demonstrating that information about the passage of time was embedded in the collective activity of neurons. Notably, this neural representation of time was present in both brain regions we studied, even in mice without prior experience of predictable stimuli. This result suggests that the ability to keep track of time may be inherent to neural circuits and does not necessarily need to be learned. Our findings are consistent with the broader idea that the brain can encode time through the changing activity of neurons across different brain regions, rather than relying on a single, centralized internal clock. Our team is now investigating what happens when mice perform tasks that require them to pay attention to timing and use this information to guide their behavior. We suspect that under these conditions, neurons may signal not only how much time has passed, but also when future events are expected to occur. Our study highlights an important principle for neuroscience: Brain activity that is consistent with a theory does not necessarily prove that theory is correct. Across neuroscience, researchers have interpreted many patterns of brain activity as evidence for predictive processing. However, these observations may have alternative explanations. A 2020 review found that relatively few studies on predictive processing have explicitly tested competing explanations, and that the evidence remains mixed . Neural ramps have also been associated with different functions across brain regions and behaviors, such as decision-making and anticipating rewards . Our findings do not challenge these interpretations but demonstrate that similar patterns of neural activity can arise for different reasons. Identifying how these patterns are generated can help us understand what information neurons represent and how the brain performs different computations. An important part of doing science is being willing to change our minds. A finding that initially appears consistent with an influential theory should motivate further testing, not an immediate conclusion. Rather than imposing an existing hypothesis on the data, allowing the data to challenge our assumptions can lead us to discover a new understanding of brain function that we might otherwise overlook.",
+   "facts": [
+    "A 2020 review found that relatively few studies on predictive processing have explicitly tested competing explanations, and that the evidence remains mixed ."
+   ],
+   "doi": [],
+   "sample": [],
+   "catch_extra": [
+    "DOI 못 찾음"
+   ],
+   "sources": [
+    "The Conversation"
+   ],
+   "links": [
+    "https://theconversation.com/your-brain-keeps-time-not-with-one-internal-clock-but-with-the-collective-activity-of-thousands-of-neurons-295812"
+   ],
+   "format": "",
+   "catch": [
+    "DOI 못 찾음"
+   ],
+   "score": 3,
+   "why": [
+    "훅: actually",
+    "생활소재: brain"
    ]
   }
  ]

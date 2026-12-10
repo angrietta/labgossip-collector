@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-12-07
 
-최근 8일 누적 666건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 664건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. Keto diets may trigger weight loss for all the wrong reasons
 - 점수 11 · CUT · ScienceDaily 전체 · 2026-12-07
@@ -119,28 +119,33 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: New research has found that people experiencing food insecurity have significantly higher levels of modifiable dementia risk, raising concerns that rising living costs and unequal access to nutritious food could have long-term consequences for brain health. The study, a collaboration between UNSW Sy
 
-## 13. New drug burns fat even on a diet packed with fat and sugar
-- 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-01
-- https://www.sciencedaily.com/releases/2026/11/261130230713.htm
-- DOI: 10.1016/j.celrep.2023.112155, 10.1016/j.celrep.2026.117873, 10.1038/s41594-024-01420-5
+## 13. Popular salty snacks linked to 32% higher risk of chronic bowel disease
+- 점수 7 · SCALE · ScienceDaily 전체 · 2026-12-09
+- https://www.sciencedaily.com/releases/2026/12/261208005144.htm
+- DOI: 10.1136/gutjnl-2026-339600
+- 주의: 동물 실험, 상관관계
+- 요약: Teenagers who frequently eat salty snacks may face a substantially higher risk of developing inflammatory bowel disease in young adulthood. Meanwhile, diets rich in fruit and fish during certain stages of childhood and adolescence were linked to a dramatically lower risk of Crohn’s disease.
+  - "The researchers followed participants (111,999) beginning either during pregnancy (Norway and Denmark;1999-2008 and 1996-2002) or at birth (Sweden 1997-9)."
+  - "Dietary information was collected using detailed food frequency questionnaires administered twice between the ages of 7 and 15."
+  - "Participants in Norway completed questionnaires at ages 7 and 13 to 15, those in Denmark at ages 7 and 14, and those in Sweden at ages 8 and 11."
+  - "The researchers used national patient registries to identify diagnoses of IBD, including Crohn's disease and ulcerative colitis, through 2024."
+  - "Over average follow-up periods ranging from 12 to 17 years, they documented 653 cases of IBD."
+
+## 14. Nationwide deer study could aid conservation, wildlife crime investigations and disease research
+- 점수 7 · PRESS · Phys.org · 2026-12-10
+- https://phys.org/news/2026-12-nationwide-deer-aid-wildlife-crime.html
 - 주의: 동물 실험
-- 요약: Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more effi
-  - "The original findings were published online on February 27, 2023, in the journal Cell Reports , with contributions from researchers at the University of Pennsylvania and Cornell University."
-  - "Subsequent research, including a study published in September 2026, has provided fresh insights into the molecular machinery behind this unusual approach to regulating metabolism."
-  - "The team focused on a gene called MRS2, which produces a protein that forms a channel through which magnesium can enter mitochondria."
-  - "Examination of their liver and adipose (fat) tissues revealed protection against several harmful metabolic changes associated with obesity and fatty liver disease, a condition closely linked to poor diet and type 2 diabetes."
-  - "Mice lacking MRS2 showed pronounced browning of white fat tissue, along with increased activity in biological pathways involved in breaking down sugars and fatty acids."
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: In the late 1800s, white-tailed deer were hunted to just 1% of their current population. Thanks to conservation efforts, including interstate translocations, the animals are once again widespread across the U.S. But that population decline and subsequent rapid growth led to some unexpected genetic p
 
-## 14. Why some keto diets fuel inflammation instead of fighting it
-- 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-01
-- https://www.sciencedaily.com/releases/2026/11/261128193110.htm
-- DOI: 10.1126/sciadv.aeg5542
-- 요약: Not all ketogenic diets affect the body in the same way. Researchers discovered that certain saturated fats can trigger inflammation, while other types of fat tend to suppress it. The findings could resolve a longstanding mystery surrounding the conflicting health benefits and risks of ketogenic die
-  - "The study, led by Cancer Center Director David Gius, MD, PhD, was published Nov. 13 in the journal Science Advances ."
-  - "Together with the team's earlier findings published in Science Advances (2024) and Cell Reports (2025), the results suggest that achieving the intended health benefits of a ketogenic diet may require consideration of several factors, including the types and dietary sources of fat consumed."
-  - "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
+## 15. Lipid tail shape determines how fats affect cellular stress
+- 점수 7 · SCALE · Phys.org · 2026-12-10
+- https://phys.org/news/2026-12-lipid-tail-fats-affect-cellular.html
+- 주의: 동물 실험
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: The dietary fats we consume can have a large effect on our health, providing essential energy and support for various functions, while also contributing to obesity, cardiovascular disease and metabolic conditions. But not all fats—a type of lipid—are created equal: Saturated fats, like those found i
 
-## 15. This popular fermented food could help flush nanoplastics from your body
+## 16. This popular fermented food could help flush nanoplastics from your body
 - 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-03
 - https://www.sciencedaily.com/releases/2026/12/261202040834.htm
 - DOI: 10.1016/j.biortech.2026.134234
@@ -152,7 +157,7 @@
   - "A reference bacterial strain, Latilactobacillus sakei CBA3608, performed nearly as well, achieving an adsorption rate of 85%."
   - "The reference strain's ability to bind nanoplastics dropped to just 3%, while the kimchi bacterium retained a substantial binding rate of 57%."
 
-## 16. This tiny Italian village may hold the secrets to living to 100
+## 17. This tiny Italian village may hold the secrets to living to 100
 - 점수 6 · PRESS · ScienceDaily 전체 · 2026-12-03
 - https://www.sciencedaily.com/releases/2026/11/261129061056.htm
 - DOI: 10.3389/fragi.2026.1951042
@@ -164,7 +169,7 @@
   - "Bolotana initially caught researchers' attention because of its unusually large number of centenarians, or people who have reached the age of 100."
   - "In 2024, six residents were at least 100 years old."
 
-## 17. Ultra-processed foods may change your brain in just two weeks
+## 18. Ultra-processed foods may change your brain in just two weeks
 - 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-02
 - https://www.sciencedaily.com/releases/2026/11/261128193123.htm
 - DOI: 10.1002/oby.70341
@@ -176,33 +181,44 @@
   - "The research team enrolled 22 adults between the ages of 18 and 25, including seven participants who were 21 or younger."
   - "Ultra-processed foods accounted for 81 percent of the calories in one diet, while the other contained no ultra-processed foods at all."
 
-## 18. An enzyme drug could stave off a deadly brain disease in children
+## 19. Scientists discover a hidden backup power system inside the heart
+- 점수 6 · CUT · ScienceDaily 전체 · 2026-12-05
+- https://www.sciencedaily.com/releases/2026/12/261201005907.htm
+- DOI: 10.1038/s41586-026-11182-3
+- 요약: Researchers have discovered a hidden energy backup system that helps protect the heart from failure during periods of stress. The heart can simultaneously burn glucose and lactate, an unusual ability that keeps its energy supply flowing when it needs it most. A key molecule called MCT1 makes this po
+  - ""In an emergency, we would really, really rely on this." At the center of this unusual energy system is a molecule known as MCT1."
+  - "The researchers discovered that MCT1 transports lactate into the mitochondria, allowing the heart to process glucose and lactate in different parts of its cells."
+  - "When genetic mutations interfere with MCT1, lactate can no longer enter the mitochondria effectively."
+  - "Department of Veterans Affairs (I01 CX002291 and I01BX006306-01), the American Heart Association (16SFRN29020000, 834544, 1019351), and the Burroughs Wellcome Fund."
+  - "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
+
+## 20. An enzyme drug could stave off a deadly brain disease in children
 - 점수 6 · DOSE · MedicalXpress · 2026-12-09
 - https://medicalxpress.com/news/2026-12-enzyme-drug-stave-deadly-brain.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Aicardi-Goutières syndrome is a rare neurologic disease that affects 1 in 500,000 infants. Most children with the disease never sit independently or speak. Many of them require lifelong care or die before the age of 10. In a study published recently in Molecular Therapy, researchers at Yale School o
 
-## 19. Activating a cancer-linked protein sets off an unexpected immune response against brain tumors
+## 21. Activating a cancer-linked protein sets off an unexpected immune response against brain tumors
 - 점수 6 · CUT · MedicalXpress · 2026-12-09
 - https://medicalxpress.com/news/2026-12-cancer-linked-protein-unexpected-immune.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Activating a protein commonly associated with cancer growth triggered an immune response that made preclinical glioblastoma tumors more responsive to immunotherapy, according to a study led by UT Southwestern Medical Center researchers. The findings, published in Neuro-Oncology, could potentially op
 
-## 20. MFGM-enriched baby formula linked to lower rate of developmental delay
+## 22. MFGM-enriched baby formula linked to lower rate of developmental delay
 - 점수 6 · DOSE · MedicalXpress · 2026-12-09
 - https://medicalxpress.com/news/2026-12-mfgm-enriched-baby-formula-linked.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A new paper in JAMA Network Open reports on a large-scale clinical trial of infants who received formula supplemented with milk fat globule membrane. While the study found no significant difference in the primary outcome the trial was designed to investigate (average cognitive scores at 12 months of
 
-## 21. Gene sequencing finds what standard cystic fibrosis carrier screening misses
+## 23. Gene sequencing finds what standard cystic fibrosis carrier screening misses
 - 점수 6 · CUT · MedicalXpress · 2026-12-09
 - https://medicalxpress.com/news/2026-12-gene-sequencing-standard-cystic-fibrosis.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A defect in the cystic fibrosis transmembrane conductance regulator (CFTR) gene, located on chromosome 7, is the origin point of cystic fibrosis (CF). This inherited genetic disorder causes body secretions to become unusually thick and sticky, leading to blockages and tissue damage across several or
 
-## 22. Measuring seafood waste not by dollars but by nutrients could encourage more sustainable food systems
+## 24. Measuring seafood waste not by dollars but by nutrients could encourage more sustainable food systems
 - 점수 6 · SCALE · The Conversation / Phys.org · 2026-12-08
 - https://theconversation.com/measuring-seafood-waste-not-by-dollars-but-by-nutrients-could-encourage-more-sustainable-food-systems-297950
 - 주의: 동물 실험, DOI 못 찾음
@@ -213,56 +229,63 @@
   - "Another third came from consumers – such as people throwing away leftovers or leaving seafood uneaten on their plates."
   - "Fish can provide protein, vitamin D, vitamin B12, iron and omega-3 fats , all of which play important roles in health."
 
-## 23. Why dividing poverty up into categories could slow the search for solutions
+## 25. Why dividing poverty up into categories could slow the search for solutions
 - 점수 6 · SCALE · Phys.org · 2026-12-09
 - https://phys.org/news/2026-12-poverty-categories-solutions.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A parent skips dinner so their children can eat. The money saved helps cover an energy bill that was higher than expected. But there's still the cost of the bus fare to work, replacing a worn-out school uniform, adding credit to a cellphone and paying for internet access. Every item is an ordinary n
 
-## 24. AI can predict a patient's risk of death simply by looking at a photograph
-- 점수 5 · PRESS · MedicalXpress · 2026-12-01
-- https://medicalxpress.com/news/2026-11-ai-patient-death-simply.html
+## 26. Sleep hacks have kept people awake for centuries, global study suggests
+- 점수 6 · DOSE · Phys.org · 2026-12-10
+- https://phys.org/news/2026-12-hacks-people-centuries-global.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: A single photograph of a patient's face can contain surprisingly accurate information about their health. In fact, it may reveal enough to predict their risk of death and when they are likely to die.
+- 요약: From "good rulers don't sleep" myths to deadly drugs, humans have been meddling with sleep for centuries. Today's viral sleep hacks are part of a long, troubled history explored by a major new global cultural history of sleep and dreaming.
 
-## 25. New study reveals benefits of lunches provided for young children in day-care and preschools
-- 점수 5 · SCALE · MedicalXpress · 2026-12-01
-- https://medicalxpress.com/news/2026-11-reveals-benefits-lunches-young-children.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Lunches provided by child care centers and preschools in England and Scotland are generally of better nutritional quality than packed lunches brought from home, according to new University of Bristol research. The findings are published in the journal Public Health Nutrition. The study, based on dat
-
-## 26. Combining molecular data reveals hidden tissue structure in brain tumors and Alzheimer's
+## 27. Combining molecular data reveals hidden tissue structure in brain tumors and Alzheimer's
 - 점수 5 · CUT · MedicalXpress · 2026-12-02
 - https://medicalxpress.com/news/2026-12-combining-molecular-reveals-hidden-tissue.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Researchers at the National University of Singapore (NUS) have developed DIRAC, a computational tool that combines different types of molecular information to map cells within tissues, providing new insights into cancer, Alzheimer's disease and immune function.
 
-## 27. Playing sports as a child linked to better heart health and healthier habits into adulthood
+## 28. Playing sports as a child linked to better heart health and healthier habits into adulthood
 - 점수 5 · CUT · MedicalXpress · 2026-12-03
 - https://medicalxpress.com/news/2026-12-playing-sports-child-linked-heart.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Children who participate in sports tend to have more favorable cardiovascular health as adults and will often follow a more heart-healthy lifestyle. That's the conclusion of new research that tracked thousands of people for more than 20 years in a study looking not only at the health impact of sport
 
-## 28. FDA approves Rinvoq for nonsegmental vitiligo in adults and children aged 12+
+## 29. FDA approves Rinvoq for nonsegmental vitiligo in adults and children aged 12+
 - 점수 5 · DOSE · MedicalXpress · 2026-12-03
 - https://medicalxpress.com/news/2026-12-fda-rinvoq-nonsegmental-vitiligo-adults.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The U.S. Food and Drug Administration has approved AbbVie's Rinvoq (upadacitinib; 15 mg once daily) for the treatment of adult and pediatric patients ages 12 years and older with nonsegmental vitiligo (NSV).
 
-## 29. A bluebottle sting can ruin an ocean swim. This new AI tool can forecast where bluebottles will be
+## 30. A year of guided exercise linked to lower burden of common heart rhythm disorder
+- 점수 5 · SCALE · MedicalXpress · 2026-12-03
+- https://medicalxpress.com/news/2026-12-year-linked-burden-common-heart.html
+- 주의: 상관관계
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Structured exercise is associated with a reduced burden of atrial fibrillation (an irregular and often rapid heart rate) compared with usual care, finds a clinical trial from Norway published by The BMJ.
+
+## 31. Uncovering the structural basis behind the binding site of an anti-arrhythmic therapeutic
+- 점수 5 · CUT · MedicalXpress · 2026-12-04
+- https://medicalxpress.com/news/2026-12-uncovering-basis-site-anti-arrhythmic.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: The sudden, tragic death of a child or young adult from cardiac arrest can result from a rare inherited arrhythmic—irregular heartbeat—disorder known as catecholaminergic polymorphic ventricular tachycardia, or CPVT. In many cases, this disorder is caused by mutations in the cardiac ryanodine recept
+
+## 32. A bluebottle sting can ruin an ocean swim. This new AI tool can forecast where bluebottles will be
 - 점수 5 · PRESS · Phys.org · 2026-12-05
 - https://phys.org/news/2026-12-bluebottle-ocean-ai-tool-bluebottles.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A day at the beach in many parts of Australia can come with an unwelcome surprise: bluebottles.
 
-## 30. Solar gusts can disrupt GPS and power grids. A new model estimates their likely speeds four days ahead
+## 33. Solar gusts can disrupt GPS and power grids. A new model estimates their likely speeds four days ahead
 - 점수 5 · SCALE · Phys.org · 2026-12-05
 - https://phys.org/news/2026-12-solar-gusts-disrupt-gps-power.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: From electrical power grids to phone signals, from GPS satellites to radio communications, much of the infrastructure we rely on is vulnerable to high-speed solar wind streams. These streams occur when portions of the solar wind—charged particles constantly emitted by the sun in all directions—fly i
 
-## 31. Is Tamiflu safe for kids? A pediatrician answers parents’ most common questions
+## 34. Is Tamiflu safe for kids? A pediatrician answers parents’ most common questions
 - 점수 5 · 형식? · The Conversation / MedicalXpress · 2026-12-04
 - https://theconversation.com/is-tamiflu-safe-for-kids-a-pediatrician-answers-parents-most-common-questions-298102
 - 주의: DOI 못 찾음
@@ -273,61 +296,32 @@
   - "This means kids under 2 and those with chronic health conditions like asthma, a weakened immune system or a neurological disorder, which make complications more likely."
   - "Tamiflu works best if taken within 48 hours of the onset of symptoms."
 
-## 32. Why do animals investigate their dead? Horse study suggests a surprising answer
+## 35. Why do animals investigate their dead? Horse study suggests a surprising answer
 - 점수 5 · CUT · Phys.org · 2026-12-06
 - https://phys.org/news/2026-12-animals-dead-horse.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: For centuries, accounts of animals' responses to death have captured the public imagination, from elephants investigating the bones of their own kind to primates carrying deceased infants.
 
-## 33. Giraffe skulls reveal a surprising number of clues about their health and social life
+## 36. Giraffe skulls reveal a surprising number of clues about their health and social life
 - 점수 5 · CUT · Phys.org · 2026-12-07
 - https://phys.org/news/2026-12-giraffe-skulls-reveal-clues-health.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Giraffes are among Africa's most recognizable animals, with their extraordinary height, long necks and distinctive appearance. But surprisingly little is known about the diseases, injuries and developmental abnormalities that can affect their skulls.
 
-## 34. Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies
+## 37. Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies
 - 점수 5 · WEIGH · Phys.org · 2026-12-07
 - https://phys.org/news/2026-12-elephant-tracking-birds-bird-flu.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A new study published in Movement Ecology has drawn on one of the Southern Ocean's longest-running time series to investigate whether southern elephant seals could carry highly pathogenic H5N1 bird flu between breeding colonies. The findings suggest that seals could pass the virus to one another at 
 
-## 35. Q&A: How will 23-hour trading affect the US stock market?
+## 38. Q&A: How will 23-hour trading affect the US stock market?
 - 점수 5 · SCALE · Phys.org · 2026-12-08
 - https://phys.org/news/2026-12-qa-hour-affect-stock.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Desk traders and retail investors alike may want to brew up a fresh pot of coffee, because the markets are staying open late. On Dec. 6, several of the largest U.S. stock exchanges, including the New York Stock Exchange (NYSE) and the Nasdaq, extended their workweek hours to allow trading 23 hours a
 
-## 36. In the 'tree of life,' some branches might be impossible to untangle
-- 점수 5 · CUT · Phys.org · 2026-12-09
-- https://phys.org/news/2026-12-tree-life-impossible-untangle.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: A new Yale study into the evolutionary lineage of the world's vertebrate species finds that some branches of the so-called "tree of life," the conceptual framework that maps the ancestry of all living and extinct organisms, may remain forever shrouded in mystery.
-
-## 37. Why do we think red wine is good for our health? It started with the 'French paradox'
-- 점수 5 · CUT · Phys.org · 2026-12-09
-- https://phys.org/news/2026-12-red-wine-good-health-french.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Red wine contains antioxidants. The French drink it and apparently have healthy hearts. Surely there's something in that?
-
-## 38. Using computer science to help predict the perfect pitch
-- 점수 5 · PRESS · Phys.org · 2026-12-09
-- https://phys.org/news/2026-12-science-pitch.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Computer science graduate student Sreeya Batta's willingness to explore new fields took her, unexpectedly, onto the baseball field.
-
-## 39. AI is writing police reports, but studies find it doesn’t save time and can introduce errors even when officers review them
-- 점수 3 · 형식? · The Conversation / Phys.org · 2026-12-01
-- https://theconversation.com/ai-is-writing-police-reports-but-studies-find-it-doesnt-save-time-and-can-introduce-errors-even-when-officers-review-them-295389
-- 주의: DOI 못 찾음
-- 요약: In October 2026, Australia's ABC News reported that an AI police report-writing tool claimed that someone with a hidden firearm had "previously made threats against (a woman's) life." On body-camera footage, however, the woman said the opposite: There were "no threats or anything like that," accordi
-  - "In October 2026, Australia’s ABC News reported that an AI police report-writing tool claimed that someone with a hidden firearm had “previously made threats against (a woman’s) life.” On body-camera footage, however, the woman said the opposite: There were “no threats or anything like that,” according to the officer who reviewed it."
-  - "It’s marketed to law enforcement agencies with the promise of producing “high-quality draft report narratives in seconds.” In Warren, Michigan, officers piloting it had to write as little as 10% of police report narratives themselves."
-  - "In 2024, one study of 85 officers and 755 reports noted that officers spent nearly an hour writing each police report."
-  - "Axon says Draft One can cut report-writing time by 50%."
-  - "But that study found no significant reduction in writing time with Draft One, either in the trial or in a yearlong analysis of more than 6,000 reports."
-
-## 40. Why a growing number of newborns are missing a vitamin K shot – and what parents should know before delivery day
+## 39. Why a growing number of newborns are missing a vitamin K shot – and what parents should know before delivery day
 - 점수 3 · SCALE · The Conversation · 2026-12-02
 - https://theconversation.com/why-a-growing-number-of-newborns-are-missing-a-vitamin-k-shot-and-what-parents-should-know-before-delivery-day-294865
 - 대상: 420,000 infants, 5 babies
@@ -338,3 +332,10 @@
   - "Babies’ levels remain low during the first weeks and months of life, when their risk for a catastrophic brain bleed is highest, most often between 2 and 8 weeks old."
   - "That’s why since 1961 the U.S. standard of care has been a single vitamin K shot within hours of birth."
   - "Serious allergic reactions in newborns are so rare that in 65 years, only one case report has been published ."
+
+## 40. Your brain keeps time not with one internal clock, but with the collective activity of thousands of neurons
+- 점수 3 · 형식? · The Conversation · 2026-12-03
+- https://theconversation.com/your-brain-keeps-time-not-with-one-internal-clock-but-with-the-collective-activity-of-thousands-of-neurons-295812
+- 주의: DOI 못 찾음
+- 요약: Neuroscientists previously thought that the gradual increase in activity they saw in neurons indicated anticipation. Further testing revealed they’re actually tracking time.
+  - "A 2020 review found that relatively few studies on predictive processing have explicitly tested competing explanations, and that the evidence remains mixed ."
