@@ -1,13 +1,13 @@
 {
  "week": "2026-12-07",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "status": [
   {
    "feed": "ScienceDaily 전체",
    "url": "https://www.sciencedaily.com/rss/all.xml",
    "ok": true,
    "items": 60,
-   "span_days": 8
+   "span_days": 9
   },
   {
    "feed": "ScienceDaily 별난연구",
@@ -21,14 +21,14 @@
    "url": "https://www.sciencedaily.com/rss/mind_brain.xml",
    "ok": true,
    "items": 60,
-   "span_days": 27
+   "span_days": 26
   },
   {
    "feed": "ScienceDaily 동식물",
    "url": "https://www.sciencedaily.com/rss/plants_animals.xml",
    "ok": true,
    "items": 60,
-   "span_days": 41
+   "span_days": 40
   },
   {
    "feed": "ScienceDaily 건강",
@@ -56,7 +56,7 @@
    "url": "https://theconversation.com/us/articles.atom",
    "ok": true,
    "items": 50,
-   "span_days": 7
+   "span_days": 6
   }
  ],
  "top": [
@@ -280,6 +280,86 @@
    ]
   },
   {
+   "title": "Our obsession with perfect sleep may be what’s keeping us awake",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261209235634.htm",
+   "summary": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep. Researchers reveal that our ancestors struggled with insomnia just as we do today, offering a reassuring perspective on our modern obsession with perfect sleep.",
+   "date": "2026-12-10",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-11",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261209235634.htm"
+   ],
+   "format": "",
+   "catch": [
+    "DOI 못 찾음"
+   ],
+   "score": 8,
+   "why": [
+    "훅: surpris, myth, bizarre",
+    "생활소재: sleep"
+   ],
+   "text": "Roman emperor Caligula, Queen Elizabeth I, Karl Marx, and British prime minister William Gladstone all struggled with sleeplessness, although they coped with it in very different ways. Elizabeth turned to her ladies-in-waiting for reassurance, while Gladstone followed his doctor's advice and took time to relax in Cannes. An unprecedented six-volume global history published today brings together 56 historians, literary scholars, and social anthropologists to explore 3,000 years of beliefs, customs, myths, remedies, and practical strategies surrounding sleep and dreaming. \"At no point in history have people just 'naturally' gone to sleep and woken with the rising sun,\" says series co-editor Dr. Brigitte Steger from the University of Cambridge. \"Humans have always regulated their sleep in dramatically different ways. These behaviors reflected what their waking lives were like - their society, values and beliefs.\" Several contributors to Bloomsbury's A Cultural History of Sleep and Dreaming also examine the growing public fascination with sleep problems. Today, personal accounts known as 'insomnia memoirs' are gaining attention, while sleep hacks such as the 'Dutch' and 'Military' methods are spreading rapidly online. \"We forget that our ancestors worried about sleep too,\" says series co-editor Dr. Rafał Matuszewski from Leiden University. \"Whether you have unsettling dreams or suffer from insomnia, it's important to remember that billions of people have gone through this before you, all over the world. Learning how people have confronted these challenges over the last 3,000 years offers some reassurance but also some cautionary tales.\" Falling asleep means temporarily surrendering control over our surroundings, leaving us vulnerable to potential threats. Throughout history, people have developed ways to manage the anxiety that accompanies this loss of control. \"We try to create a safe space,\" Brigitte Steger says. \"We try to reassure ourselves that we're still part of the social world when we're asleep. This affects how we arrange our bedrooms but also our routines. If we don't manage to reassure ourselves, we struggle to get to sleep.\" Modern bedtime rituals might involve sending a message to a friend, scrolling through social media, or praying, a practice shared with many earlier generations. However, the researchers have uncovered a remarkable collection of historical sleep remedies, ranging from the peculiar to the potentially fatal. The Roman naturalist Pliny the Elder suggested fastening a cuckoo wrapped in hare's fur to the forehead or using a heron's beak enclosed in donkey hide. For those hoping to avoid sleep altogether, he recommended wearing the dried head of a bat. Among wealthy Europeans in the 16 th century, ambergris became a popular remedy. This costly, waxy material originates in the digestive system of sperm whales. A cloth scented with ambergris and wrapped around the head was marketed as a way to relieve headaches and encourage restful sleep. By the 17 th century, European children were sometimes put to bed wearing protective charms fashioned from coral, topaz, or wolves' teeth. Adults also sought protection from perceived supernatural dangers, sleeping beneath covers decorated with religious embroidery believed to ward off demons. People have relied on wild lettuce, a bitter plant with prickly leaves, to encourage sleep since ancient times. The Anglo-Saxons called it 'Sleepwort'. A popular herbal medicine guide from the 16 th century recommended combining powdered wild lettuce seeds with 'womans milk' and applying the mixture to the temples using a piece of linen. The guide promised 'thou shall slepe well'. Poppies provided a considerably more powerful alternative. Sumerian clay tablets from approximately 3000 BC document the cultivation of poppies for opium production in present-day Iraq. Poppy seeds and extracts have been used as sleep aids ever since. An ancient medicinal preparation known as theriac contained both poppy extract and snake venom. In 11 th -century Europe, Macer Floridus recommended a drink containing black poppy seeds and wine to promote sleep, although he warned against consuming too much 'because it often brings more lethargy and death'. Mandrake, a poisonous member of the nightshade family, was another remedy favored by ancient and medieval medical writers. The 13 th -century Franciscan scholar Bartholomaeus Anglicus acknowledged its dangers, writing 'Mandragora must be warily used, for it slayeth if men take much thereof … therefore the juice thereof with woman's milk laid to the temples maketh to sleep.' Laudanum, a preparation made by dissolving powdered opium in alcohol, emerged in Europe during the 16 th century and became widely used by the 18 th century. In the 1860s, potassium bromide and chloral hydrate were introduced as insomnia treatments, sometimes with tragic consequences. The effort to control sleep also extended to preventing it. At the beginning of World War II, all major combatants experimented with amphetamines to help soldiers remain awake. Their serious drawbacks eventually prompted restrictions, but not before hundreds of millions of pills had been consumed. The new collection examines numerous cultural beliefs surrounding sleep and dreams. Among the most enduring are assumptions that a person's sleeping habits reveal something about their intelligence, morality, or character. Across many societies, dating back to ancient times, the ability to function without much sleep has been admired as evidence of intellectual or moral superiority. Sleeping excessively, meanwhile, has frequently been associated with laziness and poor moral character. \"People have worn sleeplessness as a badge of honor for a very long time,\" Brigitte Steger says. \"Biologically we have to sleep, but this makes us dead to the world. We can't engage with or contribute to society. So societies have always regulated sleep with ideas about diligence, sloth and devotion.\" Steger and several other contributors investigate how societies across Europe and Asia, including Japan, celebrated rulers who sacrificed their own sleep to attend to the needs of their subjects. According to the Roman historian Suetonius, Emperor Vespasian maintained a disciplined sleep routine, waking before dawn to review reports and correspondence. Caligula, in contrast, was 'especially tormented with sleeplessness; for he never rested more than three hours a night … terrified by strange apparitions'. The founder of the Umayyad caliphate in the 7 th century gained a reputation for his ability to go without sleep. Charlemagne reportedly got out of bed four or five times each night. Early Chinese emperors were similarly encouraged by Confucian teachings to \"forget to sleep at night\" while addressing the empire's problems. Closely connected to these beliefs was the notion that wealth and power interfere with restful sleep, while people of modest means sleep more soundly. The idea appears in Ecclesiastes in the Old Testament, which declares: 'The sleep of the laboring man is sweet, whether he eat little or much: But the abundance of the rich will not suffer him to sleep'. During the early modern period, this belief became deeply embedded in European culture. In Shakespeare's Henry IV , the king complains that even his poorest subjects can fall asleep on uncomfortable beds surrounded by buzzing flies, while he remains awake in the luxury of his royal bedroom. His frustration culminates in the famous observation: 'Uneasy lies the head that wears the crown'. As late as the 17 th century, the physician of Charles II maintained that people who performed physical labor benefited from good overall health and 'sweet and pleasant sleep'. By the end of the 19 th century, the association between intellectual activity and insomnia had become so widespread that 'sleeplessness had emerged as the occupational hazard of \"brainworkers\"'. This category included writers, sc",
+   "doi": [],
+   "facts": [
+    "An unprecedented six-volume global history published today brings together 56 historians, literary scholars, and social anthropologists to explore 3,000 years of beliefs, customs, myths, remedies, and practical strategies surrounding sleep and dreaming.",
+    "Learning how people have confronted these challenges over the last 3,000 years offers some reassurance but also some cautionary tales.\" Falling asleep means temporarily surrendering control over our surroundings, leaving us vulnerable to potential threats.",
+    "Among wealthy Europeans in the 16 th century, ambergris became a popular remedy.",
+    "By the 17 th century, European children were sometimes put to bed wearing protective charms fashioned from coral, topaz, or wolves' teeth.",
+    "People have relied on wild lettuce, a bitter plant with prickly leaves, to encourage sleep since ancient times.",
+    "A popular herbal medicine guide from the 16 th century recommended combining powdered wild lettuce seeds with 'womans milk' and applying the mixture to the temples using a piece of linen.",
+    "Sumerian clay tablets from approximately 3000 BC document the cultivation of poppies for opium production in present-day Iraq.",
+    "In 11 th -century Europe, Macer Floridus recommended a drink containing black poppy seeds and wine to promote sleep, although he warned against consuming too much 'because it often brings more lethargy and death'.",
+    "In the 1860s, potassium bromide and chloral hydrate were introduced as insomnia treatments, sometimes with tragic consequences.",
+    "Across many societies, dating back to ancient times, the ability to function without much sleep has been admired as evidence of intellectual or moral superiority."
+   ],
+   "sample": []
+  },
+  {
+   "title": "The next big weight-loss drug is already raising unexpected safety questions",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261209060250.htm",
+   "summary": "Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands of people are already obtaining unapproved versions through the gray market. University of Pennsylvania researchers used AI to analyze nearly 150,000 Reddit posts and comments, uncovering a surprising pattern of reported symptoms that differs from findings in clinical trials.",
+   "date": "2026-12-10",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-11",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261209060250.htm"
+   ],
+   "format": "WEIGH",
+   "catch": [],
+   "score": 8,
+   "why": [
+    "형식 WEIGH",
+    "훅: surpris, unexpected"
+   ],
+   "text": "Retatrutide, a powerful experimental weight-loss drug, has not yet been approved for use, but some people are already getting their hands on it. Online forums suggest that users are purchasing unapproved versions of retatrutide sold as products not intended for human consumption and sharing their experiences online. Researchers at the University of Pennsylvania used artificial intelligence to examine nearly 150,000 Reddit posts and comments from approximately 40,000 users. Their study provides the first systematic investigation of the potential side effects reported by people who say they are taking unapproved versions of the drug. \"Our goal is to identify hypotheses in online conversations that we could test. AI helps us find recurring patterns in people's self-reports, including experiences that may be missed by conventional drug-safety monitoring,\" says Sharath Chandra Guntuku, Research Associate Professor in Computer and Information Science (CIS), Director of Penn's Computational Social Listening Lab and senior author of the study, published in JAMA Network Open . One finding was particularly surprising. Among Reddit users who reported symptoms that researchers could classify, increased appetite was the most common complaint. That contrasts with findings from retatrutide's Phase 2 clinical trials, in which digestive problems were the most frequently reported side effects. However, the researchers stress that these results must be interpreted carefully. The differences do not demonstrate that retatrutide causes the reported symptoms, nor do they establish that the experiences of Reddit users are comparable to those of clinical trial participants. Instead, they illustrate how AI can detect patterns in online discussions that deserve closer scientific examination. \"We can't say that retatrutide is causing these symptoms, or even that Reddit users are actually taking genuine retatrutide, since the drug is not legally available, and gray market formulations vary,\" says Lyle Ungar, Professor in CIS and a co-author of the study. Rather than viewing the findings as evidence of previously unknown side effects, the team hopes other public health researchers will use them to guide future investigations. \"This is the first glimpse into the experiences of a population that is otherwise outside conventional drug safety monitoring because they are taking unapproved versions of a drug that has yet to finish clinical trials,\" says Neil Sehgal, the study's first author and a doctoral student in CIS. The investigation follows earlier research by the same University of Pennsylvania team. In that study, researchers used large language models (LLMs) to examine more than 400,000 Reddit posts discussing semaglutide and tirzepatide. Their analysis identified potential side effects, including menstrual irregularities, that may not have been fully documented in clinical trials or regulatory materials. \"We wanted to apply the same methodology to gray-market retatrutide,\" says Sehgal. Retatrutide differs from existing weight-loss medications in how it interacts with the body's hormone signaling systems. Semaglutide, the active ingredient in Ozempic and Wegovy, activates one hormone receptor involved in appetite and blood sugar regulation. Tirzepatide, sold under the brand names Mounjaro and Zepbound, activates two. Retatrutide targets three hormone receptors, prompting researchers to explore whether people taking it might report a different range of symptoms. Using AI, the team examined nearly 150,000 Reddit posts and comments and identified approximately 14,000 users who said they had personally taken an unapproved form of retatrutide. The researchers then used AI to identify symptoms that users associated with the drug and translate their everyday descriptions into standardized medical terminology. This process narrowed the group to 7,823 users who described at least one identifiable symptom beyond expected effects such as weight loss or reduced appetite. \"A researcher might be able to examine a few thousand Reddit posts by hand, but looking at nearly 150,000 would be an enormous undertaking,\" says Sehgal. \"AI makes it possible to analyze these conversations at scale, identifying patterns in what people are sharing that would otherwise be difficult to recognize.\" Retatrutide Users Report Increased Appetite and Sleep Problems In retatrutide's Phase 2 clinical trials (the drug is currently in Phase 3 trials, the final step before FDA approval), nausea and other digestive problems were the most frequently reported side effects. Completing Phase 3 trials, however, does not guarantee regulatory approval. The experiences described on Reddit painted a different picture. People claiming to take unapproved forms of retatrutide more frequently reported other symptoms, with increased appetite emerging as the most common. Given the substantial weight loss demonstrated in earlier clinical trials, reports of increased hunger were especially unexpected. The researchers also found notable differences when they compared the results with their previous analysis of semaglutide and tirzepatide. Online discussions about gray-market retatrutide contained proportionally more reports of appetite changes, sleep disturbances, elevated heart rate, and muscle-related changes. Meanwhile, nausea and other digestive symptoms accounted for a smaller proportion of reports. \"Retatrutide works differently from existing GLP-1 drugs, so it's possible that its effects on the body are different, too,\" says Jena Shaw Tronieri, Senior Research Investigator at Penn's Center for Weight and Eating Disorders and a co-author of the study. \"But the people discussing it on Reddit also may be different,\" she notes. \"Users willing to obtain an unapproved medication on the gray market likely differ from other clinical populations. Some may be taking multiple experimental peptides, and we can't verify exactly what they're taking. We need more research to understand what, if anything, these differences in self-reported symptoms mean.\" The team hopes that analyzing social media conversations with AI could become a valuable tool for identifying emerging drug safety concerns. By recognizing recurring complaints early, researchers could provide clinicians and public health experts with clues about which symptoms warrant more rigorous investigation. The team's earlier work on GLP-1 medications offers an example of how this approach could complement conventional drug safety monitoring. After the Penn researchers uncovered reports of menstrual irregularities in online discussions about semaglutide and tirzepatide, a separate research team investigated whether similar patterns appeared in the FDA's adverse-event database. That follow-up study, published in Obstetrics & Gynecology , found that certain menstrual changes were reported disproportionately, lending further support to the need for additional research. The findings do not establish that the medications caused those changes, but they demonstrate how observations from online communities can generate research questions that scientists can investigate using independent sources of medical data. \"That's what we hope will happen with this study,\" says Sehgal. \"Other researchers can take what we find on Reddit and look for the same patterns in other datasets, using entirely different methods. Whether those signals hold up or not, the goal is to build a better understanding of what people are actually experiencing.\" The research was carried out at the University of Pennsylvania's School of Engineering and Applied Science and Perelman School of Medicine . Benjamin Rader of Boston Children's Hospital was also a co-author. Partial funding for the project came from the University of Pennsylvania's Penn Medical Communication Research Institute . Tronieri disclosed receiving an investigator-initiated grant from Novo Nordisk on behalf of the University of Pennsylvania, as well as consult",
+   "doi": [
+    "10.1001/jamanetworkopen.2026.38929",
+    "10.1097/AOG.0000000000006367"
+   ],
+   "journal_ref": "Journal References : Neil K. R. Sehgal, Jena Shaw Tronieri, Benjamin Rader, Lyle Ungar, Sharath Chandra Guntuku. Self-Reported Adverse Effects Among Social Media Users Taking Nonapproved Retatrutide . JAMA Network Open , 2026; 9 (10): e2638929 DOI: 10.1001/jamanetworkopen.2026.38929 Connor Frey, Mahyar Etminan. Association of Glucagon-Like Peptide-1 Receptor Agonists With Menstrual Events in Repro",
+   "facts": [
+    "Researchers at the University of Pennsylvania used artificial intelligence to examine nearly 150,000 Reddit posts and comments from approximately 40,000 users.",
+    "That contrasts with findings from retatrutide's Phase 2 clinical trials, in which digestive problems were the most frequently reported side effects.",
+    "In that study, researchers used large language models (LLMs) to examine more than 400,000 Reddit posts discussing semaglutide and tirzepatide.",
+    "Using AI, the team examined nearly 150,000 Reddit posts and comments and identified approximately 14,000 users who said they had personally taken an unapproved form of retatrutide.",
+    "This process narrowed the group to 7,823 users who described at least one identifiable symptom beyond expected effects such as weight loss or reduced appetite.",
+    "\"A researcher might be able to examine a few thousand Reddit posts by hand, but looking at nearly 150,000 would be an enormous undertaking,\" says Sehgal.",
+    "Completing Phase 3 trials, however, does not guarantee regulatory approval.",
+    "\"Retatrutide works differently from existing GLP-1 drugs, so it's possible that its effects on the body are different, too,\" says Jena Shaw Tronieri, Senior Research Investigator at Penn's Center for Weight and Eating Disorders and a co-author of the study.",
+    "The team's earlier work on GLP-1 medications offers an example of how this approach could complement conventional drug safety monitoring.",
+    "New Research Rewrites the 2-Billion-Year History of One of Earth’s Richest Rare Earth Deposits Humanity Is Transforming Life on Earth Faster Than Anything Since the Dinosaur-Killing Asteroid The Secret to Exercise’s Brain Benefits May Be Hiding in the Vagus Nerve The Hidden Cost of Losing Weight Too Quickly, According to Scientists"
+   ],
+   "sample": []
+  },
+  {
    "title": "People who live to 100 share a surprising gut bacteria trait",
    "link": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm",
    "key": "https://sciencedaily.com/releases/2026/12/261202080902.htm",
@@ -499,6 +579,25 @@
    "date": "2026-12-09",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-12-10",
+   "text": "Teenagers who eat large amounts of salty snacks may be more likely to develop inflammatory bowel disease (IBD), which includes Crohn's disease, ulcerative colitis, or a combination of the two, in early adulthood, according to a large, long-term study published online in the journal Gut . Conversely, eating plenty of fruit and fish during childhood was associated with a lower risk of disease, particularly Crohn's disease. Inflammatory bowel disease is becoming increasingly common worldwide, a trend that has coincided with the growing adoption of Western lifestyles and dietary habits, the researchers point out. Earlier studies have suggested that diets high in sugar and low in fruits and vegetables during the first years of life may alter the composition of gut bacteria and influence immune system development, potentially leaving individuals more susceptible to IBD. However, much less is known about how eating habits during later childhood and adolescence might contribute to this risk. To investigate, the researchers combined data from three large prospective population-based birth cohort studies: the Norwegian Mother, Father and Child Cohort Study (MoBa ); the Danish National Birth Cohort (DNBC); and All Babies in Southeast Sweden (ABIS). The researchers followed participants (111,999) beginning either during pregnancy (Norway and Denmark;1999-2008 and 1996-2002) or at birth (Sweden 1997-9). Dietary information was collected using detailed food frequency questionnaires administered twice between the ages of 7 and 15. Participants in Norway completed questionnaires at ages 7 and 13 to 15, those in Denmark at ages 7 and 14, and those in Sweden at ages 8 and 11. The questionnaires assessed consumption of fruits, vegetables, dairy products, meat, fish, sugary drinks, and snacks. Questions specifically addressing salty snacks, including potato chips, corn chips, and popcorn, were included only in the assessments conducted during the teenage years. The researchers used national patient registries to identify diagnoses of IBD, including Crohn's disease and ulcerative colitis, through 2024. Over average follow-up periods ranging from 12 to 17 years, they documented 653 cases of IBD. The combined data from all three groups revealed several notable relationships between food consumption and the likelihood of developing IBD. These associations emerged after the researchers accounted for potentially influential demographic and socioeconomic characteristics, factors surrounding birth, and early-life exposures, including a parental history of IBD and maternal smoking. Compared with children who ate relatively little fruit, those with high fruit consumption had a 34% lower risk of Crohn's disease. Unexpectedly, however, they also had a 54% higher risk of ulcerative colitis. The association between fruit consumption and Crohn's disease was even more pronounced during adolescence. Teenagers who ate large amounts of fruit had a 64% lower risk of developing Crohn's disease, with no significant association between fruit intake and ulcerative colitis risk. Eating more fish during childhood was also associated with a potential health benefit. Children with high fish consumption had a 35% lower risk of Crohn's disease than those who ate relatively little fish. However, researchers did not find a similar association with fish consumption during adolescence. Salty Snacks Linked to Higher Inflammatory Bowel Disease Risk A different pattern emerged among teenagers who consumed large quantities of salty snacks. Compared with those who ate fewer of these foods, teenagers with high consumption had a 32% higher risk of developing any form of IBD. Their risk of ulcerative colitis was 51% higher. The researchers found no statistically significant relationships between IBD risk and consumption of the other food groups examined. Additional analyses produced largely consistent results, even after accounting for factors that could influence the development of gut bacteria early in life, such as antibiotic exposure during infancy and the duration of breastfeeding. Because the research was observational, it cannot establish whether particular foods directly increase or decrease the risk of developing IBD. The researchers also acknowledge that they could not account for several potentially important factors, including physical activity and antibiotic use beyond early childhood. Furthermore, the study examined individual food categories rather than overall dietary patterns. As a result, it remains unclear whether the associations reflect the independent influence of particular foods or the broader eating habits and lifestyle choices of people who consume them. Nevertheless, the researchers note that their results are consistent with findings from studies involving adults and that several biological mechanisms could potentially explain the observed relationships. For example, \"Fruits are thought to exert favorable effects on the gut microbiome by promoting microbial diversity and increasing the production of short-chain fatty acids, which have been proposed to have anti-inflammatory effects,\" they explain. \"The inverse association between higher fruit intake and [Crohn's disease] risk may therefore be partly explained by its high dietary fiber content,\" they add. People with Crohn's disease appear to be more susceptible to disruptions in the balance of gut microorganisms than those with ulcerative colitis. Dietary fiber could be particularly relevant in this context because it is known to encourage greater microbial diversity in the digestive system. However, different forms of dietary fiber may have different effects. The researchers emphasize that additional studies are needed to establish which types offer the greatest potential benefits. The relationship between childhood fish consumption and lower Crohn's disease risk may be connected to the healthy fats found in certain fish. Discussing this potentially protective association, the researchers explain that \"polyunsaturated fatty acids play a central role in regulating inflammatory pathways, and the long-chain omega-3 fatty acids abundant in fatty fish may therefore contribute to [this],\" they write. Although further investigation is needed, the findings raise the possibility that establishing healthier eating habits during childhood and adolescence could help reduce the likelihood of developing inflammatory bowel disease later in life. They conclude: \"If our findings are confirmed in other cohorts and by other study designs, promoting healthy dietary habits could be a potential strategy for IBD prevention.\" Materials provided by BMJ Group . Note: Content may be edited for style and length. Rare 4.1-Billion-Year-Old Meteorite Reveals a Surprisingly Earth-Like Mars Unexpected Fish Are Appearing in the Arctic and Scientists Are Worried About Narwhals Just Four Days of High-Fat Eating Can Send the Immune System Into Overdrive The Parts of Fruits and Vegetables You Throw Away Could Improve Your Health and Help Save the Planet",
+   "facts": [
+    "The researchers followed participants (111,999) beginning either during pregnancy (Norway and Denmark;1999-2008 and 1996-2002) or at birth (Sweden 1997-9).",
+    "Dietary information was collected using detailed food frequency questionnaires administered twice between the ages of 7 and 15.",
+    "Participants in Norway completed questionnaires at ages 7 and 13 to 15, those in Denmark at ages 7 and 14, and those in Sweden at ages 8 and 11.",
+    "The researchers used national patient registries to identify diagnoses of IBD, including Crohn's disease and ulcerative colitis, through 2024.",
+    "Over average follow-up periods ranging from 12 to 17 years, they documented 653 cases of IBD.",
+    "Compared with children who ate relatively little fruit, those with high fruit consumption had a 34% lower risk of Crohn's disease.",
+    "Unexpectedly, however, they also had a 54% higher risk of ulcerative colitis.",
+    "Teenagers who ate large amounts of fruit had a 64% lower risk of developing Crohn's disease, with no significant association between fruit intake and ulcerative colitis risk.",
+    "Children with high fish consumption had a 35% lower risk of Crohn's disease than those who ate relatively little fish.",
+    "Compared with those who ate fewer of these foods, teenagers with high consumption had a 32% higher risk of developing any form of IBD."
+   ],
+   "doi": [
+    "10.1136/gutjnl-2026-339600"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Annie Guo, Ida Sigvardsson, Sabine Jansson, Henrik Imberg, Anne Lise Brantsæter, Vibeke Wewer, Johnny Ludvigsson, Mikkel Malham, Ketil Størdal, Karl Mårild. Food group intake during childhood and adolescence and risk of IBD: a pooled study of three Scandinavian birth cohorts . Gut , 2026; gutjnl-2026-339600 DOI: 10.1136/gutjnl-2026-339600",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -514,25 +613,7 @@
    "why": [
     "형식 SCALE",
     "생활소재: diet, teen, fish"
-   ],
-   "text": "Teenagers who eat large amounts of salty snacks may be more likely to develop inflammatory bowel disease (IBD), which includes Crohn's disease, ulcerative colitis, or a combination of the two, in early adulthood, according to a large, long-term study published online in the journal Gut . Conversely, eating plenty of fruit and fish during childhood was associated with a lower risk of disease, particularly Crohn's disease. Inflammatory bowel disease is becoming increasingly common worldwide, a trend that has coincided with the growing adoption of Western lifestyles and dietary habits, the researchers point out. Earlier studies have suggested that diets high in sugar and low in fruits and vegetables during the first years of life may alter the composition of gut bacteria and influence immune system development, potentially leaving individuals more susceptible to IBD. However, much less is known about how eating habits during later childhood and adolescence might contribute to this risk. To investigate, the researchers combined data from three large prospective population-based birth cohort studies: the Norwegian Mother, Father and Child Cohort Study (MoBa ); the Danish National Birth Cohort (DNBC); and All Babies in Southeast Sweden (ABIS). The researchers followed participants (111,999) beginning either during pregnancy (Norway and Denmark;1999-2008 and 1996-2002) or at birth (Sweden 1997-9). Dietary information was collected using detailed food frequency questionnaires administered twice between the ages of 7 and 15. Participants in Norway completed questionnaires at ages 7 and 13 to 15, those in Denmark at ages 7 and 14, and those in Sweden at ages 8 and 11. The questionnaires assessed consumption of fruits, vegetables, dairy products, meat, fish, sugary drinks, and snacks. Questions specifically addressing salty snacks, including potato chips, corn chips, and popcorn, were included only in the assessments conducted during the teenage years. The researchers used national patient registries to identify diagnoses of IBD, including Crohn's disease and ulcerative colitis, through 2024. Over average follow-up periods ranging from 12 to 17 years, they documented 653 cases of IBD. The combined data from all three groups revealed several notable relationships between food consumption and the likelihood of developing IBD. These associations emerged after the researchers accounted for potentially influential demographic and socioeconomic characteristics, factors surrounding birth, and early-life exposures, including a parental history of IBD and maternal smoking. Compared with children who ate relatively little fruit, those with high fruit consumption had a 34% lower risk of Crohn's disease. Unexpectedly, however, they also had a 54% higher risk of ulcerative colitis. The association between fruit consumption and Crohn's disease was even more pronounced during adolescence. Teenagers who ate large amounts of fruit had a 64% lower risk of developing Crohn's disease, with no significant association between fruit intake and ulcerative colitis risk. Eating more fish during childhood was also associated with a potential health benefit. Children with high fish consumption had a 35% lower risk of Crohn's disease than those who ate relatively little fish. However, researchers did not find a similar association with fish consumption during adolescence. Salty Snacks Linked to Higher Inflammatory Bowel Disease Risk A different pattern emerged among teenagers who consumed large quantities of salty snacks. Compared with those who ate fewer of these foods, teenagers with high consumption had a 32% higher risk of developing any form of IBD. Their risk of ulcerative colitis was 51% higher. The researchers found no statistically significant relationships between IBD risk and consumption of the other food groups examined. Additional analyses produced largely consistent results, even after accounting for factors that could influence the development of gut bacteria early in life, such as antibiotic exposure during infancy and the duration of breastfeeding. Because the research was observational, it cannot establish whether particular foods directly increase or decrease the risk of developing IBD. The researchers also acknowledge that they could not account for several potentially important factors, including physical activity and antibiotic use beyond early childhood. Furthermore, the study examined individual food categories rather than overall dietary patterns. As a result, it remains unclear whether the associations reflect the independent influence of particular foods or the broader eating habits and lifestyle choices of people who consume them. Nevertheless, the researchers note that their results are consistent with findings from studies involving adults and that several biological mechanisms could potentially explain the observed relationships. For example, \"Fruits are thought to exert favorable effects on the gut microbiome by promoting microbial diversity and increasing the production of short-chain fatty acids, which have been proposed to have anti-inflammatory effects,\" they explain. \"The inverse association between higher fruit intake and [Crohn's disease] risk may therefore be partly explained by its high dietary fiber content,\" they add. People with Crohn's disease appear to be more susceptible to disruptions in the balance of gut microorganisms than those with ulcerative colitis. Dietary fiber could be particularly relevant in this context because it is known to encourage greater microbial diversity in the digestive system. However, different forms of dietary fiber may have different effects. The researchers emphasize that additional studies are needed to establish which types offer the greatest potential benefits. The relationship between childhood fish consumption and lower Crohn's disease risk may be connected to the healthy fats found in certain fish. Discussing this potentially protective association, the researchers explain that \"polyunsaturated fatty acids play a central role in regulating inflammatory pathways, and the long-chain omega-3 fatty acids abundant in fatty fish may therefore contribute to [this],\" they write. Although further investigation is needed, the findings raise the possibility that establishing healthier eating habits during childhood and adolescence could help reduce the likelihood of developing inflammatory bowel disease later in life. They conclude: \"If our findings are confirmed in other cohorts and by other study designs, promoting healthy dietary habits could be a potential strategy for IBD prevention.\" Materials provided by BMJ Group . Note: Content may be edited for style and length. Rare 4.1-Billion-Year-Old Meteorite Reveals a Surprisingly Earth-Like Mars Unexpected Fish Are Appearing in the Arctic and Scientists Are Worried About Narwhals Just Four Days of High-Fat Eating Can Send the Immune System Into Overdrive The Parts of Fruits and Vegetables You Throw Away Could Improve Your Health and Help Save the Planet",
-   "doi": [
-    "10.1136/gutjnl-2026-339600"
-   ],
-   "journal_ref": "Journal Reference : Annie Guo, Ida Sigvardsson, Sabine Jansson, Henrik Imberg, Anne Lise Brantsæter, Vibeke Wewer, Johnny Ludvigsson, Mikkel Malham, Ketil Størdal, Karl Mårild. Food group intake during childhood and adolescence and risk of IBD: a pooled study of three Scandinavian birth cohorts . Gut , 2026; gutjnl-2026-339600 DOI: 10.1136/gutjnl-2026-339600",
-   "facts": [
-    "The researchers followed participants (111,999) beginning either during pregnancy (Norway and Denmark;1999-2008 and 1996-2002) or at birth (Sweden 1997-9).",
-    "Dietary information was collected using detailed food frequency questionnaires administered twice between the ages of 7 and 15.",
-    "Participants in Norway completed questionnaires at ages 7 and 13 to 15, those in Denmark at ages 7 and 14, and those in Sweden at ages 8 and 11.",
-    "The researchers used national patient registries to identify diagnoses of IBD, including Crohn's disease and ulcerative colitis, through 2024.",
-    "Over average follow-up periods ranging from 12 to 17 years, they documented 653 cases of IBD.",
-    "Compared with children who ate relatively little fruit, those with high fruit consumption had a 34% lower risk of Crohn's disease.",
-    "Unexpectedly, however, they also had a 54% higher risk of ulcerative colitis.",
-    "Teenagers who ate large amounts of fruit had a 64% lower risk of developing Crohn's disease, with no significant association between fruit intake and ulcerative colitis risk.",
-    "Children with high fish consumption had a 35% lower risk of Crohn's disease than those who ate relatively little fish.",
-    "Compared with those who ate fewer of these foods, teenagers with high consumption had a 32% higher risk of developing any form of IBD."
-   ],
-   "sample": []
+   ]
   },
   {
    "title": "Nationwide deer study could aid conservation, wildlife crime investigations and disease research",
@@ -542,6 +623,8 @@
    "date": "2026-12-10",
    "source": "Phys.org",
    "first_seen": "2026-12-10",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-nationwide-deer-aid-wildlife-crime.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -557,8 +640,7 @@
     "형식 PRESS",
     "훅: unexpected",
     "생활소재: fish"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-nationwide-deer-aid-wildlife-crime.html"
+   ]
   },
   {
    "title": "Lipid tail shape determines how fats affect cellular stress",
@@ -568,6 +650,8 @@
    "date": "2026-12-10",
    "source": "Phys.org",
    "first_seen": "2026-12-10",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-lipid-tail-fats-affect-cellular.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -582,8 +666,57 @@
    "why": [
     "형식 SCALE",
     "생활소재: diet, stress, fish"
+   ]
+  },
+  {
+   "title": "Childhood obesity threatens the long‑term health of younger generations—and it's on the rise around the world",
+   "link": "https://medicalxpress.com/news/2026-12-childhood-obesity-threatens-longterm-health.html",
+   "key": "https://medicalxpress.com/news/2026-12-childhood-obesity-threatens-longterm-health.html",
+   "summary": "In the U.S., more than 21% of children and adolescents ages 2 through 19 have obesity—that is, excessive fat accumulation that presents a risk to a person's health.",
+   "date": "2026-12-10",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-11",
+   "sources": [
+    "MedicalXpress",
+    "The Conversation"
    ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-lipid-tail-fats-affect-cellular.html"
+   "links": [
+    "https://medicalxpress.com/news/2026-12-childhood-obesity-threatens-longterm-health.html",
+    "https://theconversation.com/childhood-obesity-threatens-the-long-term-health-of-younger-generations-and-its-on-the-rise-around-the-world-295231"
+   ],
+   "format": "WEIGH",
+   "catch": [],
+   "score": 7,
+   "why": [
+    "형식 WEIGH",
+    "생활소재: children",
+    "2곳 보도"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-childhood-obesity-threatens-longterm-health."
+  },
+  {
+   "title": "Drug works against brain tumors in HER2-low patients",
+   "link": "https://medicalxpress.com/news/2026-12-drug-brain-tumors-her2-patients.html",
+   "key": "https://medicalxpress.com/news/2026-12-drug-brain-tumors-her2-patients.html",
+   "summary": "Although so-called HER2-low breast cancer accounts for around half of all breast cancer cases, there has been little research to date into drug treatment options for brain metastases in this group. An international research team led by MedUni Vienna has now demonstrated for the first time that the drug trastuzumab deruxtecan can shrink cancerous lesions in the brain even in this tumor group. The results, recently published in the prestigious Journal of Clinical Oncology, represent a significant contribution to the development of personalized treatment strategies.",
+   "date": "2026-12-11",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-11",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-drug-brain-tumors-her2-patients.html"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 7,
+   "why": [
+    "형식 CUT",
+    "훅: first time",
+    "생활소재: brain"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-drug-brain-tumors-her2-patients.html"
   },
   {
    "title": "This popular fermented food could help flush nanoplastics from your body",
@@ -669,85 +802,6 @@
    "why": [
     "형식 PRESS",
     "훅: secret"
-   ]
-  },
-  {
-   "title": "Ultra-processed foods may change your brain in just two weeks",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261128193123.htm",
-   "key": "https://sciencedaily.com/releases/2026/11/261128193123.htm",
-   "summary": "Just two weeks of eating ultraprocessed foods may alter how young adults’ brains respond to rewarding foods. Researchers found changes in a brain region involved in reward and self-control among participants aged 18 to 21, who also ate more even when they weren't hungry. These effects were not observed in slightly older adults, despite the brain continuing to mature well into the 20s.",
-   "date": "2026-12-02",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-03",
-   "text": "Eating a diet rich in ultra-processed foods for just two weeks may change how the developing brain responds to food, according to new research from Virginia Tech. The findings suggest that younger adults may be especially sensitive to foods produced through industrial processing or made with ingredients rarely found in home kitchens. Researchers discovered that adults ages 18 to 21 responded differently to an ultra-processed milkshake after following a diet high in ultra-processed foods. Surprisingly, no significant changes were detected in adults ages 22 to 25. The findings, published in the journal Obesity , build on earlier results from the same experiment. That research revealed that younger participants consumed more calories after eating an ultra-processed diet, even when they were already full. \"Among the younger participants, consuming a diet high in ultra-processed foods for just two weeks was associated with decreased brain response to a rewarding food -- a milkshake -- in the orbitofrontal cortex,\" said Emma Leslie, the study's first author. The orbitofrontal cortex helps the brain evaluate rewards, assign value to food, and make decisions. It is also among the last brain regions to reach full maturity, typically doing so in the mid- to late 20s. Leslie carried out the research as a Virginia Tech graduate student under neuroscientist Alex DiFeliceantonio at the university's Fralin Biomedical Research Institute at VTC. When younger participants followed a diet completely free of ultra-processed foods, activity in this brain region increased in response to the milkshake. Participants in the older age group experienced no significant changes following either diet. The research team enrolled 22 adults between the ages of 18 and 25, including seven participants who were 21 or younger. Each participant followed two different diets for two weeks apiece in a randomly assigned order, with a four-week break between the dietary periods. Ultra-processed foods accounted for 81 percent of the calories in one diet, while the other contained no ultra-processed foods at all. Importantly, the researchers carefully matched the nutritional composition of both diets. Carbohydrates supplied 50 percent of the calories, fat provided 35 percent, and protein accounted for the remaining 15 percent. Both diets also contained equivalent amounts of fiber, added sugars, saturated fat, and sodium, along with comparable energy density and overall nutritional quality. Calorie intake was tailored to each participant to maintain a stable body weight. The experiment was a collaborative effort between DiFeliceantonio, an associate professor at the Fralin Biomedical Research Institute, and Brenda Davy, a professor in Virginia Tech's Department of Human Nutrition, Foods, and Exercise. DiFeliceantonio, who serves as interim co-director of the institute's Center for Health Behaviors Research, studies the biological mechanisms that influence food choices. Davy is a registered dietitian whose research focuses on how nutrition and physical activity can help prevent and treat obesity, type 2 diabetes, and related health conditions. Using data from the same feeding experiment, the researchers investigated two separate questions: whether ultra-processed foods influenced how much participants ate and whether they altered the brain's response to food. Their earlier study found that adults ages 18 to 21 consumed more calories following the ultra-processed diet, even in the absence of hunger. Researchers did not observe the same behavior among adults ages 22 to 25. To investigate potential changes in brain function, the team performed functional MRI scans before and after each two-week dietary intervention. While participants were inside the scanner, a pump supplied either a highly processed milkshake or a tasteless liquid through a device resembling a drinking straw. The scientists initially expected that a diet rich in ultra-processed foods would change brain responses across the entire group. Instead, the significant effects emerged among the youngest participants. \"This was especially interesting given our previous findings showing that younger participants also consumed more calories at a buffet-style meal after the ultra-processed diet,\" Leslie said. \"Together, these findings raise interesting questions about whether certain developmental periods may be particularly sensitive to ultra-processed food exposure.\" Ultra-processed foods account for more than half of the diets of young adults in the United States. Their consumption has been linked to metabolic syndrome, poorer cardiovascular health, and several other health problems. Mounting concerns about these associations have prompted scientists to investigate what makes these foods potentially harmful. Federal officials are also working to establish a definition of ultra-processed foods. Over the past year, congressional hearings have explored issues surrounding food ingredients, labeling, and regulatory oversight. Adolescence and early adulthood represent particularly important stages of brain development. Neural regions responsible for evaluating rewards and making decisions are still maturing during these years, just as young people begin taking greater control over their own food choices. \"This study is important because you have this change in an area of the brain known to govern self-control and potentially put a stop to eating,\" DiFeliceantonio said. \"This is giving us insight into how ultra-processed foods are affecting the bodies and brains of younger people, who might be especially vulnerable to their effects. And that's important to know for things like dietary guidelines, doctor recommendations, and policy decisions.\" DiFeliceantonio and Davy hope to investigate more closely how ultra-processed foods influence brain function and eating behavior. However, the current study has several limitations. It involved a relatively small number of participants, and the findings concerning differences between age groups were exploratory. The researchers also found no association between changes in brain responses and changes in how much food participants consumed. \"The orbitofrontal cortex is still undergoing development in all of our participants, but the younger you are, the more rapid the development,\" DiFeliceantonio said. \"It's also an area of the brain that has been shown to be active in people who are dieting or who are trying to reduce their craving for high-calorie foods.\" Additional experiments could help scientists determine which characteristics of ultra-processed foods might explain the observed changes. \"The diets were matched on macronutrients, energy density, and micronutrients, so it's something other than nutrition that is leading to changes in the brain and behavior,\" DiFeliceantonio said. \"Could it be additives? Chemicals produced during the processing itself? It's an open question.\" Could Ultra-processed Foods Have an Even Greater Impact on Teenagers? The researchers plan to expand their investigations to include younger age groups. They want to determine whether people under 18 experience stronger effects and whether the brain becomes particularly sensitive to dietary changes during certain stages of development. \"In the U.S., adolescents have the poorest overall dietary quality and consume more ultra-processed foods than any other age group,\" Davy said. \"Dietary habits are established early in life and typically persist into adulthood. We hope to continue to study how highly processed foods affect young people's eating habits and health, which ultimately could impact dietary guidelines for this age group.\" Another important question is whether the observed changes in brain activity and eating habits disappear once people resume their usual diets or continue long after the dietary intervention ends. \"The intervention lasted only two weeks, so we don't know whether these changes persist over time or translate in",
-   "facts": [
-    "Researchers discovered that adults ages 18 to 21 responded differently to an ultra-processed milkshake after following a diet high in ultra-processed foods.",
-    "Surprisingly, no significant changes were detected in adults ages 22 to 25.",
-    "It is also among the last brain regions to reach full maturity, typically doing so in the mid- to late 20s.",
-    "The research team enrolled 22 adults between the ages of 18 and 25, including seven participants who were 21 or younger.",
-    "Ultra-processed foods accounted for 81 percent of the calories in one diet, while the other contained no ultra-processed foods at all.",
-    "Carbohydrates supplied 50 percent of the calories, fat provided 35 percent, and protein accounted for the remaining 15 percent.",
-    "Davy is a registered dietitian whose research focuses on how nutrition and physical activity can help prevent and treat obesity, type 2 diabetes, and related health conditions.",
-    "Their earlier study found that adults ages 18 to 21 consumed more calories following the ultra-processed diet, even in the absence of hunger.",
-    "Researchers did not observe the same behavior among adults ages 22 to 25.",
-    "\"Together, these findings raise interesting questions about whether certain developmental periods may be particularly sensitive to ultra-processed food exposure.\" Ultra-processed foods account for more than half of the diets of young adults in the United States."
-   ],
-   "doi": [
-    "10.1002/oby.70341"
-   ],
-   "sample": [
-    "22 adults"
-   ],
-   "journal_ref": "Journal Reference : Emma H. Leslie, Maria L. M. Rego, Monica Ahrens, Wenjing Yu, Mary Elizabeth Baugh, Anastasia Groccia, Rhianna M. Sullivan, Han Lee, Ryann Kolb, Delbert L. Herald, Collin Gregg, Valisa E. Hedrick, Kevin P. Davy, Benjamin Katz, Brenda M. Davy, Alexandra G. DiFeliceantonio. Effects of Controlled Diets High in and Free of Ultraprocessed Food on the Brain of Emerging Adults . Obesit",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261128193123.htm"
-   ],
-   "format": "SCALE",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 SCALE",
-    "생활소재: brain"
-   ]
-  },
-  {
-   "title": "Scientists discover a hidden backup power system inside the heart",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261201005907.htm",
-   "summary": "Researchers have discovered a hidden energy backup system that helps protect the heart from failure during periods of stress. The heart can simultaneously burn glucose and lactate, an unusual ability that keeps its energy supply flowing when it needs it most. A key molecule called MCT1 makes this possible by allowing lactate to fuel the heart’s cellular powerhouses.",
-   "date": "2026-12-05",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-06",
-   "text": "Researchers at University of Utah Health have discovered a hidden backup energy system that helps the heart continue beating under stressful conditions. The findings reveal how the heart makes use of an often overlooked fuel source and could pave the way for new treatments that help damaged heart muscle recover. As the hardest-working muscle in the body, the heart must maintain a continuous supply of energy regardless of the body's available fuel reserves. This intricate energy delivery system can become compromised in common but serious cardiovascular conditions such as heart failure. Researchers have long known that the heart possesses an unusual metabolic ability that helps it meet its relentless energy demands. It can use two carbohydrate fuels, glucose and lactate, simultaneously. In most human tissues, increasing the use of one of these fuels limits the ability to use the other. Heart muscle, however, operates differently. The researchers have now identified a distinctive feature of heart cells that explains how they accomplish this metabolic feat. Heart muscle can break down glucose in the cytosol (the main body of the cell) while using lactate to generate energy inside the mitochondria (the powerhouse of the cell). By carrying out these processes in separate cellular compartments, the heart can draw energy from both fuels at the same time. Although this ability is largely unnecessary under normal daily conditions, it becomes critical for protecting the heart from failure during periods of stress. \"This appears to be a critical backup system for heart function,\" says Gregory Ducker, PhD, assistant professor of biochemistry at University of Utah Health and senior author on a paper describing the results. \"In an emergency, we would really, really rely on this.\" At the center of this unusual energy system is a molecule known as MCT1. The researchers discovered that MCT1 transports lactate into the mitochondria, allowing the heart to process glucose and lactate in different parts of its cells. When genetic mutations interfere with MCT1, lactate can no longer enter the mitochondria effectively. This disruption throws the heart's energy metabolism out of balance and leads to heart failure under stressful conditions. The findings reveal a previously unrecognized requirement for lactate metabolism in supporting injured heart muscle. They also identify potential new therapeutic targets that could help restore energy production in failing hearts. \"Our findings help point to new areas in which we could target the heart muscle to benefit and repair itself by allowing it to use lactate better,\" Ducker says. \"That's the long-term goal: to help the heart muscle heal.\" Although lactate was historically regarded as little more than a metabolic waste product, scientists now recognize it as an important source of energy. The discovery of this previously unrecognized pathway for using lactate in heart muscle raises the possibility of developing treatments that improve the heart's access to this valuable fuel. Enhancing the heart's ability to generate energy from lactate could eventually offer new ways to support recovery from serious cardiovascular conditions, including heart failure and heart attacks. \"Rather than simply releasing lactate into the bloodstream as a waste product, we may be able to enhance the heart's ability to use it as a valuable source of energy,\" says Stavros Drakos, MD, PhD, professor of medicine at University of Utah Health and co-senior author of the study. \"By optimizing this process, we could potentially improve heart muscle function in patients suffering from heart failure or heart attacks.\" The study was published in Nature under the title \"MCT1-dependent mitochondrial lactate import sustains cardiac metabolism.\" This work was funded by the National Institutes of Health, including the National Heart, Lung, and Blood Institute (T32HL007576, R01HL135121, 1R01HL166513, K99HL168312, R01HL141353, R01HL165797), the National Institute of Diabetes and Digestive and Kidney Diseases (5T32DK091317), the National Cancer Institute (P30CA042014), and the National Institute of General Medical Sciences (3R35GM131854-04); the U.S. Department of Veterans Affairs (I01 CX002291 and I01BX006306-01), the American Heart Association (16SFRN29020000, 834544, 1019351), and the Burroughs Wellcome Fund. The content is solely the responsibility of the authors and does not necessarily represent the official views of the funders. Materials provided by University of Utah Health . Note: Content may be edited for style and length. Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
-   "facts": [
-    "\"In an emergency, we would really, really rely on this.\" At the center of this unusual energy system is a molecule known as MCT1.",
-    "The researchers discovered that MCT1 transports lactate into the mitochondria, allowing the heart to process glucose and lactate in different parts of its cells.",
-    "When genetic mutations interfere with MCT1, lactate can no longer enter the mitochondria effectively.",
-    "Department of Veterans Affairs (I01 CX002291 and I01BX006306-01), the American Heart Association (16SFRN29020000, 834544, 1019351), and the Burroughs Wellcome Fund.",
-    "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
-   ],
-   "doi": [
-    "10.1038/s41586-026-11182-3"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Ahmad A. Cluntun, Joseph R. Visker, Jesse N. Velasco-Silva, James Carrington, Luis Cedeño-Rosario, Giulia C. Napoli, Ji Eon Kim, Thirupura S. Shankar, Marisa J. Brothwell, Rana Hamouche, Álvaro J. Narbona-Pérez, Jing Ling, Ashish G. Toshniwal, Hayden K. Low, Corey N. Cunningham, David R. Eberhardt, Jing Li, Claire E. Stanley, Queren A. Alcantara, Tarun Yadav, Ryan L. Maves, Woj",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261201005907.htm"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 CUT",
-    "생활소재: stress"
    ]
   },
   {
@@ -929,6 +983,8 @@
    "date": "2026-12-10",
    "source": "Phys.org",
    "first_seen": "2026-12-10",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-hacks-people-centuries-global.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -942,32 +998,78 @@
     "형식 DOSE",
     "훅: myth",
     "생활소재: sleep"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-hacks-people-centuries-global.html"
+   ]
   },
   {
-   "title": "Combining molecular data reveals hidden tissue structure in brain tumors and Alzheimer's",
-   "link": "https://medicalxpress.com/news/2026-12-combining-molecular-reveals-hidden-tissue.html",
-   "key": "https://medicalxpress.com/news/2026-12-combining-molecular-reveals-hidden-tissue.html",
-   "summary": "Researchers at the National University of Singapore (NUS) have developed DIRAC, a computational tool that combines different types of molecular information to map cells within tissues, providing new insights into cancer, Alzheimer's disease and immune function.",
-   "date": "2026-12-02",
+   "title": "Malaria changed us more profoundly than we thought: The impact of malaria on early human populations",
+   "link": "https://phys.org/news/2026-12-malaria-profoundly-thought-impact-early.html",
+   "key": "https://phys.org/news/2026-12-malaria-profoundly-thought-impact-early.html",
+   "summary": "Malaria continues to be a major global health threat. It has been responsible for around 2.3 billion cases and 4 million deaths since the year 2000. Researchers have given significant attention to malaria, but surprisingly little is known about its evolutionary past.",
+   "date": "2026-12-11",
+   "source": "Phys.org",
+   "first_seen": "2026-12-11",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-malaria-profoundly-thought-impact-early.html"
+   ],
+   "format": "PRESS",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 PRESS",
+    "훅: surpris"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-malaria-profoundly-thought-impact-early.html"
+  },
+  {
+   "title": "Emergency departments rarely prescribe alcohol use disorder medications, study finds",
+   "link": "https://medicalxpress.com/news/2026-12-emergency-departments-rarely-alcohol-disorder.html",
+   "key": "https://medicalxpress.com/news/2026-12-emergency-departments-rarely-alcohol-disorder.html",
+   "summary": "A new study by investigators from Mass General Brigham found that fewer than 1% of alcohol-related emergency department visits ended with a prescription for one or more of three medications used to treat alcohol use disorder (AUD). Results are published in Annals of Emergency Medicine.",
+   "date": "2026-12-11",
    "source": "MedicalXpress",
-   "first_seen": "2026-12-02",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-combining-molecular-reveals-hidden-tissue.ht",
-   "catch_extra": [],
+   "first_seen": "2026-12-11",
    "sources": [
     "MedicalXpress"
    ],
    "links": [
-    "https://medicalxpress.com/news/2026-12-combining-molecular-reveals-hidden-tissue.html"
+    "https://medicalxpress.com/news/2026-12-emergency-departments-rarely-alcohol-disorder.html"
    ],
-   "format": "CUT",
+   "format": "DOSE",
    "catch": [],
-   "score": 5,
+   "score": 6,
    "why": [
-    "형식 CUT",
-    "생활소재: alzheimer, brain"
-   ]
+    "형식 DOSE",
+    "생활소재: alcohol"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-emergency-departments-rarely-alcohol-disorde"
+  },
+  {
+   "title": "Does the body remember lost weight? Inflammation in fat regained by former bariatric patients",
+   "link": "https://medicalxpress.com/news/2026-12-body-lost-weight-inflammation-fat.html",
+   "key": "https://medicalxpress.com/news/2026-12-body-lost-weight-inflammation-fat.html",
+   "summary": "A new study from Ben-Gurion University of the Negev offers insights into the biological consequences associated with weight cycling (yo-yo dieting). Increased inflammation was found in the fat tissue regained by women who had lost a substantial amount of weight as a result of weight loss (bariatric) surgery. These women showed inflammation in their adipose tissue even though their tissue structure and clinical metabolic profiles were largely similar to those of women living with obesity but without such a history.",
+   "date": "2026-12-11",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-11",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-body-lost-weight-inflammation-fat.html"
+   ],
+   "format": "WEIGH",
+   "catch": [
+    "상관관계"
+   ],
+   "score": 6,
+   "why": [
+    "형식 WEIGH",
+    "생활소재: diet, weight loss"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-body-lost-weight-inflammation-fat.html"
   },
   {
    "title": "Playing sports as a child linked to better heart health and healthier habits into adulthood",
@@ -993,80 +1095,6 @@
    "why": [
     "형식 CUT",
     "생활소재: children"
-   ]
-  },
-  {
-   "title": "FDA approves Rinvoq for nonsegmental vitiligo in adults and children aged 12+",
-   "link": "https://medicalxpress.com/news/2026-12-fda-rinvoq-nonsegmental-vitiligo-adults.html",
-   "key": "https://medicalxpress.com/news/2026-12-fda-rinvoq-nonsegmental-vitiligo-adults.html",
-   "summary": "The U.S. Food and Drug Administration has approved AbbVie's Rinvoq (upadacitinib; 15 mg once daily) for the treatment of adult and pediatric patients ages 12 years and older with nonsegmental vitiligo (NSV).",
-   "date": "2026-12-03",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-03",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-fda-rinvoq-nonsegmental-vitiligo-adults.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-fda-rinvoq-nonsegmental-vitiligo-adults.html"
-   ],
-   "format": "DOSE",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 DOSE",
-    "생활소재: children"
-   ]
-  },
-  {
-   "title": "A year of guided exercise linked to lower burden of common heart rhythm disorder",
-   "link": "https://medicalxpress.com/news/2026-12-year-linked-burden-common-heart.html",
-   "key": "https://medicalxpress.com/news/2026-12-year-linked-burden-common-heart.html",
-   "summary": "Structured exercise is associated with a reduced burden of atrial fibrillation (an irregular and often rapid heart rate) compared with usual care, finds a clinical trial from Norway published by The BMJ.",
-   "date": "2026-12-03",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-03",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-year-linked-burden-common-heart.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-year-linked-burden-common-heart.html"
-   ],
-   "format": "SCALE",
-   "catch": [
-    "상관관계"
-   ],
-   "score": 5,
-   "why": [
-    "형식 SCALE",
-    "생활소재: exercise"
-   ]
-  },
-  {
-   "title": "Uncovering the structural basis behind the binding site of an anti-arrhythmic therapeutic",
-   "link": "https://medicalxpress.com/news/2026-12-uncovering-basis-site-anti-arrhythmic.html",
-   "key": "https://medicalxpress.com/news/2026-12-uncovering-basis-site-anti-arrhythmic.html",
-   "summary": "The sudden, tragic death of a child or young adult from cardiac arrest can result from a rare inherited arrhythmic—irregular heartbeat—disorder known as catecholaminergic polymorphic ventricular tachycardia, or CPVT. In many cases, this disorder is caused by mutations in the cardiac ryanodine receptor 2—RyR2—a calcium ion release channel in heart muscle cells. These mutations can induce channel hyperactivation, causing abnormal calcium ion release and triggering life-threatening arrhythmias.",
-   "date": "2026-12-04",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-04",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-uncovering-basis-site-anti-arrhythmic.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-uncovering-basis-site-anti-arrhythmic.html"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 CUT",
-    "생활소재: cat"
    ]
   },
   {
@@ -1236,72 +1264,43 @@
    ]
   },
   {
-   "title": "Q&A: How will 23-hour trading affect the US stock market?",
-   "link": "https://phys.org/news/2026-12-qa-hour-affect-stock.html",
-   "key": "https://phys.org/news/2026-12-qa-hour-affect-stock.html",
-   "summary": "Desk traders and retail investors alike may want to brew up a fresh pot of coffee, because the markets are staying open late. On Dec. 6, several of the largest U.S. stock exchanges, including the New York Stock Exchange (NYSE) and the Nasdaq, extended their workweek hours to allow trading 23 hours a day, from 9 p.m. Sunday to 8 p.m. Friday (ET).",
-   "date": "2026-12-08",
-   "source": "Phys.org",
-   "first_seen": "2026-12-08",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-qa-hour-affect-stock.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
-   ],
-   "links": [
-    "https://phys.org/news/2026-12-qa-hour-affect-stock.html"
-   ],
-   "format": "SCALE",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 SCALE",
-    "생활소재: coffee"
-   ]
-  },
-  {
-   "title": "Why a growing number of newborns are missing a vitamin K shot – and what parents should know before delivery day",
-   "link": "https://theconversation.com/why-a-growing-number-of-newborns-are-missing-a-vitamin-k-shot-and-what-parents-should-know-before-delivery-day-294865",
-   "key": "https://theconversation.com/why-a-growing-number-of-newborns-are-missing-a-vitamin-k-shot-and-what-parents-should-know-before-delivery-day-294865",
-   "summary": "A vitamin K shot a few hours after birth is a low-risk move that can prevent a devastating outcome.",
-   "date": "2026-12-02",
+   "title": "Supreme Court considers the AR-15 ban and the purposes of the 2nd Amendment – what do the oral arguments tell us?",
+   "link": "https://theconversation.com/supreme-court-considers-the-ar-15-ban-and-the-purposes-of-the-2nd-amendment-what-do-the-oral-arguments-tell-us-298186",
+   "key": "https://theconversation.com/supreme-court-considers-the-ar-15-ban-and-the-purposes-of-the-2nd-amendment-what-do-the-oral-arguments-tell-us-298186",
+   "summary": "For the first time the high court is addressing the question of more powerful military-style weapons and the right of an armed population to resist government oppression.",
+   "date": "2026-12-10",
    "source": "The Conversation",
-   "first_seen": "2026-12-03",
-   "text": "As a mom of three and a hospital pediatrician, I know very well how many decisions hit new parents the day their baby is born. One of those decisions is the vitamin K shot , which babies routinely get in the first six hours after birth. It’s a dose of vitamin K1 , which is found in leafy greens and helps blood clot. Babies are born with very little of it, and the shot protects them from rare but dangerous bleeding in the brain or gut. The share of U.S. newborns who didn’t get a vitamin K shot more than doubled between 2017 and 2025 , from about 3% to nearly 7%. Over the same time period, cases of dangerous bleeding from vitamin K deficiency more than quadrupled . I’ve cared for some of these babies myself. But I still understand why parents might feel they are protecting their baby by declining the shot. New parents are buried in conflicting information from friends, family and social media feeds , some of which is rumbling with distrust of vaccines and medicine. Then, short on sleep and hormonally upended, these parents meet me: a pediatrician they didn’t choose, who just happened to be on staff the day their baby was born. My credentials alone often aren’t enough to earn their trust. Asking questions is good parenting. Here’s what I want every parent to know about vitamin K before delivery day. Vitamins are compounds the body needs but cannot make enough of. Very little vitamin K crosses the placenta, so babies are born with low levels. After birth, breast milk doesn’t contain much, and the gut bacteria that make vitamin K take weeks to settle in. Normally, blood clots form with the help of proteins made in the liver. When a blood vessel is damaged, these proteins gather at the leak and form a plug. Without vitamin K, they’re too slippery to hold on. Vitamin K provides the velcro-like grippiness they need to stick and form the clot. Babies’ levels remain low during the first weeks and months of life, when their risk for a catastrophic brain bleed is highest, most often between 2 and 8 weeks old. That’s why since 1961 the U.S. standard of care has been a single vitamin K shot within hours of birth. The World Health Organization recommends the same for every newborn worldwide. This shot is very safe. The most common side effect is a sore thigh. Serious allergic reactions in newborns are so rare that in 65 years, only one case report has been published . When parents ask me what this bleeding looks like, I tell them it can be blood that keeps oozing from the heel poke for the newborn screening or an umbilical cord stump that won’t stop bleeding. Or it can show up as seizures from bleeding in the brain, with no warning at all. Babies who don’t get vitamin K at birth are 81 times more likely to develop late-onset vitamin K deficiency bleeding , which can happen up to 6 months of age. Internal bleeding can progress quickly , with few if any visible signs until the baby is already critically ill. About 1 in 5 babies who develop vitamin K deficiency bleeding will die, and many survivors live with permanent brain damage. This is a situation where parents’ instinct to protect their newborn can work against the baby. It can feel safer to not give something than to give something. Parents often treat “natural” as the safe default for a newborn, but the natural state here is a deficiency. Researchers think the low vitamin K level may help in the womb , where vitamin K affects a baby’s growth, but after birth it leaves the baby vulnerable to bleeding. Psychologists call this omission bias , which is an understandable error in thinking. But inaction is a choice, too, and here it’s the more dangerous one. Without the shot, as many as 1 in 60 newborns have some form of bleeding , usually in the first week. What’s in it? Is it natural? Many hospitals now carry single-dose, preservative-free versions of vitamin K1, the same form found in leafy greens. You may have heard of a form of vitamin K that harmed babies . That was in the 1950s with a different synthetic form called K3 , which in large doses caused severe jaundice. Since 1961, newborns have received K1. What about the leukemia scare? In the early 1990s a British study suggested a possible link between the vitamin K shot and childhood leukemia . Researchers ran several larger, better-designed studies and found no link. But the scare had already done damage: Australia switched to oral vitamin K , and bleeding cases rose until it went back to the shot. What about the black box warning? Vitamin K carries the FDA’s strongest safety alert describing rare, severe allergic reactions. These happen mostly when adults get vitamin K injections into a vein, for example, to reverse a blood thinner in an emergency. Newborns get a small 0.5 mg to 1 mg dose in the thigh muscle, and reactions in that context are nearly nonexistent. For example, Canadian guidelines note that none occurred in 420,000 infants who received the shot. Isn’t delayed cord clamping enough? Delayed cord clamping , which involves waiting at least 30 to 60 seconds to clamp the umbilical cord, lets more blood flow from the placenta to the baby. It’s now standard practice because it boosts babies’ iron stores. Parents might have heard that this extra blood increases babies’ levels of vitamin K, but the extra blood carries very little of it. Can’t doctors just give it by mouth? If oral vitamin K provided the same benefit as the injection, pediatricians would gladly offer it. But a baby’s gut absorbs vitamin K unreliably, so one dose isn’t enough. Babies need several oral doses over their first months of life, on a strict schedule, instead of the one-and-done shot. That leaves room for missed doses – too often, life gets in the way. Some European countries do use oral vitamin K , with approved products and set schedules. Results vary by schedule, and the Netherlands’ health council recommended switching to the injection in 2025. In the U.S. there is no approved oral product for newborns, so the only options are either to give the injectable formulation by mouth or buy supplement drops, which aren’t regulated like medicines, so there’s no guarantee of the dose. What worries me most is the few babies born with liver problems such as biliary atresia , a condition that is undetectable until weeks after birth. Without bile from a healthy liver, these babies’ bodies absorb little or none of an oral dose. They end up with the most severe deficiency and the highest risk of bleeding. Only the shot reliably protects them. I’ve had my own gut check with every one of my kids when it comes time for a recommended shot, and I’ve heard that little voice saying, “I hope I’m doing the right thing.” That’s part of being a parent. If you have questions or concerns, raising them with your OB or your baby’s future pediatrician before delivery day will help you make a decision based on evidence. You can also find resources through the Centers of Disease Control and Prevention and the American Academy of Pediatrics , which provide reliable guidance.",
-   "facts": [
-    "It’s a dose of vitamin K1 , which is found in leafy greens and helps blood clot.",
-    "The share of U.S. newborns who didn’t get a vitamin K shot more than doubled between 2017 and 2025 , from about 3% to nearly 7%.",
-    "Babies’ levels remain low during the first weeks and months of life, when their risk for a catastrophic brain bleed is highest, most often between 2 and 8 weeks old.",
-    "That’s why since 1961 the U.S. standard of care has been a single vitamin K shot within hours of birth.",
-    "Serious allergic reactions in newborns are so rare that in 65 years, only one case report has been published .",
-    "Babies who don’t get vitamin K at birth are 81 times more likely to develop late-onset vitamin K deficiency bleeding , which can happen up to 6 months of age.",
-    "About 1 in 5 babies who develop vitamin K deficiency bleeding will die, and many survivors live with permanent brain damage.",
-    "Without the shot, as many as 1 in 60 newborns have some form of bleeding , usually in the first week.",
-    "Many hospitals now carry single-dose, preservative-free versions of vitamin K1, the same form found in leafy greens.",
-    "That was in the 1950s with a different synthetic form called K3 , which in large doses caused severe jaundice."
-   ],
-   "doi": [],
-   "sample": [
-    "420,000 infants",
-    "5 babies"
-   ],
-   "catch_extra": [
-    "DOI 못 찾음"
-   ],
+   "first_seen": "2026-12-11",
    "sources": [
     "The Conversation"
    ],
    "links": [
-    "https://theconversation.com/why-a-growing-number-of-newborns-are-missing-a-vitamin-k-shot-and-what-parents-should-know-before-delivery-day-294865"
+    "https://theconversation.com/supreme-court-considers-the-ar-15-ban-and-the-purposes-of-the-2nd-amendment-what-do-the-oral-arguments-tell-us-298186"
    ],
-   "format": "SCALE",
+   "format": "PRESS",
    "catch": [
     "DOI 못 찾음"
    ],
-   "score": 3,
+   "score": 5,
    "why": [
-    "형식 SCALE"
-   ]
+    "형식 PRESS",
+    "훅: first time"
+   ],
+   "text": "The Supreme Court will decide the future of gun regulations in Khaya v. Cook County before the end of the term in June 2027. How the court will rule – and more importantly, which principle will inform its decision – is unclear. As a longtime observer of the court , I think the oral arguments in early December suggest that even the question the court should ask to determine the case’s outcome is disputed. Should the justices consider only whether a weapon like the AR-15 is in common use by ordinary citizens? Or should they consider the broader question of the purposes of the Second Amendment and, therefore, what kind of arms it protects? At least 15 million Americans own an AR-15 . Unlike their military cousins , the weapons are not capable of automatic fire like a machine gun, instead firing semiautomatically, each time the trigger is pulled. But they share the other characteristics . They are light and easy to use, with minimal recoil, allowing repetitive, accurate shots from a 30-round magazine. Critics argue that these features make the AR-15 especially dangerous compared to other firearms . Supporters argue that those same characteristics make the AR-15 the standard weapon of our time, which is exactly why the Constitution protects its ownership by ordinary citizens. Though not often recognized, this seeming paradox is at the heart of the controversy. In the oral arguments, Justice Ketanji Brown Jackson identified the core contradiction : The citizens opposing the AR-15 ban “are taking the position that despite any danger the lethality of these weapons cause – and perhaps even because of it – the states and federal government can’t do anything about it.” Jackson clearly believes that an AR-15’s capabilities give it less protection under the Constitution, but she recognizes the logic of the reverse argument. Does the lethality that makes the AR-15 an effective and common weapon mean it can obviously be banned, or that it is obviously protected by the Second Amendment’s “right to keep and bear arms”? In the arguments to the court , there were two distinct conversations. One conversation was about whether AR-15s are in “common use for lawful purposes.” The phrase comes from the 2008 District of Columbia v. Heller ruling , which recognized an individual right to possess firearms for self-defense. The ruling also discussed the legitimacy of exceptions for limits on weapons that are “ dangerous and unusual ,” such as machine guns. The second conversation was about the distinction between self-defense and military weapons. A firearm may be “in common use,” but that raises the question of what that use might be. In common use for what? Many of the justices avoided the bigger issue of whether the Constitution enshrines only a personal right of self-protection or also a more controversial right to arms as a deterrent to government tyranny . The court addressed the question of handguns and the individual right of self-protection in the Heller case and in 2022 in New York State Rifle & Pistol v. Bruen , which struck down limitations on concealed carry imposed by the state of New York . But for the first time the court is addressing the question of more powerful military-style weapons and the broader right of an armed population to resist oppression by the government. For the justices who follow originalism as a means of understanding the Constitution , the core question is what the writers and ratifiers of the document believed it to mean. The founders offered several justifications for preserving a right to arms. One was self-defense . Another was the prevention of tyranny . One of the most famous invocations of this understanding of the gun right came in 1868 from Thaddeus Stevens , the radical abolitionist and one of the architects of the 14th Amendment creating equal protection of rights for citizens of all races . He phrased it this way : “Disarm a community and you rob them of the means of defending life. Take away their weapons of defense and you take away the inalienable right of defending liberty.” These lines were quoted in 2010 by the court in McDonald v. Chicago , which applied the Heller ruling to state governments. The court also quoted Stevens in 2024 in the Rahimi v. United States ruling upholding limitations on gun possession . The multiple purposes of the Second Amendment reflect the different sources of threats to the inherent rights recognized by the Declaration of Independence – “life, liberty and the pursuit of happiness.” Threats to life can come from other people. Hence the Second Amendment is aimed at a right of self-protection. But threats to liberty can come from our own government. Hence the Second Amendment also targets a right to resist tyranny through the deterrent of an armed militia comprising ordinary citizens. The first purpose of self-defense is fulfilled primarily by handguns; the second purpose may require AR-15s. In the Heller ruling, Justice Antonin Scalia noted this problem but did not resolve it: “In the colonial and revolutionary war era, (small-arms) weapons used by militiamen and weapons used in defense of person and home were one and the same.” The contemporary problem is that the Supreme Court has not addressed this distinction forthrightly. Which kind of arms are protected by the Second Amendment? The justices who highlighted the disputed purposes of the right to arms were Brett Kavanaugh and Neil Gorsuch. Kavanaugh asked repeatedly whether AR-15s are more like handguns used for self-defense or closer to machine guns used for military purposes : “Suppose usefulness for self-defense were the overriding factor, why do you need semiautomatic rifles rather than handguns for self-defense?” His question suggests that Kavanaugh sees the distinction as significant. If he sees AR-15s as military but not self-defense weapons, he may conclude that the ban is permissible. Gorsuch addressed the core question directly and seems more sure of his preferred answer. He argued that the Second Amendment protects the weapons that are “useful both as a militia weapon and in self-defense,” including the AR-15. A majority of five or more justices could strike down the AR-15 ban on the grounds that the Second Amendment recognizes the broad right to own weapons that fulfill two distinct purposes: protecting citizens’ lives from other people and their liberty from government oppression. Or a majority could focus on the narrower right of self-protection with any commonly used weapon, reaching the same outcome from a different principle. If the justices split in their reasoning, a majority could strike down the AR-15 ban but with different justifications, leaving the court’s view of the underlying theory of the Second Amendment unclear. The court could uphold the AR-15 ban if at least two of the Republican-appointed justices – likely some combination of Kavanaugh, Amy Coney Barrett and John Roberts – join the three Democratic-appointed justices to provide a majority for the position that AR-15s are too dangerous for individual ownership, regardless of their common use. The outcome will suggest the future of the court’s approach to the enigma of gun rights under the Second Amendment, perhaps settling the long-simmering dispute over the amendment’s purpose.",
+   "doi": [],
+   "facts": [
+    "Cook County before the end of the term in June 2027.",
+    "Should the justices consider only whether a weapon like the AR-15 is in common use by ordinary citizens?",
+    "At least 15 million Americans own an AR-15 .",
+    "They are light and easy to use, with minimal recoil, allowing repetitive, accurate shots from a 30-round magazine.",
+    "Critics argue that these features make the AR-15 especially dangerous compared to other firearms .",
+    "Supporters argue that those same characteristics make the AR-15 the standard weapon of our time, which is exactly why the Constitution protects its ownership by ordinary citizens.",
+    "Does the lethality that makes the AR-15 an effective and common weapon mean it can obviously be banned, or that it is obviously protected by the Second Amendment’s “right to keep and bear arms”?",
+    "One conversation was about whether AR-15s are in “common use for lawful purposes.” The phrase comes from the 2008 District of Columbia v.",
+    "The court addressed the question of handguns and the individual right of self-protection in the Heller case and in 2022 in New York State Rifle & Pistol v.",
+    "One of the most famous invocations of this understanding of the gun right came in 1868 from Thaddeus Stevens , the radical abolitionist and one of the architects of the 14th Amendment creating equal protection of rights for citizens of all races ."
+   ],
+   "sample": []
   },
   {
    "title": "Your brain keeps time not with one internal clock, but with the collective activity of thousands of neurons",
