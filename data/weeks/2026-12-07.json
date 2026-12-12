@@ -1,13 +1,13 @@
 {
  "week": "2026-12-07",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "status": [
   {
    "feed": "ScienceDaily 전체",
    "url": "https://www.sciencedaily.com/rss/all.xml",
    "ok": true,
    "items": 60,
-   "span_days": 9
+   "span_days": 10
   },
   {
    "feed": "ScienceDaily 별난연구",
@@ -35,7 +35,7 @@
    "url": "https://www.sciencedaily.com/rss/top/health.xml",
    "ok": true,
    "items": 60,
-   "span_days": 11
+   "span_days": 12
   },
   {
    "feed": "Phys.org",
@@ -56,7 +56,7 @@
    "url": "https://theconversation.com/us/articles.atom",
    "ok": true,
    "items": 50,
-   "span_days": 6
+   "span_days": 5
   }
  ],
  "top": [
@@ -142,6 +142,48 @@
     "훅: surpris",
     "생활소재: dementia"
    ]
+  },
+  {
+   "title": "Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209060235.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261209060235.htm",
+   "summary": "Intermittent fasting completely reversed diabetes in mice, even when they continued eating a high-fat diet. University of Michigan researchers found that extended breaks between meals allowed stressed pancreatic cells to recover and improve their ability to store and release insulin. Remarkably, these benefits occurred without additional calorie reduction or weight loss compared with a continuously fed group.",
+   "date": "2026-12-11",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-12",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261209060235.htm"
+   ],
+   "format": "SCALE",
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 9,
+   "why": [
+    "형식 SCALE",
+    "생활소재: diet, weight loss, stress"
+   ],
+   "text": "Intermittent fasting may help reverse type 2 diabetes by giving the pancreas time to recover between meals. In a study published in Molecular Metabolism , researchers at the University of Michigan found that diabetic mice regained normal blood sugar levels after several weeks of intermittent fasting, even while continuing to eat a diet high in fat. Type 2 diabetes is typically managed through a combination of medications and lifestyle changes. However, the wide variety of dietary recommendations can make it difficult for patients to determine the most effective eating habits for controlling their condition. The findings suggest that managing blood sugar may depend not only on how many calories are consumed but also on when those calories are consumed. Allowing extended periods between meals could help restore the function of insulin-producing cells, although further research is needed to determine whether the same benefits occur in humans. \"In the U.S., most patients with type 2 diabetes have issues with obesity driven from excess caloric consumption,\" said Peter Arvan, M.D., Ph.D., Professor of Internal Medicine in Metabolism, Endocrinology and Diabetes and member of the Caswell Diabetes Institute. Carrying excess body weight can make the body's cells less responsive to insulin, a condition known as insulin resistance. To compensate, specialized cells in the pancreas called beta cells must produce and release larger amounts of insulin to maintain healthy blood sugar levels. Over time, this increased workload can overwhelm beta cells and impair their ability to function. If the pancreas can no longer supply enough insulin to meet the body's needs, blood sugar levels can rise uncontrollably. Although people with type 2 diabetes are commonly encouraged to reduce their calorie intake and lose weight, the researchers wanted to determine whether changing the timing of meals could also help damaged or stressed beta cells regain their function. \"We currently live in a society where food is available all day, while in the past humans may have gone long stretches between meals,\" Arvan said. \"We wanted to see whether rest periods between meals allow the pancreas to recover from the stress of previous meals.\" Before pancreatic beta cells can produce insulin, they must first create a precursor molecule called proinsulin. This molecule needs to fold into the correct three-dimensional shape before it can be properly processed into insulin. In people with type 2 diabetes, some proinsulin molecules fail to fold correctly. This interferes with insulin production and places considerable additional stress on beta cells. To investigate whether fasting could alleviate this problem, the researchers studied mice carrying a genetic mutation that causes a small proportion of their proinsulin molecules to fold incorrectly. This mutation makes the animals particularly vulnerable to developing diabetes when consuming a diet high in fat. After gaining weight on such a diet, the mice develop diabetes within a matter of weeks. The researchers divided the diabetic mice into two groups. One group received continuous access to food containing fewer calories, while the other continued eating a diet high in fat but was allowed to eat only every other day. After five weeks, both groups had maintained the same body weight. However, the mice following the alternate-day feeding schedule experienced a remarkable recovery, with their blood sugar levels returning completely to normal. \"In the end, both groups of diabetic mice consumed and burned the same number of calories,\" said Maroof Alam, Ph.D., Research Investigator of Internal Medicine and first author of the study. \"However, mice that were fed on alternate days had more insulin in their beta cells.\" The findings suggest that extended periods without food allowed the pancreatic beta cells to recover from the demands placed on them during feeding. With more time to rest, the cells became better at storing the insulin they produced. When the mice resumed eating, their beta cells had larger insulin reserves available to release, helping their bodies regulate blood sugar more effectively. The results highlight a potential benefit of intermittent fasting that extends beyond calorie restriction and weight loss. Even when overall energy consumption and expenditure were equivalent, the timing of food intake made a substantial difference in blood sugar control. The researchers found that the diabetic mice needed several weeks of intermittent fasting before their blood sugar levels returned to normal. This suggests that restoring the function of stressed pancreatic beta cells is a gradual process rather than an immediate response to fasting. The team also cautions that the benefits may not be permanent if people abandon their dietary management and return to their previous eating habits. Under those circumstances, diabetes would likely recur. Nevertheless, the researchers hope their findings will serve as a starting point for investigating whether intermittent fasting could benefit people with more advanced type 2 diabetes. In the current study, the researchers examined mice whose average blood sugar level was 350 mg/dL when they began the diet high in fat. They now want to determine whether the same approach could restore healthy blood sugar control in mice with even more severe diabetes and higher glucose levels. A key question is whether enough functional beta cells remain in the pancreas during the later stages of the disease to make recovery possible. \"You need to have restoration of functional beta cells, but when diabetes is advanced, there might not be enough remaining beta cells to restore,\" Arvan said. \"On the other hand, even though it might take longer to fix more severe stages of diabetes, we need to test if intermittent fasting can help.\" Additional authors: Anoop Arunagiri, Leena Haataja, Sami B. Onton, Chanté Liu, Mauricio Torres, Emma Mastroianni, Joshua Monickaraj, Hassan Draz and Leslie S. Satin. Michigan Research Core(s): University of Michigan Electron Microscopy core, the Mouse Metabolic Phenotyping core, and the Diabetes Center Microscopy/Image Analysis Core. Funding/disclosures: This work was supported by NIH R01DK48280, DK143292, R01DK46409 and P30-DK089503. Materials provided by Michigan Medicine - University of Michigan . Note: Content may be edited for style and length. Scientists Turn Ordinary Wood Into a Transparent Material That Rivals Aluminum Chemists Develop a Hydrogen Fuel Cell Catalyst 18 Times More Active Than Platinum Scientists Discover Natural Molecule That Promotes Weight Loss Without Making Food Less Rewarding Researchers Finally Discover What a Long-Ignored Human Muscle Actually Does",
+   "doi": [
+    "10.1016/j.molmet.2026.102461"
+   ],
+   "journal_ref": "Journal Reference : Maroof Alam, Anoop Arunagiri, Leena Haataja, Sami B. Onton, Chanté Liu, Mauricio Torres, Emma Mastroianni, Joshua Monickaraj, Hassan Draz, Leslie S. Satin, Peter Arvan. Diet-induced diabetes driven by proinsulin misfolding reversed by β-cell rest . Molecular Metabolism , 2026; 114: 102461 DOI: 10.1016/j.molmet.2026.102461",
+   "facts": [
+    "Intermittent fasting may help reverse type 2 diabetes by giving the pancreas time to recover between meals.",
+    "Type 2 diabetes is typically managed through a combination of medications and lifestyle changes.",
+    "\"In the U.S., most patients with type 2 diabetes have issues with obesity driven from excess caloric consumption,\" said Peter Arvan, M.D., Ph.D., Professor of Internal Medicine in Metabolism, Endocrinology and Diabetes and member of the Caswell Diabetes Institute.",
+    "Although people with type 2 diabetes are commonly encouraged to reduce their calorie intake and lose weight, the researchers wanted to determine whether changing the timing of meals could also help damaged or stressed beta cells regain their function.",
+    "This molecule needs to fold into the correct three-dimensional shape before it can be properly processed into insulin.",
+    "In people with type 2 diabetes, some proinsulin molecules fail to fold correctly.",
+    "To investigate whether fasting could alleviate this problem, the researchers studied mice carrying a genetic mutation that causes a small proportion of their proinsulin molecules to fold incorrectly.",
+    "Nevertheless, the researchers hope their findings will serve as a starting point for investigating whether intermittent fasting could benefit people with more advanced type 2 diabetes.",
+    "In the current study, the researchers examined mice whose average blood sugar level was 350 mg/dL when they began the diet high in fat.",
+    "Funding/disclosures: This work was supported by NIH R01DK48280, DK143292, R01DK46409 and P30-DK089503."
+   ],
+   "sample": []
   },
   {
    "title": "Diabetes drug reveals a surprising way to protect against heart attacks and strokes",
@@ -287,6 +329,24 @@
    "date": "2026-12-10",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-12-11",
+   "text": "Roman emperor Caligula, Queen Elizabeth I, Karl Marx, and British prime minister William Gladstone all struggled with sleeplessness, although they coped with it in very different ways. Elizabeth turned to her ladies-in-waiting for reassurance, while Gladstone followed his doctor's advice and took time to relax in Cannes. An unprecedented six-volume global history published today brings together 56 historians, literary scholars, and social anthropologists to explore 3,000 years of beliefs, customs, myths, remedies, and practical strategies surrounding sleep and dreaming. \"At no point in history have people just 'naturally' gone to sleep and woken with the rising sun,\" says series co-editor Dr. Brigitte Steger from the University of Cambridge. \"Humans have always regulated their sleep in dramatically different ways. These behaviors reflected what their waking lives were like - their society, values and beliefs.\" Several contributors to Bloomsbury's A Cultural History of Sleep and Dreaming also examine the growing public fascination with sleep problems. Today, personal accounts known as 'insomnia memoirs' are gaining attention, while sleep hacks such as the 'Dutch' and 'Military' methods are spreading rapidly online. \"We forget that our ancestors worried about sleep too,\" says series co-editor Dr. Rafał Matuszewski from Leiden University. \"Whether you have unsettling dreams or suffer from insomnia, it's important to remember that billions of people have gone through this before you, all over the world. Learning how people have confronted these challenges over the last 3,000 years offers some reassurance but also some cautionary tales.\" Falling asleep means temporarily surrendering control over our surroundings, leaving us vulnerable to potential threats. Throughout history, people have developed ways to manage the anxiety that accompanies this loss of control. \"We try to create a safe space,\" Brigitte Steger says. \"We try to reassure ourselves that we're still part of the social world when we're asleep. This affects how we arrange our bedrooms but also our routines. If we don't manage to reassure ourselves, we struggle to get to sleep.\" Modern bedtime rituals might involve sending a message to a friend, scrolling through social media, or praying, a practice shared with many earlier generations. However, the researchers have uncovered a remarkable collection of historical sleep remedies, ranging from the peculiar to the potentially fatal. The Roman naturalist Pliny the Elder suggested fastening a cuckoo wrapped in hare's fur to the forehead or using a heron's beak enclosed in donkey hide. For those hoping to avoid sleep altogether, he recommended wearing the dried head of a bat. Among wealthy Europeans in the 16 th century, ambergris became a popular remedy. This costly, waxy material originates in the digestive system of sperm whales. A cloth scented with ambergris and wrapped around the head was marketed as a way to relieve headaches and encourage restful sleep. By the 17 th century, European children were sometimes put to bed wearing protective charms fashioned from coral, topaz, or wolves' teeth. Adults also sought protection from perceived supernatural dangers, sleeping beneath covers decorated with religious embroidery believed to ward off demons. People have relied on wild lettuce, a bitter plant with prickly leaves, to encourage sleep since ancient times. The Anglo-Saxons called it 'Sleepwort'. A popular herbal medicine guide from the 16 th century recommended combining powdered wild lettuce seeds with 'womans milk' and applying the mixture to the temples using a piece of linen. The guide promised 'thou shall slepe well'. Poppies provided a considerably more powerful alternative. Sumerian clay tablets from approximately 3000 BC document the cultivation of poppies for opium production in present-day Iraq. Poppy seeds and extracts have been used as sleep aids ever since. An ancient medicinal preparation known as theriac contained both poppy extract and snake venom. In 11 th -century Europe, Macer Floridus recommended a drink containing black poppy seeds and wine to promote sleep, although he warned against consuming too much 'because it often brings more lethargy and death'. Mandrake, a poisonous member of the nightshade family, was another remedy favored by ancient and medieval medical writers. The 13 th -century Franciscan scholar Bartholomaeus Anglicus acknowledged its dangers, writing 'Mandragora must be warily used, for it slayeth if men take much thereof … therefore the juice thereof with woman's milk laid to the temples maketh to sleep.' Laudanum, a preparation made by dissolving powdered opium in alcohol, emerged in Europe during the 16 th century and became widely used by the 18 th century. In the 1860s, potassium bromide and chloral hydrate were introduced as insomnia treatments, sometimes with tragic consequences. The effort to control sleep also extended to preventing it. At the beginning of World War II, all major combatants experimented with amphetamines to help soldiers remain awake. Their serious drawbacks eventually prompted restrictions, but not before hundreds of millions of pills had been consumed. The new collection examines numerous cultural beliefs surrounding sleep and dreams. Among the most enduring are assumptions that a person's sleeping habits reveal something about their intelligence, morality, or character. Across many societies, dating back to ancient times, the ability to function without much sleep has been admired as evidence of intellectual or moral superiority. Sleeping excessively, meanwhile, has frequently been associated with laziness and poor moral character. \"People have worn sleeplessness as a badge of honor for a very long time,\" Brigitte Steger says. \"Biologically we have to sleep, but this makes us dead to the world. We can't engage with or contribute to society. So societies have always regulated sleep with ideas about diligence, sloth and devotion.\" Steger and several other contributors investigate how societies across Europe and Asia, including Japan, celebrated rulers who sacrificed their own sleep to attend to the needs of their subjects. According to the Roman historian Suetonius, Emperor Vespasian maintained a disciplined sleep routine, waking before dawn to review reports and correspondence. Caligula, in contrast, was 'especially tormented with sleeplessness; for he never rested more than three hours a night … terrified by strange apparitions'. The founder of the Umayyad caliphate in the 7 th century gained a reputation for his ability to go without sleep. Charlemagne reportedly got out of bed four or five times each night. Early Chinese emperors were similarly encouraged by Confucian teachings to \"forget to sleep at night\" while addressing the empire's problems. Closely connected to these beliefs was the notion that wealth and power interfere with restful sleep, while people of modest means sleep more soundly. The idea appears in Ecclesiastes in the Old Testament, which declares: 'The sleep of the laboring man is sweet, whether he eat little or much: But the abundance of the rich will not suffer him to sleep'. During the early modern period, this belief became deeply embedded in European culture. In Shakespeare's Henry IV , the king complains that even his poorest subjects can fall asleep on uncomfortable beds surrounded by buzzing flies, while he remains awake in the luxury of his royal bedroom. His frustration culminates in the famous observation: 'Uneasy lies the head that wears the crown'. As late as the 17 th century, the physician of Charles II maintained that people who performed physical labor benefited from good overall health and 'sweet and pleasant sleep'. By the end of the 19 th century, the association between intellectual activity and insomnia had become so widespread that 'sleeplessness had emerged as the occupational hazard of \"brainworkers\"'. This category included writers, sc",
+   "facts": [
+    "An unprecedented six-volume global history published today brings together 56 historians, literary scholars, and social anthropologists to explore 3,000 years of beliefs, customs, myths, remedies, and practical strategies surrounding sleep and dreaming.",
+    "Learning how people have confronted these challenges over the last 3,000 years offers some reassurance but also some cautionary tales.\" Falling asleep means temporarily surrendering control over our surroundings, leaving us vulnerable to potential threats.",
+    "Among wealthy Europeans in the 16 th century, ambergris became a popular remedy.",
+    "By the 17 th century, European children were sometimes put to bed wearing protective charms fashioned from coral, topaz, or wolves' teeth.",
+    "People have relied on wild lettuce, a bitter plant with prickly leaves, to encourage sleep since ancient times.",
+    "A popular herbal medicine guide from the 16 th century recommended combining powdered wild lettuce seeds with 'womans milk' and applying the mixture to the temples using a piece of linen.",
+    "Sumerian clay tablets from approximately 3000 BC document the cultivation of poppies for opium production in present-day Iraq.",
+    "In 11 th -century Europe, Macer Floridus recommended a drink containing black poppy seeds and wine to promote sleep, although he warned against consuming too much 'because it often brings more lethargy and death'.",
+    "In the 1860s, potassium bromide and chloral hydrate were introduced as insomnia treatments, sometimes with tragic consequences.",
+    "Across many societies, dating back to ancient times, the ability to function without much sleep has been admired as evidence of intellectual or moral superiority."
+   ],
+   "doi": [],
+   "sample": [],
+   "catch_extra": [
+    "DOI 못 찾음"
+   ],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -301,22 +361,7 @@
    "why": [
     "훅: surpris, myth, bizarre",
     "생활소재: sleep"
-   ],
-   "text": "Roman emperor Caligula, Queen Elizabeth I, Karl Marx, and British prime minister William Gladstone all struggled with sleeplessness, although they coped with it in very different ways. Elizabeth turned to her ladies-in-waiting for reassurance, while Gladstone followed his doctor's advice and took time to relax in Cannes. An unprecedented six-volume global history published today brings together 56 historians, literary scholars, and social anthropologists to explore 3,000 years of beliefs, customs, myths, remedies, and practical strategies surrounding sleep and dreaming. \"At no point in history have people just 'naturally' gone to sleep and woken with the rising sun,\" says series co-editor Dr. Brigitte Steger from the University of Cambridge. \"Humans have always regulated their sleep in dramatically different ways. These behaviors reflected what their waking lives were like - their society, values and beliefs.\" Several contributors to Bloomsbury's A Cultural History of Sleep and Dreaming also examine the growing public fascination with sleep problems. Today, personal accounts known as 'insomnia memoirs' are gaining attention, while sleep hacks such as the 'Dutch' and 'Military' methods are spreading rapidly online. \"We forget that our ancestors worried about sleep too,\" says series co-editor Dr. Rafał Matuszewski from Leiden University. \"Whether you have unsettling dreams or suffer from insomnia, it's important to remember that billions of people have gone through this before you, all over the world. Learning how people have confronted these challenges over the last 3,000 years offers some reassurance but also some cautionary tales.\" Falling asleep means temporarily surrendering control over our surroundings, leaving us vulnerable to potential threats. Throughout history, people have developed ways to manage the anxiety that accompanies this loss of control. \"We try to create a safe space,\" Brigitte Steger says. \"We try to reassure ourselves that we're still part of the social world when we're asleep. This affects how we arrange our bedrooms but also our routines. If we don't manage to reassure ourselves, we struggle to get to sleep.\" Modern bedtime rituals might involve sending a message to a friend, scrolling through social media, or praying, a practice shared with many earlier generations. However, the researchers have uncovered a remarkable collection of historical sleep remedies, ranging from the peculiar to the potentially fatal. The Roman naturalist Pliny the Elder suggested fastening a cuckoo wrapped in hare's fur to the forehead or using a heron's beak enclosed in donkey hide. For those hoping to avoid sleep altogether, he recommended wearing the dried head of a bat. Among wealthy Europeans in the 16 th century, ambergris became a popular remedy. This costly, waxy material originates in the digestive system of sperm whales. A cloth scented with ambergris and wrapped around the head was marketed as a way to relieve headaches and encourage restful sleep. By the 17 th century, European children were sometimes put to bed wearing protective charms fashioned from coral, topaz, or wolves' teeth. Adults also sought protection from perceived supernatural dangers, sleeping beneath covers decorated with religious embroidery believed to ward off demons. People have relied on wild lettuce, a bitter plant with prickly leaves, to encourage sleep since ancient times. The Anglo-Saxons called it 'Sleepwort'. A popular herbal medicine guide from the 16 th century recommended combining powdered wild lettuce seeds with 'womans milk' and applying the mixture to the temples using a piece of linen. The guide promised 'thou shall slepe well'. Poppies provided a considerably more powerful alternative. Sumerian clay tablets from approximately 3000 BC document the cultivation of poppies for opium production in present-day Iraq. Poppy seeds and extracts have been used as sleep aids ever since. An ancient medicinal preparation known as theriac contained both poppy extract and snake venom. In 11 th -century Europe, Macer Floridus recommended a drink containing black poppy seeds and wine to promote sleep, although he warned against consuming too much 'because it often brings more lethargy and death'. Mandrake, a poisonous member of the nightshade family, was another remedy favored by ancient and medieval medical writers. The 13 th -century Franciscan scholar Bartholomaeus Anglicus acknowledged its dangers, writing 'Mandragora must be warily used, for it slayeth if men take much thereof … therefore the juice thereof with woman's milk laid to the temples maketh to sleep.' Laudanum, a preparation made by dissolving powdered opium in alcohol, emerged in Europe during the 16 th century and became widely used by the 18 th century. In the 1860s, potassium bromide and chloral hydrate were introduced as insomnia treatments, sometimes with tragic consequences. The effort to control sleep also extended to preventing it. At the beginning of World War II, all major combatants experimented with amphetamines to help soldiers remain awake. Their serious drawbacks eventually prompted restrictions, but not before hundreds of millions of pills had been consumed. The new collection examines numerous cultural beliefs surrounding sleep and dreams. Among the most enduring are assumptions that a person's sleeping habits reveal something about their intelligence, morality, or character. Across many societies, dating back to ancient times, the ability to function without much sleep has been admired as evidence of intellectual or moral superiority. Sleeping excessively, meanwhile, has frequently been associated with laziness and poor moral character. \"People have worn sleeplessness as a badge of honor for a very long time,\" Brigitte Steger says. \"Biologically we have to sleep, but this makes us dead to the world. We can't engage with or contribute to society. So societies have always regulated sleep with ideas about diligence, sloth and devotion.\" Steger and several other contributors investigate how societies across Europe and Asia, including Japan, celebrated rulers who sacrificed their own sleep to attend to the needs of their subjects. According to the Roman historian Suetonius, Emperor Vespasian maintained a disciplined sleep routine, waking before dawn to review reports and correspondence. Caligula, in contrast, was 'especially tormented with sleeplessness; for he never rested more than three hours a night … terrified by strange apparitions'. The founder of the Umayyad caliphate in the 7 th century gained a reputation for his ability to go without sleep. Charlemagne reportedly got out of bed four or five times each night. Early Chinese emperors were similarly encouraged by Confucian teachings to \"forget to sleep at night\" while addressing the empire's problems. Closely connected to these beliefs was the notion that wealth and power interfere with restful sleep, while people of modest means sleep more soundly. The idea appears in Ecclesiastes in the Old Testament, which declares: 'The sleep of the laboring man is sweet, whether he eat little or much: But the abundance of the rich will not suffer him to sleep'. During the early modern period, this belief became deeply embedded in European culture. In Shakespeare's Henry IV , the king complains that even his poorest subjects can fall asleep on uncomfortable beds surrounded by buzzing flies, while he remains awake in the luxury of his royal bedroom. His frustration culminates in the famous observation: 'Uneasy lies the head that wears the crown'. As late as the 17 th century, the physician of Charles II maintained that people who performed physical labor benefited from good overall health and 'sweet and pleasant sleep'. By the end of the 19 th century, the association between intellectual activity and insomnia had become so widespread that 'sleeplessness had emerged as the occupational hazard of \"brainworkers\"'. This category included writers, sc",
-   "doi": [],
-   "facts": [
-    "An unprecedented six-volume global history published today brings together 56 historians, literary scholars, and social anthropologists to explore 3,000 years of beliefs, customs, myths, remedies, and practical strategies surrounding sleep and dreaming.",
-    "Learning how people have confronted these challenges over the last 3,000 years offers some reassurance but also some cautionary tales.\" Falling asleep means temporarily surrendering control over our surroundings, leaving us vulnerable to potential threats.",
-    "Among wealthy Europeans in the 16 th century, ambergris became a popular remedy.",
-    "By the 17 th century, European children were sometimes put to bed wearing protective charms fashioned from coral, topaz, or wolves' teeth.",
-    "People have relied on wild lettuce, a bitter plant with prickly leaves, to encourage sleep since ancient times.",
-    "A popular herbal medicine guide from the 16 th century recommended combining powdered wild lettuce seeds with 'womans milk' and applying the mixture to the temples using a piece of linen.",
-    "Sumerian clay tablets from approximately 3000 BC document the cultivation of poppies for opium production in present-day Iraq.",
-    "In 11 th -century Europe, Macer Floridus recommended a drink containing black poppy seeds and wine to promote sleep, although he warned against consuming too much 'because it often brings more lethargy and death'.",
-    "In the 1860s, potassium bromide and chloral hydrate were introduced as insomnia treatments, sometimes with tragic consequences.",
-    "Across many societies, dating back to ancient times, the ability to function without much sleep has been admired as evidence of intellectual or moral superiority."
-   ],
-   "sample": []
+   ]
   },
   {
    "title": "The next big weight-loss drug is already raising unexpected safety questions",
@@ -326,25 +371,7 @@
    "date": "2026-12-10",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-12-11",
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261209060250.htm"
-   ],
-   "format": "WEIGH",
-   "catch": [],
-   "score": 8,
-   "why": [
-    "형식 WEIGH",
-    "훅: surpris, unexpected"
-   ],
    "text": "Retatrutide, a powerful experimental weight-loss drug, has not yet been approved for use, but some people are already getting their hands on it. Online forums suggest that users are purchasing unapproved versions of retatrutide sold as products not intended for human consumption and sharing their experiences online. Researchers at the University of Pennsylvania used artificial intelligence to examine nearly 150,000 Reddit posts and comments from approximately 40,000 users. Their study provides the first systematic investigation of the potential side effects reported by people who say they are taking unapproved versions of the drug. \"Our goal is to identify hypotheses in online conversations that we could test. AI helps us find recurring patterns in people's self-reports, including experiences that may be missed by conventional drug-safety monitoring,\" says Sharath Chandra Guntuku, Research Associate Professor in Computer and Information Science (CIS), Director of Penn's Computational Social Listening Lab and senior author of the study, published in JAMA Network Open . One finding was particularly surprising. Among Reddit users who reported symptoms that researchers could classify, increased appetite was the most common complaint. That contrasts with findings from retatrutide's Phase 2 clinical trials, in which digestive problems were the most frequently reported side effects. However, the researchers stress that these results must be interpreted carefully. The differences do not demonstrate that retatrutide causes the reported symptoms, nor do they establish that the experiences of Reddit users are comparable to those of clinical trial participants. Instead, they illustrate how AI can detect patterns in online discussions that deserve closer scientific examination. \"We can't say that retatrutide is causing these symptoms, or even that Reddit users are actually taking genuine retatrutide, since the drug is not legally available, and gray market formulations vary,\" says Lyle Ungar, Professor in CIS and a co-author of the study. Rather than viewing the findings as evidence of previously unknown side effects, the team hopes other public health researchers will use them to guide future investigations. \"This is the first glimpse into the experiences of a population that is otherwise outside conventional drug safety monitoring because they are taking unapproved versions of a drug that has yet to finish clinical trials,\" says Neil Sehgal, the study's first author and a doctoral student in CIS. The investigation follows earlier research by the same University of Pennsylvania team. In that study, researchers used large language models (LLMs) to examine more than 400,000 Reddit posts discussing semaglutide and tirzepatide. Their analysis identified potential side effects, including menstrual irregularities, that may not have been fully documented in clinical trials or regulatory materials. \"We wanted to apply the same methodology to gray-market retatrutide,\" says Sehgal. Retatrutide differs from existing weight-loss medications in how it interacts with the body's hormone signaling systems. Semaglutide, the active ingredient in Ozempic and Wegovy, activates one hormone receptor involved in appetite and blood sugar regulation. Tirzepatide, sold under the brand names Mounjaro and Zepbound, activates two. Retatrutide targets three hormone receptors, prompting researchers to explore whether people taking it might report a different range of symptoms. Using AI, the team examined nearly 150,000 Reddit posts and comments and identified approximately 14,000 users who said they had personally taken an unapproved form of retatrutide. The researchers then used AI to identify symptoms that users associated with the drug and translate their everyday descriptions into standardized medical terminology. This process narrowed the group to 7,823 users who described at least one identifiable symptom beyond expected effects such as weight loss or reduced appetite. \"A researcher might be able to examine a few thousand Reddit posts by hand, but looking at nearly 150,000 would be an enormous undertaking,\" says Sehgal. \"AI makes it possible to analyze these conversations at scale, identifying patterns in what people are sharing that would otherwise be difficult to recognize.\" Retatrutide Users Report Increased Appetite and Sleep Problems In retatrutide's Phase 2 clinical trials (the drug is currently in Phase 3 trials, the final step before FDA approval), nausea and other digestive problems were the most frequently reported side effects. Completing Phase 3 trials, however, does not guarantee regulatory approval. The experiences described on Reddit painted a different picture. People claiming to take unapproved forms of retatrutide more frequently reported other symptoms, with increased appetite emerging as the most common. Given the substantial weight loss demonstrated in earlier clinical trials, reports of increased hunger were especially unexpected. The researchers also found notable differences when they compared the results with their previous analysis of semaglutide and tirzepatide. Online discussions about gray-market retatrutide contained proportionally more reports of appetite changes, sleep disturbances, elevated heart rate, and muscle-related changes. Meanwhile, nausea and other digestive symptoms accounted for a smaller proportion of reports. \"Retatrutide works differently from existing GLP-1 drugs, so it's possible that its effects on the body are different, too,\" says Jena Shaw Tronieri, Senior Research Investigator at Penn's Center for Weight and Eating Disorders and a co-author of the study. \"But the people discussing it on Reddit also may be different,\" she notes. \"Users willing to obtain an unapproved medication on the gray market likely differ from other clinical populations. Some may be taking multiple experimental peptides, and we can't verify exactly what they're taking. We need more research to understand what, if anything, these differences in self-reported symptoms mean.\" The team hopes that analyzing social media conversations with AI could become a valuable tool for identifying emerging drug safety concerns. By recognizing recurring complaints early, researchers could provide clinicians and public health experts with clues about which symptoms warrant more rigorous investigation. The team's earlier work on GLP-1 medications offers an example of how this approach could complement conventional drug safety monitoring. After the Penn researchers uncovered reports of menstrual irregularities in online discussions about semaglutide and tirzepatide, a separate research team investigated whether similar patterns appeared in the FDA's adverse-event database. That follow-up study, published in Obstetrics & Gynecology , found that certain menstrual changes were reported disproportionately, lending further support to the need for additional research. The findings do not establish that the medications caused those changes, but they demonstrate how observations from online communities can generate research questions that scientists can investigate using independent sources of medical data. \"That's what we hope will happen with this study,\" says Sehgal. \"Other researchers can take what we find on Reddit and look for the same patterns in other datasets, using entirely different methods. Whether those signals hold up or not, the goal is to build a better understanding of what people are actually experiencing.\" The research was carried out at the University of Pennsylvania's School of Engineering and Applied Science and Perelman School of Medicine . Benjamin Rader of Boston Children's Hospital was also a co-author. Partial funding for the project came from the University of Pennsylvania's Penn Medical Communication Research Institute . Tronieri disclosed receiving an investigator-initiated grant from Novo Nordisk on behalf of the University of Pennsylvania, as well as consult",
-   "doi": [
-    "10.1001/jamanetworkopen.2026.38929",
-    "10.1097/AOG.0000000000006367"
-   ],
-   "journal_ref": "Journal References : Neil K. R. Sehgal, Jena Shaw Tronieri, Benjamin Rader, Lyle Ungar, Sharath Chandra Guntuku. Self-Reported Adverse Effects Among Social Media Users Taking Nonapproved Retatrutide . JAMA Network Open , 2026; 9 (10): e2638929 DOI: 10.1001/jamanetworkopen.2026.38929 Connor Frey, Mahyar Etminan. Association of Glucagon-Like Peptide-1 Receptor Agonists With Menstrual Events in Repro",
    "facts": [
     "Researchers at the University of Pennsylvania used artificial intelligence to examine nearly 150,000 Reddit posts and comments from approximately 40,000 users.",
     "That contrasts with findings from retatrutide's Phase 2 clinical trials, in which digestive problems were the most frequently reported side effects.",
@@ -357,7 +384,87 @@
     "The team's earlier work on GLP-1 medications offers an example of how this approach could complement conventional drug safety monitoring.",
     "New Research Rewrites the 2-Billion-Year History of One of Earth’s Richest Rare Earth Deposits Humanity Is Transforming Life on Earth Faster Than Anything Since the Dinosaur-Killing Asteroid The Secret to Exercise’s Brain Benefits May Be Hiding in the Vagus Nerve The Hidden Cost of Losing Weight Too Quickly, According to Scientists"
    ],
-   "sample": []
+   "doi": [
+    "10.1001/jamanetworkopen.2026.38929",
+    "10.1097/AOG.0000000000006367"
+   ],
+   "sample": [],
+   "journal_ref": "Journal References : Neil K. R. Sehgal, Jena Shaw Tronieri, Benjamin Rader, Lyle Ungar, Sharath Chandra Guntuku. Self-Reported Adverse Effects Among Social Media Users Taking Nonapproved Retatrutide . JAMA Network Open , 2026; 9 (10): e2638929 DOI: 10.1001/jamanetworkopen.2026.38929 Connor Frey, Mahyar Etminan. Association of Glucagon-Like Peptide-1 Receptor Agonists With Menstrual Events in Repro",
+   "catch_extra": [],
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261209060250.htm"
+   ],
+   "format": "WEIGH",
+   "catch": [],
+   "score": 8,
+   "why": [
+    "형식 WEIGH",
+    "훅: surpris, unexpected"
+   ]
+  },
+  {
+   "title": "Cannabis may be ruining your sleep without you even realizing it",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261209235648.htm",
+   "summary": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sleep quality detected by wearable monitors.",
+   "date": "2026-12-11",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-12",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261209235648.htm"
+   ],
+   "format": "DOSE",
+   "catch": [],
+   "score": 8,
+   "why": [
+    "형식 DOSE",
+    "훅: surpris, did not",
+    "생활소재: sleep"
+   ],
+   "text": "Millions of Americans rely on cannabis products to help them sleep, but the results of a new Northwestern Medicine study suggest that marijuana may not deliver the restful nights many users expect. Researchers discovered that both recent cannabis use and greater lifetime exposure were linked to poorer sleep quality. Perhaps more surprising was that people who used cannabis generally did not realize they were sleeping worse. The research team monitored participants' cannabis use at multiple points over nearly 35 years, following them from young adulthood into middle age. Once participants reached middle age, they wore sleep monitoring devices on their wrists for one week and answered questionnaires about their sleeping habits. This allowed researchers to compare measurable aspects of sleep with how participants rated their own sleep quality. The devices recorded poorer sleep among both recent and long-term cannabis users. Yet these individuals generally rated their sleep just as favorably as those who did not use cannabis. According to the researchers, this discrepancy suggests that sleep disturbances associated with marijuana use may escape users' awareness. \"This study challenges the common belief that cannabis helps people sleep better,\" said corresponding author Dr. Thanh-Huyen T. Vu, research associate professor of preventive medicine (epidemiology) at Northwestern University Feinberg School of Medicine. \"Our findings suggest cannabis may actually be associated with poorer sleep quality, even if people don't perceive those changes.\" Although the research cannot establish whether marijuana directly contributes to sleep disturbances, it offers some of the strongest evidence so far that the relationship between recreational cannabis use over many years and healthy sleep may be very different from what many people assume. \"Our data do not support the belief that cannabis is helpful as a sleep aid,\" said senior author Mercedes R. Carnethon, chair of the department of preventive medicine at Feinberg. \"As cannabis becomes increasingly available and accepted, it's important to better understand its long-term associations with health behaviors such as sleep.\" The researchers drew on data from the Coronary Artery Risk Development in Young Adults (CARDIA) Study, an ongoing investigation that began in 1985-86 and tracks the health of Black and white adults from communities across the United States. An analysis of 1,266 participants revealed a connection between greater lifetime cannabis consumption and several indicators of disrupted sleep. Individuals with more extensive histories of marijuana use spent a smaller proportion of their time in bed actually sleeping. Their sleep was also more frequently interrupted, and they remained awake for longer periods after initially falling asleep. Similar differences emerged among people who had used cannabis recently. Compared with participants who had never used marijuana, recent users were more likely to experience less efficient sleep, more nighttime interruptions, and extended periods of wakefulness. Interestingly, they were also significantly more likely to sleep for more than eight hours a night. Despite these measurable differences, participants' personal assessments painted a different picture. The researchers found no significant relationship between cannabis use and how people rated their own sleep quality. \"This was one of the most interesting findings,\" Vu said. \"The wearable device detected more nighttime disruption among participants with long-term cannabis exposure, but the participants themselves generally did not report worse sleep.\" The connection between marijuana use and poorer sleep persisted even after the researchers accounted for a wide range of other influences on sleep quality. These included age, sex, race, tobacco smoking, alcohol consumption, exercise, depression, chronic medical conditions, and the use of other substances. One limitation of the research was that it did not examine how participants consumed cannabis (e.g., smoking versus consuming edibles). Cannabis consumption habits likely evolved considerably during the decades covered by the study. The authors identified these differences in consumption methods as an important area for future investigation. Although cannabis may not provide the sleep benefits many users expect, several established habits can help people achieve more restful sleep, explained study co-author Kristen L. Knutson, associate professor of neurology (sleep medicine) and preventive medicine (epidemiology) at Feinberg. \"Keep a regular bedtime, make your bedroom cool, dark and quiet, and avoid looking at phones and other screens right before bed,\" Knutson said. \"It can also help to establish a calming routine before sleep, such as reading, meditating or taking a shower. If sleep problems persist, or if you're a loud snorer, talk with your health care provider to rule out an underlying sleep disorder.\" The study is titled, \"Recent and Cumulative Cannabis Use and Sleep in Middle-Aged Adults.\" Materials provided by Northwestern University . Note: Content may be edited for style and length. Scientists Turn Ordinary Wood Into a Transparent Material That Rivals Aluminum Chemists Develop a Hydrogen Fuel Cell Catalyst 18 Times More Active Than Platinum Scientists Discover Natural Molecule That Promotes Weight Loss Without Making Food Less Rewarding Researchers Finally Discover What a Long-Ignored Human Muscle Actually Does",
+   "doi": [
+    "10.1001/jamanetworkopen.2026.38303"
+   ],
+   "journal_ref": "Journal Reference : Thanh-Huyen T. Vu, Kristen L. Knutson, Reto Auer, Julian Jakob, Donald M. Lloyd-Jones, Mercedes R. Carnethon. Recent and Cumulative Cannabis Use and Sleep in Middle-Aged Adults . JAMA Network Open , 2026; 9 (10): e2638303 DOI: 10.1001/jamanetworkopen.2026.38303",
+   "facts": [
+    "The research team monitored participants' cannabis use at multiple points over nearly 35 years, following them from young adulthood into middle age.",
+    "\"As cannabis becomes increasingly available and accepted, it's important to better understand its long-term associations with health behaviors such as sleep.\" The researchers drew on data from the Coronary Artery Risk Development in Young Adults (CARDIA) Study, an ongoing investigation that began in 1985-86 and tracks the health of Black and white adults from communities across the United States.",
+    "An analysis of 1,266 participants revealed a connection between greater lifetime cannabis consumption and several indicators of disrupted sleep.",
+    "Scientists Turn Ordinary Wood Into a Transparent Material That Rivals Aluminum Chemists Develop a Hydrogen Fuel Cell Catalyst 18 Times More Active Than Platinum Scientists Discover Natural Molecule That Promotes Weight Loss Without Making Food Less Rewarding Researchers Finally Discover What a Long-Ignored Human Muscle Actually Does"
+   ],
+   "sample": [
+    "1,266 participants"
+   ]
+  },
+  {
+   "title": "Coconut oil skin care does not reduce late-onset sepsis in extremely preterm babies, trial finds",
+   "link": "https://medicalxpress.com/news/2026-12-coconut-oil-skin-late-onset.html",
+   "key": "https://medicalxpress.com/news/2026-12-coconut-oil-skin-late-onset.html",
+   "summary": "A large Australia–New Zealand trial led by researchers at The Kids Research Institute Australia, published in JAMA Network Open, has found that applying coconut oil to the skin of babies born before 28 weeks of pregnancy did not reduce their risk of late-onset sepsis.",
+   "date": "2026-12-12",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-12",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-coconut-oil-skin-late-onset.html"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 8,
+   "why": [
+    "형식 SCALE",
+    "훅: did not",
+    "생활소재: babies, kids"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-coconut-oil-skin-late-onset.html"
   },
   {
    "title": "People who live to 100 share a surprising gut bacteria trait",
@@ -676,6 +783,8 @@
    "date": "2026-12-10",
    "source": "MedicalXpress",
    "first_seen": "2026-12-11",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-childhood-obesity-threatens-longterm-health.",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress",
     "The Conversation"
@@ -691,8 +800,7 @@
     "형식 WEIGH",
     "생활소재: children",
     "2곳 보도"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-childhood-obesity-threatens-longterm-health."
+   ]
   },
   {
    "title": "Drug works against brain tumors in HER2-low patients",
@@ -702,6 +810,8 @@
    "date": "2026-12-11",
    "source": "MedicalXpress",
    "first_seen": "2026-12-11",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-drug-brain-tumors-her2-patients.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -715,93 +825,6 @@
     "형식 CUT",
     "훅: first time",
     "생활소재: brain"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-drug-brain-tumors-her2-patients.html"
-  },
-  {
-   "title": "This popular fermented food could help flush nanoplastics from your body",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261202040834.htm",
-   "summary": "A beneficial bacterium isolated from kimchi may offer an unexpected way to help the body eliminate nanoplastics. The bacterium demonstrated a remarkable ability to capture tiny plastic particles, even under conditions resembling the human intestine. Mice given the probiotic excreted more than twice as many nanoplastics as untreated mice.",
-   "date": "2026-12-03",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-03",
-   "text": "A beneficial bacterium found in kimchi, a traditional Korean fermented food, may offer a surprising way to help the body eliminate tiny plastic particles. Researchers discovered that the bacterium can capture nanoplastics in the intestine, potentially allowing them to pass through the digestive system rather than accumulate inside the body. The discovery was announced by the World Institute of Kimchi (WiKim), a government-funded research institute operating under South Korea's Ministry of Science and ICT. The findings point to an unexpected potential health benefit of microorganisms found in fermented foods and open a promising new avenue for addressing plastic pollution as a human health concern. As larger pieces of plastic break down, they release increasingly smaller fragments into the environment. Among the smallest of these are nanoplastics, which measure less than 1 micrometer (μm; one-thousandth of a millimeter). These particles are far too small to see with the naked eye and can enter the human body through contaminated food and drinking water. Their exceptionally small size makes nanoplastics particularly concerning. Some particles may be capable of passing through the intestinal barrier, a protective layer that regulates which substances enter the bloodstream. Once inside the body, nanoplastics may reach and accumulate in organs such as the brain and kidneys. Although researchers are increasingly investigating the potential health consequences of exposure to these particles, biological methods for limiting their accumulation in the digestive tract remain largely unexplored. A research team led by Drs. Se Hee Lee and Tae Woong Whon at WiKim investigated whether a strain of lactic acid bacteria isolated from kimchi, Leuconostoc mesenteroides CBA3656, could capture polystyrene nanoplastics (PS-NPs). Lactic acid bacteria are microorganisms that convert sugars into lactic acid during fermentation. They play an important role in producing foods such as kimchi, yogurt, and sauerkraut, contributing to their distinctive flavors and preservation. The researchers focused on a process known as adsorption, in which particles or molecules attach to the surface of another substance. Unlike absorption, which involves substances entering a material, adsorption involves binding to its exterior. In this case, the scientists wanted to determine whether bacterial surfaces could effectively capture tiny plastic particles. In conventional laboratory tests, the kimchi bacterium captured 87% of the nanoplastics. A reference bacterial strain, Latilactobacillus sakei CBA3608, performed nearly as well, achieving an adsorption rate of 85%. However, when the researchers recreated conditions resembling those inside the human intestine, the two strains behaved dramatically differently. The reference strain's ability to bind nanoplastics dropped to just 3%, while the kimchi bacterium retained a substantial binding rate of 57%. This striking difference suggests that CBA3656 can continue capturing nanoplastics even under the more challenging conditions found within the digestive system. The researchers next investigated whether the bacterium's ability to capture plastic particles could translate into increased elimination from the body. For these experiments, the team used germ-free mice, which are raised under specially controlled conditions without microorganisms. These animals allow scientists to investigate the effects of individual bacterial strains without interference from an existing gut microbiome. Both male and female mice given the CBA3656 strain had more than twice the amount of nanoplastics detected in their feces compared with mice that did not receive the probiotic. The findings suggest that the bacterium may function as a biological trap within the intestine, binding to plastic particles and helping carry them out of the body through normal bowel movements. Importantly, the experiments demonstrated the effects of a specific bacterial strain in mice. Further research is needed to determine whether similar benefits occur in humans, whether the bacterium can reduce plastic accumulation in organs, and whether consuming kimchi itself could produce comparable effects. The discovery expands our understanding of what microorganisms from fermented foods may be capable of doing. Beyond their familiar role in food fermentation, certain lactic acid bacteria may also interact with tiny environmental contaminants, potentially influencing how they move through the digestive system. The research offers fresh insight into biological processes that could help limit nanoplastic accumulation in the gastrointestinal tract. It also raises the possibility of developing specialized probiotics designed to capture and promote the elimination of environmental pollutants. \"Plastic pollution is increasingly recognized not only as an environmental issue but also as a public health concern,\" said Dr. Sehee Lee, the lead researcher of the study. \"Our findings suggest that microorganisms derived from traditional fermented foods could represent a new biological approach to address this emerging challenge. We will continue to expand the scientific value of kimchi microbial resources to contribute to public health and environmental solutions.\" The findings were published in Bioresource Technology , an international scientific journal ranked No. 1 in the field of agricultural engineering. Materials provided by National Research Council of Science & Technology . Note: Content may be edited for style and length. Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
-   "facts": [
-    "Among the smallest of these are nanoplastics, which measure less than 1 micrometer (μm; one-thousandth of a millimeter).",
-    "Se Hee Lee and Tae Woong Whon at WiKim investigated whether a strain of lactic acid bacteria isolated from kimchi, Leuconostoc mesenteroides CBA3656, could capture polystyrene nanoplastics (PS-NPs).",
-    "In conventional laboratory tests, the kimchi bacterium captured 87% of the nanoplastics.",
-    "A reference bacterial strain, Latilactobacillus sakei CBA3608, performed nearly as well, achieving an adsorption rate of 85%.",
-    "The reference strain's ability to bind nanoplastics dropped to just 3%, while the kimchi bacterium retained a substantial binding rate of 57%.",
-    "This striking difference suggests that CBA3656 can continue capturing nanoplastics even under the more challenging conditions found within the digestive system.",
-    "Both male and female mice given the CBA3656 strain had more than twice the amount of nanoplastics detected in their feces compared with mice that did not receive the probiotic.",
-    "We will continue to expand the scientific value of kimchi microbial resources to contribute to public health and environmental solutions.\" The findings were published in Bioresource Technology , an international scientific journal ranked No. 1 in the field of agricultural engineering.",
-    "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions"
-   ],
-   "doi": [
-    "10.1016/j.biortech.2026.134234"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Jisu Lee, Min Ji Lee, Mi-Ja Jung, Yeon Bee Kim, Yujin Kim, Jeong Ui Yun, Sohee Nam, Young Joon Oh, Tae Woong Whon, Se Hee Lee. Efficient biosorption of nanoplastics by food-derived lactic acid bacterium . Bioresource Technology , 2026; 447: 134234 DOI: 10.1016/j.biortech.2026.134234",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261202040834.htm"
-   ],
-   "format": "SCALE",
-   "catch": [
-    "동물 실험"
-   ],
-   "score": 6,
-   "why": [
-    "형식 SCALE",
-    "훅: unexpected",
-    "생활소재: mice"
-   ]
-  },
-  {
-   "title": "This tiny Italian village may hold the secrets to living to 100",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261129061056.htm",
-   "key": "https://sciencedaily.com/releases/2026/11/261129061056.htm",
-   "summary": "A picturesque Sardinian village could be home to one of the longest-lived female populations on Earth. Researchers estimate that 13.8% of women in Bolotana who reach age 70 will live to 100, compared with just 3.6% in the United States. Extensive historical records provide strong evidence of the community’s exceptional longevity.",
-   "date": "2026-12-03",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-03",
-   "text": "A small mountain village dotted with terracotta rooftops on the Italian island of Sardinia could help scientists unravel one of the most intriguing mysteries of human aging: why some people live exceptionally long lives. New research co-authored by S. Jay Olshansky, professor emeritus of epidemiology at the University of Illinois Chicago School of Public Health, has identified an extraordinary pattern of longevity in the village of Bolotana. Women who reach age 70 in this community are significantly more likely to celebrate their 100th birthday than women in the United States. The findings suggest that Bolotana could qualify as a newly recognized \"blue zone,\" a region where people live unusually long lives. The study, published in the journal Frontiers in Aging , analyzed demographic records from the village, which has approximately 2,300 residents. The results revealed unusually high survival rates among older adults, with women showing particularly remarkable longevity. An estimated 13.8% of Bolotana women who reach age 70 will survive to 100, compared with about 3.5% in Italy overall and 3.6% in the United States. \"What makes Bolotana extraordinary is that it has an incredible historical record that allows us to definitively evaluate ages at birth and death,\" Olshansky said. \"The municipal and baptismal records date back centuries and allowed us to independently verify ages.\" The research brought together an international team of scientists and received support from National Geographic. The idea of blue zones emerged from research into communities whose inhabitants consistently live longer than people in neighboring regions. Other scientifically recognized examples include Okinawa in Japan and the Nicoya Peninsula in Costa Rica. Bolotana initially caught researchers' attention because of its unusually large number of centenarians, or people who have reached the age of 100. In 2024, six residents were at least 100 years old. Relative to the village's population, researchers estimated that centenarians were approximately 11 times as prevalent as in the United States. To determine whether Bolotana qualifies as a blue zone, the researchers focused on two important indicators of longevity: how many additional years people can expect to live after turning 70 and their probability of surviving from age 70 to 100. The scientists reconstructed residents' life histories spanning more than a century by examining government documents and church archives. They cross-referenced birth, baptismal, and death records to confirm that reported ages were accurate. \"Every single person that has made it past 100, we can validate,\" Olshansky said. \"There is no ambiguity.\" Among the 3,060 individuals born in Bolotana between 1900 and 1925, researchers identified 38 who lived to at least 100. Sardinia has long attracted the attention of scientists investigating human longevity. More than two decades ago, researchers identified the island's original blue zone, which became known for its exceptionally long-lived men. Bolotana, however, stands out for a different reason: the remarkable lifespans of its female residents. Women in Bolotana who reached their 70th birthday were expected to live for nearly another 21 years. When researchers compared the village with international longevity benchmarks, its women ranked behind only Hong Kong in both remaining life expectancy at age 70 and the likelihood of reaching 100. \"Females almost always live longer than males anywhere in the world, but in Sardinia that wasn't the case. It's one of the things that made it so unusual,\" Olshansky said. \"We think this is the longest-lived female population in the world, or close to it.\" The strength of the historical evidence is especially significant given recent criticism of extreme longevity claims. Some critics have suggested that unusually high numbers of centenarians may result from errors in historical documentation. In Bolotana, however, the availability of extensive civil and religious archives enabled scientists to confirm residents' ages using several independent sources. Could Diet, Exercise, and Social Connections Explain the Longevity? Although the research establishes that Bolotana has an exceptional pattern of longevity, it does not reveal what is responsible. Nevertheless, several aspects of everyday life in the village provide promising avenues for future investigation, according to Olshansky. Bolotana's steep streets and mountainous terrain make walking a regular part of daily life. Much of the food consumed by residents is produced locally, including olive oil, which is rich in healthy fats. Family members frequently live near one another, and social isolation appears to be uncommon. \"You've got this close-knit community where people take care of each other,\" Olshansky said. \"Movement is largely done by walking, not by driving.\" Scientists suspect that Bolotana's extraordinary longevity may result from a combination of factors rather than any single habit or characteristic. These could include dietary patterns, regular physical activity, strong family support, meaningful social relationships, and genetic influences. For Olshansky, understanding what makes Bolotana exceptional could ultimately have implications for people far beyond the mountains of Sardinia. \"If we can identify the characteristics behind this longevity and help people adopt them, the rest of the world can benefit from understanding the values practiced by these communities.\" Materials provided by University of Illinois Chicago . Original written by Tess Joosse. Note: Content may be edited for style and length. Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
-   "facts": [
-    "Women who reach age 70 in this community are significantly more likely to celebrate their 100th birthday than women in the United States.",
-    "The study, published in the journal Frontiers in Aging , analyzed demographic records from the village, which has approximately 2,300 residents.",
-    "An estimated 13.8% of Bolotana women who reach age 70 will survive to 100, compared with about 3.5% in Italy overall and 3.6% in the United States.",
-    "Bolotana initially caught researchers' attention because of its unusually large number of centenarians, or people who have reached the age of 100.",
-    "In 2024, six residents were at least 100 years old.",
-    "Relative to the village's population, researchers estimated that centenarians were approximately 11 times as prevalent as in the United States.",
-    "To determine whether Bolotana qualifies as a blue zone, the researchers focused on two important indicators of longevity: how many additional years people can expect to live after turning 70 and their probability of surviving from age 70 to 100.",
-    "\"Every single person that has made it past 100, we can validate,\" Olshansky said.",
-    "\"There is no ambiguity.\" Among the 3,060 individuals born in Bolotana between 1900 and 1925, researchers identified 38 who lived to at least 100.",
-    "Women in Bolotana who reached their 70th birthday were expected to live for nearly another 21 years."
-   ],
-   "doi": [
-    "10.3389/fragi.2026.1951042"
-   ],
-   "sample": [
-    "3,060 individuals"
-   ],
-   "journal_ref": "Journal Reference : Giovanni Mario Pes, Steven N. Austad, Dan Buettner, Salvatore Pedde, Vittorio Romerio, Hiram Beltrán-Sánchez, S. Jay Olshansky. A new blue zone? exceptional late-life survival in Bolotana, Sardinia . Frontiers in Aging , 2026; 7 DOI: 10.3389/fragi.2026.1951042",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/11/261129061056.htm"
-   ],
-   "format": "PRESS",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 PRESS",
-    "훅: secret"
    ]
   },
   {
@@ -1008,6 +1031,8 @@
    "date": "2026-12-11",
    "source": "Phys.org",
    "first_seen": "2026-12-11",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-malaria-profoundly-thought-impact-early.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -1020,8 +1045,7 @@
    "why": [
     "형식 PRESS",
     "훅: surpris"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-malaria-profoundly-thought-impact-early.html"
+   ]
   },
   {
    "title": "Emergency departments rarely prescribe alcohol use disorder medications, study finds",
@@ -1031,6 +1055,8 @@
    "date": "2026-12-11",
    "source": "MedicalXpress",
    "first_seen": "2026-12-11",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-emergency-departments-rarely-alcohol-disorde",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -1043,8 +1069,7 @@
    "why": [
     "형식 DOSE",
     "생활소재: alcohol"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-emergency-departments-rarely-alcohol-disorde"
+   ]
   },
   {
    "title": "Does the body remember lost weight? Inflammation in fat regained by former bariatric patients",
@@ -1054,6 +1079,8 @@
    "date": "2026-12-11",
    "source": "MedicalXpress",
    "first_seen": "2026-12-11",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-body-lost-weight-inflammation-fat.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -1068,33 +1095,6 @@
    "why": [
     "형식 WEIGH",
     "생활소재: diet, weight loss"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-body-lost-weight-inflammation-fat.html"
-  },
-  {
-   "title": "Playing sports as a child linked to better heart health and healthier habits into adulthood",
-   "link": "https://medicalxpress.com/news/2026-12-playing-sports-child-linked-heart.html",
-   "key": "https://medicalxpress.com/news/2026-12-playing-sports-child-linked-heart.html",
-   "summary": "Children who participate in sports tend to have more favorable cardiovascular health as adults and will often follow a more heart-healthy lifestyle. That's the conclusion of new research that tracked thousands of people for more than 20 years in a study looking not only at the health impact of sports in later life but also at whether playing sports as a child protects against the negative effects of adversity on cardiovascular health in adulthood.",
-   "date": "2026-12-03",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-03",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-playing-sports-child-linked-heart.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-playing-sports-child-linked-heart.html"
-   ],
-   "format": "CUT",
-   "catch": [
-    "상관관계"
-   ],
-   "score": 5,
-   "why": [
-    "형식 CUT",
-    "생활소재: children"
    ]
   },
   {
@@ -1271,6 +1271,24 @@
    "date": "2026-12-10",
    "source": "The Conversation",
    "first_seen": "2026-12-11",
+   "text": "The Supreme Court will decide the future of gun regulations in Khaya v. Cook County before the end of the term in June 2027. How the court will rule – and more importantly, which principle will inform its decision – is unclear. As a longtime observer of the court , I think the oral arguments in early December suggest that even the question the court should ask to determine the case’s outcome is disputed. Should the justices consider only whether a weapon like the AR-15 is in common use by ordinary citizens? Or should they consider the broader question of the purposes of the Second Amendment and, therefore, what kind of arms it protects? At least 15 million Americans own an AR-15 . Unlike their military cousins , the weapons are not capable of automatic fire like a machine gun, instead firing semiautomatically, each time the trigger is pulled. But they share the other characteristics . They are light and easy to use, with minimal recoil, allowing repetitive, accurate shots from a 30-round magazine. Critics argue that these features make the AR-15 especially dangerous compared to other firearms . Supporters argue that those same characteristics make the AR-15 the standard weapon of our time, which is exactly why the Constitution protects its ownership by ordinary citizens. Though not often recognized, this seeming paradox is at the heart of the controversy. In the oral arguments, Justice Ketanji Brown Jackson identified the core contradiction : The citizens opposing the AR-15 ban “are taking the position that despite any danger the lethality of these weapons cause – and perhaps even because of it – the states and federal government can’t do anything about it.” Jackson clearly believes that an AR-15’s capabilities give it less protection under the Constitution, but she recognizes the logic of the reverse argument. Does the lethality that makes the AR-15 an effective and common weapon mean it can obviously be banned, or that it is obviously protected by the Second Amendment’s “right to keep and bear arms”? In the arguments to the court , there were two distinct conversations. One conversation was about whether AR-15s are in “common use for lawful purposes.” The phrase comes from the 2008 District of Columbia v. Heller ruling , which recognized an individual right to possess firearms for self-defense. The ruling also discussed the legitimacy of exceptions for limits on weapons that are “ dangerous and unusual ,” such as machine guns. The second conversation was about the distinction between self-defense and military weapons. A firearm may be “in common use,” but that raises the question of what that use might be. In common use for what? Many of the justices avoided the bigger issue of whether the Constitution enshrines only a personal right of self-protection or also a more controversial right to arms as a deterrent to government tyranny . The court addressed the question of handguns and the individual right of self-protection in the Heller case and in 2022 in New York State Rifle & Pistol v. Bruen , which struck down limitations on concealed carry imposed by the state of New York . But for the first time the court is addressing the question of more powerful military-style weapons and the broader right of an armed population to resist oppression by the government. For the justices who follow originalism as a means of understanding the Constitution , the core question is what the writers and ratifiers of the document believed it to mean. The founders offered several justifications for preserving a right to arms. One was self-defense . Another was the prevention of tyranny . One of the most famous invocations of this understanding of the gun right came in 1868 from Thaddeus Stevens , the radical abolitionist and one of the architects of the 14th Amendment creating equal protection of rights for citizens of all races . He phrased it this way : “Disarm a community and you rob them of the means of defending life. Take away their weapons of defense and you take away the inalienable right of defending liberty.” These lines were quoted in 2010 by the court in McDonald v. Chicago , which applied the Heller ruling to state governments. The court also quoted Stevens in 2024 in the Rahimi v. United States ruling upholding limitations on gun possession . The multiple purposes of the Second Amendment reflect the different sources of threats to the inherent rights recognized by the Declaration of Independence – “life, liberty and the pursuit of happiness.” Threats to life can come from other people. Hence the Second Amendment is aimed at a right of self-protection. But threats to liberty can come from our own government. Hence the Second Amendment also targets a right to resist tyranny through the deterrent of an armed militia comprising ordinary citizens. The first purpose of self-defense is fulfilled primarily by handguns; the second purpose may require AR-15s. In the Heller ruling, Justice Antonin Scalia noted this problem but did not resolve it: “In the colonial and revolutionary war era, (small-arms) weapons used by militiamen and weapons used in defense of person and home were one and the same.” The contemporary problem is that the Supreme Court has not addressed this distinction forthrightly. Which kind of arms are protected by the Second Amendment? The justices who highlighted the disputed purposes of the right to arms were Brett Kavanaugh and Neil Gorsuch. Kavanaugh asked repeatedly whether AR-15s are more like handguns used for self-defense or closer to machine guns used for military purposes : “Suppose usefulness for self-defense were the overriding factor, why do you need semiautomatic rifles rather than handguns for self-defense?” His question suggests that Kavanaugh sees the distinction as significant. If he sees AR-15s as military but not self-defense weapons, he may conclude that the ban is permissible. Gorsuch addressed the core question directly and seems more sure of his preferred answer. He argued that the Second Amendment protects the weapons that are “useful both as a militia weapon and in self-defense,” including the AR-15. A majority of five or more justices could strike down the AR-15 ban on the grounds that the Second Amendment recognizes the broad right to own weapons that fulfill two distinct purposes: protecting citizens’ lives from other people and their liberty from government oppression. Or a majority could focus on the narrower right of self-protection with any commonly used weapon, reaching the same outcome from a different principle. If the justices split in their reasoning, a majority could strike down the AR-15 ban but with different justifications, leaving the court’s view of the underlying theory of the Second Amendment unclear. The court could uphold the AR-15 ban if at least two of the Republican-appointed justices – likely some combination of Kavanaugh, Amy Coney Barrett and John Roberts – join the three Democratic-appointed justices to provide a majority for the position that AR-15s are too dangerous for individual ownership, regardless of their common use. The outcome will suggest the future of the court’s approach to the enigma of gun rights under the Second Amendment, perhaps settling the long-simmering dispute over the amendment’s purpose.",
+   "facts": [
+    "Cook County before the end of the term in June 2027.",
+    "Should the justices consider only whether a weapon like the AR-15 is in common use by ordinary citizens?",
+    "At least 15 million Americans own an AR-15 .",
+    "They are light and easy to use, with minimal recoil, allowing repetitive, accurate shots from a 30-round magazine.",
+    "Critics argue that these features make the AR-15 especially dangerous compared to other firearms .",
+    "Supporters argue that those same characteristics make the AR-15 the standard weapon of our time, which is exactly why the Constitution protects its ownership by ordinary citizens.",
+    "Does the lethality that makes the AR-15 an effective and common weapon mean it can obviously be banned, or that it is obviously protected by the Second Amendment’s “right to keep and bear arms”?",
+    "One conversation was about whether AR-15s are in “common use for lawful purposes.” The phrase comes from the 2008 District of Columbia v.",
+    "The court addressed the question of handguns and the individual right of self-protection in the Heller case and in 2022 in New York State Rifle & Pistol v.",
+    "One of the most famous invocations of this understanding of the gun right came in 1868 from Thaddeus Stevens , the radical abolitionist and one of the architects of the 14th Amendment creating equal protection of rights for citizens of all races ."
+   ],
+   "doi": [],
+   "sample": [],
+   "catch_extra": [
+    "DOI 못 찾음"
+   ],
    "sources": [
     "The Conversation"
    ],
@@ -1285,55 +1303,44 @@
    "why": [
     "형식 PRESS",
     "훅: first time"
-   ],
-   "text": "The Supreme Court will decide the future of gun regulations in Khaya v. Cook County before the end of the term in June 2027. How the court will rule – and more importantly, which principle will inform its decision – is unclear. As a longtime observer of the court , I think the oral arguments in early December suggest that even the question the court should ask to determine the case’s outcome is disputed. Should the justices consider only whether a weapon like the AR-15 is in common use by ordinary citizens? Or should they consider the broader question of the purposes of the Second Amendment and, therefore, what kind of arms it protects? At least 15 million Americans own an AR-15 . Unlike their military cousins , the weapons are not capable of automatic fire like a machine gun, instead firing semiautomatically, each time the trigger is pulled. But they share the other characteristics . They are light and easy to use, with minimal recoil, allowing repetitive, accurate shots from a 30-round magazine. Critics argue that these features make the AR-15 especially dangerous compared to other firearms . Supporters argue that those same characteristics make the AR-15 the standard weapon of our time, which is exactly why the Constitution protects its ownership by ordinary citizens. Though not often recognized, this seeming paradox is at the heart of the controversy. In the oral arguments, Justice Ketanji Brown Jackson identified the core contradiction : The citizens opposing the AR-15 ban “are taking the position that despite any danger the lethality of these weapons cause – and perhaps even because of it – the states and federal government can’t do anything about it.” Jackson clearly believes that an AR-15’s capabilities give it less protection under the Constitution, but she recognizes the logic of the reverse argument. Does the lethality that makes the AR-15 an effective and common weapon mean it can obviously be banned, or that it is obviously protected by the Second Amendment’s “right to keep and bear arms”? In the arguments to the court , there were two distinct conversations. One conversation was about whether AR-15s are in “common use for lawful purposes.” The phrase comes from the 2008 District of Columbia v. Heller ruling , which recognized an individual right to possess firearms for self-defense. The ruling also discussed the legitimacy of exceptions for limits on weapons that are “ dangerous and unusual ,” such as machine guns. The second conversation was about the distinction between self-defense and military weapons. A firearm may be “in common use,” but that raises the question of what that use might be. In common use for what? Many of the justices avoided the bigger issue of whether the Constitution enshrines only a personal right of self-protection or also a more controversial right to arms as a deterrent to government tyranny . The court addressed the question of handguns and the individual right of self-protection in the Heller case and in 2022 in New York State Rifle & Pistol v. Bruen , which struck down limitations on concealed carry imposed by the state of New York . But for the first time the court is addressing the question of more powerful military-style weapons and the broader right of an armed population to resist oppression by the government. For the justices who follow originalism as a means of understanding the Constitution , the core question is what the writers and ratifiers of the document believed it to mean. The founders offered several justifications for preserving a right to arms. One was self-defense . Another was the prevention of tyranny . One of the most famous invocations of this understanding of the gun right came in 1868 from Thaddeus Stevens , the radical abolitionist and one of the architects of the 14th Amendment creating equal protection of rights for citizens of all races . He phrased it this way : “Disarm a community and you rob them of the means of defending life. Take away their weapons of defense and you take away the inalienable right of defending liberty.” These lines were quoted in 2010 by the court in McDonald v. Chicago , which applied the Heller ruling to state governments. The court also quoted Stevens in 2024 in the Rahimi v. United States ruling upholding limitations on gun possession . The multiple purposes of the Second Amendment reflect the different sources of threats to the inherent rights recognized by the Declaration of Independence – “life, liberty and the pursuit of happiness.” Threats to life can come from other people. Hence the Second Amendment is aimed at a right of self-protection. But threats to liberty can come from our own government. Hence the Second Amendment also targets a right to resist tyranny through the deterrent of an armed militia comprising ordinary citizens. The first purpose of self-defense is fulfilled primarily by handguns; the second purpose may require AR-15s. In the Heller ruling, Justice Antonin Scalia noted this problem but did not resolve it: “In the colonial and revolutionary war era, (small-arms) weapons used by militiamen and weapons used in defense of person and home were one and the same.” The contemporary problem is that the Supreme Court has not addressed this distinction forthrightly. Which kind of arms are protected by the Second Amendment? The justices who highlighted the disputed purposes of the right to arms were Brett Kavanaugh and Neil Gorsuch. Kavanaugh asked repeatedly whether AR-15s are more like handguns used for self-defense or closer to machine guns used for military purposes : “Suppose usefulness for self-defense were the overriding factor, why do you need semiautomatic rifles rather than handguns for self-defense?” His question suggests that Kavanaugh sees the distinction as significant. If he sees AR-15s as military but not self-defense weapons, he may conclude that the ban is permissible. Gorsuch addressed the core question directly and seems more sure of his preferred answer. He argued that the Second Amendment protects the weapons that are “useful both as a militia weapon and in self-defense,” including the AR-15. A majority of five or more justices could strike down the AR-15 ban on the grounds that the Second Amendment recognizes the broad right to own weapons that fulfill two distinct purposes: protecting citizens’ lives from other people and their liberty from government oppression. Or a majority could focus on the narrower right of self-protection with any commonly used weapon, reaching the same outcome from a different principle. If the justices split in their reasoning, a majority could strike down the AR-15 ban but with different justifications, leaving the court’s view of the underlying theory of the Second Amendment unclear. The court could uphold the AR-15 ban if at least two of the Republican-appointed justices – likely some combination of Kavanaugh, Amy Coney Barrett and John Roberts – join the three Democratic-appointed justices to provide a majority for the position that AR-15s are too dangerous for individual ownership, regardless of their common use. The outcome will suggest the future of the court’s approach to the enigma of gun rights under the Second Amendment, perhaps settling the long-simmering dispute over the amendment’s purpose.",
-   "doi": [],
-   "facts": [
-    "Cook County before the end of the term in June 2027.",
-    "Should the justices consider only whether a weapon like the AR-15 is in common use by ordinary citizens?",
-    "At least 15 million Americans own an AR-15 .",
-    "They are light and easy to use, with minimal recoil, allowing repetitive, accurate shots from a 30-round magazine.",
-    "Critics argue that these features make the AR-15 especially dangerous compared to other firearms .",
-    "Supporters argue that those same characteristics make the AR-15 the standard weapon of our time, which is exactly why the Constitution protects its ownership by ordinary citizens.",
-    "Does the lethality that makes the AR-15 an effective and common weapon mean it can obviously be banned, or that it is obviously protected by the Second Amendment’s “right to keep and bear arms”?",
-    "One conversation was about whether AR-15s are in “common use for lawful purposes.” The phrase comes from the 2008 District of Columbia v.",
-    "The court addressed the question of handguns and the individual right of self-protection in the Heller case and in 2022 in New York State Rifle & Pistol v.",
-    "One of the most famous invocations of this understanding of the gun right came in 1868 from Thaddeus Stevens , the radical abolitionist and one of the architects of the 14th Amendment creating equal protection of rights for citizens of all races ."
-   ],
-   "sample": []
+   ]
   },
   {
-   "title": "Your brain keeps time not with one internal clock, but with the collective activity of thousands of neurons",
-   "link": "https://theconversation.com/your-brain-keeps-time-not-with-one-internal-clock-but-with-the-collective-activity-of-thousands-of-neurons-295812",
-   "key": "https://theconversation.com/your-brain-keeps-time-not-with-one-internal-clock-but-with-the-collective-activity-of-thousands-of-neurons-295812",
-   "summary": "Neuroscientists previously thought that the gradual increase in activity they saw in neurons indicated anticipation. Further testing revealed they’re actually tracking time.",
-   "date": "2026-12-03",
+   "title": "Domestic violence survivors need housing and legal support, yet popular family justice centers rely heavily on police involvement that can backfire",
+   "link": "https://theconversation.com/domestic-violence-survivors-need-housing-and-legal-support-yet-popular-family-justice-centers-rely-heavily-on-police-involvement-that-can-backfire-297351",
+   "key": "https://theconversation.com/domestic-violence-survivors-need-housing-and-legal-support-yet-popular-family-justice-centers-rely-heavily-on-police-involvement-that-can-backfire-297351",
+   "summary": "There are more than 150 family justice centers in the US. Touted as the best way to serve the needs of victims of domestic violence, they may actually make the situation faced by survivors worse.",
+   "date": "2026-12-11",
    "source": "The Conversation",
-   "first_seen": "2026-12-04",
-   "text": "Imagine listening to a familiar song. Since you’ve heard it before, your brain can anticipate not only which note comes next but also when it will occur. If the musician misses a beat, you immediately notice that something went wrong, even though no sound was produced. Scientists have assumed that phenomenon comes from a framework called predictive processing , where the brain continuously generates expectations about the world and compares them with incoming information. When something unexpected happens, the mismatch between what the brain expects and what actually happens can generate a signal that helps the brain update its expectations. Researchers believe this process contributes to learning and adaptation. One observation often used to support this framework is called neural ramping , which is a gradual increase in the activity of neurons – brain cells – before an event, such as a new external stimulus, occurs. Because neural activity builds toward the event, researchers often consider these neurons to be anticipating the event’s arrival. But there is another possible explanation for neural ramps: What if these neurons aren’t predicting when the next event will arrive – such as the next beat of a song – but are instead tracking the time elapsed since the previous event? My work as a systems neuroscientist focuses on understanding how neural circuits generate predictions and guide behavior . When my lab set out to test these differing explanations, we found that neurons that appear to anticipate future events may actually be doing something quite different: keeping track of how much time has passed . If neurons are anticipating future events, their activity should depend on how predictable those events are. My team and I designed a series of experiments to test this idea. We studied mice while they repeatedly viewed striped patterns on a screen accompanied by brief audible tones, both lasting a fifth of a second. We monitored the activity of thousands of individual neurons in two brain regions: the visual cortex , which processes visual information, and the posterior parietal cortex , which combines different types of sensory information and higher-level processing such as decision-making and navigation. Crucially, we varied the time intervals between successive stimuli. These different conditions allowed us to test several hypotheses about whether and how neurons encode timing anticipation and the mismatches between when events are expected to occur and when they actually occur. In some experiments, we presented stimuli at regular intervals, while in others, the timing was unpredictable. This allowed us to test whether neural activity depended on how predictable the timing of the next stimulus was. We also examined how neurons responded when stimuli arrived earlier or later than expected. Finally, by testing mice that had never experienced a regular sequence of stimuli, we could determine whether these neural patterns required prior learning of predictable timing. We found two broad groups of neurons. One group became more active when a stimulus appeared, gradually returning to baseline activity after the stimulus ended. The other group was inhibited when the stimulus appeared, then gradually recovered as time passed. This gradual increase in activity – neural ramping – could look like anticipation of the next event. If these neurons were signaling how unexpected an event was, we would expect two things: first, their activity should differ depending on how predictable the timing of the next stimulus was; and second, these patterns should be absent in mice that had never experienced predictable stimulus timing. But neither was the case. Neurons showed similar activity patterns whether stimuli arrived at predictable or random intervals. We also observed these patterns in mice that had never experienced predictable timing. By comparing neuronal responses across different time intervals, we further showed that the neural ramping reflected a gradual recovery from inhibition triggered by the previous stimulus, rather than anticipation of the next one. This recovery occurred regardless of when the next stimulus arrived . Our results challenge a common interpretation of neural ramping: What appeared to be the brain preparing for the future was instead the lingering effect of a past event. We made another important discovery: The changing activity of these neurons collectively provided information about how much time had passed since the previous stimulus. Different neurons returned to their usual levels of activity at different speeds. Some recovered quickly, while others took longer. As a result, different moments in time were associated with distinct patterns of neural activity. This phenomenon is what neuroscientists call a population code – information represented by the combined activity of a group of neurons rather than by a single neuron. We examined whether we could determine how much time had passed since the previous stimulus based solely on the activity of these neurons. We found that we could successfully estimate elapsed time, demonstrating that information about the passage of time was embedded in the collective activity of neurons. Notably, this neural representation of time was present in both brain regions we studied, even in mice without prior experience of predictable stimuli. This result suggests that the ability to keep track of time may be inherent to neural circuits and does not necessarily need to be learned. Our findings are consistent with the broader idea that the brain can encode time through the changing activity of neurons across different brain regions, rather than relying on a single, centralized internal clock. Our team is now investigating what happens when mice perform tasks that require them to pay attention to timing and use this information to guide their behavior. We suspect that under these conditions, neurons may signal not only how much time has passed, but also when future events are expected to occur. Our study highlights an important principle for neuroscience: Brain activity that is consistent with a theory does not necessarily prove that theory is correct. Across neuroscience, researchers have interpreted many patterns of brain activity as evidence for predictive processing. However, these observations may have alternative explanations. A 2020 review found that relatively few studies on predictive processing have explicitly tested competing explanations, and that the evidence remains mixed . Neural ramps have also been associated with different functions across brain regions and behaviors, such as decision-making and anticipating rewards . Our findings do not challenge these interpretations but demonstrate that similar patterns of neural activity can arise for different reasons. Identifying how these patterns are generated can help us understand what information neurons represent and how the brain performs different computations. An important part of doing science is being willing to change our minds. A finding that initially appears consistent with an influential theory should motivate further testing, not an immediate conclusion. Rather than imposing an existing hypothesis on the data, allowing the data to challenge our assumptions can lead us to discover a new understanding of brain function that we might otherwise overlook.",
-   "facts": [
-    "A 2020 review found that relatively few studies on predictive processing have explicitly tested competing explanations, and that the evidence remains mixed ."
-   ],
-   "doi": [],
-   "sample": [],
-   "catch_extra": [
-    "DOI 못 찾음"
-   ],
+   "first_seen": "2026-12-12",
    "sources": [
     "The Conversation"
    ],
    "links": [
-    "https://theconversation.com/your-brain-keeps-time-not-with-one-internal-clock-but-with-the-collective-activity-of-thousands-of-neurons-295812"
+    "https://theconversation.com/domestic-violence-survivors-need-housing-and-legal-support-yet-popular-family-justice-centers-rely-heavily-on-police-involvement-that-can-backfire-297351"
    ],
    "format": "",
    "catch": [
     "DOI 못 찾음"
    ],
-   "score": 3,
+   "score": 5,
    "why": [
-    "훅: actually",
-    "생활소재: brain"
-   ]
+    "훅: backfire, actually"
+   ],
+   "text": "The holidays are not joyful for every family. For many survivors of intimate partner violence, the holidays can be more dangerous because of financial and family pressures, as well as simply more time with their abuser. Holidays are therefore a time when survivors seek help. But the help on offer is not always the help that is needed. With a promise of making it easier for survivors of intimate partner violence to get the broad range of services they need in one place, the first family justice center opened its doors in 2002 in San Diego . Family justice centers are not the traditional shelters open to victims of intimate partner violence. Those shelters are typically privately run and provide emergency housing as well as other services, including counseling, support groups, children’s programs and help with navigating legal and welfare systems. Unlike traditional shelters, the family justice center model offers the services of staff from both private and public agencies, including representatives from police departments and prosecutor’s offices. The model has quickly gained popularity, assisted by grants from the U.S. Department of Justice’s Office on Violence Against Women , among other government institutions and private foundations. Congress named family justice centers a funding priority in 2005 . There are now more than 150 of them across the United States and 300 worldwide. I am a lawyer and advocate with more than a decade of experience representing survivors of intimate partner violence. I also direct the Gender Justice Workshop at the University of Arizona , where I supervise law students in representing survivors and conducting research on best practices for supporting those experiencing intimate partner violence. I understand the appeal of the family justice center model. But there are few studies that rigorously analyze its effectiveness . Survivors need a safe and welcoming place to live, with their children if they have them, that allows them to be in charge of their own decisions . They also need a way to pay for daily needs, such as food, housing and utilities. Many need a lawyer to get a protection order, custody or a divorce, and many need medical care and counseling to recover and plan for their safety. Just as important, survivors need to be in charge of their own decisions. Nearly all centers have a law enforcement partner on-site, such as the Guilford County Family Justice Center in Greensboro, North Carolina, or the Spokane Family Justice Center in Washington State. A 2018 federal review of 52 centers found that only 12 had no law enforcement or district attorney partner there. But adding law enforcement to the mix at the centers may be counterproductive. The most widely cited writing on the effectiveness of the centers comes from their founders and the organization that promotes them , and it relies mostly on anecdotes and client testimony. But there is rigorous, peer-reviewed research on the centers that shows that simply locating law enforcement on the premises with other services is likely to cause a chilling effect for survivors. In other words, many survivors will choose not to go to a center because of the presence of law enforcement. This is particularly true for survivors who may be undecided about or unwilling to engage with the criminal legal system . This group includes survivors of color; immigrants, particularly if undocumented; members of the LGBTQ+ community; survivors whose abusive partners are in law enforcement, the military, or veterans; survivors who use illegal substances, struggle with addiction or face outstanding arrest warrants; and survivors who have experienced police brutality or come from communities that have experienced it. Another issue is that survivors who visit a family justice center without understanding the risks of law enforcement involvement may unexpectedly face consequences that jeopardize their well-being, safety and economic stability. This includes financial hardship when the abuser is incarcerated or placed in deportation proceedings, or eviction from a home after police involvement. It also includes the possibility of a child protection case being brought against the survivor, potentially resulting in the removal of their children from their custody on the grounds of “failure to protect.” This is because many professionals at these centers, including police, prosecutors and medical providers, must report suspected abuse of children or exposure of children to domestic violence to child welfare agencies or the police . Legal scholar Jane Stoever warns that low-income women and women of color face the greatest risk, because they have the greatest need for shelter, financial support and counseling services. They are also most often affected by laws that punish a parent for what state workers see as a failure to protect their child or children. But there is research that shows what works in helping survivors seek and secure safety. Survivors benefit from access to housing ; civil legal services , such as help obtaining a protection order, divorce or custody; and community-based services , such as an advocate who can meet with a survivor and talk through options for seeking safety. But locating those services in a family justice center does not mean there is adequate funding for them. In fact, funding for these services falls far short of the need. The federal Violence Against Women Act from 1994 shows the gap. In fiscal year 2017, the federal government gave US$30 million to housing programs and $266 million to the criminal legal system , including training police officers and prosecutors, developing specialized domestic violence units, and initiatives encouraging jurisdictions to adopt pro-arrest policies. These grants came through the Act’s two largest grant programs, according to legal scholar Leigh Goodmark . This lack of funding for needed housing, civil legal service and community-based services affects local communities. In Yuma, Arizona, for example, there is only one attorney available to handle cases from start to finish, free of charge, for survivors with custody, divorce, housing or immigration cases. Nonetheless, supporters of family justice centers often cite declines in intimate partner violence homicide rates as proof of their success. A 2007 federal publication cited a drop of nearly 95% in domestic violence homicides in San Diego over 15 years. The statistics, however, do not show that the centers caused the decline. In San Diego the decline began in the early 1990s , years before the first center opened in 2002. Alameda County in Northern California opened its center in 2005, and Fresno County, in the central part of the state, in 2018, yet domestic violence homicides in both counties fell well before those dates, according to California Justice Department data . I believe the evidence indicates that supporting those survivors involves more than simply providing a centralized hub for services. A center can put an advocate, a police officer and a lawyer in the same building, but it does not add lawyers, housing or counselors where there are too few. Researchers have tested housing, civil legal services and community-based programs and found that they help. The family justice center model has not been evaluated to the same extent. Rather than investing in more family justice centers, government and private funders could consider adequately funding and expanding the essential services survivors need but which remain frustratingly out of reach for far too many.",
+   "doi": [],
+   "facts": [
+    "With a promise of making it easier for survivors of intimate partner violence to get the broad range of services they need in one place, the first family justice center opened its doors in 2002 in San Diego .",
+    "Congress named family justice centers a funding priority in 2005 .",
+    "There are now more than 150 of them across the United States and 300 worldwide.",
+    "A 2018 federal review of 52 centers found that only 12 had no law enforcement or district attorney partner there.",
+    "The federal Violence Against Women Act from 1994 shows the gap.",
+    "In fiscal year 2017, the federal government gave US$30 million to housing programs and $266 million to the criminal legal system , including training police officers and prosecutors, developing specialized domestic violence units, and initiatives encouraging jurisdictions to adopt pro-arrest policies.",
+    "A 2007 federal publication cited a drop of nearly 95% in domestic violence homicides in San Diego over 15 years.",
+    "In San Diego the decline began in the early 1990s , years before the first center opened in 2002.",
+    "Alameda County in Northern California opened its center in 2005, and Fresno County, in the central part of the state, in 2018, yet domestic violence homicides in both counties fell well before those dates, according to California Justice Department data ."
+   ],
+   "sample": []
   }
  ]
 }
