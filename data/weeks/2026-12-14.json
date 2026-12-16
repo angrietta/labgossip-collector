@@ -1,41 +1,41 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "status": [
   {
    "feed": "ScienceDaily 전체",
    "url": "https://www.sciencedaily.com/rss/all.xml",
    "ok": true,
    "items": 60,
-   "span_days": 6
+   "span_days": 7
   },
   {
    "feed": "ScienceDaily 별난연구",
    "url": "https://www.sciencedaily.com/rss/strange_offbeat.xml",
    "ok": true,
    "items": 60,
-   "span_days": 39
+   "span_days": 38
   },
   {
    "feed": "ScienceDaily 뇌·마음",
    "url": "https://www.sciencedaily.com/rss/mind_brain.xml",
    "ok": true,
    "items": 60,
-   "span_days": 28
+   "span_days": 29
   },
   {
    "feed": "ScienceDaily 동식물",
    "url": "https://www.sciencedaily.com/rss/plants_animals.xml",
    "ok": true,
    "items": 60,
-   "span_days": 39
+   "span_days": 38
   },
   {
    "feed": "ScienceDaily 건강",
    "url": "https://www.sciencedaily.com/rss/top/health.xml",
    "ok": true,
    "items": 60,
-   "span_days": 13
+   "span_days": 14
   },
   {
    "feed": "Phys.org",
@@ -110,6 +110,28 @@
    "date": "2026-12-14",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-12-15",
+   "text": "A class of medications widely used to lower blood sugar and promote weight loss may also help protect the heart by changing how the immune system behaves. For the first time in a human trial, researchers have demonstrated that drugs known as sodium-glucose cotransporter-2 (SGLT2) inhibitors can reduce clusters of inflammatory cells in the bloodstream that are implicated in cardiovascular disease. The findings were published in Circulation , a journal of the American Heart Association. \"There had been some suggestive studies in animals with these medications indicating they might be modulating the immune system -- affecting inflammation -- but that hadn't really been shown in humans,\" said Mona Mashayekhi, MD, PhD, assistant professor of medicine in the Division of Diabetes, Endocrinology and Metabolism at Vanderbilt Health. \"This study provides the first direct evidence of SGLT2 inhibitors altering human immune cells, which may potentially reduce cardiovascular risk. \"This finding is significant because it's the first time this medication has been shown to have an immune effect at the cellular level with some specificity. If we understand how these medicines are reducing obesity-associated inflammation and heart disease and kidney disease, then we can identify the best patient for this treatment or discover other drug targets in that pathway that could really be beneficial.\" To investigate how the medication influences the immune system, researchers recruited 16 women with obesity and prediabetes. After conducting initial tests, the team treated the participants with empagliflozin, an SGLT2 inhibitor, for three months. For comparison, the researchers examined immune system changes in another group of women who followed a low-calorie diet for the same period. Measurements were taken after two weeks and again at three months. Through advanced genetic sequencing and cellular imaging techniques, the team identified a significant decline in circulating structures called monocyte platelet aggregates, or MPAs. These clusters form when blood-clotting cells (platelets) attach themselves to immune cells (monocytes). Researchers believe these interactions contribute to inflammation in blood vessels and the development of cardiovascular disease. Among women receiving empagliflozin, levels of these potentially harmful cell clusters fell significantly within just two weeks. By week 12, the reduction was even more pronounced. The researchers observed a reduction in MPAs only among participants who received the medication, not those following the low-calorie diet. This distinction suggests that the cardiovascular benefits of SGLT2 inhibitors involve biological processes that extend beyond weight loss alone. The medication also appeared to change the internal functioning of immune cells. Researchers documented what they described as \"metabolic reprogramming\" in the patients' monocytes (immune cells). Rather than remaining in a state of heightened inflammatory activity, the cells shifted toward a more stable, healthier metabolic state that prioritized normal energy production. Together, these findings offer a potential explanation for how SGLT2 inhibitors help protect cardiovascular health beyond their established effects on blood sugar and body weight. Mashayekhi and her colleagues are now building on their initial findings with a randomized placebo-controlled clinical trial at Vanderbilt Health. The study is currently recruiting participants and aims to enroll 74 people with obesity and metabolic syndrome. As in the pilot study, investigators will track changes in immune system activity over a three-month period. The expanded trial will also involve collecting and examining samples of adipose tissue (fat), allowing researchers to explore the biological mechanisms behind obesity-associated inflammation in greater detail. The research received partial funding from the National Institutes of Health (NIH) (grants K23HL159351, T32HL094296, R01AI182159 and R01AI142095). A complete list of funding sources is available in the Circulation paper. The Vanderbilt Technologies for Advanced Genomics Core conducted RNASeq and genotyping analyses. Researchers used the Vanderbilt Cell Imaging Shared Resource for microscopy imaging and the Vanderbilt Flow Cytometry Shared Resource for flow cytometry experiments. Additional support came from the Advanced Technologies Core Laboratory of the NIH-funded Tennessee Center for AIDS Research (P30 AI110527). Materials provided by Vanderbilt University Medical Center . Note: Content may be edited for style and length. Scientists Discover a Mysterious Pollutant That Has Largely Escaped Detection The Amazon May Absorb 1.4 Billion More Tons of Carbon Each Year Than We Thought NASA’s Roman Space Telescope Blocks 99.9999% of a Star’s Light To Reveal Hidden Worlds",
+   "facts": [
+    "For the first time in a human trial, researchers have demonstrated that drugs known as sodium-glucose cotransporter-2 (SGLT2) inhibitors can reduce clusters of inflammatory cells in the bloodstream that are implicated in cardiovascular disease.",
+    "\"This study provides the first direct evidence of SGLT2 inhibitors altering human immune cells, which may potentially reduce cardiovascular risk.",
+    "If we understand how these medicines are reducing obesity-associated inflammation and heart disease and kidney disease, then we can identify the best patient for this treatment or discover other drug targets in that pathway that could really be beneficial.\" To investigate how the medication influences the immune system, researchers recruited 16 women with obesity and prediabetes.",
+    "After conducting initial tests, the team treated the participants with empagliflozin, an SGLT2 inhibitor, for three months.",
+    "By week 12, the reduction was even more pronounced.",
+    "This distinction suggests that the cardiovascular benefits of SGLT2 inhibitors involve biological processes that extend beyond weight loss alone.",
+    "Together, these findings offer a potential explanation for how SGLT2 inhibitors help protect cardiovascular health beyond their established effects on blood sugar and body weight.",
+    "The study is currently recruiting participants and aims to enroll 74 people with obesity and metabolic syndrome.",
+    "The research received partial funding from the National Institutes of Health (NIH) (grants K23HL159351, T32HL094296, R01AI182159 and R01AI142095).",
+    "Additional support came from the Advanced Technologies Core Laboratory of the NIH-funded Tennessee Center for AIDS Research (P30 AI110527)."
+   ],
+   "doi": [
+    "10.1161/CIRCULATIONAHA.125.077432"
+   ],
+   "sample": [
+    "16 women",
+    "74 people"
+   ],
+   "journal_ref": "Journal Reference : B. Ilkin Safa, Jared M. Oakes, Joshua D. Simmons, Hui Nian, Leslie A. Kirk, Anna C. Cassidy, Eric C. Olson, Zaid Hatem, Christian M. Warren, Matthew S. Gonzalez, Taneem Amin, Quanhu Sheng, Anveetha Matta, Lyndon Zhu, Walid Hairan, Sara E. Howard, C. Robb Flynn, Matthew T. Stier, Erin M. Wilfong, Jeffrey C. Rathmell, Katherine N. Cahill, Jonathan D. Brown, Joshua A. Beckman, Cur",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -123,27 +145,6 @@
     "형식 DOSE",
     "훅: first time",
     "생활소재: weight loss"
-   ],
-   "text": "A class of medications widely used to lower blood sugar and promote weight loss may also help protect the heart by changing how the immune system behaves. For the first time in a human trial, researchers have demonstrated that drugs known as sodium-glucose cotransporter-2 (SGLT2) inhibitors can reduce clusters of inflammatory cells in the bloodstream that are implicated in cardiovascular disease. The findings were published in Circulation , a journal of the American Heart Association. \"There had been some suggestive studies in animals with these medications indicating they might be modulating the immune system -- affecting inflammation -- but that hadn't really been shown in humans,\" said Mona Mashayekhi, MD, PhD, assistant professor of medicine in the Division of Diabetes, Endocrinology and Metabolism at Vanderbilt Health. \"This study provides the first direct evidence of SGLT2 inhibitors altering human immune cells, which may potentially reduce cardiovascular risk. \"This finding is significant because it's the first time this medication has been shown to have an immune effect at the cellular level with some specificity. If we understand how these medicines are reducing obesity-associated inflammation and heart disease and kidney disease, then we can identify the best patient for this treatment or discover other drug targets in that pathway that could really be beneficial.\" To investigate how the medication influences the immune system, researchers recruited 16 women with obesity and prediabetes. After conducting initial tests, the team treated the participants with empagliflozin, an SGLT2 inhibitor, for three months. For comparison, the researchers examined immune system changes in another group of women who followed a low-calorie diet for the same period. Measurements were taken after two weeks and again at three months. Through advanced genetic sequencing and cellular imaging techniques, the team identified a significant decline in circulating structures called monocyte platelet aggregates, or MPAs. These clusters form when blood-clotting cells (platelets) attach themselves to immune cells (monocytes). Researchers believe these interactions contribute to inflammation in blood vessels and the development of cardiovascular disease. Among women receiving empagliflozin, levels of these potentially harmful cell clusters fell significantly within just two weeks. By week 12, the reduction was even more pronounced. The researchers observed a reduction in MPAs only among participants who received the medication, not those following the low-calorie diet. This distinction suggests that the cardiovascular benefits of SGLT2 inhibitors involve biological processes that extend beyond weight loss alone. The medication also appeared to change the internal functioning of immune cells. Researchers documented what they described as \"metabolic reprogramming\" in the patients' monocytes (immune cells). Rather than remaining in a state of heightened inflammatory activity, the cells shifted toward a more stable, healthier metabolic state that prioritized normal energy production. Together, these findings offer a potential explanation for how SGLT2 inhibitors help protect cardiovascular health beyond their established effects on blood sugar and body weight. Mashayekhi and her colleagues are now building on their initial findings with a randomized placebo-controlled clinical trial at Vanderbilt Health. The study is currently recruiting participants and aims to enroll 74 people with obesity and metabolic syndrome. As in the pilot study, investigators will track changes in immune system activity over a three-month period. The expanded trial will also involve collecting and examining samples of adipose tissue (fat), allowing researchers to explore the biological mechanisms behind obesity-associated inflammation in greater detail. The research received partial funding from the National Institutes of Health (NIH) (grants K23HL159351, T32HL094296, R01AI182159 and R01AI142095). A complete list of funding sources is available in the Circulation paper. The Vanderbilt Technologies for Advanced Genomics Core conducted RNASeq and genotyping analyses. Researchers used the Vanderbilt Cell Imaging Shared Resource for microscopy imaging and the Vanderbilt Flow Cytometry Shared Resource for flow cytometry experiments. Additional support came from the Advanced Technologies Core Laboratory of the NIH-funded Tennessee Center for AIDS Research (P30 AI110527). Materials provided by Vanderbilt University Medical Center . Note: Content may be edited for style and length. Scientists Discover a Mysterious Pollutant That Has Largely Escaped Detection The Amazon May Absorb 1.4 Billion More Tons of Carbon Each Year Than We Thought NASA’s Roman Space Telescope Blocks 99.9999% of a Star’s Light To Reveal Hidden Worlds",
-   "doi": [
-    "10.1161/CIRCULATIONAHA.125.077432"
-   ],
-   "journal_ref": "Journal Reference : B. Ilkin Safa, Jared M. Oakes, Joshua D. Simmons, Hui Nian, Leslie A. Kirk, Anna C. Cassidy, Eric C. Olson, Zaid Hatem, Christian M. Warren, Matthew S. Gonzalez, Taneem Amin, Quanhu Sheng, Anveetha Matta, Lyndon Zhu, Walid Hairan, Sara E. Howard, C. Robb Flynn, Matthew T. Stier, Erin M. Wilfong, Jeffrey C. Rathmell, Katherine N. Cahill, Jonathan D. Brown, Joshua A. Beckman, Cur",
-   "facts": [
-    "For the first time in a human trial, researchers have demonstrated that drugs known as sodium-glucose cotransporter-2 (SGLT2) inhibitors can reduce clusters of inflammatory cells in the bloodstream that are implicated in cardiovascular disease.",
-    "\"This study provides the first direct evidence of SGLT2 inhibitors altering human immune cells, which may potentially reduce cardiovascular risk.",
-    "If we understand how these medicines are reducing obesity-associated inflammation and heart disease and kidney disease, then we can identify the best patient for this treatment or discover other drug targets in that pathway that could really be beneficial.\" To investigate how the medication influences the immune system, researchers recruited 16 women with obesity and prediabetes.",
-    "After conducting initial tests, the team treated the participants with empagliflozin, an SGLT2 inhibitor, for three months.",
-    "By week 12, the reduction was even more pronounced.",
-    "This distinction suggests that the cardiovascular benefits of SGLT2 inhibitors involve biological processes that extend beyond weight loss alone.",
-    "Together, these findings offer a potential explanation for how SGLT2 inhibitors help protect cardiovascular health beyond their established effects on blood sugar and body weight.",
-    "The study is currently recruiting participants and aims to enroll 74 people with obesity and metabolic syndrome.",
-    "The research received partial funding from the National Institutes of Health (NIH) (grants K23HL159351, T32HL094296, R01AI182159 and R01AI142095).",
-    "Additional support came from the Advanced Technologies Core Laboratory of the NIH-funded Tennessee Center for AIDS Research (P30 AI110527)."
-   ],
-   "sample": [
-    "16 women",
-    "74 people"
    ]
   },
   {
@@ -154,6 +155,18 @@
    "date": "2026-12-14",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-12-15",
+   "text": "A decade of archaeological research in remote northwestern Australia is challenging a widely accepted theory about how humans chose their food nearly 50,000 years ago. According to University of Queensland Associate Professor Tiina Manne, conventional archaeological thinking suggests that people expand their diets only when their preferred foods become difficult to obtain. However, evidence from ancient Australia suggests that dietary diversity may actually have been a sign of abundance rather than hardship. \"First Nations peoples in Australia were much more sophisticated and strategic in the animals they chose to hunt,\" Dr. Manne said. \"Flexibility, not fixation on a few species of prey, was the smartest way to live in an unpredictable climate.\" The researchers examined ancient animal remains from two archaeological sites in Western Australia, Barrow Island and Riwi. Their findings indicate that prehistoric hunters intentionally pursued a wide range of animals instead of concentrating on a handful of preferred species. At Riwi, a rock shelter near the edge of the Great Sandy Desert, people living 45,000 years ago consumed an impressive variety of animals, including wallabies, echidnas, possums, flying foxes, lizards, and snakes. \"In a land of unpredictable rainfall, a variety of foods signal 'plenty', and flexibility was the best strategy,\" she said. \"On Barrow Island, which was then connected to the mainland, the diet included wallabies, turtles and reef fish, and articulated bones suggest only the most nutritious parts were eaten and the rest were discarded. \"This isn't the behavior of people short of food - they could afford to be choosy, so a broad diet reflected choice, not scarcity.\" Dr. Manne, from UQ's School of Social Science, explained that the archaeological evidence strongly reinforces First Nations knowledge of seasonal cycles. It also highlights enduring connections to Country that extend back thousands of years. \"A tremendous amount of ecological knowledge is passed on in oral histories, including subtle signs of not only how to find prey, but the best prey depending on the season and circumstances,\" she said. \"When water and vegetation were plentiful, large kangaroos were spread thin across the landscape, but in arid conditions they became easier to ambush as they stayed near waterholes. \"Small animals like bandicoots were also a good option when it got dry, because they stayed fat by switching to eating insects. \"Hunters who kept their options open could shift between prey as conditions changed.\" By understanding how different animals responded to changes in rainfall, vegetation, and food availability, ancient hunters could adjust their strategies to take advantage of shifting environmental conditions. Maintaining a diverse diet was not necessarily a response to hunger. Instead, it appears to have been a deliberate strategy for thriving in an unpredictable environment. Australia's exceptionally long archaeological record and distinctive mammal species make it particularly valuable for evaluating theories about diet breadth, a term archaeologists use to describe the variety of foods people consume. Dr. Manne said the findings have implications well beyond Australia, suggesting that researchers may need to reassess what diverse diets reveal about ancient societies and their access to food. \"Importantly, our work suggests archaeologists around the world should reconsider how they have interpreted diet choice and diversity.\" The research was published in Proceedings of the National Academy of Sciences . The study was co-authored by Dr. Erin Mein of Flinders University; Professor Jane Balme and Professor Peter Veth of the University of Western Australia; Professor Sue O'Connor of the Australian National University; and the late Dr. Ken Aplin. The researchers acknowledge and thank the Mimbi Community and the Gooniyandi people for facilitating fieldwork and archaeological excavations at Riwi. They also acknowledge Thalanyji Ancestors, Country and Descendants for providing guidance and making the research on Barrow Island possible. Materials provided by University of Queensland . Note: Content may be edited for style and length. Scientists Discover a Mysterious Pollutant That Has Largely Escaped Detection The Amazon May Absorb 1.4 Billion More Tons of Carbon Each Year Than We Thought NASA’s Roman Space Telescope Blocks 99.9999% of a Star’s Light To Reveal Hidden Worlds",
+   "facts": [
+    "A decade of archaeological research in remote northwestern Australia is challenging a widely accepted theory about how humans chose their food nearly 50,000 years ago.",
+    "At Riwi, a rock shelter near the edge of the Great Sandy Desert, people living 45,000 years ago consumed an impressive variety of animals, including wallabies, echidnas, possums, flying foxes, lizards, and snakes.",
+    "Scientists Discover a Mysterious Pollutant That Has Largely Escaped Detection The Amazon May Absorb 1.4 Billion More Tons of Carbon Each Year Than We Thought NASA’s Roman Space Telescope Blocks 99.9999% of a Star’s Light To Reveal Hidden Worlds"
+   ],
+   "doi": [
+    "10.1073/pnas.2619837123"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Tiina Manne, Erin Mein, Jane Balme, Sue O’Connor, Ken Aplin, Peter Veth. Rethinking broad diet breadth as a sign of scarcity: A 50,000-y record of subsistence from northwestern Australia . Proceedings of the National Academy of Sciences , 2026; 123 (48) DOI: 10.1073/pnas.2619837123",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -167,64 +180,44 @@
     "형식 SCALE",
     "훅: wrong",
     "생활소재: diet"
-   ],
-   "text": "A decade of archaeological research in remote northwestern Australia is challenging a widely accepted theory about how humans chose their food nearly 50,000 years ago. According to University of Queensland Associate Professor Tiina Manne, conventional archaeological thinking suggests that people expand their diets only when their preferred foods become difficult to obtain. However, evidence from ancient Australia suggests that dietary diversity may actually have been a sign of abundance rather than hardship. \"First Nations peoples in Australia were much more sophisticated and strategic in the animals they chose to hunt,\" Dr. Manne said. \"Flexibility, not fixation on a few species of prey, was the smartest way to live in an unpredictable climate.\" The researchers examined ancient animal remains from two archaeological sites in Western Australia, Barrow Island and Riwi. Their findings indicate that prehistoric hunters intentionally pursued a wide range of animals instead of concentrating on a handful of preferred species. At Riwi, a rock shelter near the edge of the Great Sandy Desert, people living 45,000 years ago consumed an impressive variety of animals, including wallabies, echidnas, possums, flying foxes, lizards, and snakes. \"In a land of unpredictable rainfall, a variety of foods signal 'plenty', and flexibility was the best strategy,\" she said. \"On Barrow Island, which was then connected to the mainland, the diet included wallabies, turtles and reef fish, and articulated bones suggest only the most nutritious parts were eaten and the rest were discarded. \"This isn't the behavior of people short of food - they could afford to be choosy, so a broad diet reflected choice, not scarcity.\" Dr. Manne, from UQ's School of Social Science, explained that the archaeological evidence strongly reinforces First Nations knowledge of seasonal cycles. It also highlights enduring connections to Country that extend back thousands of years. \"A tremendous amount of ecological knowledge is passed on in oral histories, including subtle signs of not only how to find prey, but the best prey depending on the season and circumstances,\" she said. \"When water and vegetation were plentiful, large kangaroos were spread thin across the landscape, but in arid conditions they became easier to ambush as they stayed near waterholes. \"Small animals like bandicoots were also a good option when it got dry, because they stayed fat by switching to eating insects. \"Hunters who kept their options open could shift between prey as conditions changed.\" By understanding how different animals responded to changes in rainfall, vegetation, and food availability, ancient hunters could adjust their strategies to take advantage of shifting environmental conditions. Maintaining a diverse diet was not necessarily a response to hunger. Instead, it appears to have been a deliberate strategy for thriving in an unpredictable environment. Australia's exceptionally long archaeological record and distinctive mammal species make it particularly valuable for evaluating theories about diet breadth, a term archaeologists use to describe the variety of foods people consume. Dr. Manne said the findings have implications well beyond Australia, suggesting that researchers may need to reassess what diverse diets reveal about ancient societies and their access to food. \"Importantly, our work suggests archaeologists around the world should reconsider how they have interpreted diet choice and diversity.\" The research was published in Proceedings of the National Academy of Sciences . The study was co-authored by Dr. Erin Mein of Flinders University; Professor Jane Balme and Professor Peter Veth of the University of Western Australia; Professor Sue O'Connor of the Australian National University; and the late Dr. Ken Aplin. The researchers acknowledge and thank the Mimbi Community and the Gooniyandi people for facilitating fieldwork and archaeological excavations at Riwi. They also acknowledge Thalanyji Ancestors, Country and Descendants for providing guidance and making the research on Barrow Island possible. Materials provided by University of Queensland . Note: Content may be edited for style and length. Scientists Discover a Mysterious Pollutant That Has Largely Escaped Detection The Amazon May Absorb 1.4 Billion More Tons of Carbon Each Year Than We Thought NASA’s Roman Space Telescope Blocks 99.9999% of a Star’s Light To Reveal Hidden Worlds",
-   "doi": [
-    "10.1073/pnas.2619837123"
-   ],
-   "journal_ref": "Journal Reference : Tiina Manne, Erin Mein, Jane Balme, Sue O’Connor, Ken Aplin, Peter Veth. Rethinking broad diet breadth as a sign of scarcity: A 50,000-y record of subsistence from northwestern Australia . Proceedings of the National Academy of Sciences , 2026; 123 (48) DOI: 10.1073/pnas.2619837123",
-   "facts": [
-    "A decade of archaeological research in remote northwestern Australia is challenging a widely accepted theory about how humans chose their food nearly 50,000 years ago.",
-    "At Riwi, a rock shelter near the edge of the Great Sandy Desert, people living 45,000 years ago consumed an impressive variety of animals, including wallabies, echidnas, possums, flying foxes, lizards, and snakes.",
-    "Scientists Discover a Mysterious Pollutant That Has Largely Escaped Detection The Amazon May Absorb 1.4 Billion More Tons of Carbon Each Year Than We Thought NASA’s Roman Space Telescope Blocks 99.9999% of a Star’s Light To Reveal Hidden Worlds"
-   ],
-   "sample": []
+   ]
   },
   {
-   "title": "Keto diets may trigger weight loss for all the wrong reasons",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261201200718.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261201200718.htm",
-   "summary": "The weight-loss effects of ketogenic diets may depend on two overlooked factors: protein intake and genetics. Researchers discovered that an extremely low-protein keto diet triggered liver stress and inflammation in genetically susceptible mice, suppressing their appetite and causing weight loss. Surprisingly, a modest increase in protein content produced dramatically different results.",
-   "date": "2026-12-07",
+   "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261214203101.htm",
+   "summary": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of Alzheimer’s, in two animal models.",
+   "date": "2026-12-15",
    "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-08",
-   "text": "Ketogenic diets have become enormously popular for their potential health benefits, especially weight loss. Yet research into these high-fat, low-carbohydrate eating plans has yielded surprisingly inconsistent results. While some studies report significant improvements in metabolic health, others have found few meaningful benefits. New research published in Cell Metabolism suggests that two frequently overlooked factors, dietary composition and genetics, may help explain these conflicting findings. In experiments with mice, researchers also uncovered a surprising mechanism that may drive weight loss. Among genetically susceptible animals, a ketogenic diet containing extremely little protein triggered stress and inflammation in the liver, generating signals that suppressed appetite. The findings raise an important question about whether weight loss and improved blood sugar regulation on a ketogenic diet necessarily indicate better overall metabolic health. Small Changes in Protein Produce Dramatically Different Results Ketogenic diets are typically characterized by their extremely low carbohydrate content, which shifts the body toward using fat as its primary source of energy. However, Zhaoyue Zhang, the study's first author and a postdoctoral fellow in the Friedman lab at Rockefeller University, noticed considerable variation in the amount of protein included in ketogenic diets. She suspected that this often overlooked difference might help explain why previous studies had reached such different conclusions. To investigate, Zhang and her colleagues fed mice a series of ketogenic diets with varying proportions of protein and fat. The results were remarkably different. After four weeks on a ketogenic diet containing only 5 percent protein, C57Bl/6J mice (the most commonly used strain) were eating approximately 40 percent less food and had lost weight. In contrast, mice consuming a nearly identical diet with 10 percent protein ate more and gained weight. Both groups produced ketones, molecules that the body generates when it relies heavily on fat for energy. The fact that the mice experienced opposite changes in body weight despite both entering ketosis indicated that something beyond ketone production was driving the results. The researchers then turned their attention to understanding why such a low level of dietary protein had such a powerful effect on appetite. Their initial investigation centered on GDF15, a hormone produced in response to cellular stress that can influence the brain and reduce food consumption. However, an experiment involving genetically engineered mice without GDF15 produced a puzzling outcome. Even the control animals, which were expected to respond in the same way as the mice in earlier experiments, did not lose weight on the low-protein ketogenic diet. \"At first, I was a bit panicked,\" Zhang says. \"We had repeated the same experiment many times, and all of a sudden it didn't work.\" After reviewing the experimental details, Zhang discovered a subtle but potentially critical difference. The mice lacking the GDF15 gene belonged to the C57Bl/6N substrain, whose genome is approximately 99.9 percent identical to that of the C57Bl/6J mice used in the earlier experiments. Despite this remarkable genetic similarity, the animals responded very differently to the same diet. The discovery suggested that genetic makeup, along with dietary protein content, could play a major role in determining how the body responds to a ketogenic diet. \"This realization was key, and it became the starting point for the rest of the study,\" Zhang says. To pinpoint the genetic differences responsible for these contrasting responses, the researchers examined variations between the two groups of mice. Their investigation eventually led them to two genes, NNT and NLRP12 . The former helps defend cells against oxidative stress, while the latter plays a role in controlling inflammation. The mice that lost weight, known as B6J mice, carried mutations in both genes. These mutations left the animals particularly vulnerable to the effects of an extremely low-protein ketogenic diet. When the susceptible mice consumed the diet, biological pathways involved in stress and inflammation became activated in their livers. This was accompanied by elevated levels of two proteins, GDF15 and LCN2. GDF15 is released in response to cellular stress, while LCN2 is associated with inflammation. Both proteins can act on the brain to influence appetite. The findings pointed to an unexpected explanation for the weight loss. Rather than being driven by ketosis alone, the reduction in food intake appeared to be linked to signals generated by a stressed and inflamed liver. To test this explanation, the researchers restored normal NNT function in the genetically susceptible B6J mice. The animals subsequently consumed more food and experienced less weight loss. The team then performed the reverse experiment using the closely related B6NJ mice, which had functional versions of both genes and had previously resisted weight loss on the diet. After the researchers disabled both NNT and NLRP12 , these animals began eating less and losing weight, closely mirroring the response observed in the susceptible B6J mice. The researchers also administered N-acetylcysteine, an antioxidant with anti-inflammatory properties. This treatment lowered circulating levels of GDF15 and LCN2, increased food consumption, and reduced weight loss. Together, these experiments provided further evidence that genetic susceptibility, liver stress, and inflammation help drive the appetite-suppressing effects of an extremely low-protein ketogenic diet in mice. Zhang cautions that the experiments were conducted in mice, meaning the results cannot be directly extended to humans. In addition, the diet containing only 5 percent protein provided considerably less protein than most ketogenic diets investigated in human clinical trials. Nevertheless, the findings demonstrate why both dietary composition and individual genetic differences deserve greater attention when evaluating the metabolic effects of ketogenic diets. Zhang suggests that future research, particularly clinical trials involving humans, could benefit from closer examination of protein intake and genetic variation among participants. Perhaps the most concerning discovery was that the apparent metabolic benefits of the diet came with significant drawbacks. Although the susceptible mice consuming the 5 percent protein diet lost weight and demonstrated improved glucose tolerance, they also developed fatty liver. Furthermore, much of the weight they lost came from lean tissue, including muscle. These findings challenge the assumption that a lower body weight or an improved ability to regulate blood sugar necessarily reflects a healthier metabolism. In some circumstances, these seemingly positive changes may occur alongside less desirable physiological effects. The researchers now hope to identify additional genetic factors that influence metabolic responses to ketogenic diets. They also plan to investigate whether the changes observed in the mice can be reversed once the diet is discontinued. Materials provided by Rockefeller University . Note: Content may be edited for style and length. One of Earth’s Toughest Animals Could Survive on Mars for More Than 1,000 Years Scientists Discover How To Unlock the Heart’s Dormant Healing Potential Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
-   "facts": [
-    "After four weeks on a ketogenic diet containing only 5 percent protein, C57Bl/6J mice (the most commonly used strain) were eating approximately 40 percent less food and had lost weight.",
-    "In contrast, mice consuming a nearly identical diet with 10 percent protein ate more and gained weight.",
-    "Their initial investigation centered on GDF15, a hormone produced in response to cellular stress that can influence the brain and reduce food consumption.",
-    "However, an experiment involving genetically engineered mice without GDF15 produced a puzzling outcome.",
-    "\"We had repeated the same experiment many times, and all of a sudden it didn't work.\" After reviewing the experimental details, Zhang discovered a subtle but potentially critical difference.",
-    "The mice lacking the GDF15 gene belonged to the C57Bl/6N substrain, whose genome is approximately 99.9 percent identical to that of the C57Bl/6J mice used in the earlier experiments.",
-    "Their investigation eventually led them to two genes, NNT and NLRP12 .",
-    "The mice that lost weight, known as B6J mice, carried mutations in both genes.",
-    "This was accompanied by elevated levels of two proteins, GDF15 and LCN2.",
-    "GDF15 is released in response to cellular stress, while LCN2 is associated with inflammation."
-   ],
-   "doi": [
-    "10.1016/j.cmet.2026.10.017"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Zhaoyue Zhang, Alexandre Moura-Assis, Shanshan Liu, Alon Millet, Jordan Shaked, Divya Rajan, Katelin Chen, Anduena Toci, Chloe Schaefer, Ijeoma Obi, Sebastian Carrasco, Sandra Kelly Atkinson, Francois Marchildon, Hanan Alwaseem, Michael Isay-Del Viscio, Henrik Molina, Paul Cohen, Kivanc Birsoy, Jeffrey Friedman. Macronutrient composition and genetic background determine the res",
-   "catch_extra": [],
+   "first_seen": "2026-12-16",
    "sources": [
     "ScienceDaily 전체"
    ],
    "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261201200718.htm"
+    "https://www.sciencedaily.com/releases/2026/12/261214203101.htm"
    ],
-   "format": "CUT",
-   "seen": "2026-12-07",
+   "format": "DOSE",
    "catch": [
     "동물 실험"
    ],
-   "score": 7,
+   "score": 8,
    "why": [
-    "형식 CUT",
-    "훅: surpris, wrong",
-    "생활소재: diet, weight loss, stress",
-    "이미 본 소재(2026-12-07)"
-   ]
+    "형식 DOSE",
+    "훅: unexpected",
+    "생활소재: supplement, alzheimer, mice"
+   ],
+   "text": "An inexpensive amino acid widely available as a dietary supplement may offer a surprisingly simple way to combat some of the biological processes behind Alzheimer's disease. Researchers have found that arginine, a naturally occurring compound, can reduce the buildup of toxic proteins in the brain, suppress inflammation, and improve behavioral performance in animal models of the disease. Alzheimer's disease (AD) is a progressive neurological disorder and one of the leading causes of dementia worldwide. As the disease advances, brain cells become damaged and die, gradually impairing memory, thinking, and the ability to carry out everyday activities. Despite decades of research, there is still no definitive cure. Newer antibody treatments designed to target a protein called amyloid β (Aβ) have offered some hope, but their clinical benefits remain limited. These therapies can also be expensive and cause side effects associated with the immune system, underscoring the need for safer, more affordable, and widely accessible treatments that could slow the progression of Alzheimer's. In a study published in Neurochemistry International , researchers from Kindai University and collaborating institutions found that giving arginine orally to animal models of Alzheimer's significantly reduced the accumulation of amyloid proteins and their toxic effects. Arginine is an amino acid, one of the building blocks the body uses to make proteins. It occurs naturally in foods such as meat, fish, nuts, and legumes and plays important roles in circulation, immune function, and other biological processes. Arginine can also function as a chemical chaperone, a compound that helps stabilize proteins and prevent them from clumping together abnormally. This property is particularly interesting in Alzheimer's research because the accumulation of misfolded proteins is a major feature of the disease. Although arginine is readily available as a dietary supplement without a prescription, the researchers stressed that the doses and administration methods used in their experiments were specifically designed for research and do not correspond to commercially available formulations. The research team included graduate student Kanako Fujii and Professor Yoshitaka Nagai from the Department of Neurology at Kindai University Faculty of Medicine in Osaka, Japan, along with Associate Professor Toshihide Takeuchi from the university's Life Science Research Institute. The scientists initially conducted laboratory experiments to investigate how arginine influences the behavior of Aβ42, a particularly aggregation-prone form of amyloid beta. This protein fragment contains 42 amino acids and can accumulate into clusters that contribute to the formation of amyloid plaques, one of the characteristic features of Alzheimer's disease. The experiments revealed that arginine inhibited the formation of Aβ42 aggregates, with higher concentrations producing stronger inhibitory effects. Encouraged by these results, the researchers tested orally administered arginine in two established animal models of Alzheimer's: In both models, arginine significantly reduced the accumulation of amyloid beta and lessened its harmful effects. \"Our study demonstrates that arginine can suppress Aβ aggregation both in vitro and in vivo,\" explains Prof. Nagai. \"What makes this finding exciting is that arginine is already known to be clinically safe and inexpensive, making it a highly promising candidate for repositioning as a therapeutic option for AD.\" The benefits observed in mice extended beyond preventing proteins from clumping together. Oral arginine significantly reduced amyloid plaque deposits in the brain and lowered levels of insoluble Aβ42, a form of the protein that tends to accumulate in aggregates. Mice receiving arginine also performed better on behavioral assessments and exhibited reduced activity of genes involved in producing inflammatory signaling molecules known as cytokines. Chronic inflammation within the brain, or neuroinflammation, is another important feature of Alzheimer's disease. Although inflammation is part of the body's natural defense system, persistent inflammatory activity in the brain can contribute to neuronal damage and interfere with normal brain function. The findings suggest that arginine may protect the brain through multiple mechanisms, both by limiting harmful protein accumulation and by dampening inflammatory processes associated with neurodegeneration. \"Our findings open up new possibilities for developing arginine-based strategies for neurodegenerative diseases caused by protein misfolding and aggregation,\" notes Prof. Nagai. \"Given its excellent safety profile and low cost, arginine could be rapidly translated to clinical trials for Alzheimer's and potentially other related disorders.\" One of the most appealing aspects of arginine is that researchers would not necessarily need to develop an entirely new drug from scratch. Instead, they could pursue a strategy known as drug repositioning, also called drug repurposing, which involves finding new therapeutic applications for compounds whose safety profiles are already well established. This approach could help shorten development timelines, reduce costs, and overcome some of the obstacles that typically arise when bringing new medications to market. Arginine is already used in clinical settings in Japan, has a favorable safety profile, and has demonstrated the ability to reach the brain. These characteristics could give it several advantages over entirely new experimental Alzheimer's compounds. However, additional animal studies and human clinical trials will be necessary to establish whether arginine produces similar benefits in people with Alzheimer's and to determine the most effective and appropriate doses. The findings do not establish that taking commercially available arginine supplements can prevent or treat the disease. Nevertheless, the research provides promising evidence that a relatively simple nutritional or pharmacological intervention could potentially reduce harmful amyloid accumulation and improve neurological function. Beyond providing new insights into how toxic proteins accumulate, the study identifies a potentially practical and inexpensive therapeutic strategy that, if validated in humans, could ultimately benefit the growing number of people worldwide affected by Alzheimer's disease. Materials provided by Kindai University . Note: Content may be edited for style and length. The World’s Largest Single-Dish Radio Telescope Has Found a Dead Star That Scientists Can’t Fully Explain Astronomers Catch a Violent Collision Near a Supermassive Black Hole NASA’s Roman Telescope Just Captured Thousands of Galaxies in a Single Snapshot Archaeologists Uncover the World’s Oldest Known Evidence of Incense Burning",
+   "doi": [
+    "10.1016/j.neuint.2025.106082"
+   ],
+   "journal_ref": "Journal Reference : Kanako Fujii, Toshihide Takeuchi, Yuzo Fujino, Noriko Tanaka, Nao Fujino, Akiko Takeda, Eiko N. Minakawa, Yoshitaka Nagai. Oral administration of arginine suppresses Aβ pathology in animal models of Alzheimer\\'s disease . Neurochemistry International , 2025; 191: 106082 DOI: 10.1016/j.neuint.2025.106082",
+   "facts": [
+    "The scientists initially conducted laboratory experiments to investigate how arginine influences the behavior of Aβ42, a particularly aggregation-prone form of amyloid beta.",
+    "This protein fragment contains 42 amino acids and can accumulate into clusters that contribute to the formation of amyloid plaques, one of the characteristic features of Alzheimer's disease.",
+    "The experiments revealed that arginine inhibited the formation of Aβ42 aggregates, with higher concentrations producing stronger inhibitory effects.",
+    "Oral arginine significantly reduced amyloid plaque deposits in the brain and lowered levels of insoluble Aβ42, a form of the protein that tends to accumulate in aggregates."
+   ],
+   "sample": []
   },
   {
    "title": "Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin",
@@ -345,6 +338,8 @@
    "date": "2026-12-15",
    "source": "Phys.org",
    "first_seen": "2026-12-15",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-dinosaur-discovery-bird-evolved-paths.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -357,48 +352,158 @@
    "why": [
     "훅: unexpected, did not",
     "생활소재: bird, dinosaur"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-dinosaur-discovery-bird-evolved-paths.html"
+   ]
   },
   {
-   "title": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261201200727.htm",
-   "summary": "Scientists at Columbia University have trapped electron waves inside a metal for the first time, confirming a nearly century-old quantum prediction. Despite having countless possible escape routes, the electrons remain confined because their waves interfere with and cancel one another out. Previously demonstrated with light, this extraordinary phenomenon could unlock powerful new ways to manipulate electrons.",
-   "date": "2026-12-07",
+   "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261214203434.htm",
+   "summary": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved between water and land. Its remarkable size challenges long-standing assumptions about what allowed prehistoric creatures to become giants.",
+   "date": "2026-12-15",
    "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-08",
-   "text": "Nearly a century ago, the emergence of quantum mechanics revealed that particles such as electrons can behave like waves. This raised an intriguing question: Could electron waves become trapped in one place, even in a material where electrons are normally free to move? Now, researchers at Columbia University have observed this phenomenon for the first time in a metal called Pd5AlI2. Their findings are published in Science . \"Quantum mechanics predicts that an electron wave can, theoretically, remain trapped even when there are infinitely many paths for it to escape. This effect is known from light waves, but it has never been seen before for electrons,\" said Raquel Queiroz, a theoretical physicist at Columbia. The unexpected discovery offers new opportunities to manipulate quantum states within metals. Metals are good electrical conductors because their electrons can move freely throughout the material. Several years ago, scientists in the Columbia chemistry laboratory of Xavier Roy developed Pd5AlI2, an unusual metal that can be separated into two-dimensional sheets without losing its metallic properties. However, the researchers soon noticed something peculiar: Electrons traveling through the material moved more slowly than anticipated. In collaboration with Queiroz and experimental physicists Cory Dean and Aravind Devarakonda (a former Columbia postdoc who is now an assistant professor of applied physics at Columbia), the researchers traced this unusual behavior to a phenomenon known as frustration. The arrangement of atoms and their electron orbitals within Pd5AlI2 creates competing routes along which electrons can \"hop\" between atoms. Rather than helping electrons move through the metal, these competing pathways interfere with one another, restricting the movement of many electrons. The researchers reported their findings on frustrated electron hopping last year in Nature Physics . The researchers also collaborated with Columbia physicist Abhay Pasupathy, whose laboratory uses advanced scanning and spectroscopy equipment to examine materials at the level of individual atoms. Early scans revealed unusual patterns that caught the team's attention. Further investigation showed that the patterns were produced by electron waves trapped near tiny imperfections in the metal's crystal structure. \"Bound electrons shouldn't occur in a metal, but they do in Pd5AlI2. What we have observed is the first clear evidence of quantum interference trapping a state in a metal,\" said Queiroz, who constructed the theoretical models that explain the experimental findings. In classical physics, the electrons responsible for carrying electrical current through a metal can be imagined as tiny balls traveling along individual paths. Quantum mechanics offers a very different picture. Instead of following a single route between two locations, an electron behaves like a wave whose motion encompasses every possible path. This wave behavior gives rise to a phenomenon called interference. When waves reinforce one another, a process known as constructive interference, they increase the probability that an electron will reach a particular location. When waves cancel one another out through destructive interference, they reduce that probability. Under the right conditions, destructive interference can become so complete that an electron wave is unable to escape from its original location. It remains confined even while surrounded by a continuous sea of other waves capable of moving through the material. Physicists call this unusual phenomenon a bound state in the continuum (BIC). Although the Columbia team is the first to observe a BIC in a metal, researchers have previously demonstrated the effect using light. Over the past decade, scientists have learned to create microscopic patterns in materials that allow them to confine individual photons, the particles that make up light. \"Trapping a wave is an idea as old as quantum mechanics itself, but it took almost a century to figure out how to do it with light. We have now realized it with electrons in a material,\" said Roy. \"And if you trap a particle, you can manipulate it.\" The ability to confine light through optical BICs has already contributed to advances in laser technology, sensing, and nonlinear optics, a field that explores how intense light interacts with materials in unusual ways. Achieving similar control over electron waves could have significant technological implications. Electronic BICs may eventually enable the development of exceptionally sensitive quantum sensors, improve how quantum computers process and transfer information, and provide new tools for investigating quantum chemistry. One important challenge remains, however. Scientists can deliberately engineer optical BICs by creating carefully designed structures in materials. The electronic BICs observed in Pd5AlI2, by contrast, form around randomly occurring defects that emerge as the metal grows in the laboratory. Roy and Pasupathy are investigating methods for placing these imperfections at carefully chosen locations, potentially giving researchers precise control over the interference patterns that trap electron waves. Several techniques already exist for confining electrons in insulators and semiconductors. In semiconductors, localized electron states are closely associated with doping, a process that involves introducing impurities to regulate how electrical current flows. This ability to control electrical conductivity is fundamental to the operation of modern computer chips. Creating an equivalent localized electron state within the conducting states of a metal presents a different challenge. A bound state in the continuum provides a way to achieve this through quantum interference. Materials such as Pd5AlI2, whose crystal structures create frustration between competing electron pathways, offer the necessary conditions for this phenomenon to emerge. Other families of metals with similarly frustrated crystal structures could therefore contain undiscovered electronic BICs. By demonstrating that electron waves can become trapped within a metal and identifying the quantum mechanism responsible, Queiroz and her colleagues have established a framework for searching for this extraordinary phenomenon in other materials. Materials provided by Columbia University . Note: Content may be edited for style and length. Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades",
-   "facts": [
-    "Now, researchers at Columbia University have observed this phenomenon for the first time in a metal called Pd5AlI2.",
-    "Several years ago, scientists in the Columbia chemistry laboratory of Xavier Roy developed Pd5AlI2, an unusual metal that can be separated into two-dimensional sheets without losing its metallic properties.",
-    "The arrangement of atoms and their electron orbitals within Pd5AlI2 creates competing routes along which electrons can \"hop\" between atoms.",
-    "\"Bound electrons shouldn't occur in a metal, but they do in Pd5AlI2.",
-    "The electronic BICs observed in Pd5AlI2, by contrast, form around randomly occurring defects that emerge as the metal grows in the laboratory.",
-    "Materials such as Pd5AlI2, whose crystal structures create frustration between competing electron pathways, offer the necessary conditions for this phenomenon to emerge.",
-    "Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades"
-   ],
-   "doi": [
-    "10.1038/s41567-025-02953-2",
-    "10.1126/science.adt9825"
-   ],
-   "sample": [],
-   "journal_ref": "Journal References : Morgan Thinel, Xiong Huang, Daniel G. Chica, Simon Turkel, Sebastian E. Rossi, Christie S. Koay, Hong Li, Willa Mihalyi-Koch, Bipasa Samanta, Madisen Holbrook, Aravind Devarakonda, Luca M. Nashabeh, Alexandru B. Georgescu, Xavier Roy, Xiaoyang Zhu, Abhay N. Pasupathy, Raquel Queiroz. Electronic bound states in the continuum in a two-dimensional metal . Science , 2026; 394 (682",
-   "catch_extra": [],
+   "first_seen": "2026-12-16",
    "sources": [
     "ScienceDaily 전체"
    ],
    "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261201200727.htm"
+    "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
    ],
    "format": "CUT",
    "catch": [],
-   "score": 6,
+   "score": 7,
    "why": [
     "형식 CUT",
-    "훅: strange, first time, mystery",
-    "시각화 어려움: quantum"
-   ]
+    "훅: mystery",
+    "생활소재: coffee"
+   ],
+   "text": "Long before the first trees appeared on Earth, an enormous scorpion inhabited the ancient floodplains of what is now England and Wales. Measuring around a meter (3.3 feet) in length, the creature has been identified as the largest known scorpion in Earth's history by researchers at the University of Manchester and the Natural History Museum in London. Armed with powerful pincers measuring more than 16 centimeters (6.3 inches) long, Praearcturus gigas would have been a formidable predator approximately 415 million years ago. Yet some of the most important evidence of its existence had been sitting in the museum's fossil collection for more than 150 years. In a study published in the journal Palaeontology , researchers combined advanced imaging and analytical techniques with comparisons to recently described fossil species. Their findings establish Praearcturus as a distinct species of scorpion and challenge long-standing explanations for how prehistoric animals evolved to such enormous sizes. Dr. Richard J. Howard, Curator of Fossil Arthropods at the Natural History Museum, London, and lead author of the study, said: \"When we think of giant arthropods, people often picture Carboniferous rainforests with giant millipedes or dragonfly-like insects from later in Earth's history. But Praearcturus lived at least 50 million years earlier, well before the evolution of trees, when life on land was only just getting started. \"Confirming that this animal is a scorpion fundamentally changes our understanding of how and when these creatures evolved to such extraordinary sizes.\" Arthropods are animals characterized by jointed limbs and a protective external skeleton. This remarkably diverse group includes insects, spiders, scorpions, millipedes, and crustaceans. Some prehistoric arthropods reached sizes that would seem almost unimaginable today, including millipede relatives that grew longer than an adult human. Dr. Russell Garwood, a paleontologist at the University of Manchester, added: \" Praearcturus has puzzled us paleontologists for more than a century. By bringing together material from several collections and using cutting-edge imaging techniques, we've been able to build a clearer picture of the animal than was previously possible, which is really exciting. \"What makes Praearcturus so interesting is that it became enormous at a time when life on land was otherwise very small. But it was a world that could somehow support a giant predator. To try and better understand this ancient world, we compared the size of fossil scorpions with other animals alive at the time. To reach such extraordinary sizes, and conclude that perhaps it lived in water, where life was bigger.\" Praearcturus gigas lived during the Early Devonian, a period when life on land was still in its infancy. Small plants and fungi were beginning to colonize the landscape, but the complex ecosystems supported by forests had not yet developed. Much of Earth's animal diversity remained in aquatic environments. Millions of years later, during the Carboniferous Period, vast forests helped create atmospheric conditions with exceptionally high oxygen concentrations. Scientists have long considered this abundance of oxygen an important factor in the evolution of giant arthropods. However, Praearcturus reached its extraordinary size long before those conditions emerged, suggesting that a different evolutionary mechanism was at work. One possible explanation is that the ancient scorpion faced relatively little competition from other large predators. With few rivals occupying similar ecological roles, it may have been able to grow to enormous proportions and dominate its surroundings in ways that would have been more difficult in later, more complex ecosystems. Although modern scorpions are terrestrial animals, fossil evidence suggests that Praearcturus may have spent at least some of its life in water. Several specimens preserve unusual structures resembling flaps on the abdomen. Similar features are found in modern crustaceans, including lobsters, raising the possibility that the giant scorpion could move between aquatic and terrestrial environments. Garwood and his colleagues also conducted a quantitative analysis of the broader arachnid fossil record. Arachnids are a group of arthropods that includes scorpions, spiders, mites, and ticks. The researchers found that scorpion fossils are surprisingly abundant in rocks dating to this period compared with those of other arachnids. This pattern supports the possibility that some early scorpions inhabited freshwater environments, where conditions may have increased their chances of being preserved as fossils. These findings offer a glimpse into a critical stage in Earth's evolutionary history, when animals were beginning to colonize land and adapt to unfamiliar environments. Dr. Greg Edgecombe, Merit Researcher at the Natural History Museum, London, and co-author of the study, said: \"The boundary between land and sea was much less defined at this time. Praearcturus gives us a fascinating glimpse into how early animals adapted to these changing environments. \"It may even represent a lineage that returned to the water after earlier ancestors had already begun living on land.\" When Praearcturus gigas was first scientifically described in 1871, it was not recognized as a scorpion. Instead, researchers believed it was an enormous crustacean resembling a woodlouse, a small animal commonly known in the United States as a sowbug. The fossil remains were incomplete, and crucial identifying features, including the tail, were missing. As a result, paleontologists struggled for more than a century to determine exactly what kind of creature they were examining. The breakthrough came when researchers compared the historic specimens with better-preserved fossils discovered in recent years. These comparisons revealed distinctive anatomical characteristics unique to scorpions, finally allowing scientists to resolve the mystery. The discovery also demonstrates why historic museum collections remain such valuable scientific resources. Fossils collected generations ago can yield entirely unexpected discoveries when examined with modern technology and compared with newly available evidence. Dr. Howard added: \"Specimens collected over a century ago can still hold entirely new insights. By revisiting them with modern techniques, we can uncover discoveries that reshape our understanding of life on Earth.\" The existence of such an enormous scorpion so early in the history of life on land raises important questions about what drives animals to evolve gigantic bodies. Although environmental conditions such as atmospheric oxygen concentrations may have contributed to the evolution of many prehistoric giants, the new findings suggest that ecological opportunity could have been another powerful factor. In a world largely devoid of competing large predators, Praearcturus gigas may have found the opportunity to become a giant hundreds of millions of years before the emergence of the more familiar prehistoric megafauna. Materials provided by University of Manchester . Note: Content may be edited for style and length. The World’s Largest Single-Dish Radio Telescope Has Found a Dead Star That Scientists Can’t Fully Explain Astronomers Catch a Violent Collision Near a Supermassive Black Hole NASA’s Roman Telescope Just Captured Thousands of Galaxies in a Single Snapshot Archaeologists Uncover the World’s Oldest Known Evidence of Incense Burning",
+   "doi": [
+    "10.1111/pala.70064"
+   ],
+   "journal_ref": "Journal Reference : Richard J. Howard, Russell J. Garwood, Gregory D. Edgecombe, David A. Legg. A revision of Praearcturus gigas: a giant scorpion from the Lower Devonian (Lochkovian) of Britain . Palaeontology , 2026; 69 (3) DOI: 10.1111/pala.70064",
+   "facts": [
+    "Measuring around a meter (3.3 feet) in length, the creature has been identified as the largest known scorpion in Earth's history by researchers at the University of Manchester and the Natural History Museum in London.",
+    "Armed with powerful pincers measuring more than 16 centimeters (6.3 inches) long, Praearcturus gigas would have been a formidable predator approximately 415 million years ago.",
+    "Yet some of the most important evidence of its existence had been sitting in the museum's fossil collection for more than 150 years.",
+    "But Praearcturus lived at least 50 million years earlier, well before the evolution of trees, when life on land was only just getting started.",
+    "\"It may even represent a lineage that returned to the water after earlier ancestors had already begun living on land.\" When Praearcturus gigas was first scientifically described in 1871, it was not recognized as a scorpion."
+   ],
+   "sample": []
+  },
+  {
+   "title": "Scientists discover the brain’s secret weapon against cancer",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261211205622.htm",
+   "summary": "Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural circuits that do just the opposite. By suppressing calcium signals inside glioma cells, inhibitory neurons effectively dampen the molecular machinery that drives tumor growth.",
+   "date": "2026-12-16",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-16",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261211205622.htm"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 7,
+   "why": [
+    "형식 CUT",
+    "훅: secret",
+    "생활소재: brain"
+   ],
+   "text": "The brain may possess its own natural defense against aggressive tumors. Although earlier research has shown that electrical and chemical signals exchanged by brain cells can encourage cancer growth, a study published in Neuron reveals that certain neural circuits can have the opposite effect, helping to keep tumor progression in check. Researchers led by Professor Daisuke Kawauchi at Nagoya City University, working closely with Professor Naofumi Uesaka, Dr. Reo Maruyama, and colleagues, discovered that inhibitory neurons can slow the growth of adult gliomas by suppressing calcium signaling within cancer cells. Their findings reveal a previously underappreciated role for GABAergic inhibitory circuits in restraining tumor growth and suggest that the balance of activity among surrounding brain cells can influence how cancer progresses. Gliomas are aggressive brain tumors that maintain close connections with nearby neurons. Previous investigations have largely concentrated on excitatory signals, which can encourage cancer cells to multiply through direct communication between neurons and tumors. Far less was known about the influence of inhibitory neurons, which normally help maintain healthy brain function by preventing excessive neural activity. To explore this question, the researchers studied mouse models of adult glioma alongside tumor models derived from patients. Their experiments revealed that inhibitory neurons establish direct points of communication, known as synapses, with glioma cells. Strengthening these inhibitory signals slowed cancer cell multiplication and extended survival in preclinical models. The researchers traced this protective effect to changes in calcium signaling, an important process that helps regulate cell growth and other biological functions. Glioma cells exhibited temporary surges in calcium activity during periods of active multiplication. However, stimulating inhibitory brain circuits reduced these signals. When the researchers restored calcium activity within the cancer cells, the growth-suppressing effects of inhibitory neural activity became weaker. This indicated that calcium signaling plays a central role in determining how glioma cells respond to signals from neighboring neurons. Further analysis showed that stimulating inhibitory circuits also dampened cancer-promoting activity associated with YAP1 and mTOR, two molecular pathways involved in tumor growth and survival. Collectively, the findings suggest that signals from surrounding neurons can restrain glioma progression by disrupting the cellular processes that depend on calcium to support cancer growth. \"Our study shows that the brain is not simply a permissive environment for tumor growth,\" said Professor Kawauchi. \"In adult glioma, inhibitory circuits can function as a tumor-suppressive force by quieting tumor calcium activity and downstream oncogenic signaling.\" Professor Uesaka added, \"This project required a close integration of neuroscience and cancer biology. By combining circuit-level approaches, electrophysiology, imaging, and tumor models, we were able to show that inhibitory neuron-glioma communication has a functional impact on tumor progression.\" The discovery offers fresh insights into the growing field of cancer neuroscience, which examines how the nervous system influences the development and behavior of tumors. It also highlights the importance of looking beyond cancer cells themselves to understand how the wider biological environment of the brain shapes the course of the disease. While the results are limited to preclinical models, they point to intriguing possibilities for developing future treatments for adult gliomas. Enhancing inhibitory neural signals or directly reducing calcium activity within tumor cells could potentially provide new ways to slow cancer progression. Additional studies will be necessary to establish whether these mechanisms function similarly across different types of glioma and whether researchers can safely harness them to treat patients. Materials provided by Nagoya City University . Note: Content may be edited for style and length. 95 Clinical Trials Reveal Just 3 Diets That May Help Crohn’s Disease Scientists Turn Pancreatic Cancer’s Greatest Strength Against It A Strange New Magnet Reveals a Hidden Pattern Inside Its Electrons",
+   "doi": [
+    "10.1016/j.neuron.2026.08.008"
+   ],
+   "journal_ref": "Journal Reference : Naofumi Uesaka, Kohei Kumegawa, Takaki Watanabe, Miwako Yamasaki, Zhize Xiao, Shaoai Zheng, Mariko Sekiguchi, Weida Wu, Xianzhi Shao, Wanchen Wang, Kyosuke Goda, Fumitaka Osakada, Hiroyuki Kato, Satoru Takahashi, Shigeo Ohba, Masahiko Watanabe, Masanobu Kano, Yonehiro Kanemura, Reo Maruyama, Daisuke Kawauchi. Inhibitory circuits restrain adult glioma progression by suppressing ",
+   "facts": [
+    "Further analysis showed that stimulating inhibitory circuits also dampened cancer-promoting activity associated with YAP1 and mTOR, two molecular pathways involved in tumor growth and survival.",
+    "Note: Content may be edited for style and length. 95 Clinical Trials Reveal Just 3 Diets That May Help Crohn’s Disease Scientists Turn Pancreatic Cancer’s Greatest Strength Against It A Strange New Magnet Reveals a Hidden Pattern Inside Its Electrons"
+   ],
+   "sample": []
+  },
+  {
+   "title": "This bizarre snail has been rocking the same hairdo for 99 million years",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261210215153.htm",
+   "summary": "A bizarre, hairy snail discovered in 99-million-year-old amber has been named after Keith Flint, the late lead singer of The Prodigy. Its unusual shell is covered in distinctive fringes that reminded scientists of the musician’s iconic hairstyle. Advanced 3D scans also revealed a mysterious cone-shaped “trapdoor” unlike anything found in its known fossil relatives.",
+   "date": "2026-12-15",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-16",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261210215153.htm"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 7,
+   "why": [
+    "형식 CUT",
+    "훅: bizarre",
+    "생활소재: music"
+   ],
+   "text": "A bizarre land snail with a shell covered in hair-like structures has been discovered in amber dating back 99 million years to the age of the dinosaurs. An international research team, including paleontologists from Eötvös Loránd University (ELTE), named the new species Archaeospirostoma flinti in honor of the late frontman of the British band The Prodigy. The discovery is described in a study published in the journal Ecologica Montenegrina . Myanmar amber (more commonly known as \"burmite\") provides one of the richest windows into life during the Mesozoic Era. Formed approximately 99 million years ago, this ancient amber contains an extraordinary variety of now-extinct organisms (animals, plants, fungi, etc.) trapped within fossilized tree resin. Amber is particularly valuable to paleontologists because it can preserve delicate soft tissues that would normally decay rapidly, often retaining their original three-dimensional structure. The unusual land snail was identified through a collaboration involving researchers from the HUN-REN Centre for Agricultural Research, Széchenyi István University, Eötvös Loránd University, the Hungarian Natural History Museum, the University of Szeged, and the Chinese Academy of Sciences. Viewed from above, the snail's shell is circular, with a relatively flat spiral and a surface covered in unusual hair-like projections. These structures extend from the periostracum, a protective outer layer of the shell composed primarily of protein. To investigate the fossil without damaging it, researchers at the Department of Applied and Environmental Chemistry at Hungary's University of Szeged used micro-CT scanning. The technology allowed them to construct a detailed digital model of the tiny specimen and examine its anatomy in three dimensions. The snail's distinctive appearance inspired its scientific name, Archaeospirostoma flinti . The researchers thought the hairs decorating its shell resembled the iconic hairstyle of Keith Flint, the lead singer of The Prodigy, who died in 2019. The newly identified species belongs to a family of snails known as Cyclophoridae. \"Research on snails preserved in Burmese amber has experienced a renaissance in recent years, partly thanks to the increasingly widespread use of micro-CT scanning in scientific research. This technique allows us to scan and examine an otherwise extremely fragile and tiny amber inclusion as a three-dimensional model without putting it at any risk whatsoever. The work of our colleagues at the micro-CT laboratory of the University of Szeged was therefore instrumental in enabling us to describe the new snail species in detail,\" said Márton Szabó, a researcher at the Department of Palaeontology of Eötvös Loránd University and the Hungarian Natural History Museum. The discovery brings the number of Cyclophoridae species identified in Burmese amber to nine. Seven of these species possess \"hairs,\" while the remaining two have smooth shells. What distinguishes Archaeospirostoma flinti from its other \"hairy\" prehistoric relatives is the organization of these structures. Previously discovered species feature separate projections of varying lengths. In contrast, the newly identified snail has hairs arranged into flattened \"fringes,\" with each group consisting of several projections of equal length. The researchers also uncovered another remarkable anatomical feature: an unusually shaped structure that allowed the snail to seal the opening of its shell. \"It is particularly exciting that the aperture of the best-preserved specimen of the new species has the so-called operculum preserved in situ. Essentially, this is a door that the snail uses to close the aperture of its shell. Its shape is entirely unique among the Burmese amber members of this family: it is conical in side view,\" explained Dr. Barna Páll-Gergely from the HUN-REN Centre for Agricultural Research and Széchenyi István University, who led the study. Although the snail's exceptionally preserved anatomy provides valuable insights into its physical characteristics, scientists remain uncertain about the significance of its cone-shaped shell door. \"The function of this conical operculum is not yet entirely clear, although there are living aquatic snail species known to use their cone-shaped opercula somewhat like a plunger, forcing oxygen-rich water through their respiratory organs. Evidently, this is not what we are suggesting in this case, given that the newly described snail species was terrestrial.\" Researchers continue to investigate ancient snails preserved in Burmese amber. Their work is helping reconstruct the evolutionary history of land snail anatomy while revealing the remarkable diversity of organisms that inhabited Earth nearly 100 million years ago. Materials provided by Eötvös Loránd University (ELTE) . Note: Content may be edited for style and length. The World’s Largest Single-Dish Radio Telescope Has Found a Dead Star That Scientists Can’t Fully Explain Astronomers Catch a Violent Collision Near a Supermassive Black Hole NASA’s Roman Telescope Just Captured Thousands of Galaxies in a Single Snapshot Archaeologists Uncover the World’s Oldest Known Evidence of Incense Burning",
+   "doi": [
+    "10.37828/em.2026.103.10"
+   ],
+   "journal_ref": "Journal Reference : Barna Páll-Gergely, Tingting Yu, Imre Szenti, Ákos Kukovecz, Márton Szabó. Archaeospirostoma flinti gen. et sp. nov. from Late Cretaceous (Cenomanian) Kachin amber (Gastropoda: Caenogastropoda: Cyclophoridae) . Ecologica Montenegrina , 2026; DOI: 10.37828/em.2026.103.10",
+   "facts": [
+    "A bizarre land snail with a shell covered in hair-like structures has been discovered in amber dating back 99 million years to the age of the dinosaurs.",
+    "Formed approximately 99 million years ago, this ancient amber contains an extraordinary variety of now-extinct organisms (animals, plants, fungi, etc.) trapped within fossilized tree resin.",
+    "The researchers thought the hairs decorating its shell resembled the iconic hairstyle of Keith Flint, the lead singer of The Prodigy, who died in 2019.",
+    "Their work is helping reconstruct the evolutionary history of land snail anatomy while revealing the remarkable diversity of organisms that inhabited Earth nearly 100 million years ago."
+   ],
+   "sample": []
+  },
+  {
+   "title": "FDA clears Foundayo for type 2 diabetes, adding a second GLP-1 pill option",
+   "link": "https://medicalxpress.com/news/2026-12-fda-foundayo-diabetes-adding-glp.html",
+   "key": "https://medicalxpress.com/news/2026-12-fda-foundayo-diabetes-adding-glp.html",
+   "summary": "A once-daily pill approved for weight loss can now be used to lower blood sugar in adults with type 2 diabetes, the U.S. Food and Drug Administration (FDA) said Friday. The drug, Foundayo (orforglipron), was first approved in April for adults with obesity or adults who are overweight and have at least one weight-related health issue.",
+   "date": "2026-12-16",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-16",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-fda-foundayo-diabetes-adding-glp.html"
+   ],
+   "format": "DOSE",
+   "catch": [],
+   "score": 7,
+   "why": [
+    "형식 DOSE",
+    "생활소재: weight loss"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-fda-foundayo-diabetes-adding-glp.html"
+  },
+  {
+   "title": "Early allergen introduction reduced sensitization but not diagnosed food allergy at age 7, study finds",
+   "link": "https://medicalxpress.com/news/2026-12-early-allergen-introduction-sensitization-food.html",
+   "key": "https://medicalxpress.com/news/2026-12-early-allergen-introduction-sensitization-food.html",
+   "summary": "Introducing small amounts of peanut, cow's milk, wheat and egg during infancy did not significantly reduce diagnosed food allergy at 7 years of age in a large Norwegian-Swedish study. However, children offered these foods early had fewer positive allergy tests, suggesting a lasting effect on allergic sensitization. The study also found that children assigned to both early food introduction and a skin-care intervention had fewer cases of atopic dermatitis, or eczema, than children assigned to one or neither intervention.",
+   "date": "2026-12-16",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-16",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-early-allergen-introduction-sensitization-food.html"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 7,
+   "why": [
+    "형식 CUT",
+    "훅: did not",
+    "생활소재: children"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-early-allergen-introduction-sensitization-fo"
   },
   {
    "title": "Ancient grain packed with iron reveals surprising gut health benefits",
@@ -567,46 +672,6 @@
    ]
   },
   {
-   "title": "A seemingly obvious way to reverse cognitive decline just failed a major test",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261209060246.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261209060246.htm",
-   "summary": "Restoring blood flow to the brain by reopening severely blocked carotid arteries does not improve cognition beyond what medication alone achieves, according to a surprising clinical trial. The findings overturn a longstanding hypothesis and suggest that preventing arterial blockages may be especially important for protecting brain health.",
-   "date": "2026-12-11",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-12",
-   "text": "Severely narrowed arteries that supply blood to the brain have long been linked to declining cognitive function. For years, researchers suspected that restoring blood flow could help reverse some of these problems. However, a clinical trial led by Columbia University researchers has challenged that assumption, finding that reopening blocked arteries through stenting or surgery provides no additional cognitive benefits compared with medication alone. \"We had hoped that improving blood flow in the brain in this way would improve cognition -- and there were tantalizing clues from animal studies and case series that it would,\" says study leader Randolph Marshall, MD, the Elisabeth K. Harris Professor of Neurology at Columbia University Vagelos College of Physicians and Surgeons. \"But when we put it to the test in a randomized clinical trial, comparing cognition after opening the blockage or treatment with medication alone, we did not see a difference.\" The study, known as CREST-H, was conducted as part of a larger clinical trial investigating the most effective ways to prevent strokes in people with severe carotid artery disease. The carotid arteries are major blood vessels located on either side of the neck that carry oxygen-rich blood to the brain. When fatty deposits accumulate inside these arteries, they can restrict blood flow and increase the risk of stroke. The larger multicenter trial, CREST-2, which Marshall helped design, found that combining medication with stenting reduced the risk of stroke by approximately half compared with medication alone. However, combining medication with surgery to remove the blockage did not produce a statistically significant reduction in stroke risk. Stenting involves placing a small mesh tube inside a narrowed artery to help keep it open and maintain blood flow. \"Those results do appear to have changed practice already, and more of these patients are getting stents,\" says Marshall. The consequences of severe carotid artery disease may extend beyond stroke. Significant narrowing of these blood vessels has been associated with cognitive impairment even in people who have never experienced a stroke, particularly when the amount of blood reaching the brain is reduced. This association led researchers to suspect that physically removing or opening a blockage might help restore cognitive abilities. \"We've thought for a long time that improving cognition by restoring blood flow with stenting or surgery could improve cognition, but until our study, the hypothesis had never been tested in a randomized clinical trial.\" The CREST-H trial recruited 291 patients with asymptomatic carotid stenosis of 70% or greater. Carotid stenosis is the medical term for narrowing of the carotid arteries. In these patients, the narrowing had not produced recognizable symptoms such as a stroke or transient ischemic attack. Researchers evaluated participants' cognitive abilities and blood flow to the brain when they entered the study and again one year later. Although cognitive test scores improved slightly in both treatment groups over the course of the year, patients who underwent procedures to restore blood flow showed no greater cognitive improvement than those who received medication alone. The findings suggest that while reopening severely narrowed carotid arteries through stenting can help prevent strokes, it should not be expected to reverse cognitive decline in these patients. Instead, the results reinforce the importance of preventing carotid artery disease and its potentially damaging effects on the brain. \"We concluded that revascularization to reverse cognitive decline in these patients cannot be expected. Therefore, we need to reinforce the importance of preventing carotid stenosis to avoid its consequences,\" says Marshall. Funding: The study receives support from the National Institutes of Health (R01NS097876). Funding for the CREST-2 parent trials comes from the NIH (U01NS080168, U01NS080165, and U01NS086872), the Centers for Medicare and Medicaid Services, and the Department of Health and Human Services. Regeneron Pharmaceuticals funded the use of alirocumab, an injectable cholesterol-lowering medication, for participants who did not respond adequately to or could not tolerate standard cholesterol-lowering medications. Materials provided by Columbia University Irving Medical Center . Note: Content may be edited for style and length. Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades",
-   "facts": [
-    "The larger multicenter trial, CREST-2, which Marshall helped design, found that combining medication with stenting reduced the risk of stroke by approximately half compared with medication alone.",
-    "\"We've thought for a long time that improving cognition by restoring blood flow with stenting or surgery could improve cognition, but until our study, the hypothesis had never been tested in a randomized clinical trial.\" The CREST-H trial recruited 291 patients with asymptomatic carotid stenosis of 70% or greater.",
-    "Funding: The study receives support from the National Institutes of Health (R01NS097876).",
-    "Funding for the CREST-2 parent trials comes from the NIH (U01NS080168, U01NS080165, and U01NS086872), the Centers for Medicare and Medicaid Services, and the Department of Health and Human Services.",
-    "Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades"
-   ],
-   "doi": [
-    "10.1001/jama.2026.13384",
-    "10.1001/jama.2026.14839"
-   ],
-   "sample": [
-    "291 patients"
-   ],
-   "journal_ref": "Journal References : Randolph S. Marshall, Ronald M. Lazar, James F. Meschia, John Huston, Lloyd J. Edwards, Thomas G. Brott, Brajesh K. Lal, George Howard, Carlos Mena-Hurtado, Donald Heck, Navdeep Sangha, Giuseppe Lanzino, Vikram S. Kashyap, Herbert D. Aronow, Mel Sharafuddin, Jenifer Voeks, Yu Zhang, Kevin Slane, David S. Liebeskind. Revascularization in Asymptomatic Carotid Artery Stenosis Wit",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261209060246.htm"
-   ],
-   "format": "DOSE",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 DOSE",
-    "훅: surpris",
-    "생활소재: brain"
-   ]
-  },
-  {
    "title": "How scientists are helping hospitals catch infections before they spread",
    "link": "https://medicalxpress.com/news/2026-12-scientists-hospitals-infections.html",
    "key": "https://medicalxpress.com/news/2026-12-scientists-hospitals-infections.html",
@@ -631,48 +696,6 @@
     "형식 DOSE",
     "생활소재: cat",
     "2곳 보도"
-   ]
-  },
-  {
-   "title": "Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261210215149.htm",
-   "summary": "Tirzepatide (Mounjaro) may deliver remarkable health benefits beyond weight loss, with a large study linking the drug to substantially lower risks of cardiovascular complications and serious infections. Patients taking the medication had a 36% lower risk of infection-related hospitalization and a 60% lower risk of dying from infections compared with those receiving a conventional diabetes treatment.",
-   "date": "2026-12-12",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-13",
-   "text": "The popular diabetes and weight-loss drug tirzepatide may offer important health benefits beyond its effects on body weight and blood sugar. Researchers from the Technical University of Munich (TUM) and Harvard Medical School found that people with type 2 diabetes and obesity who took the drug, sold under the brand name Mounjaro, had roughly one-third lower risks of major cardiovascular events and infections requiring hospitalization compared with those receiving a conventional diabetes medication. The study, published in The BMJ , drew on an extensive collection of health insurance records from the United States. The researchers compared health outcomes among patients receiving tirzepatide with those taking sitagliptin, an established diabetes medication considered to have a neutral effect on cardiovascular outcomes. Tirzepatide, which has gained widespread attention in recent years as a weight-loss treatment, was associated with considerably better health outcomes. Within one year, 4.4 percent of patients taking sitagliptin had experienced a heart attack or stroke or had died. Among those receiving tirzepatide, the corresponding figure was just 2.9 percent, representing a relative risk reduction of approximately one-third. Perhaps even more surprising were the findings involving infectious diseases. Patients receiving tirzepatide had a 36 percent lower risk of developing an infection severe enough to require hospitalization. Their risk of dying from an infection was lower by as much as 60 percent. \"The data on infections surprised us because the findings were so striking,\" says Dr. Nils Krüger, first author of the study and a resident physician in the Department of Cardiovascular Diseases at TUM University Hospital. \"Previous studies have suggested that people treated with GLP-1 agonists are less likely to be hospitalized for infections and less likely to die from them.\" Scientists have yet to determine exactly why patients taking these medications appear to be less vulnerable to severe infections. One possible explanation involves the relationship between excess body fat, chronic inflammation, and the body's immune defenses. \"There is evidence that obesity promotes inflammatory processes in the body, which may in turn impair immune function. The exact mechanisms and whether this apparent benefit would also occur without weight loss now need to be investigated.\" Krüger believes that research using data collected during everyday medical care can provide valuable insights alongside traditional clinical trials. Such studies are particularly important for medications that target GLP-1 pathways, including tirzepatide and semaglutide (Mounjaro, Wegovy and Ozempic). Because these medications have been available for a relatively short period, researchers have conducted relatively few large-scale studies exploring the full spectrum of their potential health effects. Additional investigations like the one published in The BMJ could help provide the scientific evidence that medical societies and regulatory authorities need when developing treatment recommendations. \"Clinical trials are increasingly comparing active ingredients with one another,\" says Krüger. However, regulatory authorities frequently require evidence showing how newer medications perform against established standard treatments, rather than simply how they compare with other recently introduced drugs. \"Database studies that are benchmarked against the results of traditional clinical trials can fill this gap without actually withholding potentially beneficial therapies such as GLP-1 agonists from study participants,\" he says. By examining how tirzepatide compares with conventional diabetes treatment in everyday clinical practice, Krüger hopes the findings will give patients and their physicians another useful source of evidence when making treatment decisions. Materials provided by Technical University of Munich (TUM) . Note: Content may be edited for style and length. Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades",
-   "facts": [
-    "Researchers from the Technical University of Munich (TUM) and Harvard Medical School found that people with type 2 diabetes and obesity who took the drug, sold under the brand name Mounjaro, had roughly one-third lower risks of major cardiovascular events and infections requiring hospitalization compared with those receiving a conventional diabetes medication.",
-    "Within one year, 4.4 percent of patients taking sitagliptin had experienced a heart attack or stroke or had died.",
-    "Among those receiving tirzepatide, the corresponding figure was just 2.9 percent, representing a relative risk reduction of approximately one-third.",
-    "Patients receiving tirzepatide had a 36 percent lower risk of developing an infection severe enough to require hospitalization.",
-    "Their risk of dying from an infection was lower by as much as 60 percent.",
-    "\"Previous studies have suggested that people treated with GLP-1 agonists are less likely to be hospitalized for infections and less likely to die from them.\" Scientists have yet to determine exactly why patients taking these medications appear to be less vulnerable to severe infections.",
-    "Such studies are particularly important for medications that target GLP-1 pathways, including tirzepatide and semaglutide (Mounjaro, Wegovy and Ozempic).",
-    "\"Database studies that are benchmarked against the results of traditional clinical trials can fill this gap without actually withholding potentially beneficial therapies such as GLP-1 agonists from study participants,\" he says.",
-    "Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades"
-   ],
-   "doi": [
-    "10.1136/bmj-2026-100011"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Nils Krüger, Sebastian Schneeweiss, Shirley V Wang. Tirzepatide and the risk of atherosclerotic cardiovascular events: population based cohort study . BMJ , 2026; 394: e100011 DOI: 10.1136/bmj-2026-100011",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261210215149.htm"
-   ],
-   "format": "DOSE",
-   "catch": [
-    "상관관계"
-   ],
-   "score": 6,
-   "why": [
-    "형식 DOSE",
-    "생활소재: weight loss"
    ]
   },
   {
@@ -707,6 +730,8 @@
    "date": "2026-12-15",
    "source": "Phys.org",
    "first_seen": "2026-12-15",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-children-alcohol.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -721,8 +746,7 @@
    "why": [
     "형식 DOSE",
     "생활소재: alcohol, children"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-children-alcohol.html"
+   ]
   },
   {
    "title": "Newly discovered trick for controlling light in fish could inspire smart materials",
@@ -732,6 +756,8 @@
    "date": "2026-12-15",
    "source": "Phys.org",
    "first_seen": "2026-12-15",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-newly-fish-smart-materials.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -746,8 +772,7 @@
    "why": [
     "형식 CUT",
     "생활소재: stress, fish"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-newly-fish-smart-materials.html"
+   ]
   },
   {
    "title": "Keto diet quiets immune cells thought to fuel age-related inflammation",
@@ -757,6 +782,8 @@
    "date": "2026-12-15",
    "source": "MedicalXpress",
    "first_seen": "2026-12-15",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-keto-diet-quiets-immune-cells.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -769,8 +796,7 @@
    "why": [
     "형식 SCALE",
     "생활소재: diet, mice"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-keto-diet-quiets-immune-cells.html"
+   ]
   },
   {
    "title": "Arch-contouring foot orthoses do not provide pain relief for midfoot osteoarthritis, study finds",
@@ -780,6 +806,8 @@
    "date": "2026-12-15",
    "source": "MedicalXpress",
    "first_seen": "2026-12-15",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-arch-contouring-foot-orthoses-pain.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -792,8 +820,7 @@
    "why": [
     "형식 SCALE",
     "훅: did not"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-arch-contouring-foot-orthoses-pain.html"
+   ]
   },
   {
    "title": "Brief, severe stress during pregnancy linked to higher blood pressure in offspring at age 17",
@@ -803,6 +830,8 @@
    "date": "2026-12-15",
    "source": "MedicalXpress",
    "first_seen": "2026-12-15",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-severe-stress-pregnancy-linked-higher.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -817,8 +846,117 @@
    "why": [
     "형식 CUT",
     "생활소재: teen, stress"
+   ]
+  },
+  {
+   "title": "Climate shocks could add billions to UK food bills",
+   "link": "https://phys.org/news/2026-12-climate-billions-uk-food-bills.html",
+   "key": "https://phys.org/news/2026-12-climate-billions-uk-food-bills.html",
+   "summary": "A new report warns that disruption to domestic food production caused by climate change and nature loss could add more than £3 billion per year to the grocery bills of U.K. households in the next decade, with those on the lowest incomes the hardest hit.",
+   "date": "2026-12-16",
+   "source": "Phys.org",
+   "first_seen": "2026-12-16",
+   "sources": [
+    "Phys.org"
    ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-severe-stress-pregnancy-linked-higher.html"
+   "links": [
+    "https://phys.org/news/2026-12-climate-billions-uk-food-bills.html"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 SCALE",
+    "훅: shock"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-climate-billions-uk-food-bills.html"
+  },
+  {
+   "title": "New feed database to guide climate-smart strategies in Asia, Africa",
+   "link": "https://phys.org/news/2026-12-database-climate-smart-strategies-asia.html",
+   "key": "https://phys.org/news/2026-12-database-climate-smart-strategies-asia.html",
+   "summary": "Improving dairy animal nutrition in the Global South would increase food security and reduce planet-warming methane emissions, but almost all of the leading models that farmers and feed companies use to formulate livestock diets are based on data from the U.S. and Europe. Ashish Kumar, a recent postdoctoral fellow with the Cornell Atkinson Center for Sustainability and now a research associate in animal science, is leading a team that's collecting data about feed and farming practices for dairy cattle and water buffalo in India, Nepal and eight other countries in Asia and Africa—the first step in developing better feeds and safeguarding livelihoods for growers in those countries.",
+   "date": "2026-12-16",
+   "source": "Phys.org",
+   "first_seen": "2026-12-16",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-database-climate-smart-strategies-asia.html"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 SCALE",
+    "생활소재: cat, diet"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-database-climate-smart-strategies-asia.html"
+  },
+  {
+   "title": "Food for thought: Hunger neurons remember where dinner was",
+   "link": "https://medicalxpress.com/news/2026-12-food-thought-hunger-neurons-dinner.html",
+   "key": "https://medicalxpress.com/news/2026-12-food-thought-hunger-neurons-dinner.html",
+   "summary": "Cornell researchers have discovered that a basic hunger circuit tracks where food is, linking the body's need for energy with the brain's memory \"compass\" of where to find it. In a study on mice, they found that a group of neurons reflected how close the mice were to their next meal, becoming less active when the mice were closer to food and more active when they were farther away, like in a game of \"warmer, colder.\"",
+   "date": "2026-12-16",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-16",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-food-thought-hunger-neurons-dinner.html"
+   ],
+   "format": "SCALE",
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 6,
+   "why": [
+    "형식 SCALE",
+    "생활소재: memory, brain, mice"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-food-thought-hunger-neurons-dinner.html"
+  },
+  {
+   "title": "‘Blue wave’ would have been even bigger without gerrymandered maps in Louisiana, Florida and Texas",
+   "link": "https://theconversation.com/blue-wave-would-have-been-even-bigger-without-gerrymandered-maps-in-louisiana-florida-and-texas-299235",
+   "key": "https://theconversation.com/blue-wave-would-have-been-even-bigger-without-gerrymandered-maps-in-louisiana-florida-and-texas-299235",
+   "summary": "With massive Democratic majorities poised to enter the 120th Congress, did Republican attempts to gerrymander actually end up costing them some seats in the US House? The answer is complicated.",
+   "date": "2026-12-16",
+   "source": "The Conversation",
+   "first_seen": "2026-12-16",
+   "sources": [
+    "The Conversation"
+   ],
+   "links": [
+    "https://theconversation.com/blue-wave-would-have-been-even-bigger-without-gerrymandered-maps-in-louisiana-florida-and-texas-299235"
+   ],
+   "format": "WEIGH",
+   "catch": [
+    "DOI 못 찾음"
+   ],
+   "score": 6,
+   "why": [
+    "형식 WEIGH",
+    "훅: actually"
+   ],
+   "text": "Republicans recently prevailed in the final two congressional races of the 2026 cycle, held in Louisiana’s 5th and 6th Congressional districts. The wins netted a new seat for Republicans, who earlier in 2026 drew new boundaries that zeroed out the state’s only remaining majority-Black district. But Louisiana was far from the only state to alter its maps this cycle. In 2025 and 2026, Republicans enacted a series of gerrymanders – a form of partisan redistricting – in a handful of states to give them a disproportionate edge over Democrats in their congressional delegations. Democrats responded with a successful redistricting effort in California and an unsuccessful one in Virginia . Gerrymandering has obvious implications for fairness and democracy, characterized by some as politicians picking their voters, not voters picking their politicians. There’s also a practical consideration for those doing the gerrymandering: The efforts can fail when they overplay their hand. By spreading their supportive voters across many districts, parties can create more seats that may lean in their direction. But if spread too thin, these efforts can backfire and net seats for the other party, particularly in a “wave” election year that favors the other party. This unintended consequence is often referred to as a “dummymander .” So, with such massive Democratic majorities poised to enter the 120th Congress, did Republican attempts to gerrymander actually end up costing them some seats in the U.S. House? Republican state legislatures in Ohio and North Carolina redrew their congressional maps in 2025 , crafting a set of districts they believed would maximize the number of seats they could win in the House. Despite both states being traditionally competitive in statewide elections, their state legislatures drew a collection of seats Republicans believed they would win: 12 of these 15 new seats in Ohio and 11 out of 14 in North Carolina included a majority of voters who voted for Donald Trump in the 2024 presidential election. But in 2026, Democrats across the country won dozens of seats that had previously seemed out of reach, including districts Trump won by double digits in 2024. Many of these seats were in heavily gerrymandered Republican seats. In Ohio and North Carolina, the size and scope of the midterm backlash against Trump and his party put many of the seats Republicans targeted in these states, including ones Trump won by as many as 20 points, in serious jeopardy. In the end, the Democratic wave overcame so many Trump-won seats in these states that their new delegations to Congress may be more Democratic than they would have been without the gerrymanders. Texas and Florida also targeted a series of Democrat-held seats to flip their way in 2026. Nine such seats across these two states, as well as a vulnerable seat held by Democratic U.S. Rep. Shomari Figures in Alabama, were the targets of gerrymanders that created new districts that Trump won in 2024, all by 9 percentage points or more. Republicans did make inroads in some racially gerrymandered areas like southeast Louisiana. But once the 2026 Democratic wave swept through the deep South, the gains from many of these gerrymanders were essentially canceled out. Despite the gains the party projected, Republicans in these three states appear likely to enter the 120th Congress with delegations the same size as they had in the 119th. Other Republican gerrymandering attempts were successful, but only barely. In Tennessee’s 9th District, the last remaining Democratic seat in the state was gerrymandered into a district Donald Trump won by 21 points in 2024. Republicans did hold that seat as expected, but only by 2,500 votes, or just over 1 percentage point. Many of these gerrymanders were not maximally successful. But were they true dummymanders? In North Carolina and Ohio it does appear that Republicans overplayed their hand by counting on past Trump voters in a national environment that proved so favorable to the Democrats. In Ohio, a gerrymander that aimed for a two-thirds Republican majority in their House delegation will net them less than half of that in the 120th Congress . That outcome ended up producing a more representative result, one that was roughly in line with the two parties’ 2026 popular vote shares in the state. North Carolina was a more drastic dummymander: The Republicans aimed to design districts where they would win seats accounting for almost two-thirds of their congressional delegation. But the party is currently poised to hold , at best, less than one-third of their state’s seats. And California, which Democrats gerrymandered in reaction to Republican efforts in other states, is a partisan success story . The state is projected to send only 8% of their delegation to the House as Republicans, despite voting 30% for Republicans statewide. In Texas and Florida the story is more complicated. Democrats in those states retained most of the seats they held that their Republican legislatures targeted in their gerrymanders, thanks to historic shifts by Hispanic voters who had voted for Trump in the 2024 election. But gerrymanders can be effective beyond marginal, targeted districts. Taken as a whole, Texas’ and Florida’s district boundaries were drawn so favorably for Republicans that even a Democratic tsunami managed only to keep these states’ delegations identical in the next Congress, since many other districts remained safe for Republicans. In these states, Republicans still enjoy a greater proportion of House seats than their popular vote margins would reflect. And in a less Democrat-leaning election cycle, many of these gerrymandered seats could very well shift back toward Republicans. As poor as the outcome of the 2026 midterms was for Republicans, it could have been even worse. In fact, some Republican states might count themselves lucky that their attempts to gerrymander failed in the lead-up to the midterms. In traditionally Republican states such as Missouri and Utah , courts struck down gerrymanders that would have created a series of districts that Trump won by around 20 percentage points . If the gerrymanders had not been struck down, Democrats’ shocking success in similar districts across the country could have netted them as many as five additional seats in these states. A similar situation played out in Indiana and South Carolina . New maps pushed by Trump that failed in their state legislatures were intended to produce even more lopsided Republican gains. But analysis from the Cook Political Report found that these maps might have netted Democrats as many as six out of South Carolina’s seven House seats, and eight out of Indiana’s nine. Instead, Democrats seem likely to end up with only a pair of seats in each state. The 2026 election cycle demonstrates that gerrymandering is a far more complex and dynamic proposition than it is often treated by pundits and parties. Wave elections of this size can often overcome the intended effects of gerrymandered maps, but subsequent elections might find them much more effective. Plus, parties often draw gerrymandered maps based on the previous election’s presidential results – a measure that may be less reliable as voters continue to make more unexpected choices. Moreover, both red and blue states are dealing with the aftermath of the Louisiana v. Callais Supreme Court decision , which made the gerrymandering of racial groups easier to do without court interventions. It is this decision that allowed the racial gerrymanders that gained Republicans a previously majority-Black district in Louisiana that was no longer protected by the Voting Rights Act. Over the next two years, Republicans may attempt to replicate this strategy and implement even more new maps in many other states, particularly in the South. Meanwhile, Democratic state governments appear poised to continue with their pushback against last cycle’s Republican efforts with gerrymanders of",
+   "doi": [],
+   "facts": [
+    "Republicans recently prevailed in the final two congressional races of the 2026 cycle, held in Louisiana’s 5th and 6th Congressional districts.",
+    "The wins netted a new seat for Republicans, who earlier in 2026 drew new boundaries that zeroed out the state’s only remaining majority-Black district.",
+    "In 2025 and 2026, Republicans enacted a series of gerrymanders – a form of partisan redistricting – in a handful of states to give them a disproportionate edge over Democrats in their congressional delegations.",
+    "This unintended consequence is often referred to as a “dummymander .” So, with such massive Democratic majorities poised to enter the 120th Congress, did Republican attempts to gerrymander actually end up costing them some seats in the U.S.",
+    "Republican state legislatures in Ohio and North Carolina redrew their congressional maps in 2025 , crafting a set of districts they believed would maximize the number of seats they could win in the House.",
+    "Despite both states being traditionally competitive in statewide elections, their state legislatures drew a collection of seats Republicans believed they would win: 12 of these 15 new seats in Ohio and 11 out of 14 in North Carolina included a majority of voters who voted for Donald Trump in the 2024 presidential election.",
+    "But in 2026, Democrats across the country won dozens of seats that had previously seemed out of reach, including districts Trump won by double digits in 2024.",
+    "In Ohio and North Carolina, the size and scope of the midterm backlash against Trump and his party put many of the seats Republicans targeted in these states, including ones Trump won by as many as 20 points, in serious jeopardy.",
+    "Texas and Florida also targeted a series of Democrat-held seats to flip their way in 2026.",
+    "Shomari Figures in Alabama, were the targets of gerrymanders that created new districts that Trump won in 2024, all by 9 percentage points or more."
+   ],
+   "sample": []
   },
   {
    "title": "Study sheds light on MIC60 protein's essential function in mitochondria",
@@ -893,54 +1031,6 @@
    ]
   },
   {
-   "title": "Social media and youth protests: Online spaces are crucial for young people's politics",
-   "link": "https://medicalxpress.com/news/2026-12-social-media-youth-protests-online.html",
-   "key": "https://medicalxpress.com/news/2026-12-social-media-youth-protests-online.html",
-   "summary": "Tens of thousands of school students across France have taken part in mass protests in 2026. They have a wide range of grievances—teacher shortages, long school days, a lack of resources and dilapidated school buildings.",
-   "date": "2026-12-09",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-09",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-social-media-youth-protests-online.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-social-media-youth-protests-online.html"
-   ],
-   "format": "WEIGH",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 WEIGH",
-    "생활소재: social media"
-   ]
-  },
-  {
-   "title": "Losing a little weight in your 50s could improve your heart health for years",
-   "link": "https://medicalxpress.com/news/2026-12-weight-50s-heart-health-years.html",
-   "key": "https://medicalxpress.com/news/2026-12-weight-50s-heart-health-years.html",
-   "summary": "At 50, improving your heart health may require less weight loss than you expect.",
-   "date": "2026-12-09",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-09",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-weight-50s-heart-health-years.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-weight-50s-heart-health-years.html"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 CUT",
-    "생활소재: weight loss"
-   ]
-  },
-  {
    "title": "Data center burdens disproportionately fall on communities of color",
    "link": "https://theconversation.com/data-center-burdens-disproportionately-fall-on-communities-of-color-297471",
    "key": "https://theconversation.com/data-center-burdens-disproportionately-fall-on-communities-of-color-297471",
@@ -975,33 +1065,6 @@
    "why": [
     "형식 WEIGH",
     "2곳 보도"
-   ]
-  },
-  {
-   "title": "SARS-CoV-2 protein may have pathogenic effects beyond helping the virus replicate",
-   "link": "https://medicalxpress.com/news/2026-12-sars-cov-protein-pathogenic-effects.html",
-   "key": "https://medicalxpress.com/news/2026-12-sars-cov-protein-pathogenic-effects.html",
-   "summary": "Researchers found that Nsp12, a protein at the core of SARS-CoV-2's RNA-copying machinery, was associated with reduced movement in female mice and mitochondrial abnormalities in the heart and cerebellum, suggesting pathogenic effects beyond its established role in viral replication.",
-   "date": "2026-12-09",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-09",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-sars-cov-protein-pathogenic-effects.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-sars-cov-protein-pathogenic-effects.html"
-   ],
-   "format": "CUT",
-   "catch": [
-    "동물 실험",
-    "상관관계"
-   ],
-   "score": 5,
-   "why": [
-    "형식 CUT",
-    "생활소재: mice"
    ]
   },
   {
@@ -1098,6 +1161,8 @@
    "date": "2026-12-15",
    "source": "Phys.org",
    "first_seen": "2026-12-15",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-uk-paradox-demanding-climate-nature.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -1110,8 +1175,7 @@
    "why": [
     "형식 SCALE",
     "훅: paradox"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-uk-paradox-demanding-climate-nature.html"
+   ]
   },
   {
    "title": "Topological vortices in bulk piezoelectric crystals created for the first time",
@@ -1121,6 +1185,8 @@
    "date": "2026-12-15",
    "source": "Phys.org",
    "first_seen": "2026-12-15",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-topological-vortices-bulk-piezoelectric-crystals.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -1133,8 +1199,7 @@
    "why": [
     "형식 CUT",
     "훅: first time"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-topological-vortices-bulk-piezoelectric-crystals.html"
+   ]
   },
   {
    "title": "More than a modern trend, seasonal eating might be part of our evolution",
@@ -1144,6 +1209,8 @@
    "date": "2026-12-15",
    "source": "Phys.org",
    "first_seen": "2026-12-15",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-modern-trend-seasonal-evolution.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -1156,31 +1223,43 @@
    "why": [
     "형식 SCALE",
     "생활소재: diet"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-modern-trend-seasonal-evolution.html"
+   ]
   },
   {
-   "title": "Researchers gain rare access near Area 51 to search for Earth's earliest animals",
-   "link": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html",
-   "key": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html",
-   "summary": "University of Missouri scientists and collaborators have secured rare access to one of the nation's most restricted landscapes, where they will search for fossil evidence of some of Earth's earliest animals. For nearly 80 years, military operations and weapons testing have limited scientific access to the Nevada National Security Site (NNSS).",
-   "date": "2026-12-07",
-   "source": "Phys.org",
-   "first_seen": "2026-12-07",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-gain-rare-access-area-earth.html",
-   "catch_extra": [],
+   "title": "Studying spotted lanternflies’ pee could help researchers devise ways to control these invasive insects",
+   "link": "https://theconversation.com/studying-spotted-lanternflies-pee-could-help-researchers-devise-ways-to-control-these-invasive-insects-299046",
+   "key": "https://theconversation.com/studying-spotted-lanternflies-pee-could-help-researchers-devise-ways-to-control-these-invasive-insects-299046",
+   "summary": "Thanks to consuming a more sugary diet than some of their insect cousins do, spotted lanternflies have evolved their own way to get rid of extra liquid.",
+   "date": "2026-12-15",
+   "source": "The Conversation",
+   "first_seen": "2026-12-16",
    "sources": [
-    "Phys.org"
+    "The Conversation"
    ],
    "links": [
-    "https://phys.org/news/2026-12-gain-rare-access-area-earth.html"
+    "https://theconversation.com/studying-spotted-lanternflies-pee-could-help-researchers-devise-ways-to-control-these-invasive-insects-299046"
    ],
-   "format": "CUT",
-   "catch": [],
-   "score": 4,
+   "format": "SCALE",
+   "catch": [
+    "DOI 못 찾음"
+   ],
+   "score": 5,
    "why": [
-    "형식 CUT"
-   ]
+    "형식 SCALE",
+    "생활소재: diet"
+   ],
+   "text": "We know you’re supposed to squash these guys if you ever happen to meet one. But not here, at a U.S. Department of Agriculture lab in Massachusetts, where our high-speed cameras with high-magnification lenses focused on spotted lanternflies. These enigmatic red, white and black bugs, native to Asia but invasive in the United States, sat calmly on potted plants in cages while we waited for them to pee. Yes, the goal of our peculiar photo shoot was to learn more about one aspect of spotted lanternfly behavior: how they pee. We are bioengineers , and this research project explores lots of the science we’re interested in: plant-insect interactions, fluid mechanics and environmental and agricultural engineering. How a bug pees is tied to what it eats, and understanding more about this behavior in lanternflies could help scientists devise new ways to track and trap an invasive pest that is spreading across the U.S. For about five years, our lab had been studying a cousin of the spotted lanternfly, the glassy-winged sharpshooter. We think of these tiny bugs as like a plant’s mosquito. They pierce a plant’s stem or branch with their needlelike mouthparts and suck fluid out. That fluid is xylem sap – you can think of it as the plant equivalent of blood. It’s 95% water and travels up from the plant’s roots, carrying minerals and minute quantities of organic substances. For a bug to get enough nutrition, it needs to drink a lot of xylem sap, up to 300 times its own body weight in a day . And that means a lot of pee. On such a frugal diet, a sharpshooter cannot afford to waste energy getting rid of all that extra liquid. A few years ago, our lab discovered how these insects cope. At the rear end of the sharpshooter’s body, a tiny flap that we nicknamed the “butt flicker” flings each drop away. The pee drop leaves faster than the butt flicker moves. We call this superpropulsion, a thrifty way to pee all day. The trick is timing. Thanks to surface tension, each drop is springy, and the sharpshooter times its flick to the drop’s natural bounce, the way an Olympic diver times a leap to the bounce of the springboard. With the timing right, the drop gets a boost. More of the flick’s energy ends up in the flying drop, so each flick costs the bug less while the drop travels fast and far. And since the insect is constantly feeding and peeing, the energy savings add up. Other insects have their own tricks for getting rid of excess liquid. Cicadas shoot jets – we’ve studied those too , and yes, we’re obsessed with how bugs pee – and spittlebug nymphs blow foam from their butts . Lanternflies feed slightly differently from those other insect cousins. Instead of tapping into a plant’s xylem, lanternflies evolved to feed on phloem fluid, the sap that flows down from a plant’s leaves. Phloem sap is a treasure trove of sugar. And it is under pressure; once the bug pokes in, the meal almost pours out by itself. So lanternflies, fed on sugary riches, don’t face the challenge of the sharpshooter’s frugal diet. Would they need to conserve energy in the same way? We suspected lanternflies may not have evolved the superpropulsion trick to save energy while getting rid of waste. That’s the question that brought us to that USDA facility, where our collaborator Miriam Cooperband studies this invasive species. Spotted lanternflies have been wreaking havoc, especially in vineyards and apple orchards, since they were first sighted in the United States in 2014 . With few natural enemies here to keep them in check, they multiply and spread from state to state. And lo and behold, the adult lanternflies did not use superpropulsion. A drop swells at the bug’s rear end, and then the animal flings it away about a hundred times faster than the blink of an eye. That’s really fast – but our highspeed cameras revealed the drop leaves slower than the butt flicker moves. We call this subpropulsion. Our new study shows how this happens . Lanternfly pee is honeydew, sugary and only a little more viscous than water. An adult’s butt flicker sits on a springy base, a catapult that squeezes the drop for an instant and flings it off spinning. The butt flicker whips around at about 1,000 times the pull of gravity. Young lanternflies in their wingless nymph stage have a shorter butt flicker with no obvious spring. Theirs closes like a hinge, and surface tension just nudges the drop away. A sharpshooter’s watery meal holds so little energy that every drop it flings eats into a tight budget, so its flick is timed to give each drop the most speed for the least effort. In contrast, a lanternfly’s meal is loaded with sugar. By our rough estimate, getting rid of honeydew costs a lanternfly less than a hundred-thousandth of the energy in its meal. With that much sugar around, there is likely little pressure to be thrifty, so lanternflies can skip the sharpshooter’s superpropulsion timing trick and just focus on detaching the sticky honeydew. So why do we care ? An epic sap war between insects and plants has been unfolding around and above us for some 300 million years, and the plant is the battleground. Xylem drinkers are like mosquitos; when they drink, they can leave behind damaging pathogens . Sharpshooters, for instance, spread a bacterium that causes Pierce’s disease in grapevines Phloem drinkers can also spread diseases . And they rain sticky honeydew onto leaves and bark – and your car if it’s parked beneath a tree with a pee party happening – where black sooty mold can then grow . What these insects lack in size they make up in numbers. So much honeydew gathers on a tree that the smell becomes a signal. Just as dogs can smell each other’s pee, lanternflies smell each other’s honeydew . Researchers can track birds across continents and whales across oceans, but scientists still lack good tools to track these bugs. Control efforts rely on telling people to “squash them if you see them” while the bugs keep spreading. Maybe one day, if researchers understand what is in lanternfly excreta, people can use their pee against them to make lures that work like beacons to track and trap these bugs as they spread across states. Drawing sap out of a living tree is very hard for scientists, yet these bugs do it with millions of years of practiced ease. Learning more about how they pierce bark and extract sap could even lead to vaccines for trees, or teach researchers how to employ these insects to deliver antibiotics, instead of disease, to plants. That could cut down on broad-spectrum pesticides that kill indiscriminately, including bugs that are good for plants . But until that day, yes, you can squash these sap-sucking, butt-flicking lanternflies whenever you encounter one .",
+   "doi": [],
+   "facts": [
+    "It’s 95% water and travels up from the plant’s roots, carrying minerals and minute quantities of organic substances.",
+    "For a bug to get enough nutrition, it needs to drink a lot of xylem sap, up to 300 times its own body weight in a day .",
+    "Thanks to surface tension, each drop is springy, and the sharpshooter times its flick to the drop’s natural bounce, the way an Olympic diver times a leap to the bounce of the springboard.",
+    "Spotted lanternflies have been wreaking havoc, especially in vineyards and apple orchards, since they were first sighted in the United States in 2014 .",
+    "A drop swells at the bug’s rear end, and then the animal flings it away about a hundred times faster than the blink of an eye.",
+    "The butt flicker whips around at about 1,000 times the pull of gravity.",
+    "An epic sap war between insects and plants has been unfolding around and above us for some 300 million years, and the plant is the battleground."
+   ],
+   "sample": []
   },
   {
    "title": "Gobi Desert fossils reveal multiple velociraptor species",
@@ -1205,94 +1284,6 @@
     "형식 CUT",
     "생활소재: dinosaur"
    ]
-  },
-  {
-   "title": "Fossil tooth enamel serves as a time capsule for dinosaur diets",
-   "link": "https://phys.org/news/2026-12-fossil-tooth-enamel-capsule-dinosaur.html",
-   "key": "https://phys.org/news/2026-12-fossil-tooth-enamel-capsule-dinosaur.html",
-   "summary": "Researchers have demonstrated that tiny amounts of organic material preserved in dinosaur tooth enamel record clues to diet and can survive for hundreds of millions of years. These remnants contain chemical signatures that provide insights into dinosaur diets and, for the first time, enable reliable geochemical reconstruction of ancient food webs in extinct ecosystems of the Mesozoic Era.",
-   "date": "2026-12-08",
-   "source": "Phys.org",
-   "first_seen": "2026-12-08",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-fossil-tooth-enamel-capsule-dinosaur.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
-   ],
-   "links": [
-    "https://phys.org/news/2026-12-fossil-tooth-enamel-capsule-dinosaur.html"
-   ],
-   "format": "CUT",
-   "seen": "2026-12-07",
-   "catch": [],
-   "score": 4,
-   "why": [
-    "형식 CUT",
-    "훅: first time",
-    "생활소재: diet, dinosaur",
-    "이미 본 소재(2026-12-07)"
-   ]
-  },
-  {
-   "title": "How to grow the benefits of living roofs",
-   "link": "https://phys.org/news/2026-12-benefits-roofs.html",
-   "key": "https://phys.org/news/2026-12-benefits-roofs.html",
-   "summary": "One of the Seven Wonders of the Ancient World was a living roof, probably built more than 2,500 years ago. Historians still debate whether the Hanging Gardens of Babylon actually existed, but accounts describe plants overhead and shady, fragrant walkways below.",
-   "date": "2026-12-08",
-   "source": "Phys.org",
-   "first_seen": "2026-12-08",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-benefits-roofs.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
-   ],
-   "links": [
-    "https://phys.org/news/2026-12-benefits-roofs.html"
-   ],
-   "format": "",
-   "catch": [],
-   "score": 4,
-   "why": [
-    "훅: actually",
-    "생활소재: baby"
-   ]
-  },
-  {
-   "title": "When drugs hurt patients, whose responsibility is it? Why going over risks and benefits is only one step in preventing harm",
-   "link": "https://theconversation.com/when-drugs-hurt-patients-whose-responsibility-is-it-why-going-over-risks-and-benefits-is-only-one-step-in-preventing-harm-296399",
-   "key": "https://theconversation.com/when-drugs-hurt-patients-whose-responsibility-is-it-why-going-over-risks-and-benefits-is-only-one-step-in-preventing-harm-296399",
-   "summary": "Every drug, approved or not, comes with risks. While the decision to take a particular treatment is ultimately up to the patient, the burden of that choice is not only theirs to carry.",
-   "date": "2026-12-14",
-   "source": "The Conversation",
-   "first_seen": "2026-12-15",
-   "sources": [
-    "The Conversation"
-   ],
-   "links": [
-    "https://theconversation.com/when-drugs-hurt-patients-whose-responsibility-is-it-why-going-over-risks-and-benefits-is-only-one-step-in-preventing-harm-296399"
-   ],
-   "format": "WEIGH",
-   "catch": [
-    "DOI 못 찾음"
-   ],
-   "score": 4,
-   "why": [
-    "형식 WEIGH"
-   ],
-   "text": "In a video often used to teach physicians how to discuss end-of-life issues with patients, a doctor gets frustrated with a patient. The patient did not see his prospects the way his doctor does. You can tell the doctor figures his patient did not understand what he explained about the low odds that further treatment would bring him relief. He reiterates that the patient will need an oxygen tank and will experience other burdens. The patient’s response, finally looking his doctor in the eye, is memorable: “What other chance do I got, doc?” The burdens and risks of further treatment were nothing, it seemed, in comparison to a chance of living longer. His doctor quickly understood and relented to the patient’s desire to pursue treatment. One of us, a philosopher teaching bioethics , used to play this video for students because it illustrated how patient autonomy is the defining feature and ethical foundation of modern healthcare. And one of us, a biomedical researcher , routinely encounters how critical patient autonomy is to the process of bringing new treatments from the lab to the clinic. But understanding patient autonomy requires knowing what autonomy is – something researchers aren’t clear about. Is autonomy accepting an earlier death rather than the risks of a likely ineffective therapy? What about instead deciding to fight, requesting any treatment available? Bioethicists, doctors and researchers don’t attempt to answer these questions; patients make these decisions. But patients often do not have the necessary information or expertise to answer these questions on their own. A large component of medical care depends on what patients want. Respect for the principle of patient autonomy is a strong check on the power and information that clinicians and researchers have. It means patients can at least expect their preferences to be consulted and honored. However, the method clinicians and researchers use to respect patient autonomy, informed consent , may not be up to the new challenges that today’s treatments pose. If a patient is willing to accept nearly any risk or burden for the chance of treatment, what does consent end up meaning? Who is responsible when something goes wrong? And who pays for it? Hundreds of patients using GLP-1 drugs like Ozempic and Wegovy for weight loss have filed lawsuits against their drugmakers in 2026. They claim that the drug label warning about vision loss was not clear that blindness is a potential risk of taking the drug. As a result of this uproar, in November 2026 the Food and Drug Administration required drug companies to add warnings on GLP-1 drug labels that note the risk of developing a serious eye condition that can lead to vision loss. Patients are the ones who determine how much they value the benefits they may get from treatment that comes with risks. But to what extent should the burden of foreseeing the consequences of these risks fall to patients? Philosophers and bioethicists have long been aware that autonomy does not operate in a vacuum. Current definitions of informed consent emphasize that medical decisions are made together within a relationship between patients and clinicians . Autonomy does not require patients to make decisions independently, but rather depends on clinicians providing the guidance, information and support that patients need to make choices consistent with their own values. Pharmaceutical companies have long-established legal duties to warn patients and research participants of all known, severe side effects associated with their products. These warnings have to meaningfully convey the risk involved in taking a particular drug. Perhaps some patients may stop using GLP-1s given the new labeling, while others may not. In March 2025, a 6-year-old girl in China did not survive an experimental gene therapy to treat a rare neurodevelopmental disorder. Her parents had funded the research themselves, an approach that is becoming more common with rare diseases with few available treatments. Journalists discovered the hospital ethics committee did not review safety results from the animal studies before researchers proceeded with the experiment. Losing their child changed how the parents viewed the study. They stated that they “did not realize how unusual and dangerous many of the arrangements were.” Chinese officials and researchers changed research rules in the wake of this case, requiring more approvals for researcher-initiated trials that involve further levels of review, risk disclosure and timely reporting. How relevant were the parents’ informed consent or autonomy in this case? And what about their daughter’s? Patient advocacy can influence whether treatments become available. In 2016, the Food and Drug Administration approved the drug eteplirsen to treat Duchenne muscular dystrophy , despite an advisory committee’s recommendation against approval due to insufficient evidence of benefit. Families and patients had strongly advocated for access to the treatment, noting the urgency of developing options for this fatal disease. European regulators, on the other hand, refused to approve the drug. This case illustrates another tension in drug development: Patients and families may be willing to accept considerable risks for treatments that researchers and regulators are still unclear about the benefits of. We believe that patients advocating for new treatments for specific diseases is one more way they can use their autonomy. But clinicians, researchers, regulators and manufactures have a critical responsibility to safeguard patients before they become research subjects or are offered treatment. When researchers can’t agree on the benefit of a drug, how easily can a patient decide whether they should take these risks, let alone a surrogate making decisions on their behalf? For example, when the Food and Drug Administration approved the drug aducanumab in 2021 to treat Alzheimer’s disease, the decision spurred significant debate . At the time, there were no approved treatments to slow the disease, leaving patients and families few options beyond temporarily managing symptoms. But whether the uncertain benefits of the drug outweighed its risks and financial costs remained unclear. Ultimately, the company discontinued the drug in January 2024. Clinical trials can’t identify every potential adverse event that may result from a drug. Sometimes complications become apparent only after treatment has been given to a much larger population. Spinal muscular atrophy , a genetic condition where the degeneration of motor neurons leads to progressive muscle wasting, offers an example of both the therapeutic promise and risks of medical advances. Gene therapies such as Zolgensma and Itvisma can dramatically alter the trajectory of the disease and prolong quality of life for adults and children with the condition. However, these therapies carry significant risks. In November 2026, the Food and Drug Administration announced an investigation into Zolgensma and Itvisma over reports of patients developing tumors after treatment. The responsibility of evaluating safety does not end with the approval of a drug; it continues through postmarketing surveillance and ongoing investigation. Each layer of the medical system has crucial responsibilities to protect patient safety. Scientists maintain an ethical commitment to follow research protocols and accurately report results. Policymakers and regulatory officials oversee the safety and effectiveness of drugs. Physicians exercise professional judgment and avoid recommending treatments that offer little benefit with high risks. In the 1950s, many pregnant Americans likely would have taken a medication their doctor prescribed for morning sickness, trusting that it had been adequately evaluated for safety if it was on offer. But the [use of thalidomide] during pregnancy resulted in thousands of children born with severe congenital abnormalities around the world. ",
-   "doi": [],
-   "facts": [
-    "Hundreds of patients using GLP-1 drugs like Ozempic and Wegovy for weight loss have filed lawsuits against their drugmakers in 2026.",
-    "As a result of this uproar, in November 2026 the Food and Drug Administration required drug companies to add warnings on GLP-1 drug labels that note the risk of developing a serious eye condition that can lead to vision loss.",
-    "Perhaps some patients may stop using GLP-1s given the new labeling, while others may not.",
-    "In March 2025, a 6-year-old girl in China did not survive an experimental gene therapy to treat a rare neurodevelopmental disorder.",
-    "In 2016, the Food and Drug Administration approved the drug eteplirsen to treat Duchenne muscular dystrophy , despite an advisory committee’s recommendation against approval due to insufficient evidence of benefit.",
-    "For example, when the Food and Drug Administration approved the drug aducanumab in 2021 to treat Alzheimer’s disease, the decision spurred significant debate .",
-    "Ultimately, the company discontinued the drug in January 2024.",
-    "In November 2026, the Food and Drug Administration announced an investigation into Zolgensma and Itvisma over reports of patients developing tumors after treatment.",
-    "In the 1950s, many pregnant Americans likely would have taken a medication their doctor prescribed for morning sickness, trusting that it had been adequately evaluated for safety if it was on offer."
-   ],
-   "sample": []
   }
  ]
 }

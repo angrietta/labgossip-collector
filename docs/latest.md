@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-12-14
 
-최근 8일 누적 625건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 673건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. Creatine may help build muscle and strength even without exercise
 - 점수 8 · WEIGH · ScienceDaily 전체 · 2026-12-13
@@ -35,18 +35,16 @@
   - "At Riwi, a rock shelter near the edge of the Great Sandy Desert, people living 45,000 years ago consumed an impressive variety of animals, including wallabies, echidnas, possums, flying foxes, lizards, and snakes."
   - "Scientists Discover a Mysterious Pollutant That Has Largely Escaped Detection The Amazon May Absorb 1.4 Billion More Tons of Carbon Each Year Than We Thought NASA’s Roman Space Telescope Blocks 99.9999% of a Star’s Light To Reveal Hidden Worlds"
 
-## 4. Keto diets may trigger weight loss for all the wrong reasons
-- 점수 7 · CUT · ScienceDaily 전체 · 2026-12-07
-- https://www.sciencedaily.com/releases/2026/12/261201200718.htm
-- DOI: 10.1016/j.cmet.2026.10.017
+## 4. Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice
+- 점수 8 · DOSE · ScienceDaily 전체 · 2026-12-15
+- https://www.sciencedaily.com/releases/2026/12/261214203101.htm
+- DOI: 10.1016/j.neuint.2025.106082
 - 주의: 동물 실험
-- 이미 본 소재: 2026-12-07 보드에 있었음
-- 요약: The weight-loss effects of ketogenic diets may depend on two overlooked factors: protein intake and genetics. Researchers discovered that an extremely low-protein keto diet triggered liver stress and inflammation in genetically susceptible mice, suppressing their appetite and causing weight loss. Su
-  - "After four weeks on a ketogenic diet containing only 5 percent protein, C57Bl/6J mice (the most commonly used strain) were eating approximately 40 percent less food and had lost weight."
-  - "In contrast, mice consuming a nearly identical diet with 10 percent protein ate more and gained weight."
-  - "Their initial investigation centered on GDF15, a hormone produced in response to cellular stress that can influence the brain and reduce food consumption."
-  - "However, an experiment involving genetically engineered mice without GDF15 produced a puzzling outcome."
-  - ""We had repeated the same experiment many times, and all of a sudden it didn't work." After reviewing the experimental details, Zhang discovered a subtle but potentially critical difference."
+- 요약: A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of A
+  - "The scientists initially conducted laboratory experiments to investigate how arginine influences the behavior of Aβ42, a particularly aggregation-prone form of amyloid beta."
+  - "This protein fragment contains 42 amino acids and can accumulate into clusters that contribute to the formation of amyloid plaques, one of the characteristic features of Alzheimer's disease."
+  - "The experiments revealed that arginine inhibited the formation of Aβ42 aggregates, with higher concentrations producing stronger inhibitory effects."
+  - "Oral arginine significantly reduced amyloid plaque deposits in the brain and lowered levels of insoluble Aβ42, a form of the protein that tends to accumulate in aggregates."
 
 ## 5. Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin
 - 점수 7 · CUT · The Conversation / Phys.org · 2026-12-09
@@ -84,18 +82,48 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Over millions of years, the dinosaurs that gave rise to birds grew smaller, and their arms lengthened, evolving into wings. But a newly identified predatory dinosaur shows that this evolution did not follow a straight path. This dinosaur, named Vividavenatrix pandonyx, a close relative of modern bir
 
-## 9. Tiny flaws in a strange metal unlock a century-old quantum mystery
-- 점수 6 · CUT · ScienceDaily 전체 · 2026-12-07
-- https://www.sciencedaily.com/releases/2026/12/261201200727.htm
-- DOI: 10.1038/s41567-025-02953-2, 10.1126/science.adt9825
-- 요약: Scientists at Columbia University have trapped electron waves inside a metal for the first time, confirming a nearly century-old quantum prediction. Despite having countless possible escape routes, the electrons remain confined because their waves interfere with and cancel one another out. Previousl
-  - "Now, researchers at Columbia University have observed this phenomenon for the first time in a metal called Pd5AlI2."
-  - "Several years ago, scientists in the Columbia chemistry laboratory of Xavier Roy developed Pd5AlI2, an unusual metal that can be separated into two-dimensional sheets without losing its metallic properties."
-  - "The arrangement of atoms and their electron orbitals within Pd5AlI2 creates competing routes along which electrons can "hop" between atoms."
-  - ""Bound electrons shouldn't occur in a metal, but they do in Pd5AlI2."
-  - "The electronic BICs observed in Pd5AlI2, by contrast, form around randomly occurring defects that emerge as the metal grows in the laboratory."
+## 9. A scorpion the size of a coffee table roamed Earth before trees existed
+- 점수 7 · CUT · ScienceDaily 전체 · 2026-12-15
+- https://www.sciencedaily.com/releases/2026/12/261214203434.htm
+- DOI: 10.1111/pala.70064
+- 요약: Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved betwee
+  - "Measuring around a meter (3.3 feet) in length, the creature has been identified as the largest known scorpion in Earth's history by researchers at the University of Manchester and the Natural History Museum in London."
+  - "Armed with powerful pincers measuring more than 16 centimeters (6.3 inches) long, Praearcturus gigas would have been a formidable predator approximately 415 million years ago."
+  - "Yet some of the most important evidence of its existence had been sitting in the museum's fossil collection for more than 150 years."
+  - "But Praearcturus lived at least 50 million years earlier, well before the evolution of trees, when life on land was only just getting started."
+  - ""It may even represent a lineage that returned to the water after earlier ancestors had already begun living on land." When Praearcturus gigas was first scientifically described in 1871, it was not recognized as a scorpion."
 
-## 10. Ancient grain packed with iron reveals surprising gut health benefits
+## 10. Scientists discover the brain’s secret weapon against cancer
+- 점수 7 · CUT · ScienceDaily 전체 · 2026-12-16
+- https://www.sciencedaily.com/releases/2026/12/261211205622.htm
+- DOI: 10.1016/j.neuron.2026.08.008
+- 요약: Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural circuits that do just the opposite. By suppressing calcium si
+  - "Further analysis showed that stimulating inhibitory circuits also dampened cancer-promoting activity associated with YAP1 and mTOR, two molecular pathways involved in tumor growth and survival."
+  - "Note: Content may be edited for style and length. 95 Clinical Trials Reveal Just 3 Diets That May Help Crohn’s Disease Scientists Turn Pancreatic Cancer’s Greatest Strength Against It A Strange New Magnet Reveals a Hidden Pattern Inside Its Electrons"
+
+## 11. This bizarre snail has been rocking the same hairdo for 99 million years
+- 점수 7 · CUT · ScienceDaily 전체 · 2026-12-15
+- https://www.sciencedaily.com/releases/2026/12/261210215153.htm
+- DOI: 10.37828/em.2026.103.10
+- 요약: A bizarre, hairy snail discovered in 99-million-year-old amber has been named after Keith Flint, the late lead singer of The Prodigy. Its unusual shell is covered in distinctive fringes that reminded scientists of the musician’s iconic hairstyle. Advanced 3D scans also revealed a mysterious cone-sha
+  - "A bizarre land snail with a shell covered in hair-like structures has been discovered in amber dating back 99 million years to the age of the dinosaurs."
+  - "Formed approximately 99 million years ago, this ancient amber contains an extraordinary variety of now-extinct organisms (animals, plants, fungi, etc.) trapped within fossilized tree resin."
+  - "The researchers thought the hairs decorating its shell resembled the iconic hairstyle of Keith Flint, the lead singer of The Prodigy, who died in 2019."
+  - "Their work is helping reconstruct the evolutionary history of land snail anatomy while revealing the remarkable diversity of organisms that inhabited Earth nearly 100 million years ago."
+
+## 12. FDA clears Foundayo for type 2 diabetes, adding a second GLP-1 pill option
+- 점수 7 · DOSE · MedicalXpress · 2026-12-16
+- https://medicalxpress.com/news/2026-12-fda-foundayo-diabetes-adding-glp.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: A once-daily pill approved for weight loss can now be used to lower blood sugar in adults with type 2 diabetes, the U.S. Food and Drug Administration (FDA) said Friday. The drug, Foundayo (orforglipron), was first approved in April for adults with obesity or adults who are overweight and have at lea
+
+## 13. Early allergen introduction reduced sensitization but not diagnosed food allergy at age 7, study finds
+- 점수 7 · CUT · MedicalXpress · 2026-12-16
+- https://medicalxpress.com/news/2026-12-early-allergen-introduction-sensitization-food.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Introducing small amounts of peanut, cow's milk, wheat and egg during infancy did not significantly reduce diagnosed food allergy at 7 years of age in a large Norwegian-Swedish study. However, children offered these foods early had fewer positive allergy tests, suggesting a lasting effect on allergi
+
+## 14. Ancient grain packed with iron reveals surprising gut health benefits
 - 점수 6 · CUT · ScienceDaily 전체 · 2026-12-08
 - https://www.sciencedaily.com/releases/2026/12/261201200735.htm
 - DOI: 10.1038/s41467-026-75674-6
@@ -108,7 +136,7 @@
   - "Approximately half of the participants ate meals prepared with biofortified pearl millet (8.7 mg of iron per 100 grams), while the remaining children received conventional pearl millet (3 mg per 100 grams)."
   - "Then we procured 38 tons of millet, split between the two types, and we had to identify storage facilities with the proper temperature and humidity," said Samantha Huey, research associate in the Jacobs Center and co-first author of the study."
 
-## 11. Breakthrough drug reverses signs of skin aging and dramatically speeds healing
+## 15. Breakthrough drug reverses signs of skin aging and dramatically speeds healing
 - 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-09
 - https://www.sciencedaily.com/releases/2026/12/261209014531.htm
 - DOI: 10.1038/s41556-026-01948-2, 10.1097/SHK.0000000000002898, 10.1111/acel.70493
@@ -120,7 +148,7 @@
   - "The differences between the treated and control groups became statistically significant by day 15."
   - "By day 18, approximately one-third of the mice that received ABT-263 had completely healed, while none of the mice in the control group had achieved full wound closure."
 
-## 12. Scientists discover a way to kill cancer cells by making them consume more sugar
+## 16. Scientists discover a way to kill cancer cells by making them consume more sugar
 - 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-10
 - https://www.sciencedaily.com/releases/2026/12/261209060300.htm
 - DOI: 10.1038/s41589-026-02289-9
@@ -131,7 +159,7 @@
   - "Under normal circumstances, CPT2 helps cells obtain energy by breaking down fatty acids."
   - "Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades"
 
-## 13. Scientists link popular childhood foods to anxiety, aggression, and hyperactivity
+## 17. Scientists link popular childhood foods to anxiety, aggression, and hyperactivity
 - 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-10
 - https://www.sciencedaily.com/releases/2026/12/261208005155.htm
 - DOI: 10.1001/jamanetworkopen.2026.0434
@@ -143,106 +171,100 @@
   - "For every 10 percentage point increase in the proportion of calories obtained from ultra-processed foods, children received higher scores for internalizing behaviors (such as anxiety and fearfulness), externalizing behaviors (such as aggression and hyperactivity), and overall behavioral difficulties."
   - "Their analysis showed that substituting minimally processed foods, including fruits, vegetables, and other whole foods, for 10% of total calories previously obtained from ultra-processed products was associated with lower behavioral difficulty scores."
 
-## 14. A seemingly obvious way to reverse cognitive decline just failed a major test
-- 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-11
-- https://www.sciencedaily.com/releases/2026/12/261209060246.htm
-- DOI: 10.1001/jama.2026.13384, 10.1001/jama.2026.14839
-- 대상: 291 patients
-- 요약: Restoring blood flow to the brain by reopening severely blocked carotid arteries does not improve cognition beyond what medication alone achieves, according to a surprising clinical trial. The findings overturn a longstanding hypothesis and suggest that preventing arterial blockages may be especiall
-  - "The larger multicenter trial, CREST-2, which Marshall helped design, found that combining medication with stenting reduced the risk of stroke by approximately half compared with medication alone."
-  - ""We've thought for a long time that improving cognition by restoring blood flow with stenting or surgery could improve cognition, but until our study, the hypothesis had never been tested in a randomized clinical trial." The CREST-H trial recruited 291 patients with asymptomatic carotid stenosis of 70% or greater."
-  - "Funding: The study receives support from the National Institutes of Health (R01NS097876)."
-  - "Funding for the CREST-2 parent trials comes from the NIH (U01NS080168, U01NS080165, and U01NS086872), the Centers for Medicare and Medicaid Services, and the Department of Health and Human Services."
-  - "Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades"
-
-## 15. How scientists are helping hospitals catch infections before they spread
+## 18. How scientists are helping hospitals catch infections before they spread
 - 점수 6 · DOSE · MedicalXpress / The Conversation · 2026-12-11
 - https://medicalxpress.com/news/2026-12-scientists-hospitals-infections.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Two hospitalized patients develop infections caused by the same kind of bacterium. They were treated in different hospital units, perhaps days apart. Their infections may seem unrelated. But what if both patients were infected by the same contaminated medical device, water source or batch of medicat
 
-## 16. Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections
-- 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-12
-- https://www.sciencedaily.com/releases/2026/12/261210215149.htm
-- DOI: 10.1136/bmj-2026-100011
-- 주의: 상관관계
-- 요약: Tirzepatide (Mounjaro) may deliver remarkable health benefits beyond weight loss, with a large study linking the drug to substantially lower risks of cardiovascular complications and serious infections. Patients taking the medication had a 36% lower risk of infection-related hospitalization and a 60
-  - "Researchers from the Technical University of Munich (TUM) and Harvard Medical School found that people with type 2 diabetes and obesity who took the drug, sold under the brand name Mounjaro, had roughly one-third lower risks of major cardiovascular events and infections requiring hospitalization compared with those receiving a conventional diabetes medication."
-  - "Within one year, 4.4 percent of patients taking sitagliptin had experienced a heart attack or stroke or had died."
-  - "Among those receiving tirzepatide, the corresponding figure was just 2.9 percent, representing a relative risk reduction of approximately one-third."
-  - "Patients receiving tirzepatide had a 36 percent lower risk of developing an infection severe enough to require hospitalization."
-  - "Their risk of dying from an infection was lower by as much as 60 percent."
-
-## 17. Drug combination offers longer disease control for patients with hard-to-treat lymphoma
+## 19. Drug combination offers longer disease control for patients with hard-to-treat lymphoma
 - 점수 6 · DOSE · MedicalXpress · 2026-12-12
 - https://medicalxpress.com/news/2026-12-drug-combination-longer-disease-patients.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A combination of loncastuximab tesirine-lpyl and rituximab (Lonca-R) outperformed a standard chemoimmunotherapy regimen for patients with diffuse large B-cell lymphoma (DLBCL) who did not respond to their initial therapy or relapsed after it, according to results from the phase 3 LOTIS-5 trial to be
 
-## 18. New study: Allowing children to taste alcohol may make them more likely to drink later
+## 20. New study: Allowing children to taste alcohol may make them more likely to drink later
 - 점수 6 · DOSE · Phys.org · 2026-12-15
 - https://phys.org/news/2026-12-children-alcohol.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Some parents feel it is harmless—even potentially beneficial—to offer children a small sip or taste of alcohol in a safe context to satisfy their curiosity. But doing so is linked to a greater risk of unsupervised drinking later in adolescence, according to new research in the Journal of Studies on 
 
-## 19. Newly discovered trick for controlling light in fish could inspire smart materials
+## 21. Newly discovered trick for controlling light in fish could inspire smart materials
 - 점수 6 · CUT · Phys.org · 2026-12-15
 - https://phys.org/news/2026-12-newly-fish-smart-materials.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: From the shifting colors of a chameleon's camouflage to the blue stripes of zebrafish turning yellow under stress, color changes in nature have long been known to rely on the movement of light-absorbing or light-reflecting substances within cells. Now, a new study from the laboratory of Dr. Dvir Gur
 
-## 20. Keto diet quiets immune cells thought to fuel age-related inflammation
+## 22. Keto diet quiets immune cells thought to fuel age-related inflammation
 - 점수 6 · SCALE · MedicalXpress · 2026-12-15
 - https://medicalxpress.com/news/2026-12-keto-diet-quiets-immune-cells.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A ketogenic diet is known to extend life span in mice. A new study, led by researchers at the University of California, Davis, shows it may work by turning down gene activity in immune cells that drive inflammation. The study, published in the Journal of Neuroinflammation, found a similar pattern in
 
-## 21. Arch-contouring foot orthoses do not provide pain relief for midfoot osteoarthritis, study finds
+## 23. Arch-contouring foot orthoses do not provide pain relief for midfoot osteoarthritis, study finds
 - 점수 6 · SCALE · MedicalXpress · 2026-12-15
 - https://medicalxpress.com/news/2026-12-arch-contouring-foot-orthoses-pain.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A randomized controlled trial found that among adults with midfoot osteoarthritis, arch-contouring foot orthoses did not reduce walking pain any more than flat sham inserts after 12 weeks. These findings are important, as arch-contouring foot orthoses are a readily available and commonly used treatm
 
-## 22. Brief, severe stress during pregnancy linked to higher blood pressure in offspring at age 17
+## 24. Brief, severe stress during pregnancy linked to higher blood pressure in offspring at age 17
 - 점수 6 · CUT · MedicalXpress · 2026-12-15
 - https://medicalxpress.com/news/2026-12-severe-stress-pregnancy-linked-higher.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Can a stressful event that lasts only a few weeks during pregnancy still show up in a teenager's blood pressure? A study published in the International Journal of Epidemiology found that at age 17, teens whose mothers were pregnant during a brief period of wartime stress had higher blood pressure an
 
-## 23. Study sheds light on MIC60 protein's essential function in mitochondria
+## 25. Climate shocks could add billions to UK food bills
+- 점수 6 · SCALE · Phys.org · 2026-12-16
+- https://phys.org/news/2026-12-climate-billions-uk-food-bills.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: A new report warns that disruption to domestic food production caused by climate change and nature loss could add more than £3 billion per year to the grocery bills of U.K. households in the next decade, with those on the lowest incomes the hardest hit.
+
+## 26. New feed database to guide climate-smart strategies in Asia, Africa
+- 점수 6 · SCALE · Phys.org · 2026-12-16
+- https://phys.org/news/2026-12-database-climate-smart-strategies-asia.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Improving dairy animal nutrition in the Global South would increase food security and reduce planet-warming methane emissions, but almost all of the leading models that farmers and feed companies use to formulate livestock diets are based on data from the U.S. and Europe. Ashish Kumar, a recent post
+
+## 27. Food for thought: Hunger neurons remember where dinner was
+- 점수 6 · SCALE · MedicalXpress · 2026-12-16
+- https://medicalxpress.com/news/2026-12-food-thought-hunger-neurons-dinner.html
+- 주의: 동물 실험
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Cornell researchers have discovered that a basic hunger circuit tracks where food is, linking the body's need for energy with the brain's memory "compass" of where to find it. In a study on mice, they found that a group of neurons reflected how close the mice were to their next meal, becoming less a
+
+## 28. ‘Blue wave’ would have been even bigger without gerrymandered maps in Louisiana, Florida and Texas
+- 점수 6 · WEIGH · The Conversation · 2026-12-16
+- https://theconversation.com/blue-wave-would-have-been-even-bigger-without-gerrymandered-maps-in-louisiana-florida-and-texas-299235
+- 주의: DOI 못 찾음
+- 요약: With massive Democratic majorities poised to enter the 120th Congress, did Republican attempts to gerrymander actually end up costing them some seats in the US House? The answer is complicated.
+  - "Republicans recently prevailed in the final two congressional races of the 2026 cycle, held in Louisiana’s 5th and 6th Congressional districts."
+  - "The wins netted a new seat for Republicans, who earlier in 2026 drew new boundaries that zeroed out the state’s only remaining majority-Black district."
+  - "In 2025 and 2026, Republicans enacted a series of gerrymanders – a form of partisan redistricting – in a handful of states to give them a disproportionate edge over Democrats in their congressional delegations."
+  - "This unintended consequence is often referred to as a “dummymander .” So, with such massive Democratic majorities poised to enter the 120th Congress, did Republican attempts to gerrymander actually end up costing them some seats in the U.S."
+  - "Republican state legislatures in Ohio and North Carolina redrew their congressional maps in 2025 , crafting a set of districts they believed would maximize the number of seats they could win in the House."
+
+## 29. Study sheds light on MIC60 protein's essential function in mitochondria
 - 점수 5 · CUT · MedicalXpress · 2026-12-08
 - https://medicalxpress.com/news/2026-12-mic60-protein-essential-function-mitochondria.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Removing the protein MIC60, a cornerstone of mitochondrial architecture, from cells is lethal, making the protein tremendously difficult to study. To address this challenge, St. Jude Children's Research Hospital scientists created a model system that allows for tissue-specific control of MIC60 expre
 
-## 24. Population shift underlying recent decline in major depressive episode prevalence in teens
+## 30. Population shift underlying recent decline in major depressive episode prevalence in teens
 - 점수 5 · PRESS · MedicalXpress · 2026-12-08
 - https://medicalxpress.com/news/2026-12-population-shift-underlying-decline-major.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The decline in the prevalence of major depressive episodes (MDE) among adolescents from 2021 to 2024 suggests a broad-based population shift, according to a research letter published online in JAMA Psychiatry.
 
-## 25. From 19th‑century swill milk to modern infant formula: Who gets access to safe and nutritious baby food?
+## 31. From 19th‑century swill milk to modern infant formula: Who gets access to safe and nutritious baby food?
 - 점수 5 · SCALE · MedicalXpress · 2026-12-09
 - https://medicalxpress.com/news/2026-12-19thcentury-swill-modern-infant-formula.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: On Aug. 1, 1882, 4-month-old Stanlie Heyden's autopsy was complete. Dr. A.H.P. Leuf, who performed the autopsy, noted that the New York infant's death was due to his inability to digest the milk he was given. A large clot of coagulated milk that was too firm to pass down or vomit up was found in Sta
 
-## 26. Social media and youth protests: Online spaces are crucial for young people's politics
-- 점수 5 · WEIGH · MedicalXpress · 2026-12-09
-- https://medicalxpress.com/news/2026-12-social-media-youth-protests-online.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Tens of thousands of school students across France have taken part in mass protests in 2026. They have a wide range of grievances—teacher shortages, long school days, a lack of resources and dilapidated school buildings.
-
-## 27. Losing a little weight in your 50s could improve your heart health for years
-- 점수 5 · CUT · MedicalXpress · 2026-12-09
-- https://medicalxpress.com/news/2026-12-weight-50s-heart-health-years.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: At 50, improving your heart health may require less weight loss than you expect.
-
-## 28. Data center burdens disproportionately fall on communities of color
+## 32. Data center burdens disproportionately fall on communities of color
 - 점수 5 · WEIGH · The Conversation / Phys.org · 2026-12-08
 - https://theconversation.com/data-center-burdens-disproportionately-fall-on-communities-of-color-297471
 - 주의: DOI 못 찾음
@@ -251,26 +273,19 @@
   - "Majority-Hispanic neighborhoods were 2.6 times as likely, and majority-Asian neighborhoods more than four times as likely."
   - "Researchers at the University of Tennessee found that peak levels of nitrogen dioxide, which can aggravate asthma at high levels, increased by 79% around the facility once it was built ."
 
-## 29. SARS-CoV-2 protein may have pathogenic effects beyond helping the virus replicate
-- 점수 5 · CUT · MedicalXpress · 2026-12-09
-- https://medicalxpress.com/news/2026-12-sars-cov-protein-pathogenic-effects.html
-- 주의: 동물 실험, 상관관계
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Researchers found that Nsp12, a protein at the core of SARS-CoV-2's RNA-copying machinery, was associated with reduced movement in female mice and mitochondrial abnormalities in the heart and cerebellum, suggesting pathogenic effects beyond its established role in viral replication.
-
-## 30. The importance of fly larvae in winemaking
+## 33. The importance of fly larvae in winemaking
 - 점수 5 · CUT · Phys.org · 2026-12-10
 - https://phys.org/news/2026-12-importance-fly-larvae-winemaking.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: An interdisciplinary team of INRAE researchers has demonstrated for the first time that fly larvae found inside grapes drive the proliferation of wine yeasts. Published in the Proceedings of the Royal Society B: Biological Sciences, the findings shed new light on the origins of the grape microbiota,
 
-## 31. Detecting pre-collapse seismic signals for Nepal's deadly August flood
+## 34. Detecting pre-collapse seismic signals for Nepal's deadly August flood
 - 점수 5 · PRESS · Phys.org · 2026-12-11
 - https://phys.org/news/2026-12-pre-collapse-seismic-nepal-deadly.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: About 20 days before a catastrophic rock-ice collapse unleashed a deadly August 2026 flood in Nepal, there were seismic signals that suggested the slope was progressively becoming less stable.
 
-## 32. El Niño’s heavy, wet snow can trigger dangerous avalanches – a snow scientist explains why, with safety tips for skiers
+## 35. El Niño’s heavy, wet snow can trigger dangerous avalanches – a snow scientist explains why, with safety tips for skiers
 - 점수 5 · WEIGH · The Conversation / Phys.org · 2026-12-10
 - https://theconversation.com/el-ninos-heavy-wet-snow-can-trigger-dangerous-avalanches-a-snow-scientist-explains-why-with-safety-tips-for-skiers-272854
 - 주의: DOI 못 찾음
@@ -280,56 +295,37 @@
   - "If you get buried by an avalanche, your likelihood of survival goes down really fast after the first 15 minutes , so calls to search-and-rescue most of the time end up leading to a body recovery."
   - "It can be just as fun to ski and snowmobile on slopes at 20 degrees, and the risk is much lower."
 
-## 33. The UK land use paradox: Demanding more could mean achieving less for climate, nature and food
+## 36. The UK land use paradox: Demanding more could mean achieving less for climate, nature and food
 - 점수 5 · SCALE · Phys.org · 2026-12-15
 - https://phys.org/news/2026-12-uk-paradox-demanding-climate-nature.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The United Kingdom risks missing climate, nature and food goals unless rival visions for the countryside find common ground, researchers warn.
 
-## 34. Topological vortices in bulk piezoelectric crystals created for the first time
+## 37. Topological vortices in bulk piezoelectric crystals created for the first time
 - 점수 5 · CUT · Phys.org · 2026-12-15
 - https://phys.org/news/2026-12-topological-vortices-bulk-piezoelectric-crystals.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A research team at The Hong Kong Polytechnic University (PolyU) has revealed for the first time the existence of topological vortices inside bulk piezoelectric crystals and successfully engineered these microstructures to substantially boost the materials' electromechanical performance.
 
-## 35. More than a modern trend, seasonal eating might be part of our evolution
+## 38. More than a modern trend, seasonal eating might be part of our evolution
 - 점수 5 · SCALE · Phys.org · 2026-12-15
 - https://phys.org/news/2026-12-modern-trend-seasonal-evolution.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Eating seasonally isn't just a trend. Ancient human ancestors did it too, and their dietary flexibility may have helped them survive, new research from the University of Oregon suggests.
 
-## 36. Researchers gain rare access near Area 51 to search for Earth's earliest animals
-- 점수 4 · CUT · Phys.org · 2026-12-07
-- https://phys.org/news/2026-12-gain-rare-access-area-earth.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: University of Missouri scientists and collaborators have secured rare access to one of the nation's most restricted landscapes, where they will search for fossil evidence of some of Earth's earliest animals. For nearly 80 years, military operations and weapons testing have limited scientific access 
+## 39. Studying spotted lanternflies’ pee could help researchers devise ways to control these invasive insects
+- 점수 5 · SCALE · The Conversation · 2026-12-15
+- https://theconversation.com/studying-spotted-lanternflies-pee-could-help-researchers-devise-ways-to-control-these-invasive-insects-299046
+- 주의: DOI 못 찾음
+- 요약: Thanks to consuming a more sugary diet than some of their insect cousins do, spotted lanternflies have evolved their own way to get rid of extra liquid.
+  - "It’s 95% water and travels up from the plant’s roots, carrying minerals and minute quantities of organic substances."
+  - "For a bug to get enough nutrition, it needs to drink a lot of xylem sap, up to 300 times its own body weight in a day ."
+  - "Thanks to surface tension, each drop is springy, and the sharpshooter times its flick to the drop’s natural bounce, the way an Olympic diver times a leap to the bounce of the springboard."
+  - "Spotted lanternflies have been wreaking havoc, especially in vineyards and apple orchards, since they were first sighted in the United States in 2014 ."
+  - "A drop swells at the bug’s rear end, and then the animal flings it away about a hundred times faster than the blink of an eye."
 
-## 37. Gobi Desert fossils reveal multiple velociraptor species
+## 40. Gobi Desert fossils reveal multiple velociraptor species
 - 점수 4 · CUT · Phys.org · 2026-12-08
 - https://phys.org/news/2026-12-gobi-fossils-reveal-multiple-velociraptor.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: New research led by scientists at the American Museum of Natural History and Stony Brook University finds that there was more than one species of Velociraptor, the iconic meat-eating dinosaur known for its fearsome claws and teeth. The study, published in the journal Proceedings of the National Acad
-
-## 38. Fossil tooth enamel serves as a time capsule for dinosaur diets
-- 점수 4 · CUT · Phys.org · 2026-12-08
-- https://phys.org/news/2026-12-fossil-tooth-enamel-capsule-dinosaur.html
-- 이미 본 소재: 2026-12-07 보드에 있었음
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Researchers have demonstrated that tiny amounts of organic material preserved in dinosaur tooth enamel record clues to diet and can survive for hundreds of millions of years. These remnants contain chemical signatures that provide insights into dinosaur diets and, for the first time, enable reliable
-
-## 39. How to grow the benefits of living roofs
-- 점수 4 · 형식? · Phys.org · 2026-12-08
-- https://phys.org/news/2026-12-benefits-roofs.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: One of the Seven Wonders of the Ancient World was a living roof, probably built more than 2,500 years ago. Historians still debate whether the Hanging Gardens of Babylon actually existed, but accounts describe plants overhead and shady, fragrant walkways below.
-
-## 40. When drugs hurt patients, whose responsibility is it? Why going over risks and benefits is only one step in preventing harm
-- 점수 4 · WEIGH · The Conversation · 2026-12-14
-- https://theconversation.com/when-drugs-hurt-patients-whose-responsibility-is-it-why-going-over-risks-and-benefits-is-only-one-step-in-preventing-harm-296399
-- 주의: DOI 못 찾음
-- 요약: Every drug, approved or not, comes with risks. While the decision to take a particular treatment is ultimately up to the patient, the burden of that choice is not only theirs to carry.
-  - "Hundreds of patients using GLP-1 drugs like Ozempic and Wegovy for weight loss have filed lawsuits against their drugmakers in 2026."
-  - "As a result of this uproar, in November 2026 the Food and Drug Administration required drug companies to add warnings on GLP-1 drug labels that note the risk of developing a serious eye condition that can lead to vision loss."
-  - "Perhaps some patients may stop using GLP-1s given the new labeling, while others may not."
-  - "In March 2025, a 6-year-old girl in China did not survive an experimental gene therapy to treat a rare neurodevelopmental disorder."
-  - "In 2016, the Food and Drug Administration approved the drug eteplirsen to treat Duchenne muscular dystrophy , despite an advisory committee’s recommendation against approval due to insufficient evidence of benefit."
