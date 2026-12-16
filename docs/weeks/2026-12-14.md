@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-12-14
 
-최근 8일 누적 673건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 666건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. Creatine may help build muscle and strength even without exercise
 - 점수 8 · WEIGH · ScienceDaily 전체 · 2026-12-13
@@ -46,7 +46,18 @@
   - "The experiments revealed that arginine inhibited the formation of Aβ42 aggregates, with higher concentrations producing stronger inhibitory effects."
   - "Oral arginine significantly reduced amyloid plaque deposits in the brain and lowered levels of insoluble Aβ42, a form of the protein that tends to accumulate in aggregates."
 
-## 5. Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin
+## 5. The secret to a longer life may involve less protein, not fewer calories
+- 점수 8 · SCALE · ScienceDaily 전체 · 2026-12-16
+- https://www.sciencedaily.com/releases/2026/12/261214215244.htm
+- DOI: 10.1016/j.cmet.2026.08.005
+- 요약: Eating less protein may help extend lifespan in ways that go far beyond individual cells. Researchers at LSU’s Pennington Biomedical Research Center propose that protein restriction triggers a coordinated survival response involving the brain, hormones, metabolism, and even food preferences. Central
+  - "For years, much of longevity research has centered on the "Hallmarks of Aging," a collection of 12 biological processes associated with aging that represent potential targets for therapies designed to slow or counteract age-related decline."
+  - "Their work led to the discovery that a hormone called fibroblast growth factor 21, or FGF21, acts on the brain to help organize the body's response to protein scarcity."
+  - "Their research has also shown that FGF21 is necessary for the effects of protein restriction on lifespan, metabolism, and food preferences in experimental models."
+  - "Possible biomarkers include responsiveness to the hormone FGF21, changes in metabolism, and shifts in appetite for protein or essential amino acids."
+  - "Mathematical Study Debunks a Long-Held Idea About How the Microbiome Works This Essential Nutrient May Hold a Key to Ending Gut Inflammation A Giant Telescope on the Moon Could Reveal What Existed Before the First Stars 95 Clinical Trials Reveal Just 3 Diets That May Help Crohn’s Disease"
+
+## 6. Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin
 - 점수 7 · CUT · The Conversation / Phys.org · 2026-12-09
 - https://theconversation.com/arctic-saw-record-greening-worsening-ocean-acidification-in-2026-including-first-extensively-corrosive-ocean-basin-295593
 - 주의: DOI 못 찾음
@@ -57,7 +68,7 @@
   - "The Earth’s oceans have absorbed 29% of human-caused carbon dioxide emissions and 90% of atmospheric heat."
   - "Sea ice decline is a hallmark of Arctic change, and it broke another record in 2026 ."
 
-## 6. A simple pill could dramatically improve recovery after a stroke
+## 7. A simple pill could dramatically improve recovery after a stroke
 - 점수 7 · SCALE · ScienceDaily 전체 · 2026-12-11
 - https://www.sciencedaily.com/releases/2026/12/261209060232.htm
 - DOI: 10.1016/j.scib.2026.08.038
@@ -69,20 +80,20 @@
   - "It included 614 patients who had experienced a disabling ischemic stroke affecting the anterior circulation, which supplies blood to much of the brain."
   - "Within 24 hours of symptom onset, patients were randomly assigned to receive either 60 mg of oral edaravone (TTYP01) or a placebo twice daily for 28 days."
 
-## 7. Healthy diet, even with certain ultra-processed foods, linked to lower risk of heart disease
+## 8. Healthy diet, even with certain ultra-processed foods, linked to lower risk of heart disease
 - 점수 7 · SCALE · MedicalXpress · 2026-12-14
 - https://medicalxpress.com/news/2026-12-healthy-diet-ultra-foods-linked.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: People who eat a healthy plant-based diet have a lower risk of heart disease, type 2 diabetes and death, regardless of whether the diet contains higher amounts of ultra-processed foods (UPFs), such as whole grains, cold breakfast cereals and other "high-quality" UPFs, according to a new study publis
 
-## 8. New dinosaur discovery shows bird relatives evolved along different paths
+## 9. New dinosaur discovery shows bird relatives evolved along different paths
 - 점수 7 · 형식? · Phys.org · 2026-12-15
 - https://phys.org/news/2026-12-dinosaur-discovery-bird-evolved-paths.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Over millions of years, the dinosaurs that gave rise to birds grew smaller, and their arms lengthened, evolving into wings. But a newly identified predatory dinosaur shows that this evolution did not follow a straight path. This dinosaur, named Vividavenatrix pandonyx, a close relative of modern bir
 
-## 9. A scorpion the size of a coffee table roamed Earth before trees existed
+## 10. A scorpion the size of a coffee table roamed Earth before trees existed
 - 점수 7 · CUT · ScienceDaily 전체 · 2026-12-15
 - https://www.sciencedaily.com/releases/2026/12/261214203434.htm
 - DOI: 10.1111/pala.70064
@@ -93,7 +104,7 @@
   - "But Praearcturus lived at least 50 million years earlier, well before the evolution of trees, when life on land was only just getting started."
   - ""It may even represent a lineage that returned to the water after earlier ancestors had already begun living on land." When Praearcturus gigas was first scientifically described in 1871, it was not recognized as a scorpion."
 
-## 10. Scientists discover the brain’s secret weapon against cancer
+## 11. Scientists discover the brain’s secret weapon against cancer
 - 점수 7 · CUT · ScienceDaily 전체 · 2026-12-16
 - https://www.sciencedaily.com/releases/2026/12/261211205622.htm
 - DOI: 10.1016/j.neuron.2026.08.008
@@ -101,7 +112,7 @@
   - "Further analysis showed that stimulating inhibitory circuits also dampened cancer-promoting activity associated with YAP1 and mTOR, two molecular pathways involved in tumor growth and survival."
   - "Note: Content may be edited for style and length. 95 Clinical Trials Reveal Just 3 Diets That May Help Crohn’s Disease Scientists Turn Pancreatic Cancer’s Greatest Strength Against It A Strange New Magnet Reveals a Hidden Pattern Inside Its Electrons"
 
-## 11. This bizarre snail has been rocking the same hairdo for 99 million years
+## 12. This bizarre snail has been rocking the same hairdo for 99 million years
 - 점수 7 · CUT · ScienceDaily 전체 · 2026-12-15
 - https://www.sciencedaily.com/releases/2026/12/261210215153.htm
 - DOI: 10.37828/em.2026.103.10
@@ -111,30 +122,17 @@
   - "The researchers thought the hairs decorating its shell resembled the iconic hairstyle of Keith Flint, the lead singer of The Prodigy, who died in 2019."
   - "Their work is helping reconstruct the evolutionary history of land snail anatomy while revealing the remarkable diversity of organisms that inhabited Earth nearly 100 million years ago."
 
-## 12. FDA clears Foundayo for type 2 diabetes, adding a second GLP-1 pill option
+## 13. FDA clears Foundayo for type 2 diabetes, adding a second GLP-1 pill option
 - 점수 7 · DOSE · MedicalXpress · 2026-12-16
 - https://medicalxpress.com/news/2026-12-fda-foundayo-diabetes-adding-glp.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A once-daily pill approved for weight loss can now be used to lower blood sugar in adults with type 2 diabetes, the U.S. Food and Drug Administration (FDA) said Friday. The drug, Foundayo (orforglipron), was first approved in April for adults with obesity or adults who are overweight and have at lea
 
-## 13. Early allergen introduction reduced sensitization but not diagnosed food allergy at age 7, study finds
+## 14. Early allergen introduction reduced sensitization but not diagnosed food allergy at age 7, study finds
 - 점수 7 · CUT · MedicalXpress · 2026-12-16
 - https://medicalxpress.com/news/2026-12-early-allergen-introduction-sensitization-food.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Introducing small amounts of peanut, cow's milk, wheat and egg during infancy did not significantly reduce diagnosed food allergy at 7 years of age in a large Norwegian-Swedish study. However, children offered these foods early had fewer positive allergy tests, suggesting a lasting effect on allergi
-
-## 14. Ancient grain packed with iron reveals surprising gut health benefits
-- 점수 6 · CUT · ScienceDaily 전체 · 2026-12-08
-- https://www.sciencedaily.com/releases/2026/12/261201200735.htm
-- DOI: 10.1038/s41467-026-75674-6
-- 대상: 223 children
-- 주의: 상관관계
-- 요약: An ancient grain enriched with nearly three times more iron appears to strengthen the gut's natural defenses without the harmful microbial disruptions associated with iron supplements. The findings suggest that naturally nutrient-rich crops could offer a promising way to combat iron deficiency while
-  - "While some children received ordinary millet, others were given a specially bred variety containing nearly three times as much iron and higher levels of zinc."
-  - "Iron deficiency is the world's most widespread nutritional disorder, affecting approximately one-quarter of the global population."
-  - "The research team recruited 223 children between 12 and 18 months of age from Mumbai's urban slums, where iron deficiency and anemia remain persistent public health challenges."
-  - "Approximately half of the participants ate meals prepared with biofortified pearl millet (8.7 mg of iron per 100 grams), while the remaining children received conventional pearl millet (3 mg per 100 grams)."
-  - "Then we procured 38 tons of millet, split between the two types, and we had to identify storage facilities with the proper temperature and humidity," said Samantha Huey, research associate in the Jacobs Center and co-first author of the study."
 
 ## 15. Breakthrough drug reverses signs of skin aging and dramatically speeds healing
 - 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-09
@@ -246,17 +244,17 @@
   - "This unintended consequence is often referred to as a “dummymander .” So, with such massive Democratic majorities poised to enter the 120th Congress, did Republican attempts to gerrymander actually end up costing them some seats in the U.S."
   - "Republican state legislatures in Ohio and North Carolina redrew their congressional maps in 2025 , crafting a set of districts they believed would maximize the number of seats they could win in the House."
 
-## 29. Study sheds light on MIC60 protein's essential function in mitochondria
-- 점수 5 · CUT · MedicalXpress · 2026-12-08
-- https://medicalxpress.com/news/2026-12-mic60-protein-essential-function-mitochondria.html
+## 29. Taiwan discovery may be world's oldest known saltwater crocodile fossil
+- 점수 6 · CUT · Phys.org · 2026-12-17
+- https://phys.org/news/2026-12-taiwan-discovery-world-oldest-saltwater.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Removing the protein MIC60, a cornerstone of mitochondrial architecture, from cells is lethal, making the protein tremendously difficult to study. To address this challenge, St. Jude Children's Research Hospital scientists created a model system that allows for tissue-specific control of MIC60 expre
+- 요약: The saltwater crocodile (Crocodylus porosus) is the world's largest living reptile, a huge creature that can grow to more than 6 meters (20 feet) in length and weigh more than 1,000 kilograms (2,200 pounds). Despite their size, these reptiles have left surprisingly little evidence of their existence
 
-## 30. Population shift underlying recent decline in major depressive episode prevalence in teens
-- 점수 5 · PRESS · MedicalXpress · 2026-12-08
-- https://medicalxpress.com/news/2026-12-population-shift-underlying-decline-major.html
+## 30. Investigators discover an immune 'perfect storm' driving an aggressive form of dermatomyositis
+- 점수 6 · 형식? · MedicalXpress · 2026-12-17
+- https://medicalxpress.com/news/2026-12-immune-storm-aggressive-dermatomyositis.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: The decline in the prevalence of major depressive episodes (MDE) among adolescents from 2021 to 2024 suggests a broad-based population shift, according to a research letter published online in JAMA Psychiatry.
+- 요약: Anti-MDA5 autoantibodies are a hallmark of anti-MDA5 dermatomyositis, an aggressive and often debilitating immune condition. But for years researchers did not understand exactly how these autoantibodies trigger the condition until research led by Boston Children's Hospital revealed some unexpected w
 
 ## 31. From 19th‑century swill milk to modern infant formula: Who gets access to safe and nutritious baby food?
 - 점수 5 · SCALE · MedicalXpress · 2026-12-09
@@ -264,14 +262,11 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: On Aug. 1, 1882, 4-month-old Stanlie Heyden's autopsy was complete. Dr. A.H.P. Leuf, who performed the autopsy, noted that the New York infant's death was due to his inability to digest the milk he was given. A large clot of coagulated milk that was too firm to pass down or vomit up was found in Sta
 
-## 32. Data center burdens disproportionately fall on communities of color
-- 점수 5 · WEIGH · The Conversation / Phys.org · 2026-12-08
-- https://theconversation.com/data-center-burdens-disproportionately-fall-on-communities-of-color-297471
-- 주의: DOI 못 찾음
-- 요약: Data centers have received lots of attention for their impact on the environment. That includes how much water and energy they consume, the amount of pollution or greenhouse gases they generate, and the kinds of land they are using.
-  - "Majority-Black neighborhoods were more than twice as likely to host a data center as majority-white neighborhoods."
-  - "Majority-Hispanic neighborhoods were 2.6 times as likely, and majority-Asian neighborhoods more than four times as likely."
-  - "Researchers at the University of Tennessee found that peak levels of nitrogen dioxide, which can aggravate asthma at high levels, increased by 79% around the facility once it was built ."
+## 32. Social media and youth protests: Online spaces are crucial for young people's politics
+- 점수 5 · WEIGH · MedicalXpress · 2026-12-09
+- https://medicalxpress.com/news/2026-12-social-media-youth-protests-online.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Tens of thousands of school students across France have taken part in mass protests in 2026. They have a wide range of grievances—teacher shortages, long school days, a lack of resources and dilapidated school buildings.
 
 ## 33. The importance of fly larvae in winemaking
 - 점수 5 · CUT · Phys.org · 2026-12-10
@@ -324,8 +319,9 @@
   - "Spotted lanternflies have been wreaking havoc, especially in vineyards and apple orchards, since they were first sighted in the United States in 2014 ."
   - "A drop swells at the bug’s rear end, and then the animal flings it away about a hundred times faster than the blink of an eye."
 
-## 40. Gobi Desert fossils reveal multiple velociraptor species
-- 점수 4 · CUT · Phys.org · 2026-12-08
-- https://phys.org/news/2026-12-gobi-fossils-reveal-multiple-velociraptor.html
+## 40. Naked mole-rats can breathe through their skin as well as their lungs
+- 점수 5 · 형식? · Phys.org · 2026-12-17
+- https://phys.org/news/2026-12-naked-mole-rats-skin-lungs.html
+- 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: New research led by scientists at the American Museum of Natural History and Stony Brook University finds that there was more than one species of Velociraptor, the iconic meat-eating dinosaur known for its fearsome claws and teeth. The study, published in the journal Proceedings of the National Acad
+- 요약: Nature has given us many weird and wonderful creatures, and as far as mammals are concerned, naked mole-rats are about as strange as they come. These small, underground-dwelling rodents can live for more than 30 years, are remarkably resistant to cancer and can survive for up to 18 minutes without o
