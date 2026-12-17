@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-12-14
 
-최근 8일 누적 728건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 685건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. Creatine may help build muscle and strength even without exercise
 - 점수 8 · WEIGH · ScienceDaily 전체 · 2026-12-13
@@ -57,18 +57,7 @@
   - "Possible biomarkers include responsiveness to the hormone FGF21, changes in metabolism, and shifts in appetite for protein or essential amino acids."
   - "Mathematical Study Debunks a Long-Held Idea About How the Microbiome Works This Essential Nutrient May Hold a Key to Ending Gut Inflammation A Giant Telescope on the Moon Could Reveal What Existed Before the First Stars 95 Clinical Trials Reveal Just 3 Diets That May Help Crohn’s Disease"
 
-## 6. Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin
-- 점수 7 · CUT · The Conversation / Phys.org · 2026-12-09
-- https://theconversation.com/arctic-saw-record-greening-worsening-ocean-acidification-in-2026-including-first-extensively-corrosive-ocean-basin-295593
-- 주의: DOI 못 찾음
-- 요약: The pace of Earth's warming has increased in recent years, and there's no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the atmosphere to levels not seen in more than a million years.
-  - "The Arctic, along with its ice, snow and permafrost, is warming about three times the global average ."
-  - "In the 2026 Arctic Report Card , an annual assessment that we edited, published on Dec. 8, 2026, scientists from around the world shine a spotlight on new and concerning transformations underway, from the expansion of ocean acidification to the greening of the tundra, along with rising temperatures and disappearing ice."
-  - "The Arctic’s Pacific Basin, which includes the Bering, Chukchi and Beaufort seas, is acidifying two to four times faster than the global ocean average."
-  - "The Earth’s oceans have absorbed 29% of human-caused carbon dioxide emissions and 90% of atmospheric heat."
-  - "Sea ice decline is a hallmark of Arctic change, and it broke another record in 2026 ."
-
-## 7. A simple pill could dramatically improve recovery after a stroke
+## 6. A simple pill could dramatically improve recovery after a stroke
 - 점수 7 · SCALE · ScienceDaily 전체 · 2026-12-11
 - https://www.sciencedaily.com/releases/2026/12/261209060232.htm
 - DOI: 10.1016/j.scib.2026.08.038
@@ -80,20 +69,20 @@
   - "It included 614 patients who had experienced a disabling ischemic stroke affecting the anterior circulation, which supplies blood to much of the brain."
   - "Within 24 hours of symptom onset, patients were randomly assigned to receive either 60 mg of oral edaravone (TTYP01) or a placebo twice daily for 28 days."
 
-## 8. Healthy diet, even with certain ultra-processed foods, linked to lower risk of heart disease
+## 7. Healthy diet, even with certain ultra-processed foods, linked to lower risk of heart disease
 - 점수 7 · SCALE · MedicalXpress · 2026-12-14
 - https://medicalxpress.com/news/2026-12-healthy-diet-ultra-foods-linked.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: People who eat a healthy plant-based diet have a lower risk of heart disease, type 2 diabetes and death, regardless of whether the diet contains higher amounts of ultra-processed foods (UPFs), such as whole grains, cold breakfast cereals and other "high-quality" UPFs, according to a new study publis
 
-## 9. New dinosaur discovery shows bird relatives evolved along different paths
+## 8. New dinosaur discovery shows bird relatives evolved along different paths
 - 점수 7 · 형식? · Phys.org · 2026-12-15
 - https://phys.org/news/2026-12-dinosaur-discovery-bird-evolved-paths.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Over millions of years, the dinosaurs that gave rise to birds grew smaller, and their arms lengthened, evolving into wings. But a newly identified predatory dinosaur shows that this evolution did not follow a straight path. This dinosaur, named Vividavenatrix pandonyx, a close relative of modern bir
 
-## 10. A scorpion the size of a coffee table roamed Earth before trees existed
+## 9. A scorpion the size of a coffee table roamed Earth before trees existed
 - 점수 7 · CUT · ScienceDaily 전체 · 2026-12-15
 - https://www.sciencedaily.com/releases/2026/12/261214203434.htm
 - DOI: 10.1111/pala.70064
@@ -104,7 +93,7 @@
   - "But Praearcturus lived at least 50 million years earlier, well before the evolution of trees, when life on land was only just getting started."
   - ""It may even represent a lineage that returned to the water after earlier ancestors had already begun living on land." When Praearcturus gigas was first scientifically described in 1871, it was not recognized as a scorpion."
 
-## 11. Scientists discover the brain’s secret weapon against cancer
+## 10. Scientists discover the brain’s secret weapon against cancer
 - 점수 7 · CUT · ScienceDaily 전체 · 2026-12-16
 - https://www.sciencedaily.com/releases/2026/12/261211205622.htm
 - DOI: 10.1016/j.neuron.2026.08.008
@@ -112,7 +101,7 @@
   - "Further analysis showed that stimulating inhibitory circuits also dampened cancer-promoting activity associated with YAP1 and mTOR, two molecular pathways involved in tumor growth and survival."
   - "Note: Content may be edited for style and length. 95 Clinical Trials Reveal Just 3 Diets That May Help Crohn’s Disease Scientists Turn Pancreatic Cancer’s Greatest Strength Against It A Strange New Magnet Reveals a Hidden Pattern Inside Its Electrons"
 
-## 12. This bizarre snail has been rocking the same hairdo for 99 million years
+## 11. This bizarre snail has been rocking the same hairdo for 99 million years
 - 점수 7 · CUT · ScienceDaily 전체 · 2026-12-15
 - https://www.sciencedaily.com/releases/2026/12/261210215153.htm
 - DOI: 10.37828/em.2026.103.10
@@ -122,35 +111,41 @@
   - "The researchers thought the hairs decorating its shell resembled the iconic hairstyle of Keith Flint, the lead singer of The Prodigy, who died in 2019."
   - "Their work is helping reconstruct the evolutionary history of land snail anatomy while revealing the remarkable diversity of organisms that inhabited Earth nearly 100 million years ago."
 
-## 13. FDA clears Foundayo for type 2 diabetes, adding a second GLP-1 pill option
+## 12. FDA clears Foundayo for type 2 diabetes, adding a second GLP-1 pill option
 - 점수 7 · DOSE · MedicalXpress · 2026-12-16
 - https://medicalxpress.com/news/2026-12-fda-foundayo-diabetes-adding-glp.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A once-daily pill approved for weight loss can now be used to lower blood sugar in adults with type 2 diabetes, the U.S. Food and Drug Administration (FDA) said Friday. The drug, Foundayo (orforglipron), was first approved in April for adults with obesity or adults who are overweight and have at lea
 
-## 14. Early allergen introduction reduced sensitization but not diagnosed food allergy at age 7, study finds
+## 13. Early allergen introduction reduced sensitization but not diagnosed food allergy at age 7, study finds
 - 점수 7 · CUT · MedicalXpress · 2026-12-16
 - https://medicalxpress.com/news/2026-12-early-allergen-introduction-sensitization-food.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Introducing small amounts of peanut, cow's milk, wheat and egg during infancy did not significantly reduce diagnosed food allergy at 7 years of age in a large Norwegian-Swedish study. However, children offered these foods early had fewer positive allergy tests, suggesting a lasting effect on allergi
 
-## 15. Single-cell, multi-omic method reveals how brain cells change with age
+## 14. Single-cell, multi-omic method reveals how brain cells change with age
 - 점수 7 · CUT · MedicalXpress · 2026-12-17
 - https://medicalxpress.com/news/2026-12-cell-multi-omic-method-reveals.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: As the brain ages, neurons become less effective at building new connections, communication between cells slows down and inflammation increases. Yet when scientists studied the messenger RNA (mRNA) inside aging neurons, they found surprisingly modest differences between young and old cells. A new st
 
-## 16. Breakthrough drug reverses signs of skin aging and dramatically speeds healing
-- 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-09
-- https://www.sciencedaily.com/releases/2026/12/261209014531.htm
-- DOI: 10.1038/s41556-026-01948-2, 10.1097/SHK.0000000000002898, 10.1111/acel.70493
-- 주의: 동물 실험, 과장 의심 단어
-- 요약: Researchers have discovered a promising way to restore the healing power of aging skin by clearing away old, damaged cells that accumulate over time. When applied directly to the skin of older mice, a drug called ABT-263 significantly accelerated wound healing by removing these dysfunctional cells a
-  - "The drug, known as ABT-263 or navitoclax, belongs to a class of experimental anti-aging compounds called senolytics."
-  - "Their findings were published on December 3, 2024, in Aging (Aging-US) in a paper titled "Topical ABT-263 treatment reduces aged skin senescence and improves subsequent wound healing." As the body grows older, some cells enter a biological state known as cellular senescence."
-  - "The researchers applied ABT-263 directly to the skin of 24-month-old mice for five consecutive days."
-  - "The differences between the treated and control groups became statistically significant by day 15."
-  - "By day 18, approximately one-third of the mice that received ABT-263 had completely healed, while none of the mice in the control group had achieved full wound closure."
+## 15. Vitamin B3 offers unexpected hope for children with a deadly genetic disease
+- 점수 7 · DOSE · ScienceDaily 전체 · 2026-12-17
+- https://www.sciencedaily.com/releases/2026/12/261215075914.htm
+- DOI: 10.1002/jimd.70217
+- 주의: 과장 의심 단어
+- 요약: Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition that was once considered largely untreatable.
+  - "Early treatment with vitamin B3 could help prevent life-threatening health complications in children with a rare genetic disorder that is often fatal, according to a new study."
+  - "The findings suggest that treatment with high doses of niacin, a form of vitamin B3, could improve the chances of survival."
+  - "Scientists believe vitamin B3 may help support the cellular pathways involved in energy production."
+  - "However, routine childhood infections, including influenza and COVID-19, can trigger a sudden and dramatic decline in health, particularly affecting the brain and heart."
+  - "Four children who received high doses of vitamin B3 successfully survived episodes of fever and infection that might otherwise have resulted in severe complications or death."
+
+## 16. Part of the pituitary gland originated as a paired organ in the mouth, fish fossils suggest
+- 점수 7 · CUT · Phys.org · 2026-12-18
+- https://phys.org/news/2026-12-pituitary-gland-paired-mouth-fish.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Uncovering fundamental new insights into the anatomy and evolutionary history of a key organ in vertebrates, including humans, is a rare feat in 21st-century biology. A Czech-led international research team has just achieved that. In a study published in Nature, researchers demonstrate that the glan
 
 ## 17. Scientists discover a way to kill cancer cells by making them consume more sugar
 - 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-10
@@ -268,19 +263,32 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: UConn's Cato T. Laurencin Institute for Regenerative Engineering recently sponsored the 15th annual Jazz on the Vineyard concert in Oak Bluffs on Martha's Vineyard, Massachusetts, through its Healing Power of Music series, bringing together community support for Connecticut youth with emerging scien
 
-## 33. The importance of fly larvae in winemaking
+## 33. Rebuilt skull gives ancient Swiss sea predator Helveticosaurus a leopard seal profile
+- 점수 6 · CUT · Phys.org · 2026-12-18
+- https://phys.org/news/2026-12-rebuilt-skull-ancient-swiss-sea.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: More than 70 years ago, Bernhard Peyer, the University of Zurich's first professor of paleontology, described a fossil approximately 3 meters (10 feet) long discovered in 242-million-year-old lagoon deposits at the Monte San Giorgio World Heritage Site in Switzerland's southern canton of Ticino. The
+
+## 34. DNA swabs hint at rainforest vultures' truly varied diets, from tiny opossums to sperm whales
+- 점수 6 · SCALE · Phys.org · 2026-12-17
+- https://phys.org/news/2026-12-dna-swabs-hint-rainforest-vultures.html
+- 주의: 동물 실험
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Determining what scavenging birds in tropical forests eat can be a difficult task. This is primarily due to the dense forest vegetation, which makes observing the birds as they feed particularly challenging.
+
+## 35. The importance of fly larvae in winemaking
 - 점수 5 · CUT · Phys.org · 2026-12-10
 - https://phys.org/news/2026-12-importance-fly-larvae-winemaking.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: An interdisciplinary team of INRAE researchers has demonstrated for the first time that fly larvae found inside grapes drive the proliferation of wine yeasts. Published in the Proceedings of the Royal Society B: Biological Sciences, the findings shed new light on the origins of the grape microbiota,
 
-## 34. Detecting pre-collapse seismic signals for Nepal's deadly August flood
+## 36. Detecting pre-collapse seismic signals for Nepal's deadly August flood
 - 점수 5 · PRESS · Phys.org · 2026-12-11
 - https://phys.org/news/2026-12-pre-collapse-seismic-nepal-deadly.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: About 20 days before a catastrophic rock-ice collapse unleashed a deadly August 2026 flood in Nepal, there were seismic signals that suggested the slope was progressively becoming less stable.
 
-## 35. El Niño’s heavy, wet snow can trigger dangerous avalanches – a snow scientist explains why, with safety tips for skiers
+## 37. El Niño’s heavy, wet snow can trigger dangerous avalanches – a snow scientist explains why, with safety tips for skiers
 - 점수 5 · WEIGH · The Conversation / Phys.org · 2026-12-10
 - https://theconversation.com/el-ninos-heavy-wet-snow-can-trigger-dangerous-avalanches-a-snow-scientist-explains-why-with-safety-tips-for-skiers-272854
 - 주의: DOI 못 찾음
@@ -290,23 +298,11 @@
   - "If you get buried by an avalanche, your likelihood of survival goes down really fast after the first 15 minutes , so calls to search-and-rescue most of the time end up leading to a body recovery."
   - "It can be just as fun to ski and snowmobile on slopes at 20 degrees, and the risk is much lower."
 
-## 36. The UK land use paradox: Demanding more could mean achieving less for climate, nature and food
-- 점수 5 · SCALE · Phys.org · 2026-12-15
-- https://phys.org/news/2026-12-uk-paradox-demanding-climate-nature.html
+## 38. Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin
+- 점수 5 · CUT · Phys.org · 2026-12-14
+- https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: The United Kingdom risks missing climate, nature and food goals unless rival visions for the countryside find common ground, researchers warn.
-
-## 37. Topological vortices in bulk piezoelectric crystals created for the first time
-- 점수 5 · CUT · Phys.org · 2026-12-15
-- https://phys.org/news/2026-12-topological-vortices-bulk-piezoelectric-crystals.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: A research team at The Hong Kong Polytechnic University (PolyU) has revealed for the first time the existence of topological vortices inside bulk piezoelectric crystals and successfully engineered these microstructures to substantially boost the materials' electromechanical performance.
-
-## 38. More than a modern trend, seasonal eating might be part of our evolution
-- 점수 5 · SCALE · Phys.org · 2026-12-15
-- https://phys.org/news/2026-12-modern-trend-seasonal-evolution.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Eating seasonally isn't just a trend. Ancient human ancestors did it too, and their dietary flexibility may have helped them survive, new research from the University of Oregon suggests.
+- 요약: The pace of Earth's warming has increased in recent years, and there's no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the atmosphere to levels not seen in more than a million years.
 
 ## 39. Studying spotted lanternflies’ pee could help researchers devise ways to control these invasive insects
 - 점수 5 · SCALE · The Conversation · 2026-12-15
@@ -319,9 +315,14 @@
   - "Spotted lanternflies have been wreaking havoc, especially in vineyards and apple orchards, since they were first sighted in the United States in 2014 ."
   - "A drop swells at the bug’s rear end, and then the animal flings it away about a hundred times faster than the blink of an eye."
 
-## 40. Naked mole-rats can breathe through their skin as well as their lungs
-- 점수 5 · 형식? · Phys.org · 2026-12-17
-- https://phys.org/news/2026-12-naked-mole-rats-skin-lungs.html
-- 주의: 동물 실험
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Nature has given us many weird and wonderful creatures, and as far as mammals are concerned, naked mole-rats are about as strange as they come. These small, underground-dwelling rodents can live for more than 30 years, are remarkably resistant to cancer and can survive for up to 18 minutes without o
+## 40. Economic crisis, rather than social media use, influenced adolescents’ eating habits in developing countries during the pandemic
+- 점수 5 · SCALE · The Conversation · 2026-12-17
+- https://theconversation.com/economic-crisis-rather-than-social-media-use-influenced-adolescents-eating-habits-in-developing-countries-during-the-pandemic-294107
+- 대상: 20 children
+- 주의: DOI 못 찾음
+- 요약: Restricting social media won’t improve teen eating habits in developing countries.
+  - "During the COVID-19 pandemic, adolescent eating disorders and unhealthy eating behaviors spiked across the globe ."
+  - "These concerns in Western countries have prompted governments in the European Union and Australia to consider or enact social media restrictions in 2025 and 2026."
+  - "In addition, multiple major lawsuits in the U.S. against social media companies such as YouTube , TikTok and Meta, the parent company of Facebook and Instagram , in 2026 argued that these platforms were harming adolescent mental health and promoting content related to eating disorders ."
+  - "This led to over US$17 billion in settlements, primarily from Meta , and, in some cases, promises to make design features less damaging."
+  - "Eating disorders affect more than 55 million people globally , with younger populations disproportionately affected."
