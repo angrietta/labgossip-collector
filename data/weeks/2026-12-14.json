@@ -228,6 +228,20 @@
    "date": "2026-12-16",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-12-17",
+   "text": "Eating less protein may help slow aging and extend lifespan by triggering a coordinated biological response that involves far more than individual cells. Researchers at LSU's Pennington Biomedical Research Center propose that the brain, hormones, and tissues throughout the body work together to adapt to reduced protein intake, potentially producing benefits that promote longevity. In a perspective published in the journal Cell Metabolism , titled \"Protein restriction and the hallmarks of aging: A coordinated physiological adaptive response?\" Dr. Chris Morrison, Dr. Sora Kim, and Dr. Sangho Yu of Pennington Biomedical argue that the many biological changes associated with protein restriction are closely connected. These include shifts in metabolism, blood sugar regulation, energy expenditure, growth, and food preferences, all of which may form part of a larger adaptive response to limited protein availability. Their framework offers a new approach to investigating how the body responds to protein scarcity, how these changes may influence aging and lifespan, and whether scientists could eventually measure or target this response to improve health throughout life. \"The question that drives our work is deceptively simple: How does an animal know it isn't getting enough protein?\" said Dr. Morrison, John S. McIlhenny Endowed Professor in Nutritional Neuroscience and Associate Executive Director for Basic Science. \"After years of work, we now believe the brain plays a critical role in coordinating the body's response to protein restriction, and that these same adaptive changes turn out to extend lifespan.\" Reducing protein intake has emerged as a promising area of longevity research. Studies across multiple species have demonstrated that protein restriction can extend lifespan independently of calorie restriction, suggesting that the nutritional composition of a diet may influence aging separately from the total amount of energy consumed. For years, much of longevity research has centered on the \"Hallmarks of Aging,\" a collection of 12 biological processes associated with aging that represent potential targets for therapies designed to slow or counteract age-related decline. Research has shown that limiting protein intake can influence several of these hallmarks while extending lifespan in model organisms. However, most of the hallmarks describe processes occurring at the cellular level. Examples include mitochondrial dysfunction, which disrupts the ability of cells to produce energy; cellular senescence, in which aging or damaged cells stop dividing but remain in tissues; and genomic instability, which involves the accumulation of damage and changes to DNA. The researchers suggest that understanding the longevity benefits of protein restriction may require looking beyond these individual cellular mechanisms and considering how the entire body responds. Scientists at Pennington Biomedical's Neurosignaling Laboratory have approached protein restriction from a different angle. Rather than concentrating primarily on changes within cells, they have investigated how reduced protein availability affects an organism's metabolism, growth, and dietary preferences. Their work led to the discovery that a hormone called fibroblast growth factor 21, or FGF21, acts on the brain to help organize the body's response to protein scarcity. Their research has also shown that FGF21 is necessary for the effects of protein restriction on lifespan, metabolism, and food preferences in experimental models. Comparable communication systems have been identified in other species. In fruit flies, for example, signals originating in the gut relay information about nutritional status to the brain, influencing both food preferences and lifespan. Together, these findings support the idea that protein restriction activates an adaptive biological response directed by the brain, rather than simply producing a series of unrelated changes in individual cells. \"Viewing protein restriction as a coordinated physiological state shifts the focus toward how cellular nutrient sensing, endocrine signaling, neural circuits and tissue physiology work together,\" the authors wrote. \"These individual pathways are best understood as components of a larger physiological system whose coordinated engagement ultimately determines the response to protein restriction.\" The proposed framework presents researchers with an important unanswered question: Which parts of this complex biological response are responsible for extending lifespan? It remains unclear whether the benefits arise primarily from specific biological pathways or from the combined activity of multiple systems working together. Resolving this question could help explain why different organisms respond differently to reductions in dietary protein. The distinction could also have important implications for future efforts to promote healthy aging. If longevity depends on activating an integrated physiological response, targeting a single cellular process may not reproduce the full range of benefits associated with protein restriction. Understanding how the body adapts to reduced protein intake could eventually help researchers develop more personalized dietary interventions. If the potential health benefits depend on how effectively the body activates its adaptive response, scientists may be able to identify measurable biological or behavioral indicators of that activity. Possible biomarkers include responsiveness to the hormone FGF21, changes in metabolism, and shifts in appetite for protein or essential amino acids. Essential amino acids are components of proteins that the body cannot produce in sufficient quantities and must obtain through food. \"Protein appetite need not itself cause the health benefits of protein restriction, but its magnitude may provide an observable readout of how effectively the broader adaptive program has been engaged,\" the authors wrote. These indicators could eventually help scientists understand how factors such as age, sex, genetics, and metabolic health influence an individual's response to protein restriction. Although studies in model organisms have demonstrated longevity benefits, it remains unclear whether similar lifespan-extending effects can be achieved in humans. By integrating research on cellular activity, hormonal communication, brain function, and behavior, the authors offer a broader way of understanding the relationship between protein intake and aging. Instead of treating the biological effects of protein restriction as separate events, their framework examines how these changes work together and potentially influence both health span, the period of life spent in good health, and overall lifespan. Materials provided by Pennington Biomedical Research Center . Note: Content may be edited for style and length. Mathematical Study Debunks a Long-Held Idea About How the Microbiome Works This Essential Nutrient May Hold a Key to Ending Gut Inflammation A Giant Telescope on the Moon Could Reveal What Existed Before the First Stars 95 Clinical Trials Reveal Just 3 Diets That May Help Crohn’s Disease",
+   "facts": [
+    "For years, much of longevity research has centered on the \"Hallmarks of Aging,\" a collection of 12 biological processes associated with aging that represent potential targets for therapies designed to slow or counteract age-related decline.",
+    "Their work led to the discovery that a hormone called fibroblast growth factor 21, or FGF21, acts on the brain to help organize the body's response to protein scarcity.",
+    "Their research has also shown that FGF21 is necessary for the effects of protein restriction on lifespan, metabolism, and food preferences in experimental models.",
+    "Possible biomarkers include responsiveness to the hormone FGF21, changes in metabolism, and shifts in appetite for protein or essential amino acids.",
+    "Mathematical Study Debunks a Long-Held Idea About How the Microbiome Works This Essential Nutrient May Hold a Key to Ending Gut Inflammation A Giant Telescope on the Moon Could Reveal What Existed Before the First Stars 95 Clinical Trials Reveal Just 3 Diets That May Help Crohn’s Disease"
+   ],
+   "doi": [
+    "10.1016/j.cmet.2026.08.005"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Sora Q. Kim, Sangho Yu, Christopher D. Morrison. Protein restriction and the hallmarks of aging: A coordinated physiological adaptive response? Cell Metabolism , 2026; 38 (9): 1751 DOI: 10.1016/j.cmet.2026.08.005",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -241,20 +255,7 @@
     "형식 SCALE",
     "훅: secret",
     "생활소재: brain"
-   ],
-   "text": "Eating less protein may help slow aging and extend lifespan by triggering a coordinated biological response that involves far more than individual cells. Researchers at LSU's Pennington Biomedical Research Center propose that the brain, hormones, and tissues throughout the body work together to adapt to reduced protein intake, potentially producing benefits that promote longevity. In a perspective published in the journal Cell Metabolism , titled \"Protein restriction and the hallmarks of aging: A coordinated physiological adaptive response?\" Dr. Chris Morrison, Dr. Sora Kim, and Dr. Sangho Yu of Pennington Biomedical argue that the many biological changes associated with protein restriction are closely connected. These include shifts in metabolism, blood sugar regulation, energy expenditure, growth, and food preferences, all of which may form part of a larger adaptive response to limited protein availability. Their framework offers a new approach to investigating how the body responds to protein scarcity, how these changes may influence aging and lifespan, and whether scientists could eventually measure or target this response to improve health throughout life. \"The question that drives our work is deceptively simple: How does an animal know it isn't getting enough protein?\" said Dr. Morrison, John S. McIlhenny Endowed Professor in Nutritional Neuroscience and Associate Executive Director for Basic Science. \"After years of work, we now believe the brain plays a critical role in coordinating the body's response to protein restriction, and that these same adaptive changes turn out to extend lifespan.\" Reducing protein intake has emerged as a promising area of longevity research. Studies across multiple species have demonstrated that protein restriction can extend lifespan independently of calorie restriction, suggesting that the nutritional composition of a diet may influence aging separately from the total amount of energy consumed. For years, much of longevity research has centered on the \"Hallmarks of Aging,\" a collection of 12 biological processes associated with aging that represent potential targets for therapies designed to slow or counteract age-related decline. Research has shown that limiting protein intake can influence several of these hallmarks while extending lifespan in model organisms. However, most of the hallmarks describe processes occurring at the cellular level. Examples include mitochondrial dysfunction, which disrupts the ability of cells to produce energy; cellular senescence, in which aging or damaged cells stop dividing but remain in tissues; and genomic instability, which involves the accumulation of damage and changes to DNA. The researchers suggest that understanding the longevity benefits of protein restriction may require looking beyond these individual cellular mechanisms and considering how the entire body responds. Scientists at Pennington Biomedical's Neurosignaling Laboratory have approached protein restriction from a different angle. Rather than concentrating primarily on changes within cells, they have investigated how reduced protein availability affects an organism's metabolism, growth, and dietary preferences. Their work led to the discovery that a hormone called fibroblast growth factor 21, or FGF21, acts on the brain to help organize the body's response to protein scarcity. Their research has also shown that FGF21 is necessary for the effects of protein restriction on lifespan, metabolism, and food preferences in experimental models. Comparable communication systems have been identified in other species. In fruit flies, for example, signals originating in the gut relay information about nutritional status to the brain, influencing both food preferences and lifespan. Together, these findings support the idea that protein restriction activates an adaptive biological response directed by the brain, rather than simply producing a series of unrelated changes in individual cells. \"Viewing protein restriction as a coordinated physiological state shifts the focus toward how cellular nutrient sensing, endocrine signaling, neural circuits and tissue physiology work together,\" the authors wrote. \"These individual pathways are best understood as components of a larger physiological system whose coordinated engagement ultimately determines the response to protein restriction.\" The proposed framework presents researchers with an important unanswered question: Which parts of this complex biological response are responsible for extending lifespan? It remains unclear whether the benefits arise primarily from specific biological pathways or from the combined activity of multiple systems working together. Resolving this question could help explain why different organisms respond differently to reductions in dietary protein. The distinction could also have important implications for future efforts to promote healthy aging. If longevity depends on activating an integrated physiological response, targeting a single cellular process may not reproduce the full range of benefits associated with protein restriction. Understanding how the body adapts to reduced protein intake could eventually help researchers develop more personalized dietary interventions. If the potential health benefits depend on how effectively the body activates its adaptive response, scientists may be able to identify measurable biological or behavioral indicators of that activity. Possible biomarkers include responsiveness to the hormone FGF21, changes in metabolism, and shifts in appetite for protein or essential amino acids. Essential amino acids are components of proteins that the body cannot produce in sufficient quantities and must obtain through food. \"Protein appetite need not itself cause the health benefits of protein restriction, but its magnitude may provide an observable readout of how effectively the broader adaptive program has been engaged,\" the authors wrote. These indicators could eventually help scientists understand how factors such as age, sex, genetics, and metabolic health influence an individual's response to protein restriction. Although studies in model organisms have demonstrated longevity benefits, it remains unclear whether similar lifespan-extending effects can be achieved in humans. By integrating research on cellular activity, hormonal communication, brain function, and behavior, the authors offer a broader way of understanding the relationship between protein intake and aging. Instead of treating the biological effects of protein restriction as separate events, their framework examines how these changes work together and potentially influence both health span, the period of life spent in good health, and overall lifespan. Materials provided by Pennington Biomedical Research Center . Note: Content may be edited for style and length. Mathematical Study Debunks a Long-Held Idea About How the Microbiome Works This Essential Nutrient May Hold a Key to Ending Gut Inflammation A Giant Telescope on the Moon Could Reveal What Existed Before the First Stars 95 Clinical Trials Reveal Just 3 Diets That May Help Crohn’s Disease",
-   "doi": [
-    "10.1016/j.cmet.2026.08.005"
-   ],
-   "journal_ref": "Journal Reference : Sora Q. Kim, Sangho Yu, Christopher D. Morrison. Protein restriction and the hallmarks of aging: A coordinated physiological adaptive response? Cell Metabolism , 2026; 38 (9): 1751 DOI: 10.1016/j.cmet.2026.08.005",
-   "facts": [
-    "For years, much of longevity research has centered on the \"Hallmarks of Aging,\" a collection of 12 biological processes associated with aging that represent potential targets for therapies designed to slow or counteract age-related decline.",
-    "Their work led to the discovery that a hormone called fibroblast growth factor 21, or FGF21, acts on the brain to help organize the body's response to protein scarcity.",
-    "Their research has also shown that FGF21 is necessary for the effects of protein restriction on lifespan, metabolism, and food preferences in experimental models.",
-    "Possible biomarkers include responsiveness to the hormone FGF21, changes in metabolism, and shifts in appetite for protein or essential amino acids.",
-    "Mathematical Study Debunks a Long-Held Idea About How the Microbiome Works This Essential Nutrient May Hold a Key to Ending Gut Inflammation A Giant Telescope on the Moon Could Reveal What Existed Before the First Stars 95 Clinical Trials Reveal Just 3 Diets That May Help Crohn’s Disease"
-   ],
-   "sample": []
+   ]
   },
   {
    "title": "Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin",
@@ -546,6 +547,30 @@
     "훅: did not",
     "생활소재: children"
    ]
+  },
+  {
+   "title": "Single-cell, multi-omic method reveals how brain cells change with age",
+   "link": "https://medicalxpress.com/news/2026-12-cell-multi-omic-method-reveals.html",
+   "key": "https://medicalxpress.com/news/2026-12-cell-multi-omic-method-reveals.html",
+   "summary": "As the brain ages, neurons become less effective at building new connections, communication between cells slows down and inflammation increases. Yet when scientists studied the messenger RNA (mRNA) inside aging neurons, they found surprisingly modest differences between young and old cells. A new study explains the discrepancy: Aging brain cells often change their production of proteins even when mRNA levels remain steady.",
+   "date": "2026-12-17",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-17",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-cell-multi-omic-method-reveals.html"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 7,
+   "why": [
+    "형식 CUT",
+    "훅: surpris",
+    "생활소재: aging, brain"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-cell-multi-omic-method-reveals.html"
   },
   {
    "title": "Breakthrough drug reverses signs of skin aging and dramatically speeds healing",
@@ -971,6 +996,8 @@
    "date": "2026-12-17",
    "source": "Phys.org",
    "first_seen": "2026-12-17",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-taiwan-discovery-world-oldest-saltwater.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -983,8 +1010,7 @@
    "why": [
     "형식 CUT",
     "훅: surpris"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-taiwan-discovery-world-oldest-saltwater.html"
+   ]
   },
   {
    "title": "Investigators discover an immune 'perfect storm' driving an aggressive form of dermatomyositis",
@@ -994,6 +1020,8 @@
    "date": "2026-12-17",
    "source": "MedicalXpress",
    "first_seen": "2026-12-17",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-immune-storm-aggressive-dermatomyositis.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -1006,56 +1034,30 @@
    "why": [
     "훅: unexpected, did not",
     "생활소재: children"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-immune-storm-aggressive-dermatomyositis.html"
-  },
-  {
-   "title": "From 19th‑century swill milk to modern infant formula: Who gets access to safe and nutritious baby food?",
-   "link": "https://medicalxpress.com/news/2026-12-19thcentury-swill-modern-infant-formula.html",
-   "key": "https://medicalxpress.com/news/2026-12-19thcentury-swill-modern-infant-formula.html",
-   "summary": "On Aug. 1, 1882, 4-month-old Stanlie Heyden's autopsy was complete. Dr. A.H.P. Leuf, who performed the autopsy, noted that the New York infant's death was due to his inability to digest the milk he was given. A large clot of coagulated milk that was too firm to pass down or vomit up was found in Stanlie's stomach.",
-   "date": "2026-12-09",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-09",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-19thcentury-swill-modern-infant-formula.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-19thcentury-swill-modern-infant-formula.html"
-   ],
-   "format": "SCALE",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 SCALE",
-    "생활소재: baby"
    ]
   },
   {
-   "title": "Social media and youth protests: Online spaces are crucial for young people's politics",
-   "link": "https://medicalxpress.com/news/2026-12-social-media-youth-protests-online.html",
-   "key": "https://medicalxpress.com/news/2026-12-social-media-youth-protests-online.html",
-   "summary": "Tens of thousands of school students across France have taken part in mass protests in 2026. They have a wide range of grievances—teacher shortages, long school days, a lack of resources and dilapidated school buildings.",
-   "date": "2026-12-09",
+   "title": "Can music heal our tissues? Researchers pioneer sound as a regenerative tool",
+   "link": "https://medicalxpress.com/news/2026-12-music-tissues-regenerative-tool.html",
+   "key": "https://medicalxpress.com/news/2026-12-music-tissues-regenerative-tool.html",
+   "summary": "UConn's Cato T. Laurencin Institute for Regenerative Engineering recently sponsored the 15th annual Jazz on the Vineyard concert in Oak Bluffs on Martha's Vineyard, Massachusetts, through its Healing Power of Music series, bringing together community support for Connecticut youth with emerging science on how music may influence healing.",
+   "date": "2026-12-17",
    "source": "MedicalXpress",
-   "first_seen": "2026-12-09",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-social-media-youth-protests-online.html",
-   "catch_extra": [],
+   "first_seen": "2026-12-17",
    "sources": [
     "MedicalXpress"
    ],
    "links": [
-    "https://medicalxpress.com/news/2026-12-social-media-youth-protests-online.html"
+    "https://medicalxpress.com/news/2026-12-music-tissues-regenerative-tool.html"
    ],
    "format": "WEIGH",
    "catch": [],
-   "score": 5,
+   "score": 6,
    "why": [
     "형식 WEIGH",
-    "생활소재: social media"
-   ]
+    "생활소재: cat, music"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-music-tissues-regenerative-tool.html"
   },
   {
    "title": "The importance of fly larvae in winemaking",
@@ -1262,6 +1264,8 @@
    "date": "2026-12-17",
    "source": "Phys.org",
    "first_seen": "2026-12-17",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-naked-mole-rats-skin-lungs.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -1275,8 +1279,7 @@
    "score": 5,
    "why": [
     "훅: strange, weird"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-naked-mole-rats-skin-lungs.html"
+   ]
   }
  ]
 }

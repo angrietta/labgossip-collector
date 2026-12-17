@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-12-14
 
-최근 8일 누적 666건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 728건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. Creatine may help build muscle and strength even without exercise
 - 점수 8 · WEIGH · ScienceDaily 전체 · 2026-12-13
@@ -134,7 +134,13 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Introducing small amounts of peanut, cow's milk, wheat and egg during infancy did not significantly reduce diagnosed food allergy at 7 years of age in a large Norwegian-Swedish study. However, children offered these foods early had fewer positive allergy tests, suggesting a lasting effect on allergi
 
-## 15. Breakthrough drug reverses signs of skin aging and dramatically speeds healing
+## 15. Single-cell, multi-omic method reveals how brain cells change with age
+- 점수 7 · CUT · MedicalXpress · 2026-12-17
+- https://medicalxpress.com/news/2026-12-cell-multi-omic-method-reveals.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: As the brain ages, neurons become less effective at building new connections, communication between cells slows down and inflammation increases. Yet when scientists studied the messenger RNA (mRNA) inside aging neurons, they found surprisingly modest differences between young and old cells. A new st
+
+## 16. Breakthrough drug reverses signs of skin aging and dramatically speeds healing
 - 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-09
 - https://www.sciencedaily.com/releases/2026/12/261209014531.htm
 - DOI: 10.1038/s41556-026-01948-2, 10.1097/SHK.0000000000002898, 10.1111/acel.70493
@@ -146,7 +152,7 @@
   - "The differences between the treated and control groups became statistically significant by day 15."
   - "By day 18, approximately one-third of the mice that received ABT-263 had completely healed, while none of the mice in the control group had achieved full wound closure."
 
-## 16. Scientists discover a way to kill cancer cells by making them consume more sugar
+## 17. Scientists discover a way to kill cancer cells by making them consume more sugar
 - 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-10
 - https://www.sciencedaily.com/releases/2026/12/261209060300.htm
 - DOI: 10.1038/s41589-026-02289-9
@@ -157,7 +163,7 @@
   - "Under normal circumstances, CPT2 helps cells obtain energy by breaking down fatty acids."
   - "Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades"
 
-## 17. Scientists link popular childhood foods to anxiety, aggression, and hyperactivity
+## 18. Scientists link popular childhood foods to anxiety, aggression, and hyperactivity
 - 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-10
 - https://www.sciencedaily.com/releases/2026/12/261208005155.htm
 - DOI: 10.1001/jamanetworkopen.2026.0434
@@ -169,71 +175,71 @@
   - "For every 10 percentage point increase in the proportion of calories obtained from ultra-processed foods, children received higher scores for internalizing behaviors (such as anxiety and fearfulness), externalizing behaviors (such as aggression and hyperactivity), and overall behavioral difficulties."
   - "Their analysis showed that substituting minimally processed foods, including fruits, vegetables, and other whole foods, for 10% of total calories previously obtained from ultra-processed products was associated with lower behavioral difficulty scores."
 
-## 18. How scientists are helping hospitals catch infections before they spread
+## 19. How scientists are helping hospitals catch infections before they spread
 - 점수 6 · DOSE · MedicalXpress / The Conversation · 2026-12-11
 - https://medicalxpress.com/news/2026-12-scientists-hospitals-infections.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Two hospitalized patients develop infections caused by the same kind of bacterium. They were treated in different hospital units, perhaps days apart. Their infections may seem unrelated. But what if both patients were infected by the same contaminated medical device, water source or batch of medicat
 
-## 19. Drug combination offers longer disease control for patients with hard-to-treat lymphoma
+## 20. Drug combination offers longer disease control for patients with hard-to-treat lymphoma
 - 점수 6 · DOSE · MedicalXpress · 2026-12-12
 - https://medicalxpress.com/news/2026-12-drug-combination-longer-disease-patients.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A combination of loncastuximab tesirine-lpyl and rituximab (Lonca-R) outperformed a standard chemoimmunotherapy regimen for patients with diffuse large B-cell lymphoma (DLBCL) who did not respond to their initial therapy or relapsed after it, according to results from the phase 3 LOTIS-5 trial to be
 
-## 20. New study: Allowing children to taste alcohol may make them more likely to drink later
+## 21. New study: Allowing children to taste alcohol may make them more likely to drink later
 - 점수 6 · DOSE · Phys.org · 2026-12-15
 - https://phys.org/news/2026-12-children-alcohol.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Some parents feel it is harmless—even potentially beneficial—to offer children a small sip or taste of alcohol in a safe context to satisfy their curiosity. But doing so is linked to a greater risk of unsupervised drinking later in adolescence, according to new research in the Journal of Studies on 
 
-## 21. Newly discovered trick for controlling light in fish could inspire smart materials
+## 22. Newly discovered trick for controlling light in fish could inspire smart materials
 - 점수 6 · CUT · Phys.org · 2026-12-15
 - https://phys.org/news/2026-12-newly-fish-smart-materials.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: From the shifting colors of a chameleon's camouflage to the blue stripes of zebrafish turning yellow under stress, color changes in nature have long been known to rely on the movement of light-absorbing or light-reflecting substances within cells. Now, a new study from the laboratory of Dr. Dvir Gur
 
-## 22. Keto diet quiets immune cells thought to fuel age-related inflammation
+## 23. Keto diet quiets immune cells thought to fuel age-related inflammation
 - 점수 6 · SCALE · MedicalXpress · 2026-12-15
 - https://medicalxpress.com/news/2026-12-keto-diet-quiets-immune-cells.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A ketogenic diet is known to extend life span in mice. A new study, led by researchers at the University of California, Davis, shows it may work by turning down gene activity in immune cells that drive inflammation. The study, published in the Journal of Neuroinflammation, found a similar pattern in
 
-## 23. Arch-contouring foot orthoses do not provide pain relief for midfoot osteoarthritis, study finds
+## 24. Arch-contouring foot orthoses do not provide pain relief for midfoot osteoarthritis, study finds
 - 점수 6 · SCALE · MedicalXpress · 2026-12-15
 - https://medicalxpress.com/news/2026-12-arch-contouring-foot-orthoses-pain.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A randomized controlled trial found that among adults with midfoot osteoarthritis, arch-contouring foot orthoses did not reduce walking pain any more than flat sham inserts after 12 weeks. These findings are important, as arch-contouring foot orthoses are a readily available and commonly used treatm
 
-## 24. Brief, severe stress during pregnancy linked to higher blood pressure in offspring at age 17
+## 25. Brief, severe stress during pregnancy linked to higher blood pressure in offspring at age 17
 - 점수 6 · CUT · MedicalXpress · 2026-12-15
 - https://medicalxpress.com/news/2026-12-severe-stress-pregnancy-linked-higher.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Can a stressful event that lasts only a few weeks during pregnancy still show up in a teenager's blood pressure? A study published in the International Journal of Epidemiology found that at age 17, teens whose mothers were pregnant during a brief period of wartime stress had higher blood pressure an
 
-## 25. Climate shocks could add billions to UK food bills
+## 26. Climate shocks could add billions to UK food bills
 - 점수 6 · SCALE · Phys.org · 2026-12-16
 - https://phys.org/news/2026-12-climate-billions-uk-food-bills.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A new report warns that disruption to domestic food production caused by climate change and nature loss could add more than £3 billion per year to the grocery bills of U.K. households in the next decade, with those on the lowest incomes the hardest hit.
 
-## 26. New feed database to guide climate-smart strategies in Asia, Africa
+## 27. New feed database to guide climate-smart strategies in Asia, Africa
 - 점수 6 · SCALE · Phys.org · 2026-12-16
 - https://phys.org/news/2026-12-database-climate-smart-strategies-asia.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Improving dairy animal nutrition in the Global South would increase food security and reduce planet-warming methane emissions, but almost all of the leading models that farmers and feed companies use to formulate livestock diets are based on data from the U.S. and Europe. Ashish Kumar, a recent post
 
-## 27. Food for thought: Hunger neurons remember where dinner was
+## 28. Food for thought: Hunger neurons remember where dinner was
 - 점수 6 · SCALE · MedicalXpress · 2026-12-16
 - https://medicalxpress.com/news/2026-12-food-thought-hunger-neurons-dinner.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Cornell researchers have discovered that a basic hunger circuit tracks where food is, linking the body's need for energy with the brain's memory "compass" of where to find it. In a study on mice, they found that a group of neurons reflected how close the mice were to their next meal, becoming less a
 
-## 28. ‘Blue wave’ would have been even bigger without gerrymandered maps in Louisiana, Florida and Texas
+## 29. ‘Blue wave’ would have been even bigger without gerrymandered maps in Louisiana, Florida and Texas
 - 점수 6 · WEIGH · The Conversation · 2026-12-16
 - https://theconversation.com/blue-wave-would-have-been-even-bigger-without-gerrymandered-maps-in-louisiana-florida-and-texas-299235
 - 주의: DOI 못 찾음
@@ -244,29 +250,23 @@
   - "This unintended consequence is often referred to as a “dummymander .” So, with such massive Democratic majorities poised to enter the 120th Congress, did Republican attempts to gerrymander actually end up costing them some seats in the U.S."
   - "Republican state legislatures in Ohio and North Carolina redrew their congressional maps in 2025 , crafting a set of districts they believed would maximize the number of seats they could win in the House."
 
-## 29. Taiwan discovery may be world's oldest known saltwater crocodile fossil
+## 30. Taiwan discovery may be world's oldest known saltwater crocodile fossil
 - 점수 6 · CUT · Phys.org · 2026-12-17
 - https://phys.org/news/2026-12-taiwan-discovery-world-oldest-saltwater.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The saltwater crocodile (Crocodylus porosus) is the world's largest living reptile, a huge creature that can grow to more than 6 meters (20 feet) in length and weigh more than 1,000 kilograms (2,200 pounds). Despite their size, these reptiles have left surprisingly little evidence of their existence
 
-## 30. Investigators discover an immune 'perfect storm' driving an aggressive form of dermatomyositis
+## 31. Investigators discover an immune 'perfect storm' driving an aggressive form of dermatomyositis
 - 점수 6 · 형식? · MedicalXpress · 2026-12-17
 - https://medicalxpress.com/news/2026-12-immune-storm-aggressive-dermatomyositis.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Anti-MDA5 autoantibodies are a hallmark of anti-MDA5 dermatomyositis, an aggressive and often debilitating immune condition. But for years researchers did not understand exactly how these autoantibodies trigger the condition until research led by Boston Children's Hospital revealed some unexpected w
 
-## 31. From 19th‑century swill milk to modern infant formula: Who gets access to safe and nutritious baby food?
-- 점수 5 · SCALE · MedicalXpress · 2026-12-09
-- https://medicalxpress.com/news/2026-12-19thcentury-swill-modern-infant-formula.html
+## 32. Can music heal our tissues? Researchers pioneer sound as a regenerative tool
+- 점수 6 · WEIGH · MedicalXpress · 2026-12-17
+- https://medicalxpress.com/news/2026-12-music-tissues-regenerative-tool.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: On Aug. 1, 1882, 4-month-old Stanlie Heyden's autopsy was complete. Dr. A.H.P. Leuf, who performed the autopsy, noted that the New York infant's death was due to his inability to digest the milk he was given. A large clot of coagulated milk that was too firm to pass down or vomit up was found in Sta
-
-## 32. Social media and youth protests: Online spaces are crucial for young people's politics
-- 점수 5 · WEIGH · MedicalXpress · 2026-12-09
-- https://medicalxpress.com/news/2026-12-social-media-youth-protests-online.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Tens of thousands of school students across France have taken part in mass protests in 2026. They have a wide range of grievances—teacher shortages, long school days, a lack of resources and dilapidated school buildings.
+- 요약: UConn's Cato T. Laurencin Institute for Regenerative Engineering recently sponsored the 15th annual Jazz on the Vineyard concert in Oak Bluffs on Martha's Vineyard, Massachusetts, through its Healing Power of Music series, bringing together community support for Connecticut youth with emerging scien
 
 ## 33. The importance of fly larvae in winemaking
 - 점수 5 · CUT · Phys.org · 2026-12-10
