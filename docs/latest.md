@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-12-14
 
-최근 8일 누적 748건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 742건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. Creatine may help build muscle and strength even without exercise
 - 점수 8 · WEIGH · ScienceDaily 전체 · 2026-12-13
@@ -159,34 +159,35 @@
   - "This led to over US$17 billion in settlements, primarily from Meta , and, in some cases, promises to make design features less damaging."
   - "Eating disorders affect more than 55 million people globally , with younger populations disproportionately affected."
 
-## 18. Scientists discover a way to kill cancer cells by making them consume more sugar
-- 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-10
-- https://www.sciencedaily.com/releases/2026/12/261209060300.htm
-- DOI: 10.1038/s41589-026-02289-9
-- 주의: 동물 실험
-- 요약: Scientists have discovered a surprising way to kill cancer cells by forcing them to break down more sugar while blocking their ability to use fat for energy. The experimental drug showed remarkable potential against multiple types of cancer cells and aggressive melanoma in mice while largely sparing
-  - "The first component, a targeting molecule known as XJ-4-85, acts on an enzyme called PFKL."
-  - "Once XJ-4-85 binds to its target, it releases a second compound that interferes with an enzyme known as CPT2."
-  - "Under normal circumstances, CPT2 helps cells obtain energy by breaking down fatty acids."
+## 18. A seemingly obvious way to reverse cognitive decline just failed a major test
+- 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-11
+- https://www.sciencedaily.com/releases/2026/12/261209060246.htm
+- DOI: 10.1001/jama.2026.13384, 10.1001/jama.2026.14839
+- 대상: 291 patients
+- 요약: Restoring blood flow to the brain by reopening severely blocked carotid arteries does not improve cognition beyond what medication alone achieves, according to a surprising clinical trial. The findings overturn a longstanding hypothesis and suggest that preventing arterial blockages may be especiall
+  - "The larger multicenter trial, CREST-2, which Marshall helped design, found that combining medication with stenting reduced the risk of stroke by approximately half compared with medication alone."
+  - ""We've thought for a long time that improving cognition by restoring blood flow with stenting or surgery could improve cognition, but until our study, the hypothesis had never been tested in a randomized clinical trial." The CREST-H trial recruited 291 patients with asymptomatic carotid stenosis of 70% or greater."
+  - "Funding: The study receives support from the National Institutes of Health (R01NS097876)."
+  - "Funding for the CREST-2 parent trials comes from the NIH (U01NS080168, U01NS080165, and U01NS086872), the Centers for Medicare and Medicaid Services, and the Department of Health and Human Services."
   - "Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades"
 
-## 19. Scientists link popular childhood foods to anxiety, aggression, and hyperactivity
-- 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-10
-- https://www.sciencedaily.com/releases/2026/12/261208005155.htm
-- DOI: 10.1001/jamanetworkopen.2026.0434
-- 대상: 2,000 children
-- 요약: Children who consume more ultra-processed foods at age three are more likely to experience anxiety, aggression, hyperactivity, and other behavioral difficulties by age five. Researchers found that even modest dietary shifts toward whole foods may help support healthier emotional and behavioral devel
-  - "In Canada, nearly half of the calories consumed by preschoolers come from ultra-processed foods."
-  - "For their investigation, the researchers used data from the CHILD Cohort Study, a long-term, population-based research project that enrolled pregnant women between 2009 and 2012."
-  - "The team analyzed dietary information from more than 2,000 children at age three."
-  - "For every 10 percentage point increase in the proportion of calories obtained from ultra-processed foods, children received higher scores for internalizing behaviors (such as anxiety and fearfulness), externalizing behaviors (such as aggression and hyperactivity), and overall behavioral difficulties."
-  - "Their analysis showed that substituting minimally processed foods, including fruits, vegetables, and other whole foods, for 10% of total calories previously obtained from ultra-processed products was associated with lower behavioral difficulty scores."
-
-## 20. How scientists are helping hospitals catch infections before they spread
+## 19. How scientists are helping hospitals catch infections before they spread
 - 점수 6 · DOSE · MedicalXpress / The Conversation · 2026-12-11
 - https://medicalxpress.com/news/2026-12-scientists-hospitals-infections.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Two hospitalized patients develop infections caused by the same kind of bacterium. They were treated in different hospital units, perhaps days apart. Their infections may seem unrelated. But what if both patients were infected by the same contaminated medical device, water source or batch of medicat
+
+## 20. Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections
+- 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-12
+- https://www.sciencedaily.com/releases/2026/12/261210215149.htm
+- DOI: 10.1136/bmj-2026-100011
+- 주의: 상관관계
+- 요약: Tirzepatide (Mounjaro) may deliver remarkable health benefits beyond weight loss, with a large study linking the drug to substantially lower risks of cardiovascular complications and serious infections. Patients taking the medication had a 36% lower risk of infection-related hospitalization and a 60
+  - "Researchers from the Technical University of Munich (TUM) and Harvard Medical School found that people with type 2 diabetes and obesity who took the drug, sold under the brand name Mounjaro, had roughly one-third lower risks of major cardiovascular events and infections requiring hospitalization compared with those receiving a conventional diabetes medication."
+  - "Within one year, 4.4 percent of patients taking sitagliptin had experienced a heart attack or stroke or had died."
+  - "Among those receiving tirzepatide, the corresponding figure was just 2.9 percent, representing a relative risk reduction of approximately one-third."
+  - "Patients receiving tirzepatide had a 36 percent lower risk of developing an infection severe enough to require hospitalization."
+  - "Their risk of dying from an infection was lower by as much as 60 percent."
 
 ## 21. Drug combination offers longer disease control for patients with hard-to-treat lymphoma
 - 점수 6 · DOSE · MedicalXpress · 2026-12-12
@@ -294,11 +295,11 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Many—perhaps most—people can name a few shark species. Great white. Tiger. Whale shark. So who's heard of the smoothtooth blacktip shark? Not many—and there's a good reason for that. For around 100 years, this species (Carcharhinus leiodon) was known to science from just a single specimen, collected
 
-## 37. The importance of fly larvae in winemaking
-- 점수 5 · CUT · Phys.org · 2026-12-10
-- https://phys.org/news/2026-12-importance-fly-larvae-winemaking.html
+## 37. Physics explains how breast tumors develop over years
+- 점수 6 · CUT · Phys.org · 2026-12-19
+- https://phys.org/news/2026-12-physics-breast-tumors-years.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: An interdisciplinary team of INRAE researchers has demonstrated for the first time that fly larvae found inside grapes drive the proliferation of wine yeasts. Published in the Proceedings of the Royal Society B: Biological Sciences, the findings shed new light on the origins of the grape microbiota,
+- 요약: An international research team led by Leipzig University has modeled for the first time how invasive breast tumors develop over many years and how this development relates to patients' prognosis. Drawing on histological data from over 2,000 breast cancer patients, the researchers used physical model
 
 ## 38. Detecting pre-collapse seismic signals for Nepal's deadly August flood
 - 점수 5 · PRESS · Phys.org · 2026-12-11
@@ -306,17 +307,7 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: About 20 days before a catastrophic rock-ice collapse unleashed a deadly August 2026 flood in Nepal, there were seismic signals that suggested the slope was progressively becoming less stable.
 
-## 39. El Niño’s heavy, wet snow can trigger dangerous avalanches – a snow scientist explains why, with safety tips for skiers
-- 점수 5 · WEIGH · The Conversation / Phys.org · 2026-12-10
-- https://theconversation.com/el-ninos-heavy-wet-snow-can-trigger-dangerous-avalanches-a-snow-scientist-explains-why-with-safety-tips-for-skiers-272854
-- 주의: DOI 못 찾음
-- 요약: This snow season, El Niño's warmer weather and powerful storms are bringing lots of fresh snow for skiers, snowmobilers and snowboarders across the western U.S., but they're also amplifying the risk of avalanches.
-  - "Avalanches tend to start on slopes that are between about 28 degrees and 45 degrees ."
-  - "And greater than 45 degrees, the slope is typically too steep for a snowpack to build up."
-  - "If you get buried by an avalanche, your likelihood of survival goes down really fast after the first 15 minutes , so calls to search-and-rescue most of the time end up leading to a body recovery."
-  - "It can be just as fun to ski and snowmobile on slopes at 20 degrees, and the risk is much lower."
-
-## 40. Studying spotted lanternflies’ pee could help researchers devise ways to control these invasive insects
+## 39. Studying spotted lanternflies’ pee could help researchers devise ways to control these invasive insects
 - 점수 5 · SCALE · The Conversation · 2026-12-15
 - https://theconversation.com/studying-spotted-lanternflies-pee-could-help-researchers-devise-ways-to-control-these-invasive-insects-299046
 - 주의: DOI 못 찾음
@@ -326,3 +317,14 @@
   - "Thanks to surface tension, each drop is springy, and the sharpshooter times its flick to the drop’s natural bounce, the way an Olympic diver times a leap to the bounce of the springboard."
   - "Spotted lanternflies have been wreaking havoc, especially in vineyards and apple orchards, since they were first sighted in the United States in 2014 ."
   - "A drop swells at the bug’s rear end, and then the animal flings it away about a hundred times faster than the blink of an eye."
+
+## 40. Impasse over UN chief candidate centers on questions over UAE’s role in Sudan that won’t go away
+- 점수 5 · CUT · The Conversation · 2026-12-18
+- https://theconversation.com/impasse-over-un-chief-candidate-centers-on-questions-over-uaes-role-in-sudan-that-wont-go-away-298569
+- 주의: DOI 못 찾음
+- 요약: Leading candidate to replace António Guterres as UN secretary-general has repeatedly denied that UAE was fueling one of the belligerents in Sudan’s civil war.
+  - "The scramble to replace outgoing secretary-general António Guterres , whose second and final term ends on Dec. 31, 2026, had thrown up a leading candidate that, if confirmed, would become the 81-year-old organization’s inaugural female chief – and the first of Palestinian descent ."
+  - "The UAE stands accused of actively supporting one of the belligerents in a brutal conflict in the north African nation that has, since April 2023, resulted in the deaths of tens of thousands of civilians and displaced more than 10 million others."
+  - "Once allied, the two factions differed over the timeline of the RSF’s incorporation into the army following their joint coup d'etat of 2021."
+  - "That eventually led to the eruption of open conflict on April 14, 2023."
+  - "Following the RSF’s October 2025 siege of El Fasher, in Sudan’s Darfur region, U.N. investigators determined that “ hallmarks of genocide ” had been conducted against ethnic Zaghawa and Fur communities."

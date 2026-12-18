@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "status": [
   {
    "feed": "ScienceDaily 전체",
@@ -21,7 +21,7 @@
    "url": "https://www.sciencedaily.com/rss/mind_brain.xml",
    "ok": true,
    "items": 60,
-   "span_days": 29
+   "span_days": 32
   },
   {
    "feed": "ScienceDaily 동식물",
@@ -56,7 +56,7 @@
    "url": "https://theconversation.com/us/articles.atom",
    "ok": true,
    "items": 50,
-   "span_days": 7
+   "span_days": 4
   }
  ],
  "top": [
@@ -644,80 +644,43 @@
    ]
   },
   {
-   "title": "Scientists discover a way to kill cancer cells by making them consume more sugar",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261209060300.htm",
-   "summary": "Scientists have discovered a surprising way to kill cancer cells by forcing them to break down more sugar while blocking their ability to use fat for energy. The experimental drug showed remarkable potential against multiple types of cancer cells and aggressive melanoma in mice while largely sparing healthy cells.",
-   "date": "2026-12-10",
+   "title": "A seemingly obvious way to reverse cognitive decline just failed a major test",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209060246.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261209060246.htm",
+   "summary": "Restoring blood flow to the brain by reopening severely blocked carotid arteries does not improve cognition beyond what medication alone achieves, according to a surprising clinical trial. The findings overturn a longstanding hypothesis and suggest that preventing arterial blockages may be especially important for protecting brain health.",
+   "date": "2026-12-11",
    "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-11",
-   "text": "Cancer cells rely heavily on sugar to power their rapid growth, making their energy metabolism an attractive target for cancer treatments. For years, researchers have explored ways to starve cancer cells by interfering with their ability to use sugar. Now, scientists have discovered that doing the opposite may offer a surprisingly effective way to fight the disease. A research team led by scientists at The University of Texas at Austin has developed an experimental drug that forces cancer cells to break down even more sugar than usual while simultaneously disabling their ability to obtain energy from fat. The findings were published in the journal Nature Chemical Biology . By pushing one energy-producing process into overdrive and disrupting another, the drug creates severe metabolic stress that many cancer cells cannot survive. The researchers demonstrated the effectiveness of this unusual strategy in mice with an aggressive form of melanoma. \"I like to think of this technology like a two-headed dragon,\" said Xiaolu (Lulu) Lim Ang Cambronne, an associate professor of molecular biosciences at UT and co-corresponding author. \"We are putting one part of the cell into overdrive while simultaneously weakening another part. It appears to be extremely potent.\" Laboratory experiments showed that the compound was effective against a range of human cancer cells, including melanoma, leukemia, breast cancer, lung cancer, liver cancer, and neuroblastoma. In mice with melanoma, the treatment killed most cancer cells while having considerably less impact on non-cancerous cells. The experimental drug consists of two components that work together to disrupt the processes cancer cells depend on for energy. The first component, a targeting molecule known as XJ-4-85, acts on an enzyme called PFKL. This interaction accelerates glycolysis (the breakdown of sugar) inside cancer cells, forcing their sugar metabolism into overdrive. Once XJ-4-85 binds to its target, it releases a second compound that interferes with an enzyme known as CPT2. Under normal circumstances, CPT2 helps cells obtain energy by breaking down fatty acids. Cancer cells can draw on different fuel sources to meet the enormous energy demands of rapid growth. By simultaneously overstimulating sugar metabolism and interfering with the ability to use fat as an alternative energy source, the experimental drug disrupts this metabolic balance and shuts down cancer growth. \"The way this drug works was totally unexpected,\" said Xiaoding Jiang, a postdoctoral fellow in the Hsu Lab, who designed the molecule. \"A lot of research was required to figure out what it was doing on the molecular level. We were also surprised to see how selectively it binds to cancer cells.\" Combining two therapeutic functions into a single cancer treatment is not an entirely new concept. One increasingly important class of cancer medicines, known as antibody-drug conjugates (ADCs), uses antibodies to recognize specific targets on cancer cells and deliver chemotherapy directly to them. Although this approach allows treatments to target cancer cells more precisely, antibodies have several limitations. Their relatively large size restricts the types of proteins they can reach, and producing them can be challenging. The newly developed compound could offer a smaller, easier-to-manufacture alternative capable of reaching targets within cancer cells. \"Antibodies are difficult to make, and because they're so large they're only able to target proteins in the surface of cancer cells,\" said Ken Hsu, an associate professor of chemistry at UT and co-corresponding author. \"We think of this new compound as a fully chemical counterpart to ADCs. They are much easier to manufacture. And because they are smaller, they are able to target even proteins that are inside cells.\" Despite the encouraging results, the research remains at an early stage. Considerably more laboratory testing will be necessary before the experimental drug can be evaluated in humans. However, the implications of the discovery could extend far beyond this particular compound. The researchers believe their findings demonstrate a broader strategy for developing medicines that combine targeted chemical interactions with the delivery of a therapeutic compound. They call this emerging class of medicines \"electrophile-drug conjugates\" or EDCs. \"They have the potential to be useful beyond cancer, for other kinds of diseases as well,\" Cambronne said. The researchers also credit the collaboration of specialists from multiple scientific disciplines at UT and other institutions for making the discovery possible. Additional UT authors include Congcong Lyu, Crystal Wilson, Scott Lyons, Mu-Jie Lu, Shuangyu Luo, Gibae Kim, Hsin-Ru Chan, Wesley Wolfe, and Yi-Chih Lin. Other contributors include Eric Lynch, Lauren Salay, and Justin M. Kollman from the University of Washington in Seattle; Hayden Hess and Bradley Webb from West Virginia University; and Lauren Zacharias and Thomas Mathews from Children's Medical Center Research Institute at The University of Texas Southwestern Medical Center. The research received support from the National Institutes of Health, the National Institute of General Medical Sciences, the Cancer Prevention and Research Institute of Texas (CPRIT), the University of Washington Beckman Cryo-EM Center, West Virginia University's Visual Sciences CoBRE program, the Melanoma Research Alliance, the Mark Foundation for Cancer Research, The Welch Foundation, and Tito's Handmade Vodka. Materials provided by University of Texas at Austin . Note: Content may be edited for style and length. Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades",
+   "first_seen": "2026-12-12",
+   "text": "Severely narrowed arteries that supply blood to the brain have long been linked to declining cognitive function. For years, researchers suspected that restoring blood flow could help reverse some of these problems. However, a clinical trial led by Columbia University researchers has challenged that assumption, finding that reopening blocked arteries through stenting or surgery provides no additional cognitive benefits compared with medication alone. \"We had hoped that improving blood flow in the brain in this way would improve cognition -- and there were tantalizing clues from animal studies and case series that it would,\" says study leader Randolph Marshall, MD, the Elisabeth K. Harris Professor of Neurology at Columbia University Vagelos College of Physicians and Surgeons. \"But when we put it to the test in a randomized clinical trial, comparing cognition after opening the blockage or treatment with medication alone, we did not see a difference.\" The study, known as CREST-H, was conducted as part of a larger clinical trial investigating the most effective ways to prevent strokes in people with severe carotid artery disease. The carotid arteries are major blood vessels located on either side of the neck that carry oxygen-rich blood to the brain. When fatty deposits accumulate inside these arteries, they can restrict blood flow and increase the risk of stroke. The larger multicenter trial, CREST-2, which Marshall helped design, found that combining medication with stenting reduced the risk of stroke by approximately half compared with medication alone. However, combining medication with surgery to remove the blockage did not produce a statistically significant reduction in stroke risk. Stenting involves placing a small mesh tube inside a narrowed artery to help keep it open and maintain blood flow. \"Those results do appear to have changed practice already, and more of these patients are getting stents,\" says Marshall. The consequences of severe carotid artery disease may extend beyond stroke. Significant narrowing of these blood vessels has been associated with cognitive impairment even in people who have never experienced a stroke, particularly when the amount of blood reaching the brain is reduced. This association led researchers to suspect that physically removing or opening a blockage might help restore cognitive abilities. \"We've thought for a long time that improving cognition by restoring blood flow with stenting or surgery could improve cognition, but until our study, the hypothesis had never been tested in a randomized clinical trial.\" The CREST-H trial recruited 291 patients with asymptomatic carotid stenosis of 70% or greater. Carotid stenosis is the medical term for narrowing of the carotid arteries. In these patients, the narrowing had not produced recognizable symptoms such as a stroke or transient ischemic attack. Researchers evaluated participants' cognitive abilities and blood flow to the brain when they entered the study and again one year later. Although cognitive test scores improved slightly in both treatment groups over the course of the year, patients who underwent procedures to restore blood flow showed no greater cognitive improvement than those who received medication alone. The findings suggest that while reopening severely narrowed carotid arteries through stenting can help prevent strokes, it should not be expected to reverse cognitive decline in these patients. Instead, the results reinforce the importance of preventing carotid artery disease and its potentially damaging effects on the brain. \"We concluded that revascularization to reverse cognitive decline in these patients cannot be expected. Therefore, we need to reinforce the importance of preventing carotid stenosis to avoid its consequences,\" says Marshall. Funding: The study receives support from the National Institutes of Health (R01NS097876). Funding for the CREST-2 parent trials comes from the NIH (U01NS080168, U01NS080165, and U01NS086872), the Centers for Medicare and Medicaid Services, and the Department of Health and Human Services. Regeneron Pharmaceuticals funded the use of alirocumab, an injectable cholesterol-lowering medication, for participants who did not respond adequately to or could not tolerate standard cholesterol-lowering medications. Materials provided by Columbia University Irving Medical Center . Note: Content may be edited for style and length. Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades",
    "facts": [
-    "The first component, a targeting molecule known as XJ-4-85, acts on an enzyme called PFKL.",
-    "Once XJ-4-85 binds to its target, it releases a second compound that interferes with an enzyme known as CPT2.",
-    "Under normal circumstances, CPT2 helps cells obtain energy by breaking down fatty acids.",
+    "The larger multicenter trial, CREST-2, which Marshall helped design, found that combining medication with stenting reduced the risk of stroke by approximately half compared with medication alone.",
+    "\"We've thought for a long time that improving cognition by restoring blood flow with stenting or surgery could improve cognition, but until our study, the hypothesis had never been tested in a randomized clinical trial.\" The CREST-H trial recruited 291 patients with asymptomatic carotid stenosis of 70% or greater.",
+    "Funding: The study receives support from the National Institutes of Health (R01NS097876).",
+    "Funding for the CREST-2 parent trials comes from the NIH (U01NS080168, U01NS080165, and U01NS086872), the Centers for Medicare and Medicaid Services, and the Department of Health and Human Services.",
     "Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades"
    ],
    "doi": [
-    "10.1038/s41589-026-02289-9"
+    "10.1001/jama.2026.13384",
+    "10.1001/jama.2026.14839"
    ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Xiaoding Jiang, Eric M. Lynch, Congcong Lyu, Crystal N. Wilson, Lauren E. Salay, Hayden T. Hess, Scott N. Lyons, Mu-Jie Lu, Shuangyu Luo, Gibae Kim, Hsin-Ru Chan, Wesley J. Wolfe, Lauren G. Zacharias, Thomas P. Mathews, Yi-Chih Lin, Bradley A. Webb, Justin M. Kollman, Xiaolu A. Cambronne, Ku-Lung Hsu. A covalent PFKL activator suppresses tumor growth . Nature Chemical Biology ,",
+   "sample": [
+    "291 patients"
+   ],
+   "journal_ref": "Journal References : Randolph S. Marshall, Ronald M. Lazar, James F. Meschia, John Huston, Lloyd J. Edwards, Thomas G. Brott, Brajesh K. Lal, George Howard, Carlos Mena-Hurtado, Donald Heck, Navdeep Sangha, Giuseppe Lanzino, Vikram S. Kashyap, Herbert D. Aronow, Mel Sharafuddin, Jenifer Voeks, Yu Zhang, Kevin Slane, David S. Liebeskind. Revascularization in Asymptomatic Carotid Artery Stenosis Wit",
    "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
    "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261209060300.htm"
+    "https://www.sciencedaily.com/releases/2026/12/261209060246.htm"
    ],
    "format": "DOSE",
-   "catch": [
-    "동물 실험"
-   ],
+   "catch": [],
    "score": 6,
    "why": [
     "형식 DOSE",
     "훅: surpris",
-    "생활소재: mice"
-   ]
-  },
-  {
-   "title": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261208005155.htm",
-   "summary": "Children who consume more ultra-processed foods at age three are more likely to experience anxiety, aggression, hyperactivity, and other behavioral difficulties by age five. Researchers found that even modest dietary shifts toward whole foods may help support healthier emotional and behavioral development.",
-   "date": "2026-12-10",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-11",
-   "text": "Eating large amounts of ultra-processed foods during the preschool years may be associated with poorer emotional and behavioral health later in childhood, according to a study led by researchers at the University of Toronto. The researchers found that children who consumed more of these foods were more likely to experience behavioral and emotional difficulties, including anxiety, fearfulness, aggression, and hyperactivity. \"The preschool years are critical for child development, and it's also when children begin to establish dietary habits,\" said Kozeta Miliku, the study's principal investigator and an assistant professor of nutritional sciences at the University of Toronto's Temerty Faculty of Medicine. \"Our findings underscore the need for early-life interventions such as professional advice for parents and caregivers, as well as public health campaigns, nutrition standards for child-care providers and reformulation of some packaged foods,\" Miliku said. Published in JAMA Network Open , the study is the first to investigate the relationship between ultra-processed food intake and standardized assessments of children's behavior using detailed data collected prospectively. It also ranks among the largest studies to examine behavioral and mental health outcomes in early childhood. Ultra-processed foods are manufactured products consisting primarily of refined ingredients and additives rarely used in household cooking. These products account for a substantial portion of young children's diets. In Canada, nearly half of the calories consumed by preschoolers come from ultra-processed foods. For their investigation, the researchers used data from the CHILD Cohort Study, a long-term, population-based research project that enrolled pregnant women between 2009 and 2012. The project tracked their children's development from before birth through adolescence across four Canadian research sites. The team analyzed dietary information from more than 2,000 children at age three. When the children reached age five, researchers evaluated their emotional and behavioral health using the Child Behavior Checklist, a widely used and validated assessment tool. The research team, whose first authors were Meaghan Kavanagh (a postdoctoral fellow) and Zheng Hao Chen (a PhD student in Miliku's lab), identified a consistent relationship between ultra-processed food intake and behavioral difficulties. For every 10 percentage point increase in the proportion of calories obtained from ultra-processed foods, children received higher scores for internalizing behaviors (such as anxiety and fearfulness), externalizing behaviors (such as aggression and hyperactivity), and overall behavioral difficulties. Higher scores reflect a greater degree of reported behavioral challenges. Some types of ultra-processed foods showed particularly strong associations. Among them were beverages containing added sugar or artificial sweeteners. Convenience foods, including ready-to-eat and ready-to-heat products such as French fries and macaroni and cheese, were also associated with higher behavioral scores. The researchers used statistical models to explore how replacing ultra-processed foods with healthier alternatives might relate to children's behavior. Their analysis showed that substituting minimally processed foods, including fruits, vegetables, and other whole foods, for 10% of total calories previously obtained from ultra-processed products was associated with lower behavioral difficulty scores. Although the study does not establish that ultra-processed foods directly cause behavioral problems, the findings suggest that relatively small improvements in diet could help support healthy childhood development. Miliku, who is also a researcher at the University of Toronto's Joannah & Brian Lawson Centre for Child Nutrition, emphasized the potential value of making manageable dietary adjustments. \"Our findings suggest that even modest shifts toward minimally processed foods, like whole fruits and vegetables, in early childhood may support healthier behavioral and emotional development,\" she said. Miliku's motivation to investigate the subject grew partly from her own experiences raising a young child. \"As a parent of a toddler, I started noting how often convenience foods appear in children's diets, sometimes even in places we consider healthy environments,\" she said. An expanding body of scientific evidence has associated ultra-processed food consumption with an elevated risk of obesity and diseases affecting cardiovascular and metabolic health in both children and adults. Earlier studies have also identified potential connections between these foods and unfavorable behavioral and mental health outcomes among adolescents and adults. However, Miliku stressed that practical barriers can make it difficult for families to reduce their reliance on heavily processed products. \"Parents are doing their best, and not all families have access to single-ingredient foods, or the tools and time needed to incorporate them into their families' diets,\" said Miliku. \"Ultra-processed foods are widely available, affordable and convenient,\" she added. \"It is important to consider how we can gradually increase whole and minimally processed options when possible.\" Rather than completely overhauling a child's diet, Miliku suggested that families could begin with small, practical changes. Adding a serving of whole fruit or choosing water instead of a sugary beverage, for example, may help support healthier emotional and behavioral development over time. \"The goal is to provide evidence that can help families make informed choices,\" she said. This study was funded by the Canadian Institutes of Health Research and a Temerty Faculty of Medicine pathway grant. Materials provided by University of Toronto . Note: Content may be edited for style and length. Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades",
-   "facts": [
-    "In Canada, nearly half of the calories consumed by preschoolers come from ultra-processed foods.",
-    "For their investigation, the researchers used data from the CHILD Cohort Study, a long-term, population-based research project that enrolled pregnant women between 2009 and 2012.",
-    "The team analyzed dietary information from more than 2,000 children at age three.",
-    "For every 10 percentage point increase in the proportion of calories obtained from ultra-processed foods, children received higher scores for internalizing behaviors (such as anxiety and fearfulness), externalizing behaviors (such as aggression and hyperactivity), and overall behavioral difficulties.",
-    "Their analysis showed that substituting minimally processed foods, including fruits, vegetables, and other whole foods, for 10% of total calories previously obtained from ultra-processed products was associated with lower behavioral difficulty scores.",
-    "Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades"
-   ],
-   "doi": [
-    "10.1001/jamanetworkopen.2026.0434"
-   ],
-   "sample": [
-    "2,000 children"
-   ],
-   "journal_ref": "Journal Reference : Meaghan E. Kavanagh, Zheng Hao Chen, Sukhpreet K. Tamana, Theo J. Moraes, Elinor Simons, Stuart E. Turvey, Padmaja Subbarao, Piushkumar J. Mandhane, Kozeta Miliku. Ultraprocessed Food Consumption and Behavioral Outcomes in Canadian Children . JAMA Network Open , 2026; 9 (3): e260434 DOI: 10.1001/jamanetworkopen.2026.0434",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261208005155.htm"
-   ],
-   "format": "SCALE",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 SCALE",
-    "생활소재: diet, children"
+    "생활소재: brain"
    ]
   },
   {
@@ -745,6 +708,48 @@
     "형식 DOSE",
     "생활소재: cat",
     "2곳 보도"
+   ]
+  },
+  {
+   "title": "Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261210215149.htm",
+   "summary": "Tirzepatide (Mounjaro) may deliver remarkable health benefits beyond weight loss, with a large study linking the drug to substantially lower risks of cardiovascular complications and serious infections. Patients taking the medication had a 36% lower risk of infection-related hospitalization and a 60% lower risk of dying from infections compared with those receiving a conventional diabetes treatment.",
+   "date": "2026-12-12",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-13",
+   "text": "The popular diabetes and weight-loss drug tirzepatide may offer important health benefits beyond its effects on body weight and blood sugar. Researchers from the Technical University of Munich (TUM) and Harvard Medical School found that people with type 2 diabetes and obesity who took the drug, sold under the brand name Mounjaro, had roughly one-third lower risks of major cardiovascular events and infections requiring hospitalization compared with those receiving a conventional diabetes medication. The study, published in The BMJ , drew on an extensive collection of health insurance records from the United States. The researchers compared health outcomes among patients receiving tirzepatide with those taking sitagliptin, an established diabetes medication considered to have a neutral effect on cardiovascular outcomes. Tirzepatide, which has gained widespread attention in recent years as a weight-loss treatment, was associated with considerably better health outcomes. Within one year, 4.4 percent of patients taking sitagliptin had experienced a heart attack or stroke or had died. Among those receiving tirzepatide, the corresponding figure was just 2.9 percent, representing a relative risk reduction of approximately one-third. Perhaps even more surprising were the findings involving infectious diseases. Patients receiving tirzepatide had a 36 percent lower risk of developing an infection severe enough to require hospitalization. Their risk of dying from an infection was lower by as much as 60 percent. \"The data on infections surprised us because the findings were so striking,\" says Dr. Nils Krüger, first author of the study and a resident physician in the Department of Cardiovascular Diseases at TUM University Hospital. \"Previous studies have suggested that people treated with GLP-1 agonists are less likely to be hospitalized for infections and less likely to die from them.\" Scientists have yet to determine exactly why patients taking these medications appear to be less vulnerable to severe infections. One possible explanation involves the relationship between excess body fat, chronic inflammation, and the body's immune defenses. \"There is evidence that obesity promotes inflammatory processes in the body, which may in turn impair immune function. The exact mechanisms and whether this apparent benefit would also occur without weight loss now need to be investigated.\" Krüger believes that research using data collected during everyday medical care can provide valuable insights alongside traditional clinical trials. Such studies are particularly important for medications that target GLP-1 pathways, including tirzepatide and semaglutide (Mounjaro, Wegovy and Ozempic). Because these medications have been available for a relatively short period, researchers have conducted relatively few large-scale studies exploring the full spectrum of their potential health effects. Additional investigations like the one published in The BMJ could help provide the scientific evidence that medical societies and regulatory authorities need when developing treatment recommendations. \"Clinical trials are increasingly comparing active ingredients with one another,\" says Krüger. However, regulatory authorities frequently require evidence showing how newer medications perform against established standard treatments, rather than simply how they compare with other recently introduced drugs. \"Database studies that are benchmarked against the results of traditional clinical trials can fill this gap without actually withholding potentially beneficial therapies such as GLP-1 agonists from study participants,\" he says. By examining how tirzepatide compares with conventional diabetes treatment in everyday clinical practice, Krüger hopes the findings will give patients and their physicians another useful source of evidence when making treatment decisions. Materials provided by Technical University of Munich (TUM) . Note: Content may be edited for style and length. Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades",
+   "facts": [
+    "Researchers from the Technical University of Munich (TUM) and Harvard Medical School found that people with type 2 diabetes and obesity who took the drug, sold under the brand name Mounjaro, had roughly one-third lower risks of major cardiovascular events and infections requiring hospitalization compared with those receiving a conventional diabetes medication.",
+    "Within one year, 4.4 percent of patients taking sitagliptin had experienced a heart attack or stroke or had died.",
+    "Among those receiving tirzepatide, the corresponding figure was just 2.9 percent, representing a relative risk reduction of approximately one-third.",
+    "Patients receiving tirzepatide had a 36 percent lower risk of developing an infection severe enough to require hospitalization.",
+    "Their risk of dying from an infection was lower by as much as 60 percent.",
+    "\"Previous studies have suggested that people treated with GLP-1 agonists are less likely to be hospitalized for infections and less likely to die from them.\" Scientists have yet to determine exactly why patients taking these medications appear to be less vulnerable to severe infections.",
+    "Such studies are particularly important for medications that target GLP-1 pathways, including tirzepatide and semaglutide (Mounjaro, Wegovy and Ozempic).",
+    "\"Database studies that are benchmarked against the results of traditional clinical trials can fill this gap without actually withholding potentially beneficial therapies such as GLP-1 agonists from study participants,\" he says.",
+    "Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades"
+   ],
+   "doi": [
+    "10.1136/bmj-2026-100011"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Nils Krüger, Sebastian Schneeweiss, Shirley V Wang. Tirzepatide and the risk of atherosclerotic cardiovascular events: population based cohort study . BMJ , 2026; 394: e100011 DOI: 10.1136/bmj-2026-100011",
+   "catch_extra": [],
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261210215149.htm"
+   ],
+   "format": "DOSE",
+   "catch": [
+    "상관관계"
+   ],
+   "score": 6,
+   "why": [
+    "형식 DOSE",
+    "생활소재: weight loss"
    ]
   },
   {
@@ -1142,6 +1147,8 @@
    "date": "2026-12-18",
    "source": "Phys.org",
    "first_seen": "2026-12-18",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-world-rarest-sharks-rediscovered-youtube.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -1154,32 +1161,30 @@
    "why": [
     "훅: unexpected, mystery",
     "생활소재: shark"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-world-rarest-sharks-rediscovered-youtube.html"
+   ]
   },
   {
-   "title": "The importance of fly larvae in winemaking",
-   "link": "https://phys.org/news/2026-12-importance-fly-larvae-winemaking.html",
-   "key": "https://phys.org/news/2026-12-importance-fly-larvae-winemaking.html",
-   "summary": "An interdisciplinary team of INRAE researchers has demonstrated for the first time that fly larvae found inside grapes drive the proliferation of wine yeasts. Published in the Proceedings of the Royal Society B: Biological Sciences, the findings shed new light on the origins of the grape microbiota, which helps shape the distinctive characteristics of wines.",
-   "date": "2026-12-10",
+   "title": "Physics explains how breast tumors develop over years",
+   "link": "https://phys.org/news/2026-12-physics-breast-tumors-years.html",
+   "key": "https://phys.org/news/2026-12-physics-breast-tumors-years.html",
+   "summary": "An international research team led by Leipzig University has modeled for the first time how invasive breast tumors develop over many years and how this development relates to patients' prognosis. Drawing on histological data from over 2,000 breast cancer patients, the researchers used physical models to explain how active cancer cells interact with passive connective tissue and how this interplay gives rise to the characteristic structures of invasive breast cancer over the course of several years.",
+   "date": "2026-12-19",
    "source": "Phys.org",
-   "first_seen": "2026-12-10",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-importance-fly-larvae-winemaking.html",
-   "catch_extra": [],
+   "first_seen": "2026-12-19",
    "sources": [
     "Phys.org"
    ],
    "links": [
-    "https://phys.org/news/2026-12-importance-fly-larvae-winemaking.html"
+    "https://phys.org/news/2026-12-physics-breast-tumors-years.html"
    ],
    "format": "CUT",
    "catch": [],
-   "score": 5,
+   "score": 6,
    "why": [
     "형식 CUT",
     "훅: first time"
-   ]
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-physics-breast-tumors-years.html"
   },
   {
    "title": "Detecting pre-collapse seismic signals for Nepal's deadly August flood",
@@ -1203,44 +1208,6 @@
    "why": [
     "형식 PRESS",
     "생활소재: cat"
-   ]
-  },
-  {
-   "title": "El Niño’s heavy, wet snow can trigger dangerous avalanches – a snow scientist explains why, with safety tips for skiers",
-   "link": "https://theconversation.com/el-ninos-heavy-wet-snow-can-trigger-dangerous-avalanches-a-snow-scientist-explains-why-with-safety-tips-for-skiers-272854",
-   "key": "https://theconversation.com/el-ninos-heavy-wet-snow-can-trigger-dangerous-avalanches-a-snow-scientist-explains-why-with-safety-tips-for-skiers-272854",
-   "summary": "This snow season, El Niño's warmer weather and powerful storms are bringing lots of fresh snow for skiers, snowmobilers and snowboarders across the western U.S., but they're also amplifying the risk of avalanches.",
-   "date": "2026-12-10",
-   "source": "The Conversation",
-   "first_seen": "2026-12-11",
-   "text": "This snow season, El Niño’s warmer weather and powerful storms are bringing lots of fresh snow for skiers, snowmobilers and snowboarders across the Western U.S., but they’re also amplifying the risk of avalanches. Hans-Peter Marshall , an avid backcountry skier, snow scientist and glaciologist at Boise State University, explains how those conditions change the stability of the snowpack and what to do to stay safe. One is a loose avalanche, also called a point release avalanche . These start at one spot and gradually pull in more snow and fan out in a teardrop shape. They’re generally smaller, and we generally worry less about those. The other kind is a slab avalanche , and these can be super destructive. In a slab avalanche, a whole layer of the snowpack releases. It might start in one spot, but weaknesses between snow layers allow it to fracture across a really wide area. Those can bring down enough snow to bury cars, buildings and people . The snowpack is built up with lots of layers , creating almost a history of weather over the winter. Every storm is different. They come in at different temperatures, with different amounts of snow, rain and wind, and the density of the snow varies . A Thanksgiving storm might have dumped lots of snow, and then a storm in the first week of December might have some rain that froze. In a slab avalanche, a failure happens along a weak boundary between these layers. Scientists are still learning about what causes an avalanche to propagate through the weak layer. Sometimes it will propagate a short distance, but sometimes it will go for miles and take out an entire valley. An avalanche can be triggered by many things . It could be a skier or a snowmobiler. It could be a big snowfall event. It could be rain. A lot of rain falling on the surface of the snow will increase the weight and the stress that the slab is applying to the weak layer below. That can cause the slab to become denser quickly and allow fractures to spread. When a big rain-on-snow event happens, the rain provides a shock to the system , disrupting the balance of the snowpack . The water can create vertical channels through the snowpack and get down to that weak layer and lubricate the interface. Avalanches tend to start on slopes that are between about 28 degrees and 45 degrees . With less slope, there usually isn’t enough stress to get a slab avalanche moving. And greater than 45 degrees, the slope is typically too steep for a snowpack to build up. One clue to the slope’s stability is evidence of recent avalanches . Another big clue is the direction the slope is facing . You might get a weak layer that forms and sticks around longer on a north-facing slope because it’s not getting very much sun and is staying very cold. In the spring, or with wet snow, a south-facing slope that is getting more energy from the Sun may be more likely to fail because of increased liquid water and decreases in snow strength. How the wind is moving the snow also has an impact. If the wind is blowing out of the east, then the east-facing slopes are going to get stripped of snow and it’s going to be deposited on west-facing slopes. Those slopes can then build up bigger slabs . So, depending on how the weather played out, the forecaster will try to estimate which slopes and elevations have the potential for avalanches, and they will communicate that to the public . Avalanche forecasters work closely with the National Weather Service to refine weather forecasts specifically for the mountain regions and slopes that they care about. Highway and ski area forecasters might focus only on paths where an avalanche would hit a highway or affect a certain ski area, while a U.S. Forest Service backcountry avalanche forecaster is trying to forecast for an entire mountain range. They’re trying to evaluate how stable the current snowpack conditions are and predict what upcoming weather might do to those conditions. One way forecasters test for instabilities is by digging a pit in the snow and performing a stability test on the snowpack to evaluate how likely it is to fail. They’ll also try to estimate precipitation amounts, the influence of the wind, and where the line between rainfall and snowfall will be by looking at weather models and using historical knowledge of the area. If there is significant risk of an avalanche, highway departments and ski areas will close the road or ski area and use explosives or long-range artillery to create a giant air blast to trigger the avalanche safely and then clean up. The most important thing is to check the avalanche forecast before you go out. The forecaster likely won’t forecast for the individual slope you’re going to get on, but they will discuss changes with the snow and weather conditions that raise the avalanche risk. People venturing into the backcountry in winter should take an avalanche safety class , too. The other important thing is to make sure you have all the equipment needed to rescue yourself and your party . If you get buried by an avalanche, your likelihood of survival goes down really fast after the first 15 minutes , so calls to search-and-rescue most of the time end up leading to a body recovery. Winter backcountry travelers need to be effective at self-rescue. The three most important pieces of equipment if you’re traveling in avalanche terrain are a shovel, a probe and an avalanche transceiver , which can transmit to people nearby with similar devices that can receive a signal and locate your position. When you’re out there, watch for signs of instability. Check for evidence of recent avalanches or reports of avalanche activity. If you feel the snowpack collapse under you or see shooting cracks coming away from your skis, that’s a sign you’re on unstable snowpack. If you don’t have much experience and you’re not with someone with a lot of experience, stick to low-angle slopes. It can be just as fun to ski and snowmobile on slopes at 20 degrees, and the risk is much lower. Remember to also watch the angle of the slope above you, as it is possible to cause a failure even in flat terrain that can propagate to steeper slopes above and cause an avalanche. That’s a challenging question. As the snow warms, the crystals tend to round and then bond together , creating a stronger snowpack. Rapid warming can cause dangerous conditions, but long periods of warm temperatures can stabilize the snowpack. As the climate warms, we start to have a higher likelihood of wet snow problems, but long warm periods will also decrease the likelihood of dry snow avalanches. In warm temperatures, rain or meltwater can get down to the rock base, and that can lead to a full-depth avalanche, called a glide avalanche , where an entire area of snow slides. Climate change is not going to directly cause more avalanches, but warmer winters will make dry snow avalanche problems less frequent, while possibly making wet snow avalanches more common. Forecasters rely on decades of experience. A changing climate may cause unusual conditions that have not been previously observed, making it harder to rely on the past to forecast what’s coming.",
-   "facts": [
-    "Avalanches tend to start on slopes that are between about 28 degrees and 45 degrees .",
-    "And greater than 45 degrees, the slope is typically too steep for a snowpack to build up.",
-    "If you get buried by an avalanche, your likelihood of survival goes down really fast after the first 15 minutes , so calls to search-and-rescue most of the time end up leading to a body recovery.",
-    "It can be just as fun to ski and snowmobile on slopes at 20 degrees, and the risk is much lower."
-   ],
-   "doi": [],
-   "sample": [],
-   "catch_extra": [
-    "DOI 못 찾음"
-   ],
-   "sources": [
-    "The Conversation",
-    "Phys.org"
-   ],
-   "links": [
-    "https://theconversation.com/el-ninos-heavy-wet-snow-can-trigger-dangerous-avalanches-a-snow-scientist-explains-why-with-safety-tips-for-skiers-272854",
-    "https://phys.org/news/2026-12-el-nio-heavy-trigger-dangerous.html"
-   ],
-   "format": "WEIGH",
-   "catch": [
-    "DOI 못 찾음"
-   ],
-   "score": 5,
-   "why": [
-    "형식 WEIGH",
-    "2곳 보도"
    ]
   },
   {
@@ -1281,6 +1248,45 @@
     "형식 SCALE",
     "생활소재: diet"
    ]
+  },
+  {
+   "title": "Impasse over UN chief candidate centers on questions over UAE’s role in Sudan that won’t go away",
+   "link": "https://theconversation.com/impasse-over-un-chief-candidate-centers-on-questions-over-uaes-role-in-sudan-that-wont-go-away-298569",
+   "key": "https://theconversation.com/impasse-over-un-chief-candidate-centers-on-questions-over-uaes-role-in-sudan-that-wont-go-away-298569",
+   "summary": "Leading candidate to replace António Guterres as UN secretary-general has repeatedly denied that UAE was fueling one of the belligerents in Sudan’s civil war.",
+   "date": "2026-12-18",
+   "source": "The Conversation",
+   "first_seen": "2026-12-18",
+   "sources": [
+    "The Conversation"
+   ],
+   "links": [
+    "https://theconversation.com/impasse-over-un-chief-candidate-centers-on-questions-over-uaes-role-in-sudan-that-wont-go-away-298569"
+   ],
+   "format": "CUT",
+   "catch": [
+    "DOI 못 찾음"
+   ],
+   "score": 5,
+   "why": [
+    "형식 CUT",
+    "훅: secret"
+   ],
+   "text": "The United Nations was poised for a watershed moment. The scramble to replace outgoing secretary-general António Guterres , whose second and final term ends on Dec. 31, 2026, had thrown up a leading candidate that, if confirmed, would become the 81-year-old organization’s inaugural female chief – and the first of Palestinian descent . But Lana Nusseibeh’s candidacy has hit a snag. Despite seemingly getting the backing of several key nations on the Security Council, including the United States and Russia, reports emerged that the United Kingdom was blocking the UAE diplomat from attaining the top U.N. job. With time running out, the U.N. faces the prospect of entering the new year with no successor in place amid further lobbying efforts. Any of the permanent members of the U.N.’s top body can use its veto, and Britain was holding out against Nusseibeh. As a scholar of Sudanese history , I can understand why. The UAE stands accused of actively supporting one of the belligerents in a brutal conflict in the north African nation that has, since April 2023, resulted in the deaths of tens of thousands of civilians and displaced more than 10 million others. Nusseibeh’s role as the Gulf nation’s top diplomat helped shape UAE policy on Sudan , and she has made statements denying the country’s involvement in the war. And that has led critics to question how she might steward the U.N.’s approach toward what is the world’s largest humanitarian crisis. Sudan’s civil war began as a power struggle between the Sudanese Armed Forces, or SAF, and the paramilitary Rapid Support Forces, or RSF. Once allied, the two factions differed over the timeline of the RSF’s incorporation into the army following their joint coup d'etat of 2021. That eventually led to the eruption of open conflict on April 14, 2023. Conflict quickly spread from the national capitol, Khartoum, to regions throughout the country. Both sides have been accused of human rights atrocities against Sudanese civilians, including systematic sexual violence, indiscriminate attacks, destruction of health facilities and ethnic-based killings. Following the RSF’s October 2025 siege of El Fasher, in Sudan’s Darfur region, U.N. investigators determined that “ hallmarks of genocide ” had been conducted against ethnic Zaghawa and Fur communities. Darfur is the same region where Arab militias operating under President Omar al-Bashir launched a genocidal counterinsurgency against Black civilians in the region in the early 2000s. As of December 2026, territorial control of the country is split along an east-west axis. The SAF controls the geographic heart of the country where the White Nile and Blue Nile rivers converge, the capital Khartoum and the country’s strategic Red Sea coastline. The RSF controls much of western Sudan, most notably Darfur – a region that is rich with mineral resources, including gold, and contains trade routes with neighboring Chad and Libya. A group comprising the United States, Saudi Arabia, Egypt and the UAE – known as the “Quad” – was established in June 2025 to coordinate international efforts to end the fighting, facilitate the entry of humanitarian aid and support a transition to civilian rule. Due in part to Sudan’s economic and geopolitical significance, the conflict has drawn in outside actors . For example, northern neighbor Egypt has provided the SAF with jets and military intelligence, while Ethiopian military facilities have been linked to RSF training operations . Meanwhile, Amnesty International has reported that a decades-old arms embargo by the United Nations Security Council has failed to stem the flow of money and arms from China, Russia, Turkey and the UAE . Nusseibeh has played a significant role in communicating her country’s foreign policy positions and priorities, first as the UAE’s U.N. ambassador from 2013 to 2024 and since September 2025 as foreign minister. The UAE’s foreign policy has experienced sweeping changes since 2013. During Nusseibeh’s tenure as one of the UAE’s leading diplomats, the Emirates sought to bolster its regional power, normalizing relations with Israel in 2020, embarking on an aggressive campaign in Yemen, and becoming a hub for finance. Yet that increasingly assertive role has generated backlash too. Critics of its foreign policy point to the UAE’s record as a leading belligerent in the war in Yemen and its violation of the U.N. Security Council’s arms embargo through its supply of weapons to groups in Libya, according to a 2017 U.N. Libya Sanctions Committee report . And perhaps most notably, detractors have pointed to UAE support for the RSF in Sudan. The UAE’s interest in Sudan stems from the Gulf kingdom’s desire to curb regional Islamist groups that it perceives as threats. In Sudan, that has meant supporting the RSF against the SAF, which draws support from several Islamist networks in the country. Emirati support for the RSF has come in the form of financial support and military assistance, which is delivered through neighboring Central African Republic, Chad, Libya and South Sudan. The UAE has also supported enhanced drone capabilities, allowing the RSF to launch deadly attacks on civilians in El Fasher. In December, Human Rights Watch reported that the UAE has also trained Colombian private military contractors to fight alongside the paramilitary group. These developments all took place while Nusseibeh held central positions in the UAE’s foreign ministry. And as she inched closer to the U.N.’s secretary-generalship, Nusseibeh’s record on the UAE’s role in Sudan came under increased scrutiny , with the United Kingdom’s holding out against her nomination , centering on the issue. In April 2024, Nusseibeh – under the Emirati government’s instructions – penned a letter to the U.N. Security Council president in which she categorically denied that the UAE had supported one side in the conflict. She doubled down on this position later in an interview with CNN’s Anderson Cooper in July 2024, calling allegations of the UAE’s provision of anti-tank missiles and drones to the RSF as “ categorically untrue .” In an effort to deflect criticism of her candidacy , Nusseibeh has said that her focus as U.N. chief would be to end the conflict, adding that the humanitarian crisis represented a “ litmus test ” for the next U.N. chief. In early December, with the UAE Foreign Ministry claiming that “its future involvement in Sudan is purely humanitarian,” the Emiratis withdrew from the Quad . In addition to disagreements among the four nations on elements that should be prioritized in peace settlement, the UAE’s participation became increasingly untenable as its role in the fighting became more apparent. Time will tell whether the new secretary-general’s approach to the conflict, now nearing its fourth year, will be guided by an ideological and operational neutrality distinct from the UAE’s foreign policy aims. As a candidate for the secretary-general, Nusseibeh told Al Jazeera: “From my first day, I would put the Sudan file at the center of my office.”",
+   "doi": [],
+   "facts": [
+    "The scramble to replace outgoing secretary-general António Guterres , whose second and final term ends on Dec. 31, 2026, had thrown up a leading candidate that, if confirmed, would become the 81-year-old organization’s inaugural female chief – and the first of Palestinian descent .",
+    "The UAE stands accused of actively supporting one of the belligerents in a brutal conflict in the north African nation that has, since April 2023, resulted in the deaths of tens of thousands of civilians and displaced more than 10 million others.",
+    "Once allied, the two factions differed over the timeline of the RSF’s incorporation into the army following their joint coup d'etat of 2021.",
+    "That eventually led to the eruption of open conflict on April 14, 2023.",
+    "Following the RSF’s October 2025 siege of El Fasher, in Sudan’s Darfur region, U.N. investigators determined that “ hallmarks of genocide ” had been conducted against ethnic Zaghawa and Fur communities.",
+    "Darfur is the same region where Arab militias operating under President Omar al-Bashir launched a genocidal counterinsurgency against Black civilians in the region in the early 2000s.",
+    "As of December 2026, territorial control of the country is split along an east-west axis.",
+    "A group comprising the United States, Saudi Arabia, Egypt and the UAE – known as the “Quad” – was established in June 2025 to coordinate international efforts to end the fighting, facilitate the entry of humanitarian aid and support a transition to civilian rule.",
+    "Nusseibeh has played a significant role in communicating her country’s foreign policy positions and priorities, first as the UAE’s U.N. ambassador from 2013 to 2024 and since September 2025 as foreign minister.",
+    "The UAE’s foreign policy has experienced sweeping changes since 2013."
+   ],
+   "sample": []
   }
  ]
 }
