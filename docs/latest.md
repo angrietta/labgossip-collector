@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-12-14
 
-최근 8일 누적 685건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 748건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. Creatine may help build muscle and strength even without exercise
 - 점수 8 · WEIGH · ScienceDaily 전체 · 2026-12-13
@@ -147,7 +147,19 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Uncovering fundamental new insights into the anatomy and evolutionary history of a key organ in vertebrates, including humans, is a rare feat in 21st-century biology. A Czech-led international research team has just achieved that. In a study published in Nature, researchers demonstrate that the glan
 
-## 17. Scientists discover a way to kill cancer cells by making them consume more sugar
+## 17. Economic crisis, rather than social media use, influenced adolescents’ eating habits in developing countries during the pandemic
+- 점수 7 · SCALE · The Conversation / MedicalXpress · 2026-12-17
+- https://theconversation.com/economic-crisis-rather-than-social-media-use-influenced-adolescents-eating-habits-in-developing-countries-during-the-pandemic-294107
+- 대상: 20 children
+- 주의: DOI 못 찾음
+- 요약: During the COVID-19 pandemic, adolescent eating disorders and unhealthy eating behaviors spiked across the globe. Researchers attributed this increase to a sudden increase in adolescents' screen time and social media use.
+  - "During the COVID-19 pandemic, adolescent eating disorders and unhealthy eating behaviors spiked across the globe ."
+  - "These concerns in Western countries have prompted governments in the European Union and Australia to consider or enact social media restrictions in 2025 and 2026."
+  - "In addition, multiple major lawsuits in the U.S. against social media companies such as YouTube , TikTok and Meta, the parent company of Facebook and Instagram , in 2026 argued that these platforms were harming adolescent mental health and promoting content related to eating disorders ."
+  - "This led to over US$17 billion in settlements, primarily from Meta , and, in some cases, promises to make design features less damaging."
+  - "Eating disorders affect more than 55 million people globally , with younger populations disproportionately affected."
+
+## 18. Scientists discover a way to kill cancer cells by making them consume more sugar
 - 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-10
 - https://www.sciencedaily.com/releases/2026/12/261209060300.htm
 - DOI: 10.1038/s41589-026-02289-9
@@ -158,7 +170,7 @@
   - "Under normal circumstances, CPT2 helps cells obtain energy by breaking down fatty acids."
   - "Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades"
 
-## 18. Scientists link popular childhood foods to anxiety, aggression, and hyperactivity
+## 19. Scientists link popular childhood foods to anxiety, aggression, and hyperactivity
 - 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-10
 - https://www.sciencedaily.com/releases/2026/12/261208005155.htm
 - DOI: 10.1001/jamanetworkopen.2026.0434
@@ -170,71 +182,71 @@
   - "For every 10 percentage point increase in the proportion of calories obtained from ultra-processed foods, children received higher scores for internalizing behaviors (such as anxiety and fearfulness), externalizing behaviors (such as aggression and hyperactivity), and overall behavioral difficulties."
   - "Their analysis showed that substituting minimally processed foods, including fruits, vegetables, and other whole foods, for 10% of total calories previously obtained from ultra-processed products was associated with lower behavioral difficulty scores."
 
-## 19. How scientists are helping hospitals catch infections before they spread
+## 20. How scientists are helping hospitals catch infections before they spread
 - 점수 6 · DOSE · MedicalXpress / The Conversation · 2026-12-11
 - https://medicalxpress.com/news/2026-12-scientists-hospitals-infections.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Two hospitalized patients develop infections caused by the same kind of bacterium. They were treated in different hospital units, perhaps days apart. Their infections may seem unrelated. But what if both patients were infected by the same contaminated medical device, water source or batch of medicat
 
-## 20. Drug combination offers longer disease control for patients with hard-to-treat lymphoma
+## 21. Drug combination offers longer disease control for patients with hard-to-treat lymphoma
 - 점수 6 · DOSE · MedicalXpress · 2026-12-12
 - https://medicalxpress.com/news/2026-12-drug-combination-longer-disease-patients.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A combination of loncastuximab tesirine-lpyl and rituximab (Lonca-R) outperformed a standard chemoimmunotherapy regimen for patients with diffuse large B-cell lymphoma (DLBCL) who did not respond to their initial therapy or relapsed after it, according to results from the phase 3 LOTIS-5 trial to be
 
-## 21. New study: Allowing children to taste alcohol may make them more likely to drink later
+## 22. New study: Allowing children to taste alcohol may make them more likely to drink later
 - 점수 6 · DOSE · Phys.org · 2026-12-15
 - https://phys.org/news/2026-12-children-alcohol.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Some parents feel it is harmless—even potentially beneficial—to offer children a small sip or taste of alcohol in a safe context to satisfy their curiosity. But doing so is linked to a greater risk of unsupervised drinking later in adolescence, according to new research in the Journal of Studies on 
 
-## 22. Newly discovered trick for controlling light in fish could inspire smart materials
+## 23. Newly discovered trick for controlling light in fish could inspire smart materials
 - 점수 6 · CUT · Phys.org · 2026-12-15
 - https://phys.org/news/2026-12-newly-fish-smart-materials.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: From the shifting colors of a chameleon's camouflage to the blue stripes of zebrafish turning yellow under stress, color changes in nature have long been known to rely on the movement of light-absorbing or light-reflecting substances within cells. Now, a new study from the laboratory of Dr. Dvir Gur
 
-## 23. Keto diet quiets immune cells thought to fuel age-related inflammation
+## 24. Keto diet quiets immune cells thought to fuel age-related inflammation
 - 점수 6 · SCALE · MedicalXpress · 2026-12-15
 - https://medicalxpress.com/news/2026-12-keto-diet-quiets-immune-cells.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A ketogenic diet is known to extend life span in mice. A new study, led by researchers at the University of California, Davis, shows it may work by turning down gene activity in immune cells that drive inflammation. The study, published in the Journal of Neuroinflammation, found a similar pattern in
 
-## 24. Arch-contouring foot orthoses do not provide pain relief for midfoot osteoarthritis, study finds
+## 25. Arch-contouring foot orthoses do not provide pain relief for midfoot osteoarthritis, study finds
 - 점수 6 · SCALE · MedicalXpress · 2026-12-15
 - https://medicalxpress.com/news/2026-12-arch-contouring-foot-orthoses-pain.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A randomized controlled trial found that among adults with midfoot osteoarthritis, arch-contouring foot orthoses did not reduce walking pain any more than flat sham inserts after 12 weeks. These findings are important, as arch-contouring foot orthoses are a readily available and commonly used treatm
 
-## 25. Brief, severe stress during pregnancy linked to higher blood pressure in offspring at age 17
+## 26. Brief, severe stress during pregnancy linked to higher blood pressure in offspring at age 17
 - 점수 6 · CUT · MedicalXpress · 2026-12-15
 - https://medicalxpress.com/news/2026-12-severe-stress-pregnancy-linked-higher.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Can a stressful event that lasts only a few weeks during pregnancy still show up in a teenager's blood pressure? A study published in the International Journal of Epidemiology found that at age 17, teens whose mothers were pregnant during a brief period of wartime stress had higher blood pressure an
 
-## 26. Climate shocks could add billions to UK food bills
+## 27. Climate shocks could add billions to UK food bills
 - 점수 6 · SCALE · Phys.org · 2026-12-16
 - https://phys.org/news/2026-12-climate-billions-uk-food-bills.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A new report warns that disruption to domestic food production caused by climate change and nature loss could add more than £3 billion per year to the grocery bills of U.K. households in the next decade, with those on the lowest incomes the hardest hit.
 
-## 27. New feed database to guide climate-smart strategies in Asia, Africa
+## 28. New feed database to guide climate-smart strategies in Asia, Africa
 - 점수 6 · SCALE · Phys.org · 2026-12-16
 - https://phys.org/news/2026-12-database-climate-smart-strategies-asia.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Improving dairy animal nutrition in the Global South would increase food security and reduce planet-warming methane emissions, but almost all of the leading models that farmers and feed companies use to formulate livestock diets are based on data from the U.S. and Europe. Ashish Kumar, a recent post
 
-## 28. Food for thought: Hunger neurons remember where dinner was
+## 29. Food for thought: Hunger neurons remember where dinner was
 - 점수 6 · SCALE · MedicalXpress · 2026-12-16
 - https://medicalxpress.com/news/2026-12-food-thought-hunger-neurons-dinner.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Cornell researchers have discovered that a basic hunger circuit tracks where food is, linking the body's need for energy with the brain's memory "compass" of where to find it. In a study on mice, they found that a group of neurons reflected how close the mice were to their next meal, becoming less a
 
-## 29. ‘Blue wave’ would have been even bigger without gerrymandered maps in Louisiana, Florida and Texas
+## 30. ‘Blue wave’ would have been even bigger without gerrymandered maps in Louisiana, Florida and Texas
 - 점수 6 · WEIGH · The Conversation · 2026-12-16
 - https://theconversation.com/blue-wave-would-have-been-even-bigger-without-gerrymandered-maps-in-louisiana-florida-and-texas-299235
 - 주의: DOI 못 찾음
@@ -245,50 +257,56 @@
   - "This unintended consequence is often referred to as a “dummymander .” So, with such massive Democratic majorities poised to enter the 120th Congress, did Republican attempts to gerrymander actually end up costing them some seats in the U.S."
   - "Republican state legislatures in Ohio and North Carolina redrew their congressional maps in 2025 , crafting a set of districts they believed would maximize the number of seats they could win in the House."
 
-## 30. Taiwan discovery may be world's oldest known saltwater crocodile fossil
+## 31. Taiwan discovery may be world's oldest known saltwater crocodile fossil
 - 점수 6 · CUT · Phys.org · 2026-12-17
 - https://phys.org/news/2026-12-taiwan-discovery-world-oldest-saltwater.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The saltwater crocodile (Crocodylus porosus) is the world's largest living reptile, a huge creature that can grow to more than 6 meters (20 feet) in length and weigh more than 1,000 kilograms (2,200 pounds). Despite their size, these reptiles have left surprisingly little evidence of their existence
 
-## 31. Investigators discover an immune 'perfect storm' driving an aggressive form of dermatomyositis
+## 32. Investigators discover an immune 'perfect storm' driving an aggressive form of dermatomyositis
 - 점수 6 · 형식? · MedicalXpress · 2026-12-17
 - https://medicalxpress.com/news/2026-12-immune-storm-aggressive-dermatomyositis.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Anti-MDA5 autoantibodies are a hallmark of anti-MDA5 dermatomyositis, an aggressive and often debilitating immune condition. But for years researchers did not understand exactly how these autoantibodies trigger the condition until research led by Boston Children's Hospital revealed some unexpected w
 
-## 32. Can music heal our tissues? Researchers pioneer sound as a regenerative tool
+## 33. Can music heal our tissues? Researchers pioneer sound as a regenerative tool
 - 점수 6 · WEIGH · MedicalXpress · 2026-12-17
 - https://medicalxpress.com/news/2026-12-music-tissues-regenerative-tool.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: UConn's Cato T. Laurencin Institute for Regenerative Engineering recently sponsored the 15th annual Jazz on the Vineyard concert in Oak Bluffs on Martha's Vineyard, Massachusetts, through its Healing Power of Music series, bringing together community support for Connecticut youth with emerging scien
 
-## 33. Rebuilt skull gives ancient Swiss sea predator Helveticosaurus a leopard seal profile
+## 34. Rebuilt skull gives ancient Swiss sea predator Helveticosaurus a leopard seal profile
 - 점수 6 · CUT · Phys.org · 2026-12-18
 - https://phys.org/news/2026-12-rebuilt-skull-ancient-swiss-sea.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: More than 70 years ago, Bernhard Peyer, the University of Zurich's first professor of paleontology, described a fossil approximately 3 meters (10 feet) long discovered in 242-million-year-old lagoon deposits at the Monte San Giorgio World Heritage Site in Switzerland's southern canton of Ticino. The
 
-## 34. DNA swabs hint at rainforest vultures' truly varied diets, from tiny opossums to sperm whales
+## 35. DNA swabs hint at rainforest vultures' truly varied diets, from tiny opossums to sperm whales
 - 점수 6 · SCALE · Phys.org · 2026-12-17
 - https://phys.org/news/2026-12-dna-swabs-hint-rainforest-vultures.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Determining what scavenging birds in tropical forests eat can be a difficult task. This is primarily due to the dense forest vegetation, which makes observing the birds as they feed particularly challenging.
 
-## 35. The importance of fly larvae in winemaking
+## 36. One of the world's rarest sharks rediscovered on YouTube after a 100‑year mystery
+- 점수 6 · 형식? · Phys.org · 2026-12-18
+- https://phys.org/news/2026-12-world-rarest-sharks-rediscovered-youtube.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Many—perhaps most—people can name a few shark species. Great white. Tiger. Whale shark. So who's heard of the smoothtooth blacktip shark? Not many—and there's a good reason for that. For around 100 years, this species (Carcharhinus leiodon) was known to science from just a single specimen, collected
+
+## 37. The importance of fly larvae in winemaking
 - 점수 5 · CUT · Phys.org · 2026-12-10
 - https://phys.org/news/2026-12-importance-fly-larvae-winemaking.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: An interdisciplinary team of INRAE researchers has demonstrated for the first time that fly larvae found inside grapes drive the proliferation of wine yeasts. Published in the Proceedings of the Royal Society B: Biological Sciences, the findings shed new light on the origins of the grape microbiota,
 
-## 36. Detecting pre-collapse seismic signals for Nepal's deadly August flood
+## 38. Detecting pre-collapse seismic signals for Nepal's deadly August flood
 - 점수 5 · PRESS · Phys.org · 2026-12-11
 - https://phys.org/news/2026-12-pre-collapse-seismic-nepal-deadly.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: About 20 days before a catastrophic rock-ice collapse unleashed a deadly August 2026 flood in Nepal, there were seismic signals that suggested the slope was progressively becoming less stable.
 
-## 37. El Niño’s heavy, wet snow can trigger dangerous avalanches – a snow scientist explains why, with safety tips for skiers
+## 39. El Niño’s heavy, wet snow can trigger dangerous avalanches – a snow scientist explains why, with safety tips for skiers
 - 점수 5 · WEIGH · The Conversation / Phys.org · 2026-12-10
 - https://theconversation.com/el-ninos-heavy-wet-snow-can-trigger-dangerous-avalanches-a-snow-scientist-explains-why-with-safety-tips-for-skiers-272854
 - 주의: DOI 못 찾음
@@ -298,13 +316,7 @@
   - "If you get buried by an avalanche, your likelihood of survival goes down really fast after the first 15 minutes , so calls to search-and-rescue most of the time end up leading to a body recovery."
   - "It can be just as fun to ski and snowmobile on slopes at 20 degrees, and the risk is much lower."
 
-## 38. Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin
-- 점수 5 · CUT · Phys.org · 2026-12-14
-- https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: The pace of Earth's warming has increased in recent years, and there's no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the atmosphere to levels not seen in more than a million years.
-
-## 39. Studying spotted lanternflies’ pee could help researchers devise ways to control these invasive insects
+## 40. Studying spotted lanternflies’ pee could help researchers devise ways to control these invasive insects
 - 점수 5 · SCALE · The Conversation · 2026-12-15
 - https://theconversation.com/studying-spotted-lanternflies-pee-could-help-researchers-devise-ways-to-control-these-invasive-insects-299046
 - 주의: DOI 못 찾음
@@ -314,15 +326,3 @@
   - "Thanks to surface tension, each drop is springy, and the sharpshooter times its flick to the drop’s natural bounce, the way an Olympic diver times a leap to the bounce of the springboard."
   - "Spotted lanternflies have been wreaking havoc, especially in vineyards and apple orchards, since they were first sighted in the United States in 2014 ."
   - "A drop swells at the bug’s rear end, and then the animal flings it away about a hundred times faster than the blink of an eye."
-
-## 40. Economic crisis, rather than social media use, influenced adolescents’ eating habits in developing countries during the pandemic
-- 점수 5 · SCALE · The Conversation · 2026-12-17
-- https://theconversation.com/economic-crisis-rather-than-social-media-use-influenced-adolescents-eating-habits-in-developing-countries-during-the-pandemic-294107
-- 대상: 20 children
-- 주의: DOI 못 찾음
-- 요약: Restricting social media won’t improve teen eating habits in developing countries.
-  - "During the COVID-19 pandemic, adolescent eating disorders and unhealthy eating behaviors spiked across the globe ."
-  - "These concerns in Western countries have prompted governments in the European Union and Australia to consider or enact social media restrictions in 2025 and 2026."
-  - "In addition, multiple major lawsuits in the U.S. against social media companies such as YouTube , TikTok and Meta, the parent company of Facebook and Instagram , in 2026 argued that these platforms were harming adolescent mental health and promoting content related to eating disorders ."
-  - "This led to over US$17 billion in settlements, primarily from Meta , and, in some cases, promises to make design features less damaging."
-  - "Eating disorders affect more than 55 million people globally , with younger populations disproportionately affected."
