@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-12-14
 
-최근 8일 누적 742건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 801건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. Creatine may help build muscle and strength even without exercise
 - 점수 8 · WEIGH · ScienceDaily 전체 · 2026-12-13
@@ -57,7 +57,13 @@
   - "Possible biomarkers include responsiveness to the hormone FGF21, changes in metabolism, and shifts in appetite for protein or essential amino acids."
   - "Mathematical Study Debunks a Long-Held Idea About How the Microbiome Works This Essential Nutrient May Hold a Key to Ending Gut Inflammation A Giant Telescope on the Moon Could Reveal What Existed Before the First Stars 95 Clinical Trials Reveal Just 3 Diets That May Help Crohn’s Disease"
 
-## 6. A simple pill could dramatically improve recovery after a stroke
+## 6. Popular asthma drug increases risk of insomnia, nightmares among preschool kids
+- 점수 8 · DOSE · MedicalXpress · 2026-12-19
+- https://medicalxpress.com/news/2026-12-popular-asthma-drug-insomnia-nightmares.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Preschool children could suffer from insomnia, nightmares and sleepwalking if they take a widely prescribed asthma medication, a new study says. The drug montelukast (Singulair) increases the risk of sleep disorders in young children by 40%, researchers report in the journal Thorax.
+
+## 7. A simple pill could dramatically improve recovery after a stroke
 - 점수 7 · SCALE · ScienceDaily 전체 · 2026-12-11
 - https://www.sciencedaily.com/releases/2026/12/261209060232.htm
 - DOI: 10.1016/j.scib.2026.08.038
@@ -69,20 +75,20 @@
   - "It included 614 patients who had experienced a disabling ischemic stroke affecting the anterior circulation, which supplies blood to much of the brain."
   - "Within 24 hours of symptom onset, patients were randomly assigned to receive either 60 mg of oral edaravone (TTYP01) or a placebo twice daily for 28 days."
 
-## 7. Healthy diet, even with certain ultra-processed foods, linked to lower risk of heart disease
+## 8. Healthy diet, even with certain ultra-processed foods, linked to lower risk of heart disease
 - 점수 7 · SCALE · MedicalXpress · 2026-12-14
 - https://medicalxpress.com/news/2026-12-healthy-diet-ultra-foods-linked.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: People who eat a healthy plant-based diet have a lower risk of heart disease, type 2 diabetes and death, regardless of whether the diet contains higher amounts of ultra-processed foods (UPFs), such as whole grains, cold breakfast cereals and other "high-quality" UPFs, according to a new study publis
 
-## 8. New dinosaur discovery shows bird relatives evolved along different paths
+## 9. New dinosaur discovery shows bird relatives evolved along different paths
 - 점수 7 · 형식? · Phys.org · 2026-12-15
 - https://phys.org/news/2026-12-dinosaur-discovery-bird-evolved-paths.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Over millions of years, the dinosaurs that gave rise to birds grew smaller, and their arms lengthened, evolving into wings. But a newly identified predatory dinosaur shows that this evolution did not follow a straight path. This dinosaur, named Vividavenatrix pandonyx, a close relative of modern bir
 
-## 9. A scorpion the size of a coffee table roamed Earth before trees existed
+## 10. A scorpion the size of a coffee table roamed Earth before trees existed
 - 점수 7 · CUT · ScienceDaily 전체 · 2026-12-15
 - https://www.sciencedaily.com/releases/2026/12/261214203434.htm
 - DOI: 10.1111/pala.70064
@@ -93,7 +99,7 @@
   - "But Praearcturus lived at least 50 million years earlier, well before the evolution of trees, when life on land was only just getting started."
   - ""It may even represent a lineage that returned to the water after earlier ancestors had already begun living on land." When Praearcturus gigas was first scientifically described in 1871, it was not recognized as a scorpion."
 
-## 10. Scientists discover the brain’s secret weapon against cancer
+## 11. Scientists discover the brain’s secret weapon against cancer
 - 점수 7 · CUT · ScienceDaily 전체 · 2026-12-16
 - https://www.sciencedaily.com/releases/2026/12/261211205622.htm
 - DOI: 10.1016/j.neuron.2026.08.008
@@ -101,7 +107,7 @@
   - "Further analysis showed that stimulating inhibitory circuits also dampened cancer-promoting activity associated with YAP1 and mTOR, two molecular pathways involved in tumor growth and survival."
   - "Note: Content may be edited for style and length. 95 Clinical Trials Reveal Just 3 Diets That May Help Crohn’s Disease Scientists Turn Pancreatic Cancer’s Greatest Strength Against It A Strange New Magnet Reveals a Hidden Pattern Inside Its Electrons"
 
-## 11. This bizarre snail has been rocking the same hairdo for 99 million years
+## 12. This bizarre snail has been rocking the same hairdo for 99 million years
 - 점수 7 · CUT · ScienceDaily 전체 · 2026-12-15
 - https://www.sciencedaily.com/releases/2026/12/261210215153.htm
 - DOI: 10.37828/em.2026.103.10
@@ -111,25 +117,25 @@
   - "The researchers thought the hairs decorating its shell resembled the iconic hairstyle of Keith Flint, the lead singer of The Prodigy, who died in 2019."
   - "Their work is helping reconstruct the evolutionary history of land snail anatomy while revealing the remarkable diversity of organisms that inhabited Earth nearly 100 million years ago."
 
-## 12. FDA clears Foundayo for type 2 diabetes, adding a second GLP-1 pill option
+## 13. FDA clears Foundayo for type 2 diabetes, adding a second GLP-1 pill option
 - 점수 7 · DOSE · MedicalXpress · 2026-12-16
 - https://medicalxpress.com/news/2026-12-fda-foundayo-diabetes-adding-glp.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A once-daily pill approved for weight loss can now be used to lower blood sugar in adults with type 2 diabetes, the U.S. Food and Drug Administration (FDA) said Friday. The drug, Foundayo (orforglipron), was first approved in April for adults with obesity or adults who are overweight and have at lea
 
-## 13. Early allergen introduction reduced sensitization but not diagnosed food allergy at age 7, study finds
+## 14. Early allergen introduction reduced sensitization but not diagnosed food allergy at age 7, study finds
 - 점수 7 · CUT · MedicalXpress · 2026-12-16
 - https://medicalxpress.com/news/2026-12-early-allergen-introduction-sensitization-food.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Introducing small amounts of peanut, cow's milk, wheat and egg during infancy did not significantly reduce diagnosed food allergy at 7 years of age in a large Norwegian-Swedish study. However, children offered these foods early had fewer positive allergy tests, suggesting a lasting effect on allergi
 
-## 14. Single-cell, multi-omic method reveals how brain cells change with age
+## 15. Single-cell, multi-omic method reveals how brain cells change with age
 - 점수 7 · CUT · MedicalXpress · 2026-12-17
 - https://medicalxpress.com/news/2026-12-cell-multi-omic-method-reveals.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: As the brain ages, neurons become less effective at building new connections, communication between cells slows down and inflammation increases. Yet when scientists studied the messenger RNA (mRNA) inside aging neurons, they found surprisingly modest differences between young and old cells. A new st
 
-## 15. Vitamin B3 offers unexpected hope for children with a deadly genetic disease
+## 16. Vitamin B3 offers unexpected hope for children with a deadly genetic disease
 - 점수 7 · DOSE · ScienceDaily 전체 · 2026-12-17
 - https://www.sciencedaily.com/releases/2026/12/261215075914.htm
 - DOI: 10.1002/jimd.70217
@@ -141,13 +147,13 @@
   - "However, routine childhood infections, including influenza and COVID-19, can trigger a sudden and dramatic decline in health, particularly affecting the brain and heart."
   - "Four children who received high doses of vitamin B3 successfully survived episodes of fever and infection that might otherwise have resulted in severe complications or death."
 
-## 16. Part of the pituitary gland originated as a paired organ in the mouth, fish fossils suggest
+## 17. Part of the pituitary gland originated as a paired organ in the mouth, fish fossils suggest
 - 점수 7 · CUT · Phys.org · 2026-12-18
 - https://phys.org/news/2026-12-pituitary-gland-paired-mouth-fish.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Uncovering fundamental new insights into the anatomy and evolutionary history of a key organ in vertebrates, including humans, is a rare feat in 21st-century biology. A Czech-led international research team has just achieved that. In a study published in Nature, researchers demonstrate that the glan
 
-## 17. Economic crisis, rather than social media use, influenced adolescents’ eating habits in developing countries during the pandemic
+## 18. Economic crisis, rather than social media use, influenced adolescents’ eating habits in developing countries during the pandemic
 - 점수 7 · SCALE · The Conversation / MedicalXpress · 2026-12-17
 - https://theconversation.com/economic-crisis-rather-than-social-media-use-influenced-adolescents-eating-habits-in-developing-countries-during-the-pandemic-294107
 - 대상: 20 children
@@ -159,7 +165,14 @@
   - "This led to over US$17 billion in settlements, primarily from Meta , and, in some cases, promises to make design features less damaging."
   - "Eating disorders affect more than 55 million people globally , with younger populations disproportionately affected."
 
-## 18. A seemingly obvious way to reverse cognitive decline just failed a major test
+## 19. New drug design helps experimental Alzheimer's treatment reach the brain
+- 점수 7 · DOSE · MedicalXpress · 2026-12-19
+- https://medicalxpress.com/news/2026-12-drug-experimental-alzheimer-treatment-brain.html
+- 주의: 동물 실험
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: A newly designed Alzheimer's drug improves learning and memory to healthy levels in a mouse model of the disease. In Alzheimer's disease, a brain protein called tau stops working correctly, which destabilizes important parts of brain cells' internal architecture.
+
+## 20. A seemingly obvious way to reverse cognitive decline just failed a major test
 - 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-11
 - https://www.sciencedaily.com/releases/2026/12/261209060246.htm
 - DOI: 10.1001/jama.2026.13384, 10.1001/jama.2026.14839
@@ -171,13 +184,13 @@
   - "Funding for the CREST-2 parent trials comes from the NIH (U01NS080168, U01NS080165, and U01NS086872), the Centers for Medicare and Medicaid Services, and the Department of Health and Human Services."
   - "Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades"
 
-## 19. How scientists are helping hospitals catch infections before they spread
+## 21. How scientists are helping hospitals catch infections before they spread
 - 점수 6 · DOSE · MedicalXpress / The Conversation · 2026-12-11
 - https://medicalxpress.com/news/2026-12-scientists-hospitals-infections.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Two hospitalized patients develop infections caused by the same kind of bacterium. They were treated in different hospital units, perhaps days apart. Their infections may seem unrelated. But what if both patients were infected by the same contaminated medical device, water source or batch of medicat
 
-## 20. Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections
+## 22. Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections
 - 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-12
 - https://www.sciencedaily.com/releases/2026/12/261210215149.htm
 - DOI: 10.1136/bmj-2026-100011
@@ -189,65 +202,65 @@
   - "Patients receiving tirzepatide had a 36 percent lower risk of developing an infection severe enough to require hospitalization."
   - "Their risk of dying from an infection was lower by as much as 60 percent."
 
-## 21. Drug combination offers longer disease control for patients with hard-to-treat lymphoma
+## 23. Drug combination offers longer disease control for patients with hard-to-treat lymphoma
 - 점수 6 · DOSE · MedicalXpress · 2026-12-12
 - https://medicalxpress.com/news/2026-12-drug-combination-longer-disease-patients.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A combination of loncastuximab tesirine-lpyl and rituximab (Lonca-R) outperformed a standard chemoimmunotherapy regimen for patients with diffuse large B-cell lymphoma (DLBCL) who did not respond to their initial therapy or relapsed after it, according to results from the phase 3 LOTIS-5 trial to be
 
-## 22. New study: Allowing children to taste alcohol may make them more likely to drink later
+## 24. New study: Allowing children to taste alcohol may make them more likely to drink later
 - 점수 6 · DOSE · Phys.org · 2026-12-15
 - https://phys.org/news/2026-12-children-alcohol.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Some parents feel it is harmless—even potentially beneficial—to offer children a small sip or taste of alcohol in a safe context to satisfy their curiosity. But doing so is linked to a greater risk of unsupervised drinking later in adolescence, according to new research in the Journal of Studies on 
 
-## 23. Newly discovered trick for controlling light in fish could inspire smart materials
+## 25. Newly discovered trick for controlling light in fish could inspire smart materials
 - 점수 6 · CUT · Phys.org · 2026-12-15
 - https://phys.org/news/2026-12-newly-fish-smart-materials.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: From the shifting colors of a chameleon's camouflage to the blue stripes of zebrafish turning yellow under stress, color changes in nature have long been known to rely on the movement of light-absorbing or light-reflecting substances within cells. Now, a new study from the laboratory of Dr. Dvir Gur
 
-## 24. Keto diet quiets immune cells thought to fuel age-related inflammation
+## 26. Keto diet quiets immune cells thought to fuel age-related inflammation
 - 점수 6 · SCALE · MedicalXpress · 2026-12-15
 - https://medicalxpress.com/news/2026-12-keto-diet-quiets-immune-cells.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A ketogenic diet is known to extend life span in mice. A new study, led by researchers at the University of California, Davis, shows it may work by turning down gene activity in immune cells that drive inflammation. The study, published in the Journal of Neuroinflammation, found a similar pattern in
 
-## 25. Arch-contouring foot orthoses do not provide pain relief for midfoot osteoarthritis, study finds
+## 27. Arch-contouring foot orthoses do not provide pain relief for midfoot osteoarthritis, study finds
 - 점수 6 · SCALE · MedicalXpress · 2026-12-15
 - https://medicalxpress.com/news/2026-12-arch-contouring-foot-orthoses-pain.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A randomized controlled trial found that among adults with midfoot osteoarthritis, arch-contouring foot orthoses did not reduce walking pain any more than flat sham inserts after 12 weeks. These findings are important, as arch-contouring foot orthoses are a readily available and commonly used treatm
 
-## 26. Brief, severe stress during pregnancy linked to higher blood pressure in offspring at age 17
+## 28. Brief, severe stress during pregnancy linked to higher blood pressure in offspring at age 17
 - 점수 6 · CUT · MedicalXpress · 2026-12-15
 - https://medicalxpress.com/news/2026-12-severe-stress-pregnancy-linked-higher.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Can a stressful event that lasts only a few weeks during pregnancy still show up in a teenager's blood pressure? A study published in the International Journal of Epidemiology found that at age 17, teens whose mothers were pregnant during a brief period of wartime stress had higher blood pressure an
 
-## 27. Climate shocks could add billions to UK food bills
+## 29. Climate shocks could add billions to UK food bills
 - 점수 6 · SCALE · Phys.org · 2026-12-16
 - https://phys.org/news/2026-12-climate-billions-uk-food-bills.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A new report warns that disruption to domestic food production caused by climate change and nature loss could add more than £3 billion per year to the grocery bills of U.K. households in the next decade, with those on the lowest incomes the hardest hit.
 
-## 28. New feed database to guide climate-smart strategies in Asia, Africa
+## 30. New feed database to guide climate-smart strategies in Asia, Africa
 - 점수 6 · SCALE · Phys.org · 2026-12-16
 - https://phys.org/news/2026-12-database-climate-smart-strategies-asia.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Improving dairy animal nutrition in the Global South would increase food security and reduce planet-warming methane emissions, but almost all of the leading models that farmers and feed companies use to formulate livestock diets are based on data from the U.S. and Europe. Ashish Kumar, a recent post
 
-## 29. Food for thought: Hunger neurons remember where dinner was
+## 31. Food for thought: Hunger neurons remember where dinner was
 - 점수 6 · SCALE · MedicalXpress · 2026-12-16
 - https://medicalxpress.com/news/2026-12-food-thought-hunger-neurons-dinner.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Cornell researchers have discovered that a basic hunger circuit tracks where food is, linking the body's need for energy with the brain's memory "compass" of where to find it. In a study on mice, they found that a group of neurons reflected how close the mice were to their next meal, becoming less a
 
-## 30. ‘Blue wave’ would have been even bigger without gerrymandered maps in Louisiana, Florida and Texas
+## 32. ‘Blue wave’ would have been even bigger without gerrymandered maps in Louisiana, Florida and Texas
 - 점수 6 · WEIGH · The Conversation · 2026-12-16
 - https://theconversation.com/blue-wave-would-have-been-even-bigger-without-gerrymandered-maps-in-louisiana-florida-and-texas-299235
 - 주의: DOI 못 찾음
@@ -258,23 +271,11 @@
   - "This unintended consequence is often referred to as a “dummymander .” So, with such massive Democratic majorities poised to enter the 120th Congress, did Republican attempts to gerrymander actually end up costing them some seats in the U.S."
   - "Republican state legislatures in Ohio and North Carolina redrew their congressional maps in 2025 , crafting a set of districts they believed would maximize the number of seats they could win in the House."
 
-## 31. Taiwan discovery may be world's oldest known saltwater crocodile fossil
+## 33. Taiwan discovery may be world's oldest known saltwater crocodile fossil
 - 점수 6 · CUT · Phys.org · 2026-12-17
 - https://phys.org/news/2026-12-taiwan-discovery-world-oldest-saltwater.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The saltwater crocodile (Crocodylus porosus) is the world's largest living reptile, a huge creature that can grow to more than 6 meters (20 feet) in length and weigh more than 1,000 kilograms (2,200 pounds). Despite their size, these reptiles have left surprisingly little evidence of their existence
-
-## 32. Investigators discover an immune 'perfect storm' driving an aggressive form of dermatomyositis
-- 점수 6 · 형식? · MedicalXpress · 2026-12-17
-- https://medicalxpress.com/news/2026-12-immune-storm-aggressive-dermatomyositis.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Anti-MDA5 autoantibodies are a hallmark of anti-MDA5 dermatomyositis, an aggressive and often debilitating immune condition. But for years researchers did not understand exactly how these autoantibodies trigger the condition until research led by Boston Children's Hospital revealed some unexpected w
-
-## 33. Can music heal our tissues? Researchers pioneer sound as a regenerative tool
-- 점수 6 · WEIGH · MedicalXpress · 2026-12-17
-- https://medicalxpress.com/news/2026-12-music-tissues-regenerative-tool.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: UConn's Cato T. Laurencin Institute for Regenerative Engineering recently sponsored the 15th annual Jazz on the Vineyard concert in Oak Bluffs on Martha's Vineyard, Massachusetts, through its Healing Power of Music series, bringing together community support for Connecticut youth with emerging scien
 
 ## 34. Rebuilt skull gives ancient Swiss sea predator Helveticosaurus a leopard seal profile
 - 점수 6 · CUT · Phys.org · 2026-12-18
