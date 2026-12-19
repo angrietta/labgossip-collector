@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-12-14
 
-최근 8일 누적 801건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 735건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. Creatine may help build muscle and strength even without exercise
 - 점수 8 · WEIGH · ScienceDaily 전체 · 2026-12-13
@@ -63,17 +63,16 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Preschool children could suffer from insomnia, nightmares and sleepwalking if they take a widely prescribed asthma medication, a new study says. The drug montelukast (Singulair) increases the risk of sleep disorders in young children by 40%, researchers report in the journal Thorax.
 
-## 7. A simple pill could dramatically improve recovery after a stroke
-- 점수 7 · SCALE · ScienceDaily 전체 · 2026-12-11
-- https://www.sciencedaily.com/releases/2026/12/261209060232.htm
-- DOI: 10.1016/j.scib.2026.08.038
-- 대상: 614 patients
-- 요약: A major clinical trial found that the oral drug edaravone significantly improved stroke recovery by helping protect the brain from oxidative damage. Nearly two-thirds of treated patients experienced little or no disability after 90 days, compared with fewer than half of those receiving a placebo.
-  - "A major phase 3 clinical trial found that early and extended treatment with edaravone significantly increased the likelihood of recovering with little or no disability."
-  - "However, earlier clinical trials typically involved administering edaravone intravenously within 48 hours of stroke onset and continuing treatment for no more than 14 days."
-  - "The ERASE-STROKE trial was a randomized, double-blind, placebo-controlled phase 3 clinical study conducted at 40 medical sites across China."
-  - "It included 614 patients who had experienced a disabling ischemic stroke affecting the anterior circulation, which supplies blood to much of the brain."
-  - "Within 24 hours of symptom onset, patients were randomly assigned to receive either 60 mg of oral edaravone (TTYP01) or a placebo twice daily for 28 days."
+## 7. Honeybee semen contains a secret weapon against a deadly parasite
+- 점수 8 · CUT · ScienceDaily 전체 · 2026-12-19
+- https://www.sciencedaily.com/releases/2026/12/261217005639.htm
+- DOI: 10.1073/pnas.2637573123
+- 주의: 동물 실험
+- 요약: Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasit
+  - "In one field study in Spain, untreated infected colonies produced roughly half as much honey as colonies that received treatment."
+  - "Their analysis revealed 165 compounds, among which they identified three acids already known for their antifungal properties: benzoic acid, citric acid, and oxalic acid."
+  - "In laboratory experiments, bees receiving supplemental acids experienced approximately 73% less infection than those given sugar water alone."
+  - "Two New Millipede Species Help Solve a Longstanding Evolutionary Mystery This 100-Million-Year-Old Crocodile Relative Was Nothing Like Today’s Crocs NASA’s PUNCH Mission Reveals the First 3D Images of the Sun’s Invisible Wind Mysterious Black Hole Signal Is Real – but It’s Not What Scientists Expected"
 
 ## 8. Healthy diet, even with certain ultra-processed foods, linked to lower risk of heart disease
 - 점수 7 · SCALE · MedicalXpress · 2026-12-14
@@ -172,25 +171,7 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A newly designed Alzheimer's drug improves learning and memory to healthy levels in a mouse model of the disease. In Alzheimer's disease, a brain protein called tau stops working correctly, which destabilizes important parts of brain cells' internal architecture.
 
-## 20. A seemingly obvious way to reverse cognitive decline just failed a major test
-- 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-11
-- https://www.sciencedaily.com/releases/2026/12/261209060246.htm
-- DOI: 10.1001/jama.2026.13384, 10.1001/jama.2026.14839
-- 대상: 291 patients
-- 요약: Restoring blood flow to the brain by reopening severely blocked carotid arteries does not improve cognition beyond what medication alone achieves, according to a surprising clinical trial. The findings overturn a longstanding hypothesis and suggest that preventing arterial blockages may be especiall
-  - "The larger multicenter trial, CREST-2, which Marshall helped design, found that combining medication with stenting reduced the risk of stroke by approximately half compared with medication alone."
-  - ""We've thought for a long time that improving cognition by restoring blood flow with stenting or surgery could improve cognition, but until our study, the hypothesis had never been tested in a randomized clinical trial." The CREST-H trial recruited 291 patients with asymptomatic carotid stenosis of 70% or greater."
-  - "Funding: The study receives support from the National Institutes of Health (R01NS097876)."
-  - "Funding for the CREST-2 parent trials comes from the NIH (U01NS080168, U01NS080165, and U01NS086872), the Centers for Medicare and Medicaid Services, and the Department of Health and Human Services."
-  - "Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades"
-
-## 21. How scientists are helping hospitals catch infections before they spread
-- 점수 6 · DOSE · MedicalXpress / The Conversation · 2026-12-11
-- https://medicalxpress.com/news/2026-12-scientists-hospitals-infections.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Two hospitalized patients develop infections caused by the same kind of bacterium. They were treated in different hospital units, perhaps days apart. Their infections may seem unrelated. But what if both patients were infected by the same contaminated medical device, water source or batch of medicat
-
-## 22. Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections
+## 20. Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections
 - 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-12
 - https://www.sciencedaily.com/releases/2026/12/261210215149.htm
 - DOI: 10.1136/bmj-2026-100011
@@ -202,65 +183,77 @@
   - "Patients receiving tirzepatide had a 36 percent lower risk of developing an infection severe enough to require hospitalization."
   - "Their risk of dying from an infection was lower by as much as 60 percent."
 
-## 23. Drug combination offers longer disease control for patients with hard-to-treat lymphoma
+## 21. Drug combination offers longer disease control for patients with hard-to-treat lymphoma
 - 점수 6 · DOSE · MedicalXpress · 2026-12-12
 - https://medicalxpress.com/news/2026-12-drug-combination-longer-disease-patients.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A combination of loncastuximab tesirine-lpyl and rituximab (Lonca-R) outperformed a standard chemoimmunotherapy regimen for patients with diffuse large B-cell lymphoma (DLBCL) who did not respond to their initial therapy or relapsed after it, according to results from the phase 3 LOTIS-5 trial to be
 
-## 24. New study: Allowing children to taste alcohol may make them more likely to drink later
+## 22. A planet up to twice Earth’s mass may be hiding beyond Neptune
+- 점수 6 · WEIGH · ScienceDaily 전체 · 2026-12-14
+- https://www.sciencedaily.com/releases/2026/12/261214013817.htm
+- DOI: 10.1093/mnras/stag2033
+- 주의: 모델·시뮬레이션
+- 요약: A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune. The proposed planet is distinct from the larger and 
+  - "His team has nicknamed the hypothetical world 'Planet X2' (PX2)."
+  - "According to their calculations, the planet could have between 1.5 and 2 times Earth's mass and travel around the Sun at distances hundreds of times greater than Earth's."
+  - "Although no one has yet detected PX2, the study provides a fresh approach to exploring the Solar System's remote outer regions."
+  - "Most are found within the Kuiper Belt, a broad, disk-shaped region extending from about 38 to 50 times Earth's distance from the Sun."
+  - "During the past 20 years, however, astronomers have identified an increasing number of objects that travel much farther from the Sun along highly stretched or steeply tilted orbits."
+
+## 23. New study: Allowing children to taste alcohol may make them more likely to drink later
 - 점수 6 · DOSE · Phys.org · 2026-12-15
 - https://phys.org/news/2026-12-children-alcohol.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Some parents feel it is harmless—even potentially beneficial—to offer children a small sip or taste of alcohol in a safe context to satisfy their curiosity. But doing so is linked to a greater risk of unsupervised drinking later in adolescence, according to new research in the Journal of Studies on 
 
-## 25. Newly discovered trick for controlling light in fish could inspire smart materials
+## 24. Newly discovered trick for controlling light in fish could inspire smart materials
 - 점수 6 · CUT · Phys.org · 2026-12-15
 - https://phys.org/news/2026-12-newly-fish-smart-materials.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: From the shifting colors of a chameleon's camouflage to the blue stripes of zebrafish turning yellow under stress, color changes in nature have long been known to rely on the movement of light-absorbing or light-reflecting substances within cells. Now, a new study from the laboratory of Dr. Dvir Gur
 
-## 26. Keto diet quiets immune cells thought to fuel age-related inflammation
+## 25. Keto diet quiets immune cells thought to fuel age-related inflammation
 - 점수 6 · SCALE · MedicalXpress · 2026-12-15
 - https://medicalxpress.com/news/2026-12-keto-diet-quiets-immune-cells.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A ketogenic diet is known to extend life span in mice. A new study, led by researchers at the University of California, Davis, shows it may work by turning down gene activity in immune cells that drive inflammation. The study, published in the Journal of Neuroinflammation, found a similar pattern in
 
-## 27. Arch-contouring foot orthoses do not provide pain relief for midfoot osteoarthritis, study finds
+## 26. Arch-contouring foot orthoses do not provide pain relief for midfoot osteoarthritis, study finds
 - 점수 6 · SCALE · MedicalXpress · 2026-12-15
 - https://medicalxpress.com/news/2026-12-arch-contouring-foot-orthoses-pain.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A randomized controlled trial found that among adults with midfoot osteoarthritis, arch-contouring foot orthoses did not reduce walking pain any more than flat sham inserts after 12 weeks. These findings are important, as arch-contouring foot orthoses are a readily available and commonly used treatm
 
-## 28. Brief, severe stress during pregnancy linked to higher blood pressure in offspring at age 17
+## 27. Brief, severe stress during pregnancy linked to higher blood pressure in offspring at age 17
 - 점수 6 · CUT · MedicalXpress · 2026-12-15
 - https://medicalxpress.com/news/2026-12-severe-stress-pregnancy-linked-higher.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Can a stressful event that lasts only a few weeks during pregnancy still show up in a teenager's blood pressure? A study published in the International Journal of Epidemiology found that at age 17, teens whose mothers were pregnant during a brief period of wartime stress had higher blood pressure an
 
-## 29. Climate shocks could add billions to UK food bills
+## 28. Climate shocks could add billions to UK food bills
 - 점수 6 · SCALE · Phys.org · 2026-12-16
 - https://phys.org/news/2026-12-climate-billions-uk-food-bills.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A new report warns that disruption to domestic food production caused by climate change and nature loss could add more than £3 billion per year to the grocery bills of U.K. households in the next decade, with those on the lowest incomes the hardest hit.
 
-## 30. New feed database to guide climate-smart strategies in Asia, Africa
+## 29. New feed database to guide climate-smart strategies in Asia, Africa
 - 점수 6 · SCALE · Phys.org · 2026-12-16
 - https://phys.org/news/2026-12-database-climate-smart-strategies-asia.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Improving dairy animal nutrition in the Global South would increase food security and reduce planet-warming methane emissions, but almost all of the leading models that farmers and feed companies use to formulate livestock diets are based on data from the U.S. and Europe. Ashish Kumar, a recent post
 
-## 31. Food for thought: Hunger neurons remember where dinner was
+## 30. Food for thought: Hunger neurons remember where dinner was
 - 점수 6 · SCALE · MedicalXpress · 2026-12-16
 - https://medicalxpress.com/news/2026-12-food-thought-hunger-neurons-dinner.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Cornell researchers have discovered that a basic hunger circuit tracks where food is, linking the body's need for energy with the brain's memory "compass" of where to find it. In a study on mice, they found that a group of neurons reflected how close the mice were to their next meal, becoming less a
 
-## 32. ‘Blue wave’ would have been even bigger without gerrymandered maps in Louisiana, Florida and Texas
+## 31. ‘Blue wave’ would have been even bigger without gerrymandered maps in Louisiana, Florida and Texas
 - 점수 6 · WEIGH · The Conversation · 2026-12-16
 - https://theconversation.com/blue-wave-would-have-been-even-bigger-without-gerrymandered-maps-in-louisiana-florida-and-texas-299235
 - 주의: DOI 못 찾음
@@ -271,11 +264,17 @@
   - "This unintended consequence is often referred to as a “dummymander .” So, with such massive Democratic majorities poised to enter the 120th Congress, did Republican attempts to gerrymander actually end up costing them some seats in the U.S."
   - "Republican state legislatures in Ohio and North Carolina redrew their congressional maps in 2025 , crafting a set of districts they believed would maximize the number of seats they could win in the House."
 
-## 33. Taiwan discovery may be world's oldest known saltwater crocodile fossil
+## 32. Taiwan discovery may be world's oldest known saltwater crocodile fossil
 - 점수 6 · CUT · Phys.org · 2026-12-17
 - https://phys.org/news/2026-12-taiwan-discovery-world-oldest-saltwater.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The saltwater crocodile (Crocodylus porosus) is the world's largest living reptile, a huge creature that can grow to more than 6 meters (20 feet) in length and weigh more than 1,000 kilograms (2,200 pounds). Despite their size, these reptiles have left surprisingly little evidence of their existence
+
+## 33. Investigators discover an immune 'perfect storm' driving an aggressive form of dermatomyositis
+- 점수 6 · 형식? · MedicalXpress · 2026-12-17
+- https://medicalxpress.com/news/2026-12-immune-storm-aggressive-dermatomyositis.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Anti-MDA5 autoantibodies are a hallmark of anti-MDA5 dermatomyositis, an aggressive and often debilitating immune condition. But for years researchers did not understand exactly how these autoantibodies trigger the condition until research led by Boston Children's Hospital revealed some unexpected w
 
 ## 34. Rebuilt skull gives ancient Swiss sea predator Helveticosaurus a leopard seal profile
 - 점수 6 · CUT · Phys.org · 2026-12-18
@@ -302,11 +301,11 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: An international research team led by Leipzig University has modeled for the first time how invasive breast tumors develop over many years and how this development relates to patients' prognosis. Drawing on histological data from over 2,000 breast cancer patients, the researchers used physical model
 
-## 38. Detecting pre-collapse seismic signals for Nepal's deadly August flood
-- 점수 5 · PRESS · Phys.org · 2026-12-11
-- https://phys.org/news/2026-12-pre-collapse-seismic-nepal-deadly.html
+## 38. Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin
+- 점수 5 · CUT · Phys.org · 2026-12-14
+- https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: About 20 days before a catastrophic rock-ice collapse unleashed a deadly August 2026 flood in Nepal, there were seismic signals that suggested the slope was progressively becoming less stable.
+- 요약: The pace of Earth's warming has increased in recent years, and there's no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the atmosphere to levels not seen in more than a million years.
 
 ## 39. Studying spotted lanternflies’ pee could help researchers devise ways to control these invasive insects
 - 점수 5 · SCALE · The Conversation · 2026-12-15
@@ -319,13 +318,13 @@
   - "Spotted lanternflies have been wreaking havoc, especially in vineyards and apple orchards, since they were first sighted in the United States in 2014 ."
   - "A drop swells at the bug’s rear end, and then the animal flings it away about a hundred times faster than the blink of an eye."
 
-## 40. Impasse over UN chief candidate centers on questions over UAE’s role in Sudan that won’t go away
-- 점수 5 · CUT · The Conversation · 2026-12-18
-- https://theconversation.com/impasse-over-un-chief-candidate-centers-on-questions-over-uaes-role-in-sudan-that-wont-go-away-298569
+## 40. AI is helping solve famous ‘Millennium’ math problems – but what are these problems and why do they matter?
+- 점수 5 · 형식? · The Conversation / Phys.org · 2026-12-16
+- https://theconversation.com/ai-is-helping-solve-famous-millennium-math-problems-but-what-are-these-problems-and-why-do-they-matter-293923
 - 주의: DOI 못 찾음
-- 요약: Leading candidate to replace António Guterres as UN secretary-general has repeatedly denied that UAE was fueling one of the belligerents in Sudan’s civil war.
-  - "The scramble to replace outgoing secretary-general António Guterres , whose second and final term ends on Dec. 31, 2026, had thrown up a leading candidate that, if confirmed, would become the 81-year-old organization’s inaugural female chief – and the first of Palestinian descent ."
-  - "The UAE stands accused of actively supporting one of the belligerents in a brutal conflict in the north African nation that has, since April 2023, resulted in the deaths of tens of thousands of civilians and displaced more than 10 million others."
-  - "Once allied, the two factions differed over the timeline of the RSF’s incorporation into the army following their joint coup d'etat of 2021."
-  - "That eventually led to the eruption of open conflict on April 14, 2023."
-  - "Following the RSF’s October 2025 siege of El Fasher, in Sudan’s Darfur region, U.N. investigators determined that “ hallmarks of genocide ” had been conducted against ethnic Zaghawa and Fur communities."
+- 요약: A researcher at the AI company Anthropic made a splash in the field of mathematics on Nov. 20, 2026, when he announced he'd used an AI model to solve a famous math problem called the Riemann hypothesis. Similarly, a month earlier, researchers at OpenAI claimed they had used AI to solve the famous Na
+  - "A researcher at the AI company Anthropic made a splash in the field of mathematics on Nov. 20, 2026, when he announced he’d used an AI model to solve a famous math problem called the Riemann hypothesis."
+  - "Each problem comes with a US$1 million prize for anyone who solves it, as well as recognition from the mathematics community."
+  - "On May 24, 2000, the Clay Mathematics Institute presented seven problems in mathematics of particular interest, in honor of the new millennium."
+  - "Formulated by Henri Poincaré in 1904, it concerns a way to characterize the surface of the four-dimensional equivalent of a ball, in terms of algebra and topology."
+  - "A proof by Grigori Perelman was published in 2003."

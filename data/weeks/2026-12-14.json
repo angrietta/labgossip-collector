@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "status": [
   {
    "feed": "ScienceDaily 전체",
@@ -265,6 +265,8 @@
    "date": "2026-12-19",
    "source": "MedicalXpress",
    "first_seen": "2026-12-19",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-popular-asthma-drug-insomnia-nightmares.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -277,48 +279,43 @@
    "why": [
     "형식 DOSE",
     "생활소재: sleep, kids, children"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-popular-asthma-drug-insomnia-nightmares.html"
+   ]
   },
   {
-   "title": "A simple pill could dramatically improve recovery after a stroke",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261209060232.htm",
-   "summary": "A major clinical trial found that the oral drug edaravone significantly improved stroke recovery by helping protect the brain from oxidative damage. Nearly two-thirds of treated patients experienced little or no disability after 90 days, compared with fewer than half of those receiving a placebo.",
-   "date": "2026-12-11",
+   "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261217005639.htm",
+   "summary": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out.",
+   "date": "2026-12-19",
    "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-12",
-   "text": "A drug taken by mouth could offer a promising new way to improve recovery after a stroke, particularly for patients who cannot access treatments that restore blood flow to the brain. A major phase 3 clinical trial found that early and extended treatment with edaravone significantly increased the likelihood of recovering with little or no disability. Acute ischemic stroke (AIS), which occurs when a blockage interrupts blood flow to part of the brain, is the second leading cause of death and disability worldwide. Despite major advances in reperfusion therapies, which aim to restore blood flow to affected brain tissue, many patients still lack access to these treatments, particularly in low- and middle-income countries. Even when blood flow is successfully restored, patients do not always recover well. The damage caused by a stroke does not necessarily end when the initial disruption in blood flow is resolved. One important contributor to brain injury is oxidative stress, a process in which harmful molecules called free radicals overwhelm the body's natural defenses and damage cells. This process can continue for weeks or even months following an ischemic stroke. Edaravone is a drug that neutralizes free radicals and can readily cross the blood-brain barrier, a protective barrier that regulates which substances enter brain tissue. Its ability to dissolve in fats helps it penetrate this barrier. The drug is already approved for treating ischemic stroke in China and Japan. However, earlier clinical trials typically involved administering edaravone intravenously within 48 hours of stroke onset and continuing treatment for no more than 14 days. Researchers wanted to determine whether starting treatment sooner and extending its duration could lead to better recovery. The ERASE-STROKE trial was a randomized, double-blind, placebo-controlled phase 3 clinical study conducted at 40 medical sites across China. It included 614 patients who had experienced a disabling ischemic stroke affecting the anterior circulation, which supplies blood to much of the brain. Their strokes were not caused by blood clots originating in the heart, and none of the participants received reperfusion therapy. Within 24 hours of symptom onset, patients were randomly assigned to receive either 60 mg of oral edaravone (TTYP01) or a placebo twice daily for 28 days. The researchers assessed recovery using the modified Rankin Scale, a widely used clinical tool for measuring disability and independence following a stroke. A score of zero or one indicates that a patient has either no symptoms or symptoms that do not significantly interfere with everyday activities. The treatment benefits were also consistent across all patient subgroups defined before the trial. The findings suggest that starting oral edaravone early and continuing treatment for an extended period can substantially improve functional recovery without a significant increase in serious safety risks among ischemic stroke patients who do not receive reperfusion therapy. The results also strengthen the evidence that edaravone has neuroprotective properties, highlighting the potential benefits of targeting oxidative stress in the weeks following a stroke. An effective oral treatment could be particularly valuable for the large number of stroke patients worldwide who cannot access advanced therapies to restore blood flow to the brain. Further research will be needed to determine whether these benefits extend to broader patient populations and whether edaravone can also improve recovery when used alongside reperfusion therapies. The trial is registered at ClinicalTrials.gov (NCT06648304) and the Chinese Drug Clinical Trial Registry (CTR20230707). Materials provided by Science China Press . Note: Content may be edited for style and length. Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades",
-   "facts": [
-    "A major phase 3 clinical trial found that early and extended treatment with edaravone significantly increased the likelihood of recovering with little or no disability.",
-    "However, earlier clinical trials typically involved administering edaravone intravenously within 48 hours of stroke onset and continuing treatment for no more than 14 days.",
-    "The ERASE-STROKE trial was a randomized, double-blind, placebo-controlled phase 3 clinical study conducted at 40 medical sites across China.",
-    "It included 614 patients who had experienced a disabling ischemic stroke affecting the anterior circulation, which supplies blood to much of the brain.",
-    "Within 24 hours of symptom onset, patients were randomly assigned to receive either 60 mg of oral edaravone (TTYP01) or a placebo twice daily for 28 days.",
-    "The trial is registered at ClinicalTrials.gov (NCT06648304) and the Chinese Drug Clinical Trial Registry (CTR20230707).",
-    "Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades"
-   ],
-   "doi": [
-    "10.1016/j.scib.2026.08.038"
-   ],
-   "sample": [
-    "614 patients"
-   ],
-   "journal_ref": "Journal Reference : Yang Xiang, Wang-Sheng Jin, Xin-Chen Zhu, Yan Song, Xiao Chen, Qing-Hua Wang, Hao-Lun Sun, Yang Zhao, Xiao-Rong Yu, Tao Feng, Ai-Hong Guo, Hong-Guo Dai, Han-Ning Huang, Jing-Xian Fang, Ming-Hua Wang, Yu-Mei Peng, Xiao-Mei Liu, Xian-Le Bu, Yu-Hui Liu, Meng Zhang, Craig S. Anderson, Raul G. Nogueira, Wen-Long He, Xin-Fu Zhou, Yan-Jiang Wang, Yan-Jiang Wang, Xing-Yu Chen, Lian-Don",
-   "catch_extra": [],
+   "first_seen": "2026-12-20",
    "sources": [
     "ScienceDaily 전체"
    ],
    "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261209060232.htm"
+    "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
    ],
-   "format": "SCALE",
-   "catch": [],
-   "score": 7,
+   "format": "CUT",
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 8,
    "why": [
-    "형식 SCALE",
-    "생활소재: brain"
-   ]
+    "형식 CUT",
+    "훅: surpris, secret"
+   ],
+   "text": "Honeybees possess an unusual natural defense against a potentially deadly fungal parasite. Researchers at the University of California, Riverside (UC Riverside), have discovered that acids in male honeybees' seminal fluid help combat the infection. Providing bees with additional amounts of these protective compounds, some of which occur naturally in lemons and rhubarb, can significantly strengthen their defenses. The findings, published in the Proceedings of the National Academy of Sciences , could give beekeepers a new way to protect their colonies against Nosema, a parasite that can ultimately kill infected bees. \"It lives in the midgut of the bee and eats the bee's gut tissue,\" said Boris Baer, UCR entomology professor and paper lead author. \"When bees can't digest their food anymore or absorb nutrients, they can starve from the inside out.\" Nosema ceranae infects honeybees worldwide. Although infected bees may appear healthy, the parasite can significantly shorten their lifespan. The economic consequences can also be substantial. In one field study in Spain, untreated infected colonies produced roughly half as much honey as colonies that received treatment. Researchers at UCR's Center for Integrative Bee Research (CIBER) identified three acids and a protein in honeybee seminal fluid that help protect against Nosema. Their presence in reproductive fluid may reflect an important evolutionary adaptation. Honeybees commonly become infected by ingesting parasite spores in contaminated food or water. However, previous research by CIBER revealed another route of transmission: male honeybees can infect queens during mating. \"Males evolved this defensive system in their ejaculate because the absolute worst thing for the hive is to give the queen this disease,\" Baer said. Having previously established that seminal fluid could combat Nosema, the researchers wanted to pinpoint the substances responsible for its protective effects. Their analysis revealed 165 compounds, among which they identified three acids already known for their antifungal properties: benzoic acid, citric acid, and oxalic acid. One limitation of the bees' natural chemical defense is that it appears to take approximately two weeks after infection to begin suppressing the parasite. Rather than relying entirely on this delayed immune response, Baer explained that some of the same protective acids occur naturally in lemons and rhubarb and can be delivered directly to bees through their sugar water. In laboratory experiments, bees receiving supplemental acids experienced approximately 73% less infection than those given sugar water alone. The researchers evaluated each acid individually, using concentrations comparable to those detected in male honeybee seminal fluid. Even among supplemented worker bees that remained infected, the number of parasite spores in their digestive systems was lower. Bees receiving citric acid also experienced fewer deaths. To better understand how the compounds suppress Nosema, the scientists examined how each acid affected the acidity of the sugar water. Oxalic acid produced the greatest increase in acidity, yet bees that consumed it carried more parasite spores than those given citric or benzoic acid. This unexpected result indicates that the compounds may disrupt the parasite through mechanisms other than simply creating a more acidic environment. The researchers also detected all three acids in the fluid that serves as blood in both healthy and infected worker bees. Benzoic acid levels increased most noticeably as the infection progressed, suggesting that the same chemical defenses that may protect queens during mating could also help worker bees control infections in their digestive systems. In another experiment, the team monitored infected bees without providing supplemental acids. Parasite spore counts increased during the first two weeks before beginning to decline. This pattern suggests that honeybees possess an innate ability to bring the infection under some degree of control. Although the acids proved beneficial to infected worker bees under laboratory conditions, the researchers now hope to evaluate their effectiveness in active hives. Future studies could establish whether supplementation improves overall colony health and prevents losses in honey production. Baer stressed, however, that providing additional acids should only be necessary during significant Nosema outbreaks. Under normal circumstances, honeybees should be allowed to rely on their own natural defenses. \"Bees are efficient in taking on parasites, and we need to let them do it. I don't want people to throw more and more stuff into beehives,\" Baer said. \"However, these acids are not toxic to humans. In the event of an infection, this would help them out.\" Materials provided by University of California - Riverside . Original written by Jules Bernstein. Note: Content may be edited for style and length. Two New Millipede Species Help Solve a Longstanding Evolutionary Mystery This 100-Million-Year-Old Crocodile Relative Was Nothing Like Today’s Crocs NASA’s PUNCH Mission Reveals the First 3D Images of the Sun’s Invisible Wind Mysterious Black Hole Signal Is Real – but It’s Not What Scientists Expected",
+   "doi": [
+    "10.1073/pnas.2637573123"
+   ],
+   "journal_ref": "Journal Reference : Jessica Webb, Jinhui Zhou, Genesis Chong-Echavez, Imelda Larreta, Henna Sircar, Yash Singh, Barbara Baer-Imhoof, Boris Baer. Innate immune components as key determinants of parasite resistance in honey bees ( Apis mellifera ) . Proceedings of the National Academy of Sciences , 2026; 123 (51) DOI: 10.1073/pnas.2637573123",
+   "facts": [
+    "In one field study in Spain, untreated infected colonies produced roughly half as much honey as colonies that received treatment.",
+    "Their analysis revealed 165 compounds, among which they identified three acids already known for their antifungal properties: benzoic acid, citric acid, and oxalic acid.",
+    "In laboratory experiments, bees receiving supplemental acids experienced approximately 73% less infection than those given sugar water alone.",
+    "Two New Millipede Species Help Solve a Longstanding Evolutionary Mystery This 100-Million-Year-Old Crocodile Relative Was Nothing Like Today’s Crocs NASA’s PUNCH Mission Reveals the First 3D Images of the Sun’s Invisible Wind Mysterious Black Hole Signal Is Real – but It’s Not What Scientists Expected"
+   ],
+   "sample": []
   },
   {
    "title": "Healthy diet, even with certain ultra-processed foods, linked to lower risk of heart disease",
@@ -674,6 +671,8 @@
    "date": "2026-12-19",
    "source": "MedicalXpress",
    "first_seen": "2026-12-19",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-drug-experimental-alzheimer-treatment-brain.",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -688,74 +687,6 @@
    "why": [
     "형식 DOSE",
     "생활소재: memory, alzheimer, brain"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-drug-experimental-alzheimer-treatment-brain."
-  },
-  {
-   "title": "A seemingly obvious way to reverse cognitive decline just failed a major test",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261209060246.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261209060246.htm",
-   "summary": "Restoring blood flow to the brain by reopening severely blocked carotid arteries does not improve cognition beyond what medication alone achieves, according to a surprising clinical trial. The findings overturn a longstanding hypothesis and suggest that preventing arterial blockages may be especially important for protecting brain health.",
-   "date": "2026-12-11",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-12",
-   "text": "Severely narrowed arteries that supply blood to the brain have long been linked to declining cognitive function. For years, researchers suspected that restoring blood flow could help reverse some of these problems. However, a clinical trial led by Columbia University researchers has challenged that assumption, finding that reopening blocked arteries through stenting or surgery provides no additional cognitive benefits compared with medication alone. \"We had hoped that improving blood flow in the brain in this way would improve cognition -- and there were tantalizing clues from animal studies and case series that it would,\" says study leader Randolph Marshall, MD, the Elisabeth K. Harris Professor of Neurology at Columbia University Vagelos College of Physicians and Surgeons. \"But when we put it to the test in a randomized clinical trial, comparing cognition after opening the blockage or treatment with medication alone, we did not see a difference.\" The study, known as CREST-H, was conducted as part of a larger clinical trial investigating the most effective ways to prevent strokes in people with severe carotid artery disease. The carotid arteries are major blood vessels located on either side of the neck that carry oxygen-rich blood to the brain. When fatty deposits accumulate inside these arteries, they can restrict blood flow and increase the risk of stroke. The larger multicenter trial, CREST-2, which Marshall helped design, found that combining medication with stenting reduced the risk of stroke by approximately half compared with medication alone. However, combining medication with surgery to remove the blockage did not produce a statistically significant reduction in stroke risk. Stenting involves placing a small mesh tube inside a narrowed artery to help keep it open and maintain blood flow. \"Those results do appear to have changed practice already, and more of these patients are getting stents,\" says Marshall. The consequences of severe carotid artery disease may extend beyond stroke. Significant narrowing of these blood vessels has been associated with cognitive impairment even in people who have never experienced a stroke, particularly when the amount of blood reaching the brain is reduced. This association led researchers to suspect that physically removing or opening a blockage might help restore cognitive abilities. \"We've thought for a long time that improving cognition by restoring blood flow with stenting or surgery could improve cognition, but until our study, the hypothesis had never been tested in a randomized clinical trial.\" The CREST-H trial recruited 291 patients with asymptomatic carotid stenosis of 70% or greater. Carotid stenosis is the medical term for narrowing of the carotid arteries. In these patients, the narrowing had not produced recognizable symptoms such as a stroke or transient ischemic attack. Researchers evaluated participants' cognitive abilities and blood flow to the brain when they entered the study and again one year later. Although cognitive test scores improved slightly in both treatment groups over the course of the year, patients who underwent procedures to restore blood flow showed no greater cognitive improvement than those who received medication alone. The findings suggest that while reopening severely narrowed carotid arteries through stenting can help prevent strokes, it should not be expected to reverse cognitive decline in these patients. Instead, the results reinforce the importance of preventing carotid artery disease and its potentially damaging effects on the brain. \"We concluded that revascularization to reverse cognitive decline in these patients cannot be expected. Therefore, we need to reinforce the importance of preventing carotid stenosis to avoid its consequences,\" says Marshall. Funding: The study receives support from the National Institutes of Health (R01NS097876). Funding for the CREST-2 parent trials comes from the NIH (U01NS080168, U01NS080165, and U01NS086872), the Centers for Medicare and Medicaid Services, and the Department of Health and Human Services. Regeneron Pharmaceuticals funded the use of alirocumab, an injectable cholesterol-lowering medication, for participants who did not respond adequately to or could not tolerate standard cholesterol-lowering medications. Materials provided by Columbia University Irving Medical Center . Note: Content may be edited for style and length. Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades",
-   "facts": [
-    "The larger multicenter trial, CREST-2, which Marshall helped design, found that combining medication with stenting reduced the risk of stroke by approximately half compared with medication alone.",
-    "\"We've thought for a long time that improving cognition by restoring blood flow with stenting or surgery could improve cognition, but until our study, the hypothesis had never been tested in a randomized clinical trial.\" The CREST-H trial recruited 291 patients with asymptomatic carotid stenosis of 70% or greater.",
-    "Funding: The study receives support from the National Institutes of Health (R01NS097876).",
-    "Funding for the CREST-2 parent trials comes from the NIH (U01NS080168, U01NS080165, and U01NS086872), the Centers for Medicare and Medicaid Services, and the Department of Health and Human Services.",
-    "Antarctica’s Melting Ice Is Making the Earth Rise at Astonishing Speed One of the Biggest Ozone Holes in 48 Years Just Opened Over Antarctica Velociraptor Was Hiding a Secret That Scientists Missed for Decades"
-   ],
-   "doi": [
-    "10.1001/jama.2026.13384",
-    "10.1001/jama.2026.14839"
-   ],
-   "sample": [
-    "291 patients"
-   ],
-   "journal_ref": "Journal References : Randolph S. Marshall, Ronald M. Lazar, James F. Meschia, John Huston, Lloyd J. Edwards, Thomas G. Brott, Brajesh K. Lal, George Howard, Carlos Mena-Hurtado, Donald Heck, Navdeep Sangha, Giuseppe Lanzino, Vikram S. Kashyap, Herbert D. Aronow, Mel Sharafuddin, Jenifer Voeks, Yu Zhang, Kevin Slane, David S. Liebeskind. Revascularization in Asymptomatic Carotid Artery Stenosis Wit",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261209060246.htm"
-   ],
-   "format": "DOSE",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 DOSE",
-    "훅: surpris",
-    "생활소재: brain"
-   ]
-  },
-  {
-   "title": "How scientists are helping hospitals catch infections before they spread",
-   "link": "https://medicalxpress.com/news/2026-12-scientists-hospitals-infections.html",
-   "key": "https://medicalxpress.com/news/2026-12-scientists-hospitals-infections.html",
-   "summary": "Two hospitalized patients develop infections caused by the same kind of bacterium. They were treated in different hospital units, perhaps days apart. Their infections may seem unrelated. But what if both patients were infected by the same contaminated medical device, water source or batch of medication?",
-   "date": "2026-12-11",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-12",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-scientists-hospitals-infections.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress",
-    "The Conversation"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-scientists-hospitals-infections.html",
-    "https://theconversation.com/how-pittsburgh-scientists-are-helping-hospitals-catch-infections-before-they-spread-294626"
-   ],
-   "format": "DOSE",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 DOSE",
-    "생활소재: cat",
-    "2곳 보도"
    ]
   },
   {
@@ -823,6 +754,48 @@
     "형식 DOSE",
     "훅: did not"
    ]
+  },
+  {
+   "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261214013817.htm",
+   "summary": "A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune. The proposed planet is distinct from the larger and better-known Planet Nine hypothesis.",
+   "date": "2026-12-14",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-15",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
+   ],
+   "format": "WEIGH",
+   "catch": [
+    "모델·시뮬레이션"
+   ],
+   "score": 6,
+   "why": [
+    "형식 WEIGH",
+    "훅: bizarre"
+   ],
+   "text": "Astronomers investigating the possibility of an undiscovered planet beyond Neptune have developed a detailed picture of what this mysterious world might be like and how its gravity could influence the outer reaches of our Solar System. The existence of another planet has long been debated, but researchers may now be closer to testing the idea. Using computer simulations, they have estimated the potential planet's mass, orbital path, and gravitational effects on distant celestial objects. The findings, published in Monthly Notices of the Royal Astronomical Society , suggest that such a world could account for some of the unusual orbits of icy bodies far beyond Neptune. The proposed planet is distinct from the hypothetical Planet Nine, a considerably more massive world that has also been suggested as an explanation for strange orbital patterns beyond the eighth planet from the Sun. The research was led by Patryk Sofia Lykawka, an adjunct associate professor at the University of Southern Queensland (UniSQ) based at Kindai University in Japan. His team has nicknamed the hypothetical world 'Planet X2' (PX2). According to their calculations, the planet could have between 1.5 and 2 times Earth's mass and travel around the Sun at distances hundreds of times greater than Earth's. Although no one has yet detected PX2, the study provides a fresh approach to exploring the Solar System's remote outer regions. The ongoing sky survey by the Vera C. Rubin Observatory could give astronomers an opportunity to determine whether the model holds up. \"Imagine discovering, after decades of mapping our Solar System, that another planet has been hiding from us all this time,\" Associate Professor Lykawka said. \"If this planet exists, it could change how we understand the history of our Solar System and how its most distant objects came to follow such unusual orbits.\" The enormous expanse of space beyond Neptune contains numerous icy bodies called trans-Neptunian objects. Most are found within the Kuiper Belt, a broad, disk-shaped region extending from about 38 to 50 times Earth's distance from the Sun. During the past 20 years, however, astronomers have identified an increasing number of objects that travel much farther from the Sun along highly stretched or steeply tilted orbits. The gravitational effects of the known planets alone struggle to explain these unusual paths. Among the most fascinating examples is Sedna, a remote celestial body that follows an exceptionally elongated orbit, carrying it well beyond the realm of the Solar System's known planets. To investigate whether an undiscovered planet could be responsible for these peculiar trajectories, the research team ran computer simulations covering 4.5 billion years of the Solar System's evolution. The results indicate that PX2 could exert enough gravitational influence to substantially alter the orbits of distant icy bodies. Its gravity could move some objects onto paths largely detached from Neptune's gravitational influence while causing others to orbit at surprisingly steep angles. An unseen planet could therefore account for several puzzling features of the outer Solar System that have been difficult to reproduce using the gravitational effects of the known planets. \"Our model reproduces several of the unusual orbital patterns observed among distant icy objects, although there are still differences between the model and observations that we need to investigate further,\" Associate Professor Lykawka said. The simulations suggest that PX2 could follow an elliptical path around the Sun, with a semi-major axis of approximately 350 to 500 astronomical units. The semi-major axis describes the overall size of an elliptical orbit. Even when the hypothetical planet reaches the nearest point to the Sun along its orbit, it would still be at least 200 astronomical units away. A single astronomical unit represents the average distance between Earth and the Sun. Astronomers have spent more than a century investigating whether additional planets might exist beyond Neptune. Astronomer Percival Lowell's hunt for a hypothetical world known as Planet X helped pave the way for the discovery of Pluto in 1930. Subsequent evidence, however, revealed that Pluto lacked sufficient mass to account for the peculiar planetary movements that originally motivated the search. In recent years, interest in Planet X has resurfaced as astronomers attempt to explain the unexpected orbital characteristics of objects in the Kuiper Belt. The Planet X2 model expands on this idea by offering a broader explanation for the unusual gravitational dynamics observed throughout the region beyond Neptune. UniSQ Professor Jonti Horner, a co-author of the study, said upcoming astronomical observations could help scientists evaluate the model's predictions and continue the hunt for an undiscovered planet. Among the most promising opportunities is the Vera C. Rubin Observatory's Legacy Survey of Space and Time. \"The exciting thing is that we now have an opportunity to put this idea to the test,\" Professor Horner said. \"As the Rubin Observatory surveys the sky, we will find new clues that help us understand the distant reaches of the Solar System - and whether another planet is still waiting to be discovered.\" Materials provided by Royal Astronomical Society . Note: Content may be edited for style and length. Britain’s Forgotten Rainforests Could Hold the Secret to Fighting Extreme Flooding A Giant Supervolcano Is Hiding Hundreds of Cubic Kilometers of Magma A Tiny Molecular Upgrade to an mRNA Vaccine Could Transform How We Fight Cancer Glucose Monitors Are Booming Among Healthy People. Scientists See a Problem",
+   "doi": [
+    "10.1093/mnras/stag2033"
+   ],
+   "journal_ref": "Journal Reference : Patryk Sofia Lykawka, Pedro Bernardinelli, Jonathan Horner. Signatures of an Earth-class planet in the distant Solar system . Monthly Notices of the Royal Astronomical Society , 2026; 553 (3) DOI: 10.1093/mnras/stag2033",
+   "facts": [
+    "His team has nicknamed the hypothetical world 'Planet X2' (PX2).",
+    "According to their calculations, the planet could have between 1.5 and 2 times Earth's mass and travel around the Sun at distances hundreds of times greater than Earth's.",
+    "Although no one has yet detected PX2, the study provides a fresh approach to exploring the Solar System's remote outer regions.",
+    "Most are found within the Kuiper Belt, a broad, disk-shaped region extending from about 38 to 50 times Earth's distance from the Sun.",
+    "During the past 20 years, however, astronomers have identified an increasing number of objects that travel much farther from the Sun along highly stretched or steeply tilted orbits.",
+    "To investigate whether an undiscovered planet could be responsible for these peculiar trajectories, the research team ran computer simulations covering 4.5 billion years of the Solar System's evolution.",
+    "The results indicate that PX2 could exert enough gravitational influence to substantially alter the orbits of distant icy bodies.",
+    "The simulations suggest that PX2 could follow an elliptical path around the Sun, with a semi-major axis of approximately 350 to 500 astronomical units.",
+    "Even when the hypothetical planet reaches the nearest point to the Sun along its orbit, it would still be at least 200 astronomical units away.",
+    "Astronomer Percival Lowell's hunt for a hypothetical world known as Planet X helped pave the way for the discovery of Pluto in 1930."
+   ],
+   "sample": []
   },
   {
    "title": "New study: Allowing children to taste alcohol may make them more likely to drink later",
@@ -1091,6 +1064,30 @@
    ]
   },
   {
+   "title": "Investigators discover an immune 'perfect storm' driving an aggressive form of dermatomyositis",
+   "link": "https://medicalxpress.com/news/2026-12-immune-storm-aggressive-dermatomyositis.html",
+   "key": "https://medicalxpress.com/news/2026-12-immune-storm-aggressive-dermatomyositis.html",
+   "summary": "Anti-MDA5 autoantibodies are a hallmark of anti-MDA5 dermatomyositis, an aggressive and often debilitating immune condition. But for years researchers did not understand exactly how these autoantibodies trigger the condition until research led by Boston Children's Hospital revealed some unexpected ways these autoantibodies act—setting up a \"perfect storm\" of immune dysregulation. The results are published in Nature.",
+   "date": "2026-12-17",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-17",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-immune-storm-aggressive-dermatomyositis.html",
+   "catch_extra": [],
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-immune-storm-aggressive-dermatomyositis.html"
+   ],
+   "format": "",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "훅: unexpected, did not",
+    "생활소재: children"
+   ]
+  },
+  {
    "title": "Rebuilt skull gives ancient Swiss sea predator Helveticosaurus a leopard seal profile",
    "link": "https://phys.org/news/2026-12-rebuilt-skull-ancient-swiss-sea.html",
    "key": "https://phys.org/news/2026-12-rebuilt-skull-ancient-swiss-sea.html",
@@ -1188,27 +1185,27 @@
    ]
   },
   {
-   "title": "Detecting pre-collapse seismic signals for Nepal's deadly August flood",
-   "link": "https://phys.org/news/2026-12-pre-collapse-seismic-nepal-deadly.html",
-   "key": "https://phys.org/news/2026-12-pre-collapse-seismic-nepal-deadly.html",
-   "summary": "About 20 days before a catastrophic rock-ice collapse unleashed a deadly August 2026 flood in Nepal, there were seismic signals that suggested the slope was progressively becoming less stable.",
-   "date": "2026-12-11",
+   "title": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
+   "link": "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html",
+   "key": "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html",
+   "summary": "The pace of Earth's warming has increased in recent years, and there's no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the atmosphere to levels not seen in more than a million years.",
+   "date": "2026-12-14",
    "source": "Phys.org",
-   "first_seen": "2026-12-11",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-pre-collapse-seismic-nepal-deadly.html",
+   "first_seen": "2026-12-14",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html",
    "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
    "links": [
-    "https://phys.org/news/2026-12-pre-collapse-seismic-nepal-deadly.html"
+    "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html"
    ],
-   "format": "PRESS",
+   "format": "CUT",
    "catch": [],
    "score": 5,
    "why": [
-    "형식 PRESS",
-    "생활소재: cat"
+    "형식 CUT",
+    "훅: mystery"
    ]
   },
   {
@@ -1251,46 +1248,43 @@
    ]
   },
   {
-   "title": "Impasse over UN chief candidate centers on questions over UAE’s role in Sudan that won’t go away",
-   "link": "https://theconversation.com/impasse-over-un-chief-candidate-centers-on-questions-over-uaes-role-in-sudan-that-wont-go-away-298569",
-   "key": "https://theconversation.com/impasse-over-un-chief-candidate-centers-on-questions-over-uaes-role-in-sudan-that-wont-go-away-298569",
-   "summary": "Leading candidate to replace António Guterres as UN secretary-general has repeatedly denied that UAE was fueling one of the belligerents in Sudan’s civil war.",
-   "date": "2026-12-18",
+   "title": "AI is helping solve famous ‘Millennium’ math problems – but what are these problems and why do they matter?",
+   "link": "https://theconversation.com/ai-is-helping-solve-famous-millennium-math-problems-but-what-are-these-problems-and-why-do-they-matter-293923",
+   "key": "https://theconversation.com/ai-is-helping-solve-famous-millennium-math-problems-but-what-are-these-problems-and-why-do-they-matter-293923",
+   "summary": "A researcher at the AI company Anthropic made a splash in the field of mathematics on Nov. 20, 2026, when he announced he'd used an AI model to solve a famous math problem called the Riemann hypothesis. Similarly, a month earlier, researchers at OpenAI claimed they had used AI to solve the famous Navier-Stokes problem, though mathematicians are still debating whether they've actually solved the problem and whether the solution was fully original.",
+   "date": "2026-12-16",
    "source": "The Conversation",
-   "first_seen": "2026-12-18",
-   "text": "The United Nations was poised for a watershed moment. The scramble to replace outgoing secretary-general António Guterres , whose second and final term ends on Dec. 31, 2026, had thrown up a leading candidate that, if confirmed, would become the 81-year-old organization’s inaugural female chief – and the first of Palestinian descent . But Lana Nusseibeh’s candidacy has hit a snag. Despite seemingly getting the backing of several key nations on the Security Council, including the United States and Russia, reports emerged that the United Kingdom was blocking the UAE diplomat from attaining the top U.N. job. With time running out, the U.N. faces the prospect of entering the new year with no successor in place amid further lobbying efforts. Any of the permanent members of the U.N.’s top body can use its veto, and Britain was holding out against Nusseibeh. As a scholar of Sudanese history , I can understand why. The UAE stands accused of actively supporting one of the belligerents in a brutal conflict in the north African nation that has, since April 2023, resulted in the deaths of tens of thousands of civilians and displaced more than 10 million others. Nusseibeh’s role as the Gulf nation’s top diplomat helped shape UAE policy on Sudan , and she has made statements denying the country’s involvement in the war. And that has led critics to question how she might steward the U.N.’s approach toward what is the world’s largest humanitarian crisis. Sudan’s civil war began as a power struggle between the Sudanese Armed Forces, or SAF, and the paramilitary Rapid Support Forces, or RSF. Once allied, the two factions differed over the timeline of the RSF’s incorporation into the army following their joint coup d'etat of 2021. That eventually led to the eruption of open conflict on April 14, 2023. Conflict quickly spread from the national capitol, Khartoum, to regions throughout the country. Both sides have been accused of human rights atrocities against Sudanese civilians, including systematic sexual violence, indiscriminate attacks, destruction of health facilities and ethnic-based killings. Following the RSF’s October 2025 siege of El Fasher, in Sudan’s Darfur region, U.N. investigators determined that “ hallmarks of genocide ” had been conducted against ethnic Zaghawa and Fur communities. Darfur is the same region where Arab militias operating under President Omar al-Bashir launched a genocidal counterinsurgency against Black civilians in the region in the early 2000s. As of December 2026, territorial control of the country is split along an east-west axis. The SAF controls the geographic heart of the country where the White Nile and Blue Nile rivers converge, the capital Khartoum and the country’s strategic Red Sea coastline. The RSF controls much of western Sudan, most notably Darfur – a region that is rich with mineral resources, including gold, and contains trade routes with neighboring Chad and Libya. A group comprising the United States, Saudi Arabia, Egypt and the UAE – known as the “Quad” – was established in June 2025 to coordinate international efforts to end the fighting, facilitate the entry of humanitarian aid and support a transition to civilian rule. Due in part to Sudan’s economic and geopolitical significance, the conflict has drawn in outside actors . For example, northern neighbor Egypt has provided the SAF with jets and military intelligence, while Ethiopian military facilities have been linked to RSF training operations . Meanwhile, Amnesty International has reported that a decades-old arms embargo by the United Nations Security Council has failed to stem the flow of money and arms from China, Russia, Turkey and the UAE . Nusseibeh has played a significant role in communicating her country’s foreign policy positions and priorities, first as the UAE’s U.N. ambassador from 2013 to 2024 and since September 2025 as foreign minister. The UAE’s foreign policy has experienced sweeping changes since 2013. During Nusseibeh’s tenure as one of the UAE’s leading diplomats, the Emirates sought to bolster its regional power, normalizing relations with Israel in 2020, embarking on an aggressive campaign in Yemen, and becoming a hub for finance. Yet that increasingly assertive role has generated backlash too. Critics of its foreign policy point to the UAE’s record as a leading belligerent in the war in Yemen and its violation of the U.N. Security Council’s arms embargo through its supply of weapons to groups in Libya, according to a 2017 U.N. Libya Sanctions Committee report . And perhaps most notably, detractors have pointed to UAE support for the RSF in Sudan. The UAE’s interest in Sudan stems from the Gulf kingdom’s desire to curb regional Islamist groups that it perceives as threats. In Sudan, that has meant supporting the RSF against the SAF, which draws support from several Islamist networks in the country. Emirati support for the RSF has come in the form of financial support and military assistance, which is delivered through neighboring Central African Republic, Chad, Libya and South Sudan. The UAE has also supported enhanced drone capabilities, allowing the RSF to launch deadly attacks on civilians in El Fasher. In December, Human Rights Watch reported that the UAE has also trained Colombian private military contractors to fight alongside the paramilitary group. These developments all took place while Nusseibeh held central positions in the UAE’s foreign ministry. And as she inched closer to the U.N.’s secretary-generalship, Nusseibeh’s record on the UAE’s role in Sudan came under increased scrutiny , with the United Kingdom’s holding out against her nomination , centering on the issue. In April 2024, Nusseibeh – under the Emirati government’s instructions – penned a letter to the U.N. Security Council president in which she categorically denied that the UAE had supported one side in the conflict. She doubled down on this position later in an interview with CNN’s Anderson Cooper in July 2024, calling allegations of the UAE’s provision of anti-tank missiles and drones to the RSF as “ categorically untrue .” In an effort to deflect criticism of her candidacy , Nusseibeh has said that her focus as U.N. chief would be to end the conflict, adding that the humanitarian crisis represented a “ litmus test ” for the next U.N. chief. In early December, with the UAE Foreign Ministry claiming that “its future involvement in Sudan is purely humanitarian,” the Emiratis withdrew from the Quad . In addition to disagreements among the four nations on elements that should be prioritized in peace settlement, the UAE’s participation became increasingly untenable as its role in the fighting became more apparent. Time will tell whether the new secretary-general’s approach to the conflict, now nearing its fourth year, will be guided by an ideological and operational neutrality distinct from the UAE’s foreign policy aims. As a candidate for the secretary-general, Nusseibeh told Al Jazeera: “From my first day, I would put the Sudan file at the center of my office.”",
-   "facts": [
-    "The scramble to replace outgoing secretary-general António Guterres , whose second and final term ends on Dec. 31, 2026, had thrown up a leading candidate that, if confirmed, would become the 81-year-old organization’s inaugural female chief – and the first of Palestinian descent .",
-    "The UAE stands accused of actively supporting one of the belligerents in a brutal conflict in the north African nation that has, since April 2023, resulted in the deaths of tens of thousands of civilians and displaced more than 10 million others.",
-    "Once allied, the two factions differed over the timeline of the RSF’s incorporation into the army following their joint coup d'etat of 2021.",
-    "That eventually led to the eruption of open conflict on April 14, 2023.",
-    "Following the RSF’s October 2025 siege of El Fasher, in Sudan’s Darfur region, U.N. investigators determined that “ hallmarks of genocide ” had been conducted against ethnic Zaghawa and Fur communities.",
-    "Darfur is the same region where Arab militias operating under President Omar al-Bashir launched a genocidal counterinsurgency against Black civilians in the region in the early 2000s.",
-    "As of December 2026, territorial control of the country is split along an east-west axis.",
-    "A group comprising the United States, Saudi Arabia, Egypt and the UAE – known as the “Quad” – was established in June 2025 to coordinate international efforts to end the fighting, facilitate the entry of humanitarian aid and support a transition to civilian rule.",
-    "Nusseibeh has played a significant role in communicating her country’s foreign policy positions and priorities, first as the UAE’s U.N. ambassador from 2013 to 2024 and since September 2025 as foreign minister.",
-    "The UAE’s foreign policy has experienced sweeping changes since 2013."
-   ],
-   "doi": [],
-   "sample": [],
-   "catch_extra": [
-    "DOI 못 찾음"
-   ],
+   "first_seen": "2026-12-17",
    "sources": [
-    "The Conversation"
+    "The Conversation",
+    "Phys.org"
    ],
    "links": [
-    "https://theconversation.com/impasse-over-un-chief-candidate-centers-on-questions-over-uaes-role-in-sudan-that-wont-go-away-298569"
+    "https://theconversation.com/ai-is-helping-solve-famous-millennium-math-problems-but-what-are-these-problems-and-why-do-they-matter-293923",
+    "https://phys.org/news/2026-12-ai-famous-millennium-math-problems.html"
    ],
-   "format": "CUT",
+   "format": "",
    "catch": [
     "DOI 못 찾음"
    ],
    "score": 5,
    "why": [
-    "형식 CUT",
-    "훅: secret"
-   ]
+    "훅: actually",
+    "2곳 보도"
+   ],
+   "text": "A researcher at the AI company Anthropic made a splash in the field of mathematics on Nov. 20, 2026, when he announced he’d used an AI model to solve a famous math problem called the Riemann hypothesis. Similarly, a month earlier, researchers at OpenAI claimed they had used AI to solve the famous Navier-Stokes problem, though mathematicians are still debating whether they’ve actually solved the problem and whether the solution was fully original. These proofs have become high-profile news in part because the two problems belong to a set of seven called the Millennium Prize Problems in Mathematics . Each problem comes with a US$1 million prize for anyone who solves it, as well as recognition from the mathematics community. So what are these problems, and why are they so important to mathematicians? On May 24, 2000, the Clay Mathematics Institute presented seven problems in mathematics of particular interest, in honor of the new millennium. Most of them are expressed as conjectures: statements that experts believe might be true, but no solid proof has been found. For problems of this level of importance, the mathematical community will have to take time to evaluate each proposed proof, perhaps using a formal logical programming language such as Lean . Proofs expressed in Lean can be verified by computer, but humans must still confirm that the formal statement accurately reflects the relevant mathematical concepts. If a proof is found, the conjecture becomes an established fact and is known as a theorem from then on. However, it is also possible that a conjecture is false, which a mathematician can demonstrate by finding conditions under which its assumptions are true but its conclusions are false. The purpose of the Millennium Prize Problem money is not merely to establish a competition. Rather, it’s to inspire mathematicians to develop new tools and techniques needed to address these problems. As obscure as these problems may seem to nonspecialists, there are very good reasons to be interested in them. Their solutions would have applications in a range of different fields and could lead to progress on even more sophisticated problems. Three of the problems concern geometry , which focuses on measuring shapes, and topology , which looks at the general structure of a shape , such as the kinds of holes it has. They examine the interplay between these two areas with abstract algebra , which deals with the symmetries of shapes and the properties of numbers. Closely related is number theory , which focuses on the properties of integers , like the whole numbers zero, one, two and so on, as well as their negative counterparts. Prime numbers , which are whole numbers that are divisible only by themselves and one, are of particular interest . Another key mathematical tool for several of the Millennium Prize Problems is the polynomial. Polynomials are functions built from addition, subtraction and multiplication. The solutions to polynomial equations have algebraic, geometric and topological aspects. The Poincaré conjecture has already been solved. Formulated by Henri Poincaré in 1904, it concerns a way to characterize the surface of the four-dimensional equivalent of a ball, in terms of algebra and topology. A proof by Grigori Perelman was published in 2003. The Birch and Swinnerton-Dyer conjecture is about elliptic curves . These are defined as all the points – made up of the two coordinates, x and y – that solve certain polynomial equations. Some elliptic curves have only a few rational points — that is, points where the values of both coordinates, x and y, are the result of dividing two integers. Others include infinite sequences of rational points connected by a blend of algebraic and geometric relationships. The conjecture is about counting how many of these infinite sequences an elliptic curve includes. This problem is particularly important because the algebraic structure within elliptic curves can be used for public key cryptography , an important tool for secure communication. Elliptic curve ciphers are part of how modern web browsers communicate securely with websites . The Hodge conjecture concerns the structure of shapes defined by polynomials in complex numbers . Complex numbers extend the line of real numbers into a second dimension. Multiplying complex numbers involves rotation and scaling, resulting in constraints that these shapes must obey. The conjecture is about an algebraic system that can be constructed from the holes embedded in such a shape. The Riemann hypothesis , which dates back to 1859 , is that the complex numbers where a particular function takes on the value 0 are in a very specific place on the complex plane. Called the zeros of the Riemann zeta function, these numbers can tell mathematicians the locations of prime numbers among the integers. This problem is a gateway to many additional important mathematical statements, which can be proved if the Riemann hypothesis is true. Consequently, it is perhaps the most famous and important of the Millennium Prize Problems. Levent Alpöge, a mathematician employed at Anthropic, announced an AI-assisted proof of the Riemann hypothesis in November 2026. Mathematicians have validated the AI-generated formal proof , though it may be some time before they can fully understand it. Number theorists are also exploring promising but incomplete proofs developed over the past several years without AI. They hope to fully prove generalizations of the Riemann hypothesis. The P vs. NP problem comes from theoretical computer science. P is a set of computational problems that can be solved quickly. NP is a superset of these problems that can be solved by checking every possible solution, but the number of possibilities may be huge. This problem asks whether there is a yet-to-be-discovered fast algorithm for finding solutions to NP problems, in which case all NP problems are also in P. If no such algorithm exists, then NP is strictly larger than P. A fast algorithm for solving NP problems would be incredibly consequential to computing . It could be used to break certain kinds of ciphers and quickly solve large resource-allocation problems , for example. The Yang-Mills problem comes from physics. Its challenge is to construct a mathematically rigorous formulation of quantum physics . A solution must be compatible with Einstein’s theory of special relativity and satisfy a list of properties that experiments have shown hold for physical particles. Specifically, it must include a mass gap : Particles in the formulation must have either no mass at all, like a particle of light , or mass above a positive threshold called the mass gap. Researchers at OpenAI claim to have a proof of the existence of a Yang-Mills theory , but the mass gap property has not been established. Once the Yang-Mills theory is completely developed and understood, physicists will be in a better position to find a grand unified theory . This theory would express all known physical forces, apart from gravity, in a single mathematical framework. From there, it may be possible to find a theory of everything that also includes gravity and leads to a deeper understanding of phenomena such as the flow of time and black holes. The Navier-Stokes problem also comes from physics. It models water as a continuum and asks whether the resulting equations that describe the water’s motion have reasonable solutions. Such solutions would comprehensively model the fluid at every point in space at every future time. Researchers at OpenAI claimed to have found a counterexample to one form of this problem in September 2026, aided by AI. The proposed counterexample is a shrinking vortex, like a whirlpool, that can be forced to reach infinite speed after a short time, though that is physically impossible. Each problem is at the heart of one or more significant mathematical frameworks and has expansive consequences. All of them have turned out to be unexpectedly d",
+   "doi": [],
+   "facts": [
+    "A researcher at the AI company Anthropic made a splash in the field of mathematics on Nov. 20, 2026, when he announced he’d used an AI model to solve a famous math problem called the Riemann hypothesis.",
+    "Each problem comes with a US$1 million prize for anyone who solves it, as well as recognition from the mathematics community.",
+    "On May 24, 2000, the Clay Mathematics Institute presented seven problems in mathematics of particular interest, in honor of the new millennium.",
+    "Formulated by Henri Poincaré in 1904, it concerns a way to characterize the surface of the four-dimensional equivalent of a ball, in terms of algebra and topology.",
+    "A proof by Grigori Perelman was published in 2003.",
+    "The Riemann hypothesis , which dates back to 1859 , is that the complex numbers where a particular function takes on the value 0 are in a very specific place on the complex plane.",
+    "Levent Alpöge, a mathematician employed at Anthropic, announced an AI-assisted proof of the Riemann hypothesis in November 2026.",
+    "Researchers at OpenAI claimed to have found a counterexample to one form of this problem in September 2026, aided by AI."
+   ],
+   "sample": []
   }
  ]
 }
