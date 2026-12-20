@@ -1,330 +1,315 @@
-# LAB GOSSIP 후보 2026-12-14
+# LAB GOSSIP 후보 2026-12-21
 
-최근 8일 누적 755건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 676건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
-## 1. Creatine may help build muscle and strength even without exercise
-- 점수 8 · WEIGH · ScienceDaily 전체 · 2026-12-13
-- https://www.sciencedaily.com/releases/2026/12/261212222006.htm
-- DOI: 10.1080/15502783.2026.2716273
-- 대상: 64 adults
-- 요약: A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program. Those who combined creatine with exercise and dieting also experienced greater improvements in body composition, suggesting the supplement could hel
-  - "The 12-week study, published in the Journal of the International Society of Sports Nutrition , examined the effects of creatine supplementation in adults ages 45 to 65."
-  - "A total of 64 healthy adults completed the 12-week study."
-  - "Within those groups, they were randomly assigned to receive either 10 grams of creatine monohydrate or a placebo each day."
-  - "Among participants who did not follow the structured exercise program, those receiving creatine gained approximately 2.4 pounds of lean tissue over the course of the study."
-  - "Participants enrolled in the exercise program performed both resistance and aerobic training three times per week."
+## 1. Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life
+- 점수 6 · CUT · ScienceDaily 전체 · 2026-12-15
+- https://www.sciencedaily.com/releases/2026/12/261211205703.htm
+- DOI: 10.1016/j.cell.2026.08.043
+- 요약: A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming a protective outer layer. Scientists uncov
+  - "In a study published in the Cell Press journal Cell , researchers describe a previously unknown species of amoeba capable of feeding and reproducing in water heated to 63°C (145°F)."
+  - "The organism, found in Lassen Volcanic National Park, can even withstand exposure to temperatures as high as 70°C (158°F) by changing its shape and developing a protective outer layer."
+  - "The current record holder is Methanopyrus kandleri , a relatively simple microorganism known as an archaeon that grows at 122°C (252°F) near deep-sea hydrothermal vents."
+  - "For decades, scientists have regarded 60°C (140°F) as their upper temperature limit for growth, with only a few known species capable of approaching that threshold."
+  - "Earlier investigations had detected evidence of amoebae near geothermal springs, where water temperatures can climb above 140°F."
 
-## 2. Common diabetes drug fights heart-damaging inflammation in just two weeks
-- 점수 8 · DOSE · ScienceDaily 전체 · 2026-12-14
-- https://www.sciencedaily.com/releases/2026/12/261214013832.htm
-- DOI: 10.1161/CIRCULATIONAHA.125.077432
-- 대상: 16 women, 74 people
-- 요약: A popular class of diabetes medications may protect the heart in ways that go far beyond lowering blood sugar and promoting weight loss. Researchers have demonstrated for the first time in humans that an SGLT2 inhibitor can significantly reduce inflammatory cell clusters implicated in cardiovascular
-  - "For the first time in a human trial, researchers have demonstrated that drugs known as sodium-glucose cotransporter-2 (SGLT2) inhibitors can reduce clusters of inflammatory cells in the bloodstream that are implicated in cardiovascular disease."
-  - ""This study provides the first direct evidence of SGLT2 inhibitors altering human immune cells, which may potentially reduce cardiovascular risk."
-  - "If we understand how these medicines are reducing obesity-associated inflammation and heart disease and kidney disease, then we can identify the best patient for this treatment or discover other drug targets in that pathway that could really be beneficial." To investigate how the medication influences the immune system, researchers recruited 16 women with obesity and prediabetes."
-  - "After conducting initial tests, the team treated the participants with empagliflozin, an SGLT2 inhibitor, for three months."
-  - "By week 12, the reduction was even more pronounced."
+## 2. Scientists uncover a surprising reason why some children struggle with math
+- 점수 6 · PRESS · ScienceDaily 전체 · 2026-12-14
+- https://www.sciencedaily.com/releases/2026/12/261210215159.htm
+- DOI: 10.3390/jintelligence14070142
+- 요약: Mathematical success may depend on more than an ability to work with numbers, with researchers identifying language comprehension and logical reasoning as two of the strongest cognitive predictors of math skills. The findings could transform how educators identify and address the underlying causes o
+  - "According to Hajovsky, what sets this study apart is its inclusion of 122 distinct test batteries in a single analysis."
 
-## 3. 45,000-year-old bones reveal we may have had ancient human diets all wrong
-- 점수 8 · SCALE · ScienceDaily 전체 · 2026-12-14
-- https://www.sciencedaily.com/releases/2026/12/261213004658.htm
-- DOI: 10.1073/pnas.2619837123
-- 요약: Ancient Australians deliberately hunted a wide variety of animals nearly 50,000 years ago, using sophisticated ecological knowledge to thrive in an unpredictable climate. The discovery overturns a traditional assumption that early humans only diversified their diets when preferred foods became scarc
-  - "A decade of archaeological research in remote northwestern Australia is challenging a widely accepted theory about how humans chose their food nearly 50,000 years ago."
-  - "At Riwi, a rock shelter near the edge of the Great Sandy Desert, people living 45,000 years ago consumed an impressive variety of animals, including wallabies, echidnas, possums, flying foxes, lizards, and snakes."
-  - "Scientists Discover a Mysterious Pollutant That Has Largely Escaped Detection The Amazon May Absorb 1.4 Billion More Tons of Carbon Each Year Than We Thought NASA’s Roman Space Telescope Blocks 99.9999% of a Star’s Light To Reveal Hidden Worlds"
-
-## 4. Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice
-- 점수 8 · DOSE · ScienceDaily 전체 · 2026-12-15
-- https://www.sciencedaily.com/releases/2026/12/261214203101.htm
-- DOI: 10.1016/j.neuint.2025.106082
-- 주의: 동물 실험
-- 요약: A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of A
-  - "The scientists initially conducted laboratory experiments to investigate how arginine influences the behavior of Aβ42, a particularly aggregation-prone form of amyloid beta."
-  - "This protein fragment contains 42 amino acids and can accumulate into clusters that contribute to the formation of amyloid plaques, one of the characteristic features of Alzheimer's disease."
-  - "The experiments revealed that arginine inhibited the formation of Aβ42 aggregates, with higher concentrations producing stronger inhibitory effects."
-  - "Oral arginine significantly reduced amyloid plaque deposits in the brain and lowered levels of insoluble Aβ42, a form of the protein that tends to accumulate in aggregates."
-
-## 5. The secret to a longer life may involve less protein, not fewer calories
-- 점수 8 · SCALE · ScienceDaily 전체 · 2026-12-16
-- https://www.sciencedaily.com/releases/2026/12/261214215244.htm
-- DOI: 10.1016/j.cmet.2026.08.005
-- 요약: Eating less protein may help extend lifespan in ways that go far beyond individual cells. Researchers at LSU’s Pennington Biomedical Research Center propose that protein restriction triggers a coordinated survival response involving the brain, hormones, metabolism, and even food preferences. Central
-  - "For years, much of longevity research has centered on the "Hallmarks of Aging," a collection of 12 biological processes associated with aging that represent potential targets for therapies designed to slow or counteract age-related decline."
-  - "Their work led to the discovery that a hormone called fibroblast growth factor 21, or FGF21, acts on the brain to help organize the body's response to protein scarcity."
-  - "Their research has also shown that FGF21 is necessary for the effects of protein restriction on lifespan, metabolism, and food preferences in experimental models."
-  - "Possible biomarkers include responsiveness to the hormone FGF21, changes in metabolism, and shifts in appetite for protein or essential amino acids."
-  - "Mathematical Study Debunks a Long-Held Idea About How the Microbiome Works This Essential Nutrient May Hold a Key to Ending Gut Inflammation A Giant Telescope on the Moon Could Reveal What Existed Before the First Stars 95 Clinical Trials Reveal Just 3 Diets That May Help Crohn’s Disease"
-
-## 6. Popular asthma drug increases risk of insomnia, nightmares among preschool kids
-- 점수 8 · DOSE · MedicalXpress · 2026-12-19
-- https://medicalxpress.com/news/2026-12-popular-asthma-drug-insomnia-nightmares.html
+## 3. Exploring the role of microRNAs in epithelial tissue development and tumor suppression
+- 점수 6 · CUT · MedicalXpress · 2026-12-17
+- https://medicalxpress.com/news/2026-12-exploring-role-micrornas-epithelial-tissue.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Preschool children could suffer from insomnia, nightmares and sleepwalking if they take a widely prescribed asthma medication, a new study says. The drug montelukast (Singulair) increases the risk of sleep disorders in young children by 40%, researchers report in the journal Thorax.
+- 요약: A new Northwestern Medicine study published in Nature Communications has explored the role of a specific family of small, noncoding RNA molecules called miR-200 microRNAs, which are known for their potent ability to suppress tumor formation, and has for the first time detailed the family's role in r
 
-## 7. Honeybee semen contains a secret weapon against a deadly parasite
-- 점수 8 · CUT · ScienceDaily 전체 · 2026-12-19
-- https://www.sciencedaily.com/releases/2026/12/261217005639.htm
-- DOI: 10.1073/pnas.2637573123
+## 4. Astronomers accidentally discover the most chemically pristine galaxy ever seen
+- 점수 6 · 형식? · ScienceDaily 전체 · 2026-12-17
+- https://www.sciencedaily.com/releases/2026/12/261217005624.htm
+- DOI: 10.1038/s41586-026-11349-y
+- 요약: Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.
+  - "Known as UMP-DLA-1, the tiny galaxy consists almost entirely of hydrogen and helium produced during the Big Bang."
+  - "Observed as it existed when the Universe was just 1.1 billion years old, UMP-DLA-1 has the lowest concentration of heavy elements ever measured in a galaxy."
+  - "Astronomers were not specifically searching for UMP-DLA-1 when they encountered it."
+  - ""Instead of only passing through the cosmic web, one particular line of sight intersected UMP-DLA-1," says Bosman."
+  - "Much like a cloud partially blocking sunlight, UMP-DLA-1 absorbed some of the brilliant light from the distant quasar, leaving behind a distinctive signature that revealed the galaxy's existence."
+
+## 5. Your pet may not be the stress reliever you think it is
+- 점수 6 · 형식? · ScienceDaily 전체 · 2026-12-17
+- https://www.sciencedaily.com/releases/2026/12/261215225742.htm
+- DOI: 10.3389/fpsyg.2026.1768288
 - 주의: 동물 실험
-- 요약: Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasit
-  - "In one field study in Spain, untreated infected colonies produced roughly half as much honey as colonies that received treatment."
-  - "Their analysis revealed 165 compounds, among which they identified three acids already known for their antifungal properties: benzoic acid, citric acid, and oxalic acid."
-  - "In laboratory experiments, bees receiving supplemental acids experienced approximately 73% less infection than those given sugar water alone."
-  - "Two New Millipede Species Help Solve a Longstanding Evolutionary Mystery This 100-Million-Year-Old Crocodile Relative Was Nothing Like Today’s Crocs NASA’s PUNCH Mission Reveals the First 3D Images of the Sun’s Invisible Wind Mysterious Black Hole Signal Is Real – but It’s Not What Scientists Expected"
+- 요약: Cats and dogs appear to offer similar emotional benefits, but scientists have uncovered a surprising difference in how interactions with them may affect stressed owners. The findings challenge the popular belief that pets improve emotional well-being by relieving stress.
+  - "Over five consecutive days, participants received 10 notifications daily asking them about their current emotions, activities, and whether they were near or interacting with their pets."
+  - "The study generated nearly 8,000 reports collected in real time, giving researchers a detailed picture of the emotional effects of human and animal interactions in everyday life."
 
-## 8. Healthy diet, even with certain ultra-processed foods, linked to lower risk of heart disease
-- 점수 7 · SCALE · MedicalXpress · 2026-12-14
-- https://medicalxpress.com/news/2026-12-healthy-diet-ultra-foods-linked.html
+## 6. Mouse brain reveals potential neural circuit behind menopausal hot flashes
+- 점수 6 · PRESS · MedicalXpress · 2026-12-18
+- https://medicalxpress.com/news/2026-12-mouse-brain-reveals-potential-neural.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: It's a cold day, and everyone is wearing jackets, yet a woman in her mid-40s still finds herself flushing red and breaking into a sweat. This isn't a unique experience, as millions of women experience hot flashes during the transition to menopause. Although 50% of the global population could experie
+
+## 7. Naked mole-rats 'borrow' a mechanism from the liver to protect their hearts
+- 점수 6 · CUT · MedicalXpress · 2026-12-18
+- https://medicalxpress.com/news/2026-12-naked-mole-rats-mechanism-liver.html
+- 주의: 동물 실험
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: A research group at the CECAD Cluster of Excellence on Aging Research at the University of Cologne has identified a mechanism by which naked mole-rats protect their hearts when oxygen levels are low—as is the case during a heart attack. To do this, the animals use amylase, an enzyme best known for b
+
+## 8. How altitude and ear canal temperature influence hearing aid acoustics
+- 점수 6 · CUT · MedicalXpress · 2026-12-17
+- https://medicalxpress.com/news/2026-12-altitude-ear-canal-temperature-aid.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Hearing loss affects hundreds of millions of people worldwide, and hearing aids can substantially improve communication and quality of life. However, hearing aids remain underutilized, with the World Health Organization estimating that only about 15% of those who could benefit from them actually use
+
+## 9. Eating blueberries increases blood flow to brain regions linked to cognition, trial shows
+- 점수 6 · SCALE · MedicalXpress · 2026-12-18
+- https://medicalxpress.com/news/2026-12-blueberries-blood-brain-regions-linked.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: People who eat a healthy plant-based diet have a lower risk of heart disease, type 2 diabetes and death, regardless of whether the diet contains higher amounts of ultra-processed foods (UPFs), such as whole grains, cold breakfast cereals and other "high-quality" UPFs, according to a new study publis
+- 요약: Could blueberries—known for their antioxidants, fiber and low glycemic index—help slow or prevent cognitive decline?
 
-## 9. New dinosaur discovery shows bird relatives evolved along different paths
-- 점수 7 · 형식? · Phys.org · 2026-12-15
-- https://phys.org/news/2026-12-dinosaur-discovery-bird-evolved-paths.html
+## 10. The aging journey of a memory protein reveals a reversible mechanism of memory decline
+- 점수 6 · 형식? · MedicalXpress · 2026-12-18
+- https://medicalxpress.com/news/2026-12-aging-journey-memory-protein-reveals.html
+- 주의: 동물 실험, 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Over millions of years, the dinosaurs that gave rise to birds grew smaller, and their arms lengthened, evolving into wings. But a newly identified predatory dinosaur shows that this evolution did not follow a straight path. This dinosaur, named Vividavenatrix pandonyx, a close relative of modern bir
+- 요약: Researchers from the School of Biomedical Sciences at the LKS Faculty of Medicine, the University of Hong Kong (HKUMed), have discovered that age-related memory decline is linked to a brain protein called Orb2. For the first time, the team tracked how this protein changes its structure throughout a 
 
-## 10. A scorpion the size of a coffee table roamed Earth before trees existed
-- 점수 7 · CUT · ScienceDaily 전체 · 2026-12-15
-- https://www.sciencedaily.com/releases/2026/12/261214203434.htm
-- DOI: 10.1111/pala.70064
-- 요약: Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved betwee
-  - "Measuring around a meter (3.3 feet) in length, the creature has been identified as the largest known scorpion in Earth's history by researchers at the University of Manchester and the Natural History Museum in London."
-  - "Armed with powerful pincers measuring more than 16 centimeters (6.3 inches) long, Praearcturus gigas would have been a formidable predator approximately 415 million years ago."
-  - "Yet some of the most important evidence of its existence had been sitting in the museum's fossil collection for more than 150 years."
-  - "But Praearcturus lived at least 50 million years earlier, well before the evolution of trees, when life on land was only just getting started."
-  - ""It may even represent a lineage that returned to the water after earlier ancestors had already begun living on land." When Praearcturus gigas was first scientifically described in 1871, it was not recognized as a scorpion."
+## 11. Scientists reveal the hidden cost of losing weight too quickly
+- 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-18
+- https://www.sciencedaily.com/releases/2026/12/261216074037.htm
+- DOI: 10.1016/j.clnu.2026.106856
+- 대상: 18 men
+- 요약: Losing weight too quickly could mean sacrificing more than just unwanted fat. Researchers discovered that protein accounted for more than twice the proportion of early weight loss in men following a severely calorie-restricted diet compared with a more moderate diet. This loss could affect skeletal 
+  - "Researchers examined how 18 men with obesity responded to three different approaches to weight loss: fasting, very-low-calorie diets, and more moderate low-calorie diets."
+  - "During the early stages of weight loss, protein represented 8.5 percent of the total weight lost by participants on a very-low-calorie diet."
+  - "In contrast, protein accounted for only 4.2 percent of the weight lost by those following a more moderate diet."
+  - "During the initial phase of weight loss, protein made up more than twice the proportion of weight lost under severe calorie restriction compared with a more moderate approach."
+  - "The findings are particularly relevant at a time when medications designed to promote substantial weight loss, including GLP-1 treatments, are becoming increasingly popular."
 
-## 11. Scientists discover the brain’s secret weapon against cancer
-- 점수 7 · CUT · ScienceDaily 전체 · 2026-12-16
-- https://www.sciencedaily.com/releases/2026/12/261211205622.htm
-- DOI: 10.1016/j.neuron.2026.08.008
-- 요약: Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural circuits that do just the opposite. By suppressing calcium si
-  - "Further analysis showed that stimulating inhibitory circuits also dampened cancer-promoting activity associated with YAP1 and mTOR, two molecular pathways involved in tumor growth and survival."
-  - "Note: Content may be edited for style and length. 95 Clinical Trials Reveal Just 3 Diets That May Help Crohn’s Disease Scientists Turn Pancreatic Cancer’s Greatest Strength Against It A Strange New Magnet Reveals a Hidden Pattern Inside Its Electrons"
+## 12. A few days of high-fat eating could fuel inflammation for weeks
+- 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-18
+- https://www.sciencedaily.com/releases/2026/12/261215075919.htm
+- DOI: 10.1038/s41586-026-11181-4
+- 주의: 동물 실험
+- 요약: Just a few days of eating a high-fat diet can dramatically amplify inflammation in mice and leave the immune system primed to overreact weeks later. The discovery suggests that recent dietary choices may influence inflammation independently of body weight.
+  - ""Diet, exercise, sleep -- they could all shape immune health in ways we don't yet appreciate." This work was supported in part by the National Institutes of Health (R01DK125260, P30DK116074, R35HL161241, R38HL143581, K38HL154202)."
 
-## 12. This bizarre snail has been rocking the same hairdo for 99 million years
-- 점수 7 · CUT · ScienceDaily 전체 · 2026-12-15
-- https://www.sciencedaily.com/releases/2026/12/261210215153.htm
-- DOI: 10.37828/em.2026.103.10
-- 요약: A bizarre, hairy snail discovered in 99-million-year-old amber has been named after Keith Flint, the late lead singer of The Prodigy. Its unusual shell is covered in distinctive fringes that reminded scientists of the musician’s iconic hairstyle. Advanced 3D scans also revealed a mysterious cone-sha
-  - "A bizarre land snail with a shell covered in hair-like structures has been discovered in amber dating back 99 million years to the age of the dinosaurs."
-  - "Formed approximately 99 million years ago, this ancient amber contains an extraordinary variety of now-extinct organisms (animals, plants, fungi, etc.) trapped within fossilized tree resin."
-  - "The researchers thought the hairs decorating its shell resembled the iconic hairstyle of Keith Flint, the lead singer of The Prodigy, who died in 2019."
-  - "Their work is helping reconstruct the evolutionary history of land snail anatomy while revealing the remarkable diversity of organisms that inhabited Earth nearly 100 million years ago."
+## 13. Your voice may reveal how fast your brain and body are aging
+- 점수 6 · 형식? · ScienceDaily 전체 · 2026-12-18
+- https://www.sciencedaily.com/releases/2026/12/261213035442.htm
+- DOI: 10.1126/sciadv.aef9864
+- 요약: Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed sig
+  - "The researchers examined data from 2,928 Spanish-speaking participants in Argentina, Chile, Colombia, Mexico, and Peru."
+  - "Among participants with Alzheimer's disease, accelerated speech aging was associated with elevated blood plasma levels of p-tau217, one of the most important biomarkers of the biological changes underlying Alzheimer's disease."
 
-## 13. FDA clears Foundayo for type 2 diabetes, adding a second GLP-1 pill option
-- 점수 7 · DOSE · MedicalXpress · 2026-12-16
-- https://medicalxpress.com/news/2026-12-fda-foundayo-diabetes-adding-glp.html
+## 14. Potential new treatment strategy for pregnancy-related heart failure
+- 점수 6 · CUT · MedicalXpress · 2026-12-19
+- https://medicalxpress.com/news/2026-12-potential-treatment-strategy-pregnancy-heart.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: A once-daily pill approved for weight loss can now be used to lower blood sugar in adults with type 2 diabetes, the U.S. Food and Drug Administration (FDA) said Friday. The drug, Foundayo (orforglipron), was first approved in April for adults with obesity or adults who are overweight and have at lea
+- 요약: Pregnancy-related heart failure (peripartum cardiomyopathy, PPCM) affects 1 in every 1,000 to 2,000 women who were previously free of heart disease. In severe cases, there is a risk of cardiogenic shock. Researchers at Hannover Medical School have shown in a study that the established drug levosimen
 
-## 14. Early allergen introduction reduced sensitization but not diagnosed food allergy at age 7, study finds
-- 점수 7 · CUT · MedicalXpress · 2026-12-16
-- https://medicalxpress.com/news/2026-12-early-allergen-introduction-sensitization-food.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Introducing small amounts of peanut, cow's milk, wheat and egg during infancy did not significantly reduce diagnosed food allergy at 7 years of age in a large Norwegian-Swedish study. However, children offered these foods early had fewer positive allergy tests, suggesting a lasting effect on allergi
+## 15. Fossilized vomit reveals the secret lives of Jurassic sea monsters
+- 점수 5 · CUT · ScienceDaily 전체 · 2026-12-13
+- https://www.sciencedaily.com/releases/2026/12/261213004704.htm
+- DOI: 10.1017/S0016756826100806
+- 요약: Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptiles.
+  - "The specimens were recovered approximately 50 kilometers off the coast of Norway from deposits that once formed in the shallow waters of ancient river deltas."
+  - "After examining more than 20 regurgitalites, the scientific term for fossilized vomit, ranging in size from a walnut to a mango, Knaust concluded that plesiosaurs most likely gathered shellfish from the seabed in deeper waters."
+  - "Over the past 30 years, he has examined several thousand meters of geological core samples extracted from North Sea wells operated by his employer, the Norwegian energy company Equinor ASA."
+  - "Most of the vomit fossils examined in this study were recovered during the development of an underwater CO2 storage site near the Troll gas and oil field."
+  - "It also needed to be sufficiently large to regurgitate masses measuring 10 centimeters or more across."
 
-## 15. Single-cell, multi-omic method reveals how brain cells change with age
-- 점수 7 · CUT · MedicalXpress · 2026-12-17
-- https://medicalxpress.com/news/2026-12-cell-multi-omic-method-reveals.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: As the brain ages, neurons become less effective at building new connections, communication between cells slows down and inflammation increases. Yet when scientists studied the messenger RNA (mRNA) inside aging neurons, they found surprisingly modest differences between young and old cells. A new st
-
-## 16. Vitamin B3 offers unexpected hope for children with a deadly genetic disease
-- 점수 7 · DOSE · ScienceDaily 전체 · 2026-12-17
-- https://www.sciencedaily.com/releases/2026/12/261215075914.htm
-- DOI: 10.1002/jimd.70217
+## 16. Scientists crack nature’s secret recipe for a lifesaving cancer drug
+- 점수 5 · DOSE · ScienceDaily 전체 · 2026-12-13
+- https://www.sciencedaily.com/releases/2026/12/261212075349.htm
+- DOI: 10.1038/s41589-026-02376-x
 - 주의: 과장 의심 단어
-- 요약: Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition that was once considered largely untreatable.
-  - "Early treatment with vitamin B3 could help prevent life-threatening health complications in children with a rare genetic disorder that is often fatal, according to a new study."
-  - "The findings suggest that treatment with high doses of niacin, a form of vitamin B3, could improve the chances of survival."
-  - "Scientists believe vitamin B3 may help support the cellular pathways involved in energy production."
-  - "However, routine childhood infections, including influenza and COVID-19, can trigger a sudden and dramatic decline in health, particularly affecting the brain and heart."
-  - "Four children who received high doses of vitamin B3 successfully survived episodes of fever and infection that might otherwise have resulted in severe complications or death."
+- 요약: Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving cancer treatments.
 
-## 17. Part of the pituitary gland originated as a paired organ in the mouth, fish fossils suggest
-- 점수 7 · CUT · Phys.org · 2026-12-18
-- https://phys.org/news/2026-12-pituitary-gland-paired-mouth-fish.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Uncovering fundamental new insights into the anatomy and evolutionary history of a key organ in vertebrates, including humans, is a rare feat in 21st-century biology. A Czech-led international research team has just achieved that. In a study published in Nature, researchers demonstrate that the glan
+## 17. A forgotten part of the female body may hold clues to infertility and cancer
+- 점수 5 · CUT · ScienceDaily 전체 · 2026-12-13
+- https://www.sciencedaily.com/releases/2026/12/261212075347.htm
+- DOI: 10.1073/pnas.2615939123
+- 요약: Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important implications for fertility and cancer res
+  - "By puberty, approximately 300,000 to 500,000 oocytes remain, housed within structures called ovarian follicles."
+  - ""By analyzing nearly 200,000 human and mouse cells, we showed that the cells lining this surface are not all alike."
+  - "Although anatomists have known about the structure for more than 150 years, its biological significance has received relatively little attention."
+  - ""The rete ovarii was first described in 1870, but gradually fell into obscurity as it was considered little more than a remnant of embryonic development," explains Cyril Djari, senior researcher, co-first author and co-corresponding author of the study."
+  - ""We know, for example, that some ovarian cancer cells express a gene called PAX8, which is also expressed in cells of the rete ovarii - a structure that our findings are now bringing back into the spotlight," explains Serge Nef."
 
-## 18. Economic crisis, rather than social media use, influenced adolescents’ eating habits in developing countries during the pandemic
-- 점수 7 · SCALE · The Conversation / MedicalXpress · 2026-12-17
-- https://theconversation.com/economic-crisis-rather-than-social-media-use-influenced-adolescents-eating-habits-in-developing-countries-during-the-pandemic-294107
-- 대상: 20 children
+## 18. Global fossil fuel emissions are finally falling, but there’s a catch
+- 점수 5 · CUT · ScienceDaily 전체 · 2026-12-13
+- https://www.sciencedaily.com/releases/2026/12/261208005303.htm
+- DOI: 10.5194/essd-2026-895
+- 요약: Global fossil fuel emissions are expected to fall in 2026, but rising emissions from land-use changes are pushing total carbon dioxide emissions even higher. Scientists say rapidly expanding clean energy technologies could help reverse this trend and bring the world closer to a critical climate turn
+  - "Global carbon dioxide emissions from fossil fuels are expected to fall by 0.4% in 2026, according to the latest research from the Global Carbon Project."
+  - "The 2026 Global Carbon Budget estimates that fossil fuel carbon dioxide (CO 2 ) emissions will reach 38.2 billion metric tons this year."
+  - "Oil emissions are expected to fall by 1.9%, largely because of what researchers believe is a short-term response to the energy shock caused by the Iran conflict."
+  - "However, clean energy technologies are not yet expanding quickly enough to ensure a sustained reduction in global fossil CO 2 emissions."
+  - "Despite the expected decline in fossil fuel emissions, a slight increase in emissions from land-use change (such as deforestation) is projected to push total global CO 2 emissions to 43.3 billion metric tons in 2026, compared with 42.8 billion metric tons in 2025."
+
+## 19. Widely used osteoarthritis drug just failed its biggest clinical test yet
+- 점수 5 · DOSE · ScienceDaily 전체 · 2026-12-14
+- https://www.sciencedaily.com/releases/2026/12/261212075400.htm
 - 주의: DOI 못 찾음
-- 요약: During the COVID-19 pandemic, adolescent eating disorders and unhealthy eating behaviors spiked across the globe. Researchers attributed this increase to a sudden increase in adolescents' screen time and social media use.
-  - "During the COVID-19 pandemic, adolescent eating disorders and unhealthy eating behaviors spiked across the globe ."
-  - "These concerns in Western countries have prompted governments in the European Union and Australia to consider or enact social media restrictions in 2025 and 2026."
-  - "In addition, multiple major lawsuits in the U.S. against social media companies such as YouTube , TikTok and Meta, the parent company of Facebook and Instagram , in 2026 argued that these platforms were harming adolescent mental health and promoting content related to eating disorders ."
-  - "This led to over US$17 billion in settlements, primarily from Meta , and, in some cases, promises to make design features less damaging."
-  - "Eating disorders affect more than 55 million people globally , with younger populations disproportionately affected."
+- 요약: A widely prescribed osteoarthritis drug has failed a major clinical test, providing no meaningful improvement in knee pain, physical function, or joint inflammation. The unexpected findings have sent researchers back to the drawing board in their search for more effective treatments.
+  - ""Unfortunately, it's back to the drawing board to find more effective drug therapies." Osteoarthritis is the most widespread form of arthritis, affecting one in five Australians over the age of 45."
 
-## 19. New drug design helps experimental Alzheimer's treatment reach the brain
-- 점수 7 · DOSE · MedicalXpress · 2026-12-19
-- https://medicalxpress.com/news/2026-12-drug-experimental-alzheimer-treatment-brain.html
+## 20. Ketamine is a confusingly effective 'miracle drug' for depression—a neuroscientist explains its curious biochemistry
+- 점수 5 · DOSE · MedicalXpress / The Conversation · 2026-12-15
+- https://medicalxpress.com/news/2026-12-ketamine-effective-miracle-drug-depression.html
+- 주의: 과장 의심 단어
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Most people who have been exposed to ketamine know it as an anesthetic that sedated them for a hospital procedure, or as an analgesic that helped treat chronic pain. A smaller group knows it as a recreational drug, often called Special K, known for its dissociative and hallucinogenic effects and for
+
+## 21. Practice reshapes the brain's insulation, not just connections
+- 점수 5 · WEIGH · MedicalXpress · 2026-12-17
+- https://medicalxpress.com/news/2026-12-reshapes-brain-insulation.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: A newly designed Alzheimer's drug improves learning and memory to healthy levels in a mouse model of the disease. In Alzheimer's disease, a brain protein called tau stops working correctly, which destabilizes important parts of brain cells' internal architecture.
+- 요약: Practice does not just strengthen the connections between brain cells; it also reshapes the insulation that surrounds nerve fibers carrying electrical signals. As mice learn a new motor skill, the gaps in this insulation narrow and the insulation thickens. Researchers from Nagoya University in Japan
 
-## 20. Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections
-- 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-12
-- https://www.sciencedaily.com/releases/2026/12/261210215149.htm
-- DOI: 10.1136/bmj-2026-100011
-- 주의: 상관관계
-- 요약: Tirzepatide (Mounjaro) may deliver remarkable health benefits beyond weight loss, with a large study linking the drug to substantially lower risks of cardiovascular complications and serious infections. Patients taking the medication had a 36% lower risk of infection-related hospitalization and a 60
-  - "Researchers from the Technical University of Munich (TUM) and Harvard Medical School found that people with type 2 diabetes and obesity who took the drug, sold under the brand name Mounjaro, had roughly one-third lower risks of major cardiovascular events and infections requiring hospitalization compared with those receiving a conventional diabetes medication."
-  - "Within one year, 4.4 percent of patients taking sitagliptin had experienced a heart attack or stroke or had died."
-  - "Among those receiving tirzepatide, the corresponding figure was just 2.9 percent, representing a relative risk reduction of approximately one-third."
-  - "Patients receiving tirzepatide had a 36 percent lower risk of developing an infection severe enough to require hospitalization."
-  - "Their risk of dying from an infection was lower by as much as 60 percent."
-
-## 21. Drug combination offers longer disease control for patients with hard-to-treat lymphoma
-- 점수 6 · DOSE · MedicalXpress · 2026-12-12
-- https://medicalxpress.com/news/2026-12-drug-combination-longer-disease-patients.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: A combination of loncastuximab tesirine-lpyl and rituximab (Lonca-R) outperformed a standard chemoimmunotherapy regimen for patients with diffuse large B-cell lymphoma (DLBCL) who did not respond to their initial therapy or relapsed after it, according to results from the phase 3 LOTIS-5 trial to be
-
-## 22. A planet up to twice Earth’s mass may be hiding beyond Neptune
-- 점수 6 · WEIGH · ScienceDaily 전체 · 2026-12-14
-- https://www.sciencedaily.com/releases/2026/12/261214013817.htm
-- DOI: 10.1093/mnras/stag2033
-- 주의: 모델·시뮬레이션
-- 요약: A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune. The proposed planet is distinct from the larger and 
-  - "His team has nicknamed the hypothetical world 'Planet X2' (PX2)."
-  - "According to their calculations, the planet could have between 1.5 and 2 times Earth's mass and travel around the Sun at distances hundreds of times greater than Earth's."
-  - "Although no one has yet detected PX2, the study provides a fresh approach to exploring the Solar System's remote outer regions."
-  - "Most are found within the Kuiper Belt, a broad, disk-shaped region extending from about 38 to 50 times Earth's distance from the Sun."
-  - "During the past 20 years, however, astronomers have identified an increasing number of objects that travel much farther from the Sun along highly stretched or steeply tilted orbits."
-
-## 23. New study: Allowing children to taste alcohol may make them more likely to drink later
-- 점수 6 · DOSE · Phys.org · 2026-12-15
-- https://phys.org/news/2026-12-children-alcohol.html
+## 22. Obesity linked to the most common form of stomach cancer for the first time
+- 점수 5 · WEIGH · MedicalXpress · 2026-12-17
+- https://medicalxpress.com/news/2026-12-obesity-linked-common-stomach-cancer.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Some parents feel it is harmless—even potentially beneficial—to offer children a small sip or taste of alcohol in a safe context to satisfy their curiosity. But doing so is linked to a greater risk of unsupervised drinking later in adolescence, according to new research in the Journal of Studies on 
+- 요약: Obesity may increase the risk of cancer in both the upper and lower parts of the stomach, according to one of the largest studies to date examining the link published in The Lancet Oncology.
 
-## 24. Newly discovered trick for controlling light in fish could inspire smart materials
-- 점수 6 · CUT · Phys.org · 2026-12-15
-- https://phys.org/news/2026-12-newly-fish-smart-materials.html
-- 주의: 동물 실험
+## 23. Anxiety and depression during pregnancy: The potential risks of leaving them untreated for mother and child
+- 점수 5 · DOSE · MedicalXpress · 2026-12-17
+- https://medicalxpress.com/news/2026-12-anxiety-depression-pregnancy-potential-untreated.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: From the shifting colors of a chameleon's camouflage to the blue stripes of zebrafish turning yellow under stress, color changes in nature have long been known to rely on the movement of light-absorbing or light-reflecting substances within cells. Now, a new study from the laboratory of Dr. Dvir Gur
+- 요약: Anxiety and depression affect approximately 1 in 5 women during the perinatal period, which encompasses pregnancy and the first year following childbirth. These conditions are often inadequately treated, partly because of lingering uncertainties among both women and their physicians about the effect
 
-## 25. Keto diet quiets immune cells thought to fuel age-related inflammation
-- 점수 6 · SCALE · MedicalXpress · 2026-12-15
-- https://medicalxpress.com/news/2026-12-keto-diet-quiets-immune-cells.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: A ketogenic diet is known to extend life span in mice. A new study, led by researchers at the University of California, Davis, shows it may work by turning down gene activity in immune cells that drive inflammation. The study, published in the Journal of Neuroinflammation, found a similar pattern in
-
-## 26. Arch-contouring foot orthoses do not provide pain relief for midfoot osteoarthritis, study finds
-- 점수 6 · SCALE · MedicalXpress · 2026-12-15
-- https://medicalxpress.com/news/2026-12-arch-contouring-foot-orthoses-pain.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: A randomized controlled trial found that among adults with midfoot osteoarthritis, arch-contouring foot orthoses did not reduce walking pain any more than flat sham inserts after 12 weeks. These findings are important, as arch-contouring foot orthoses are a readily available and commonly used treatm
-
-## 27. Brief, severe stress during pregnancy linked to higher blood pressure in offspring at age 17
-- 점수 6 · CUT · MedicalXpress · 2026-12-15
-- https://medicalxpress.com/news/2026-12-severe-stress-pregnancy-linked-higher.html
+## 24. Researchers identify immune cell population linked to memory impairment after traumatic brain injury
+- 점수 5 · PRESS · MedicalXpress · 2026-12-17
+- https://medicalxpress.com/news/2026-12-immune-cell-population-linked-memory.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Can a stressful event that lasts only a few weeks during pregnancy still show up in a teenager's blood pressure? A study published in the International Journal of Epidemiology found that at age 17, teens whose mothers were pregnant during a brief period of wartime stress had higher blood pressure an
+- 요약: A new study led by Shini-chi Kano, M.D., Ph.D., a professor in the University of Alabama at Birmingham Department of Psychiatry and Behavioral Neurobiology, has uncovered a key biological mechanism that may help explain why some patients experience long-term cognitive decline following traumatic bra
 
-## 28. Climate shocks could add billions to UK food bills
-- 점수 6 · SCALE · Phys.org · 2026-12-16
-- https://phys.org/news/2026-12-climate-billions-uk-food-bills.html
+## 25. Mothers are carrying more of the Christmas mental load, new research finds
+- 점수 5 · WEIGH · Phys.org · 2026-12-18
+- https://phys.org/news/2026-12-mothers-christmas-mental.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: A new report warns that disruption to domestic food production caused by climate change and nature loss could add more than £3 billion per year to the grocery bills of U.K. households in the next decade, with those on the lowest incomes the hardest hit.
+- 요약: From booking festive activities to checking that presents will arrive on time, mothers are more likely to shoulder the planning behind Christmas, according to a new survey of 1,005 U.S. parents published by the University of Bath's Institute for Policy Research.
 
-## 29. New feed database to guide climate-smart strategies in Asia, Africa
-- 점수 6 · SCALE · Phys.org · 2026-12-16
-- https://phys.org/news/2026-12-database-climate-smart-strategies-asia.html
+## 26. Growing hearts in heartless embryos: A potential new approach to addressing the donor organ shortage
+- 점수 5 · CUT · Phys.org · 2026-12-18
+- https://phys.org/news/2026-12-hearts-heartless-embryos-potential-approach.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Improving dairy animal nutrition in the Global South would increase food security and reduce planet-warming methane emissions, but almost all of the leading models that farmers and feed companies use to formulate livestock diets are based on data from the U.S. and Europe. Ashish Kumar, a recent post
+- 요약: Heart transplantation is a lifesaving treatment for patients with end-stage heart failure, yet only about 10% of patients receive a transplant due to a shortage of donor organs. Among the alternative sources of donor hearts currently being explored are pig hearts, but a major limitation to this appr
 
-## 30. Food for thought: Hunger neurons remember where dinner was
-- 점수 6 · SCALE · MedicalXpress · 2026-12-16
-- https://medicalxpress.com/news/2026-12-food-thought-hunger-neurons-dinner.html
+## 27. A 7,000-year-old skull reveals evidence of violence and possible human trophies in Mesolithic Europe
+- 점수 5 · CUT · Phys.org · 2026-12-18
+- https://phys.org/news/2026-12-year-skull-reveals-evidence-violence.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: An international research team led by the Catalan Institute of Human Palaeoecology and Social Evolution (IPHES-CERCA) has identified evidence of an episode of interpersonal violence followed by deliberate manipulation of the head in its analysis of an approximately 7,000-year-old human skull. The sk
+
+## 28. The complexity of the immigration legal system shapes the effective exercise of migrants' rights
+- 점수 5 · WEIGH · Phys.org · 2026-12-18
+- https://phys.org/news/2026-12-complexity-immigration-legal-effective-migrants.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: The Spanish legal system places greater weight on control and security than on protecting the human rights of migrants. This is one of the main conclusions of a new report by the Universidad Carlos III de Madrid (UC3M) Observatory of New Trends, which analyzes how Spain's legal framework responds to
+
+## 29. What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer
+- 점수 5 · 형식? · The Conversation / Phys.org · 2026-12-18
+- https://theconversation.com/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer-299417
+- 대상: 5,400 people
+- 주의: DOI 못 찾음
+- 요약: In November 2026, Earth crossed a temperature threshold that sounded alarm bells around the world. For the first time in modern recordkeeping, the average global surface air temperature for an entire month was more than 2 degrees Celsius (3.6 degrees Fahrenheit) warmer than in the preindustrial era.
+  - "In November 2026, Earth crossed a temperature threshold that sounded alarm bells around the world."
+  - "For the first time in modern recordkeeping, the average global surface air temperature for an entire month was more than 2 degrees Celsius (3.6 degrees Fahrenheit) warmer than in the preindustrial era."
+  - "By mid-December 2026, the United States had experienced many flooding events and 21 “billion-dollar disasters” for the year – weather disasters that did more than US$1 billion in damage each."
+  - "These events, predominantly severe storms that brought destructive flooding to many communities, together caused more than $50 billion in damage and claimed more than 200 lives."
+  - "Across Europe, long, dangerous summer heat waves were associated with an estimated 50,000 excess deaths in urban areas , and reduced economic output by approximately $128 billion ."
+
+## 30. Experiences of racism are linked to depression and suicidal thoughts among Colorado teens
+- 점수 5 · 형식? · The Conversation / MedicalXpress · 2026-12-18
+- https://theconversation.com/experiences-of-racism-are-linked-to-depression-and-suicidal-thoughts-among-colorado-teens-298085
+- 대상: 120,000 people, 5 students
+- 주의: 상관관계, DOI 못 찾음
+- 요약: Black, Asian American and Latino high school students in Colorado are far more likely than their white classmates to report experiences of racism. The more of those experiences they report, the more likely they are to report mental health concerns, such as feeling depressed and experiencing suicidal
+  - "The more of those experiences they report, the more likely they are to report mental health concerns, such as feeling depressed and experiencing suicidal thoughts, according to our analysis of the 2023 Healthy Kids Colorado Survey."
+  - "In 2023, more than 120,000 young people at 344 middle and high schools across Colorado completed the survey."
+  - "For example, a large review of nearly 300 studies found that experiencing racism was linked to poorer health, with the strongest links to mental health, including depression and anxiety."
+  - "In 2023, nearly a third of U.S. high schoolers reported they had experienced racism at school , including more than half of Asian American students and nearly half of Black and multiracial students."
+  - "Broadly, the mental health of youth in Colorado has been improving since 2021."
+
+## 31. Experimental vaccine offers a new approach to preventing drug-resistant bacterial infections
+- 점수 5 · DOSE · Phys.org · 2026-12-19
+- https://phys.org/news/2026-12-experimental-vaccine-approach-drug-resistant.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Dozens of different bacteria, fungi and viruses can cause pneumonia, making therapeutic decisions difficult. Treating an infection caused by a particular bacterium, Klebsiella pneumoniae, is even more challenging for clinicians because the bacterium frequently develops resistance to several antibiot
+
+## 32. Birds may use ants as a natural defense against parasites
+- 점수 5 · CUT · Phys.org · 2026-12-19
+- https://phys.org/news/2026-12-birds-ants-natural-defense-parasites.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Cornell researchers have discovered that a basic hunger circuit tracks where food is, linking the body's need for energy with the brain's memory "compass" of where to find it. In a study on mice, they found that a group of neurons reflected how close the mice were to their next meal, becoming less a
+- 요약: In the wild, the impact of infection with harmful viruses, bacteria and parasites has encouraged the evolution of self-medication and preventive medication in organisms. Anting, the application of ants or ant substitutes to plumage, has been reported in more than 200 bird species worldwide. Several 
 
-## 31. ‘Blue wave’ would have been even bigger without gerrymandered maps in Louisiana, Florida and Texas
-- 점수 6 · WEIGH · The Conversation · 2026-12-16
-- https://theconversation.com/blue-wave-would-have-been-even-bigger-without-gerrymandered-maps-in-louisiana-florida-and-texas-299235
+## 33. New chemistry strategy opens access to hard-to-make chiral 3D molecules for drug discovery
+- 점수 5 · DOSE · Phys.org · 2026-12-19
+- https://phys.org/news/2026-12-chemistry-strategy-access-hard-chiral.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: A long-standing problem in chemistry is constructing the desired form of certain target molecules. One example is a chiral tertiary alcohol, a structure with an alcohol group attached to a central carbon that also carries three different carbon-based groups. These structures are found in many biolog
+
+## 34. People in cities know less about nature than those in the countryside
+- 점수 5 · PRESS · Phys.org · 2026-12-20
+- https://phys.org/news/2026-12-people-cities-nature-countryside.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: People living in cities have less knowledge of nature than those living in rural areas, according to a new study by researchers at the University of Copenhagen, which for the first time provides a comprehensive picture of the Danish population's relationship with nature. The study also shows that pe
+
+## 35. Marine heat waves that threaten some coral reefs can be forecast years in advance
+- 점수 4 · PRESS · Phys.org · 2026-12-14
+- https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: A study published in Nature Communications by an international team of scientists from Pusan National University and the IBS Center for Climate Physics (ICCP) in South Korea shows that marine heat waves threatening coral reefs can be predicted months to years in advance.
+
+## 36. An unusual gamma-ray burst challenges the distinction between long and short bursts
+- 점수 4 · WEIGH · Phys.org · 2026-12-13
+- https://phys.org/news/2026-12-unusual-gamma-ray-distinction-short.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Astronomers have discovered unusual properties in the gamma-ray burst GRB 261010A. Its long duration would normally suggest a collapsing massive star, but the uncovered properties hint that it may instead have come from a merger between compact objects. The paper was published in Progress in High En
+
+## 37. This galaxy has lots of gas but refuses to form stars
+- 점수 4 · WEIGH · Phys.org · 2026-12-15
+- https://phys.org/news/2026-12-galaxy-lots-gas-stars.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Galaxies are like machines that take cold, dense molecular hydrogen and transform it into stars. Some galaxies are starburst galaxies, and they form stars at an extremely high rate, up to several hundred solar masses of stars every year. The Milky Way forms about 1 to 3 solar masses of stars per yea
+
+## 38. How do jellyfish, mosquitoes and hummingbirds taste food?
+- 점수 4 · SCALE · Phys.org · 2026-12-15
+- https://phys.org/news/2026-12-jellyfish-mosquitoes-hummingbirds-food.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Brainless jellyfish can pretty much spot their dinner in an instant; mosquitoes can taste your skin even before they bite you, ready to turn around in a fraction of a second; and last but not least, hummingbirds detect sweetness using a repurposed taste receptor that was originally programmed for me
+
+## 39. GLP-1 drugs are forcing retailers to overhaul return policies for clothes
+- 점수 4 · DOSE · The Conversation · 2026-12-16
+- https://theconversation.com/glp-1-drugs-are-forcing-retailers-to-overhaul-return-policies-for-clothes-296804
 - 주의: DOI 못 찾음
-- 요약: With massive Democratic majorities poised to enter the 120th Congress, did Republican attempts to gerrymander actually end up costing them some seats in the US House? The answer is complicated.
-  - "Republicans recently prevailed in the final two congressional races of the 2026 cycle, held in Louisiana’s 5th and 6th Congressional districts."
-  - "The wins netted a new seat for Republicans, who earlier in 2026 drew new boundaries that zeroed out the state’s only remaining majority-Black district."
-  - "In 2025 and 2026, Republicans enacted a series of gerrymanders – a form of partisan redistricting – in a handful of states to give them a disproportionate edge over Democrats in their congressional delegations."
-  - "This unintended consequence is often referred to as a “dummymander .” So, with such massive Democratic majorities poised to enter the 120th Congress, did Republican attempts to gerrymander actually end up costing them some seats in the U.S."
-  - "Republican state legislatures in Ohio and North Carolina redrew their congressional maps in 2025 , crafting a set of districts they believed would maximize the number of seats they could win in the House."
+- 요약: Retailers are reconsidering pandemic-era innovations that made online shopping so easy for consumers.
+  - "The consultancy Coresight Research estimates that almost 1 in 4 apparel items were returned in 2023, the latest year of full data available – worth about US$38 billion."
+  - "This problem has only gotten worse with the boom in GLP-1 drugs such as Ozempic, Wegovy, Zepbound and Mounjaro."
+  - "When online shopping soared during the COVID-19 pandemic, retailers responded by making returns easier and offering perks, such as free shipping."
+  - "During the 2026 holiday season, consumers are expected to make 47% of their purchases online , up from 43% in 2025."
+  - "The National Retail Federation estimates that almost one-fifth of all U.S. online sales were returned in 2025."
 
-## 32. Taiwan discovery may be world's oldest known saltwater crocodile fossil
-- 점수 6 · CUT · Phys.org · 2026-12-17
-- https://phys.org/news/2026-12-taiwan-discovery-world-oldest-saltwater.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: The saltwater crocodile (Crocodylus porosus) is the world's largest living reptile, a huge creature that can grow to more than 6 meters (20 feet) in length and weigh more than 1,000 kilograms (2,200 pounds). Despite their size, these reptiles have left surprisingly little evidence of their existence
-
-## 33. Investigators discover an immune 'perfect storm' driving an aggressive form of dermatomyositis
-- 점수 6 · 형식? · MedicalXpress · 2026-12-17
-- https://medicalxpress.com/news/2026-12-immune-storm-aggressive-dermatomyositis.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Anti-MDA5 autoantibodies are a hallmark of anti-MDA5 dermatomyositis, an aggressive and often debilitating immune condition. But for years researchers did not understand exactly how these autoantibodies trigger the condition until research led by Boston Children's Hospital revealed some unexpected w
-
-## 34. Rebuilt skull gives ancient Swiss sea predator Helveticosaurus a leopard seal profile
-- 점수 6 · CUT · Phys.org · 2026-12-18
-- https://phys.org/news/2026-12-rebuilt-skull-ancient-swiss-sea.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: More than 70 years ago, Bernhard Peyer, the University of Zurich's first professor of paleontology, described a fossil approximately 3 meters (10 feet) long discovered in 242-million-year-old lagoon deposits at the Monte San Giorgio World Heritage Site in Switzerland's southern canton of Ticino. The
-
-## 35. DNA swabs hint at rainforest vultures' truly varied diets, from tiny opossums to sperm whales
-- 점수 6 · SCALE · Phys.org · 2026-12-17
-- https://phys.org/news/2026-12-dna-swabs-hint-rainforest-vultures.html
-- 주의: 동물 실험
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Determining what scavenging birds in tropical forests eat can be a difficult task. This is primarily due to the dense forest vegetation, which makes observing the birds as they feed particularly challenging.
-
-## 36. One of the world's rarest sharks rediscovered on YouTube after a 100‑year mystery
-- 점수 6 · 형식? · Phys.org · 2026-12-18
-- https://phys.org/news/2026-12-world-rarest-sharks-rediscovered-youtube.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Many—perhaps most—people can name a few shark species. Great white. Tiger. Whale shark. So who's heard of the smoothtooth blacktip shark? Not many—and there's a good reason for that. For around 100 years, this species (Carcharhinus leiodon) was known to science from just a single specimen, collected
-
-## 37. Physics explains how breast tumors develop over years
-- 점수 6 · CUT · Phys.org · 2026-12-19
-- https://phys.org/news/2026-12-physics-breast-tumors-years.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: An international research team led by Leipzig University has modeled for the first time how invasive breast tumors develop over many years and how this development relates to patients' prognosis. Drawing on histological data from over 2,000 breast cancer patients, the researchers used physical model
-
-## 38. Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin
-- 점수 5 · CUT · Phys.org · 2026-12-14
-- https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: The pace of Earth's warming has increased in recent years, and there's no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the atmosphere to levels not seen in more than a million years.
-
-## 39. Studying spotted lanternflies’ pee could help researchers devise ways to control these invasive insects
-- 점수 5 · SCALE · The Conversation · 2026-12-15
-- https://theconversation.com/studying-spotted-lanternflies-pee-could-help-researchers-devise-ways-to-control-these-invasive-insects-299046
+## 40. Nearly 700 flu cases a week in Allegheny County: Why the holidays are sick season in Pittsburgh
+- 점수 4 · DOSE · The Conversation · 2026-12-17
+- https://theconversation.com/nearly-700-flu-cases-a-week-in-allegheny-county-why-the-holidays-are-sick-season-in-pittsburgh-299167
+- 대상: 1,400 people, 15 children, 358 children, 52 adults
 - 주의: DOI 못 찾음
-- 요약: Thanks to consuming a more sugary diet than some of their insect cousins do, spotted lanternflies have evolved their own way to get rid of extra liquid.
-  - "It’s 95% water and travels up from the plant’s roots, carrying minerals and minute quantities of organic substances."
-  - "For a bug to get enough nutrition, it needs to drink a lot of xylem sap, up to 300 times its own body weight in a day ."
-  - "Thanks to surface tension, each drop is springy, and the sharpshooter times its flick to the drop’s natural bounce, the way an Olympic diver times a leap to the bounce of the springboard."
-  - "Spotted lanternflies have been wreaking havoc, especially in vineyards and apple orchards, since they were first sighted in the United States in 2014 ."
-  - "A drop swells at the bug’s rear end, and then the animal flings it away about a hundred times faster than the blink of an eye."
-
-## 40. AI is helping solve famous ‘Millennium’ math problems – but what are these problems and why do they matter?
-- 점수 5 · 형식? · The Conversation / Phys.org · 2026-12-16
-- https://theconversation.com/ai-is-helping-solve-famous-millennium-math-problems-but-what-are-these-problems-and-why-do-they-matter-293923
-- 주의: DOI 못 찾음
-- 요약: A researcher at the AI company Anthropic made a splash in the field of mathematics on Nov. 20, 2026, when he announced he'd used an AI model to solve a famous math problem called the Riemann hypothesis. Similarly, a month earlier, researchers at OpenAI claimed they had used AI to solve the famous Na
-  - "A researcher at the AI company Anthropic made a splash in the field of mathematics on Nov. 20, 2026, when he announced he’d used an AI model to solve a famous math problem called the Riemann hypothesis."
-  - "Each problem comes with a US$1 million prize for anyone who solves it, as well as recognition from the mathematics community."
-  - "On May 24, 2000, the Clay Mathematics Institute presented seven problems in mathematics of particular interest, in honor of the new millennium."
-  - "Formulated by Henri Poincaré in 1904, it concerns a way to characterize the surface of the four-dimensional equivalent of a ball, in terms of algebra and topology."
-  - "A proof by Grigori Perelman was published in 2003."
+- 요약: An epidemiologist explains how flu, COVID-19 and RSV spread, how long people stay contagious and what vaccines and a family stay-home plan can do to limit transmission.
+  - "“It’s the most wonderful time of the year,” sang Andy Williams in his 1963 Christmas classic."
+  - "These include influenza, COVID-19, cold viruses, measles and respiratory syncytial virus, or RSV."
+  - "Measles is a particular concern this year: The Pennsylvania Department of Health has confirmed 1,930 measles cases in 46 counties in the state so far in 2026, including 412 hospitalizations and nine deaths."
+  - "The number of COVID-19 cases started to increase as a new variant, PJ.2.1, established itself in late October ."
+  - "People often describe it as feeling like “being hit by a bus.” In Allegheny County , public health officials are reporting nearly 700 influenza cases each week."
