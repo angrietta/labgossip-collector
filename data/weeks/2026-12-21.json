@@ -1,20 +1,20 @@
 {
  "week": "2026-12-21",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "status": [
   {
    "feed": "ScienceDaily 전체",
    "url": "https://www.sciencedaily.com/rss/all.xml",
    "ok": true,
    "items": 60,
-   "span_days": 7
+   "span_days": 8
   },
   {
    "feed": "ScienceDaily 별난연구",
    "url": "https://www.sciencedaily.com/rss/strange_offbeat.xml",
    "ok": true,
    "items": 60,
-   "span_days": 39
+   "span_days": 40
   },
   {
    "feed": "ScienceDaily 뇌·마음",
@@ -28,7 +28,7 @@
    "url": "https://www.sciencedaily.com/rss/plants_animals.xml",
    "ok": true,
    "items": 60,
-   "span_days": 37
+   "span_days": 36
   },
   {
    "feed": "ScienceDaily 건강",
@@ -42,24 +42,110 @@
    "url": "https://phys.org/rss-feed/",
    "ok": true,
    "items": 30,
-   "span_days": 2
+   "span_days": 1
   },
   {
    "feed": "MedicalXpress",
    "url": "https://medicalxpress.com/rss-feed/",
    "ok": true,
    "items": 30,
-   "span_days": 3
+   "span_days": 1
   },
   {
    "feed": "The Conversation",
    "url": "https://theconversation.com/us/articles.atom",
    "ok": true,
    "items": 50,
-   "span_days": 4
+   "span_days": 7
   }
  ],
  "top": [
+  {
+   "title": "A protein in nerve cells bends the rules of bundling",
+   "link": "https://phys.org/news/2026-12-protein-nerve-cells-bundling.html",
+   "key": "https://phys.org/news/2026-12-protein-nerve-cells-bundling.html",
+   "summary": "You know the old trick—a single twig breaks, but a bundle of twigs is strong. It turns out that our nerve cells use a similar idea, with a clever twist. In a paper published on Nov. 11 in Biomacromolecules, researchers from Japan found that a protein called TRIM46 can both bundle microtubules—tiny fibers inside nerve cells—and make them easier to bend. This could help neurons maintain their internal structure while remaining flexible to cope with shocks to the brain.",
+   "date": "2026-12-22",
+   "source": "Phys.org",
+   "first_seen": "2026-12-22",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-protein-nerve-cells-bundling.html"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 9,
+   "why": [
+    "형식 CUT",
+    "훅: turns out, shock",
+    "생활소재: brain"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-protein-nerve-cells-bundling.html"
+  },
+  {
+   "title": "Losing muscle as you age could signal a 42% higher risk of dementia",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261215075926.htm",
+   "summary": "Researchers have linked age-related muscle loss to a 42% higher risk of dementia, uncovering a potentially important warning sign of declining brain health. The findings also reveal a surprising shift in how body weight relates to dementia risk as we age.",
+   "date": "2026-12-21",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-22",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261215075926.htm"
+   ],
+   "format": "WEIGH",
+   "catch": [],
+   "score": 8,
+   "why": [
+    "형식 WEIGH",
+    "훅: surpris",
+    "생활소재: dementia, brain"
+   ],
+   "text": "Age-related muscle loss may provide an important clue to a person's risk of developing dementia, according to research from Curtin University. After reviewing more than 80 studies exploring the relationships between body weight, body fat, muscle health, and dementia, researchers discovered that people with sarcopenia, a condition characterized by declining muscle mass and strength, had a 42% higher risk of dementia. The analysis also uncovered an unexpected pattern in the relationship between obesity and dementia risk that depended on a person's age. Obesity during middle age, before age 65, was associated with a 9% higher risk of dementia. However, among adults aged 65 and older, obesity was associated with a 17% lower risk. Lead researcher Dr. Uraiporn Booranasuksakul, from Burapha University, explained that assessing dementia risk requires looking beyond the number on the scale. \"It's not just about how much you weigh - maintaining muscle strength and function also appears to be important as we age,\" Dr. Booranasuksakul said. \"Our findings suggest losing muscle could be an important warning sign for dementia risk.\" Sarcopenia occurs when people experience a more pronounced decline in muscle mass, strength, and physical function, particularly during older adulthood. According to Dr. Booranasuksakul, the results underscore the value of protecting muscle health at every stage of life. \"Maintaining muscle is an important part of healthy aging, and regular physical activity and good nutrition can help support muscle strength and function,\" she said. Corresponding author Professor Mario Siervo, from Curtin's School of Population Health, explained that the results challenge the notion that body weight alone is a reliable indicator of dementia risk. \"We found that obesity in middle age was linked to a higher risk of dementia, but this relationship changed in later life,\" Professor Siervo said. \"This does not mean people should gain weight as they get older. Rather, it shows us that the relationship between body weight, aging and dementia is complex.\" The research team also investigated a condition known as sarcopenic obesity, in which individuals have excess body fat alongside reduced muscle mass or impaired muscle function. However, just four studies qualified for inclusion in this portion of the analysis. The available evidence revealed no statistically significant association between sarcopenic obesity and dementia. Professor Siervo noted that further investigation is necessary to determine how the coexistence of declining muscle health and excess body fat might influence a person's likelihood of developing dementia. \"There is still a lot we don't know about how changes in muscle and body fat interact over time,\" Professor Siervo said. \"More long-term research is needed to understand whether having both low muscle mass and excess body fat increases dementia risk.\" The researchers emphasized the importance of maintaining a healthy balance of muscle and body fat throughout life. This includes avoiding unhealthy weight gain during middle age while preserving muscle strength and physical function into older adulthood. Professor Warren Harding AM, Chairman and Head of Research and Partnerships at Alzheimer's WA, praised the findings and commended Curtin University for its investment in dementia research. \"Dementia is a $2.8 trillion global challenge, and the findings from the World Health Organization and the Lancet Commission on the 14 lifestyle risk factors are powerful reminders of the importance of early detection and good eating, exercise, weight, hearing, vision and brain training,\" Professor Harding said. \"The Curtin findings around muscle mass and strength also reinforce the importance of exercise and underline the importance of good mobility and stability to reduce falls as people age.\" Researchers from Curtin University's School of Population Health and Dementia Centre of Excellence led the study, working alongside collaborators from Australia, the United Kingdom, Canada, Thailand, and Italy. The study, titled \"Sarcopenia, Obesity, Sarcopenic Obesity and Dementia Risk: A Systematic Review and Meta-Analysis of Cohort Studies,\" was published in the International Journal of Food Sciences and Nutrition. Materials provided by Curtin University . Note: Content may be edited for style and length. DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story Scientists Discover New Snake Species Hiding in Plain Sight for Nearly 60 Years",
+   "doi": [
+    "10.1080/09637486.2026.2722926"
+   ],
+   "journal_ref": "Journal Reference : Uraiporn Booranasuksakul, Zhongyang Guan, Leticia Radin Pereira, Kostas Tsintzas, Ian Macdonald, Ellise Stirling, Sana Farzam, Lorenzo M. Donini, Alexandra M. Johnstone, Marc Sim, Blossom Stephan, Mario Siervo. Sarcopenia, obesity, sarcopenic obesity and dementia risk: a systematic review and meta-analysis of cohort studies . International Journal of Food Sciences and Nutrition",
+   "facts": [
+    "After reviewing more than 80 studies exploring the relationships between body weight, body fat, muscle health, and dementia, researchers discovered that people with sarcopenia, a condition characterized by declining muscle mass and strength, had a 42% higher risk of dementia.",
+    "Obesity during middle age, before age 65, was associated with a 9% higher risk of dementia.",
+    "However, among adults aged 65 and older, obesity was associated with a 17% lower risk.",
+    "\"Dementia is a $2.8 trillion global challenge, and the findings from the World Health Organization and the Lancet Commission on the 14 lifestyle risk factors are powerful reminders of the importance of early detection and good eating, exercise, weight, hearing, vision and brain training,\" Professor Harding said.",
+    "DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story Scientists Discover New Snake Species Hiding in Plain Sight for Nearly 60 Years"
+   ],
+   "sample": []
+  },
+  {
+   "title": "No food is good or bad, but putting morality on the dinner table can be harmful for everyone's health",
+   "link": "https://medicalxpress.com/news/2026-12-food-good-bad-morality-dinner.html",
+   "key": "https://medicalxpress.com/news/2026-12-food-good-bad-morality-dinner.html",
+   "summary": "For many people, the holiday season can raise many questions about food and eating. Which food-based rituals should you participate in? Should you share a festive family meal or exchange sweets with your neighbors? What foods should you prepare? How much should you eat? Should you maintain the dietary rules you normally follow? These dilemmas are often tied up with concerns about health and weight gain, particularly in societies where thin body ideals and diet culture are pervasive.",
+   "date": "2026-12-21",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-22",
+   "sources": [
+    "MedicalXpress",
+    "The Conversation"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-food-good-bad-morality-dinner.html",
+    "https://theconversation.com/no-food-is-good-or-bad-but-putting-morality-on-the-dinner-table-can-be-harmful-for-everyones-health-297162"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 8,
+   "why": [
+    "형식 SCALE",
+    "생활소재: diet",
+    "2곳 보도"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-food-good-bad-morality-dinner.html"
+  },
   {
    "title": "Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link",
    "link": "https://medicalxpress.com/news/2026-12-anticancer-drug-alzheimer-treatment-link.html",
@@ -68,6 +154,8 @@
    "date": "2026-12-21",
    "source": "MedicalXpress",
    "first_seen": "2026-12-21",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-anticancer-drug-alzheimer-treatment-link.htm",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -80,8 +168,65 @@
    "why": [
     "형식 DOSE",
     "생활소재: aging, alzheimer, brain"
+   ]
+  },
+  {
+   "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261219225145.htm",
+   "summary": "Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars. This surprising connection could explain both the apparent disappearance of these enigmatic cosmic objects and the strange chemical composition of some of the universe’s oldest stars.",
+   "date": "2026-12-21",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-22",
+   "sources": [
+    "ScienceDaily 전체"
    ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-anticancer-drug-alzheimer-treatment-link.htm"
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261219225145.htm"
+   ],
+   "format": "WEIGH",
+   "catch": [],
+   "score": 7,
+   "why": [
+    "형식 WEIGH",
+    "훅: surpris, strange"
+   ],
+   "text": "Astronomers at The University of Texas at Austin have proposed a new explanation that could resolve two cosmic mysteries at once: the identity of the enigmatic Little Red Dots and the origins of globular clusters. Their new study suggests that these seemingly different astronomical objects may represent different stages in the same evolutionary process. Little Red Dots could be globular clusters in their infancy. Discovered in 2022 by the James Webb Space Telescope (JWST), Little Red Dots are compact, exceptionally bright objects that emit an unusual combination of red and ultraviolet light. They first appear in observations of the universe approximately 600 million years after the Big Bang and seemingly vanish 1.5 billion years later. One leading hypothesis suggests that Little Red Dots contain supermassive black holes surrounded by dense clouds of gas, where young stars are pulled apart and destroyed. Although this explanation accounts for many of their distinctive characteristics, it is not the only possibility. A young globular cluster containing an enormous star at its center could produce many of the same observable features. \"These may not be just a strange new JWST population with no connection to the universe around us today,\" said John Chisholm, an astronomer at UT Austin and lead author on the study. \"Instead, Little Red Dots may persist past the early universe, evolving into something relatively familiar.\" Globular clusters are tightly packed groups of ancient stars that orbit galaxies. Individual clusters can contain hundreds of thousands or even millions of stars, and approximately 150 are known to exist within the Milky Way alone. Despite more than a century of research, astronomers still do not fully understand how these remarkable stellar systems formed. \"We usually see them after billions of years of evolution, at a time when their massive stars are gone, their gas has been cleared out, and dynamical processes have changed their masses and structures,\" explained Danielle Berg, an astronomer at UT Austin and co-author on the study. \"That makes it very hard to reconstruct the original conditions they formed in.\" The stars within a globular cluster are roughly the same age, having formed during an intense period of star formation in the early universe. Scientists would ordinarily expect stars born during this period to have relatively simple chemical compositions. However, some globular clusters contain puzzling chemical signatures that challenge conventional explanations. These clusters have unusually high levels of helium, nitrogen, sodium, and aluminum, along with relatively low levels of carbon, oxygen, and magnesium. \"This specific pattern indicates nuclear fusion at very high temperatures, much higher than in the cores of even massive normal stars,\" said UT Austin's Mike Boylan-Kolchin, a co-author on the study. \"A supermassive star is precisely the kind of environment that could produce this combination.\" During the early stages of a globular cluster's development, frequent collisions between its stars could have produced an extraordinary stellar giant with a mass hundreds of thousands of times greater than that of the Sun. Successive mergers would gradually build a single supermassive star at the center of the cluster. Although such a star would survive for only a brief period, the extreme conditions inside its core could drive unusual nuclear reactions and produce the distinctive chemical elements found in globular clusters today. \"When they die, they would blow that material back out,\" explained Berg, \"seeding the next generation of stars with the chemical fingerprints we still see in globular clusters today.\" The short lifespan of these enormous stars could also explain why Little Red Dots appear to disappear relatively early in cosmic history, even if the stellar systems surrounding them continue to exist. \"In our model,\" added Chisholm, \"the supermassive star that helps make the object look like a Little Red Dot would live for only a short time. Once that star dies, the object may no longer look like a Little Red Dot, even if the cluster itself survives billions of years.\" Additional Evidence Linking Little Red Dots and Globular Clusters The unusual chemistry of globular clusters is not the only evidence supporting a possible connection. The distribution of Little Red Dots throughout the early universe is consistent with how globular clusters are distributed today. Computer models also indicate that Little Red Dots could evolve into objects with masses comparable to those of present-day globular clusters. The timing offers another important clue. Little Red Dots emerged during approximately the same period in cosmic history when astronomers believe the oldest globular clusters began to form. \"There's no single smoking gun at this point that says Little Red Dots are globular clusters, but it would explain a lot of diverse and surprising observations,\" said Boylan-Kolchin. \"Little Red Dots could be galaxies, they could involve black holes, or they could be something even more unexpected,\" continued Chisholm. \"Our work shows that forming globular clusters with supermassive stars should be part of that conversation.\" Additional UT Austin co-authors on the study are Lukas Furtak, Vasily Kokorev, and Julian Muñoz. Materials provided by University of Texas at Austin . Note: Content may be edited for style and length. DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story Scientists Discover New Snake Species Hiding in Plain Sight for Nearly 60 Years",
+   "doi": [
+    "10.3847/2041-8213/ae6dae"
+   ],
+   "journal_ref": "Journal Reference : John Chisholm, Danielle A. Berg, Michael Boylan-Kolchin, Anna de Graaff, Lukas J. Furtak, Vasily Kokorev, Jorryt Matthee, Julian B. Muñoz, Rohan P. Naidu, Andreas A. C. Sander. Little Red Dots as Globular Clusters in Formation . The Astrophysical Journal Letters , 2026; 1004 (1): L4 DOI: 10.3847/2041-8213/ae6dae",
+   "facts": [
+    "Discovered in 2022 by the James Webb Space Telescope (JWST), Little Red Dots are compact, exceptionally bright objects that emit an unusual combination of red and ultraviolet light.",
+    "They first appear in observations of the universe approximately 600 million years after the Big Bang and seemingly vanish 1.5 billion years later.",
+    "Individual clusters can contain hundreds of thousands or even millions of stars, and approximately 150 are known to exist within the Milky Way alone.",
+    "\"A supermassive star is precisely the kind of environment that could produce this combination.\" During the early stages of a globular cluster's development, frequent collisions between its stars could have produced an extraordinary stellar giant with a mass hundreds of thousands of times greater than that of the Sun.",
+    "DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story Scientists Discover New Snake Species Hiding in Plain Sight for Nearly 60 Years"
+   ],
+   "sample": []
+  },
+  {
+   "title": "Detox diets and foods might feel like they're doing us good, but what does the science say?",
+   "link": "https://medicalxpress.com/news/2026-12-detox-diets-foods-theyre-good.html",
+   "key": "https://medicalxpress.com/news/2026-12-detox-diets-foods-theyre-good.html",
+   "summary": "Do you feel sluggish, tired or bloated, or want to lose weight? Your social media feed likely has a new detox product or diet plan its sellers claim can help. The idea of a detox is far from new. Its origins can be traced back to ancient Greece, China, India and Egypt. The belief was that toxins built up in your body, and fasting or eating certain foods would help clear them. Even ancient civilizations without processed foods felt the need to \"detoxify.\"",
+   "date": "2026-12-21",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-22",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-detox-diets-foods-theyre-good.html"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 7,
+   "why": [
+    "형식 SCALE",
+    "생활소재: diet, social media"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-detox-diets-foods-theyre-good.html"
   },
   {
    "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
@@ -520,6 +665,8 @@
    "date": "2026-12-21",
    "source": "Phys.org",
    "first_seen": "2026-12-21",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-delay-global-climate-framework-shipping.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -532,8 +679,7 @@
    "why": [
     "형식 CUT",
     "훅: failed to"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-delay-global-climate-framework-shipping.html"
+   ]
   },
   {
    "title": "Phase 3 trial shows unrelated donor transplants outperform standard care in children",
@@ -543,6 +689,8 @@
    "date": "2026-12-21",
    "source": "MedicalXpress",
    "first_seen": "2026-12-21",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -555,156 +703,109 @@
    "why": [
     "형식 SCALE",
     "생활소재: children"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html"
-  },
-  {
-   "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261213004704.htm",
-   "summary": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptiles.",
-   "date": "2026-12-13",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-14",
-   "text": "Fossilized vomit is providing an unexpected glimpse into the lives of plesiosaurs, the iconic marine reptiles that once inhabited Earth's oceans. Research published by Cambridge University Press suggests that these prehistoric creatures ventured into shallow river deltas to expel shells and other indigestible remains from their meals. Similar behavior can be observed in modern fur seals and marine crocodiles. Earlier studies of plesiosaur anatomy and swimming abilities indicate that the long-necked reptiles likely tilted their heads downward to gather shellfish from the ocean floor. However, their teeth apparently were not suited to crushing shells or other hard skeletal structures. Instead, their stomachs may have compressed these materials into pellets that could be regurgitated, much like owls dispose of indigestible parts of their prey today. In a study published in Geological Magazine , paleontologist Dr. Dirk Knaust describes what he has identified as the fossilized remains of plesiosaur vomit. The specimens were recovered approximately 50 kilometers off the coast of Norway from deposits that once formed in the shallow waters of ancient river deltas. The shells preserved within the fossils presented Knaust with an intriguing puzzle. The animals they belonged to required relatively stable salt concentrations, such as those found in the open ocean. Yet their remains were discovered in an ancient river delta, where the constant influx of freshwater would have caused fluctuations in salinity that these sensitive organisms could not tolerate. Something must have transported the shellfish from their original habitat into the delta. After examining more than 20 regurgitalites, the scientific term for fossilized vomit, ranging in size from a walnut to a mango, Knaust concluded that plesiosaurs most likely gathered shellfish from the seabed in deeper waters. The reptiles then traveled into shallow coastal waters, where they expelled the hard remains that their digestive systems could not break down. Dr. Knaust said: \"There has been a lot of research into fossilized vomit over the last decade, but most of it has focused on vertebrates eating other vertebrates. This is the first time that plesiosaur vomit, and the shellfish in it, have been identified, and these creatures tell us a great deal.\" Knaust specializes in studying fossilized traces of invertebrate activity. Over the past 30 years, he has examined several thousand meters of geological core samples extracted from North Sea wells operated by his employer, the Norwegian energy company Equinor ASA. Most of the vomit fossils examined in this study were recovered during the development of an underwater CO2 storage site near the Troll gas and oil field. The findings suggest that shallow coastal environments may have served as resting areas for plesiosaurs after feeding in deeper, potentially more dangerous waters. \"Plesiosaurs may have come close to shore to relax or sleep after hunting, and that's likely when they vomited,\" Knaust said. \"We see fur seals and marine crocodiles doing something similar today, but while they go onto land, plesiosaurs probably remained submerged due to their weight and shape.\" The surrounding landscape would also have been home to dinosaurs, including predators that walked on two legs and long-necked plant eaters. Knaust and his colleagues have discovered partial dinosaur footprints preserved in some of the same geological cores. Under ordinary circumstances, vomit deposited in shallow coastal waters would have little chance of entering the fossil record. However, the compact structure and protective mucus coating of the plesiosaur pellets helped some withstand the destructive forces of their surroundings. Knaust said: \"This vomit survived partly because it was so compacted and covered in mucus. Even so, most pellets would have been completely broken up by the waves and tides. Some clusters were, however, quickly covered by sediment arriving from the rivers, and some ended up in burrows left by crustaceans on the seafloor, where they were partially preserved and fossilized.\" Rapid burial and the protection offered by abandoned animal burrows allowed some of these unusual traces of prehistoric behavior to survive long after the creatures themselves disappeared. Determining which animal produced the vomit required some paleontological detective work. In one drill core, Knaust made an exciting discovery just centimeters from the regurgitated material: a fossilized bone and coprolites (fossilized feces). \"This was quite spectacular,\" Knaust said. \"To begin with, I thought it was a dinosaur bone, but when we looked at the CT scan we realized, no, it must be from an ichthyosaur - a group of marine reptiles similar to but unrelated to dolphins. So then I thought the vomit and feces might have belonged to an ichthyosaur, but it wasn't that simple. There were many other marine animals to consider, and the composition of their vomit differs.\" Several characteristics helped Knaust distinguish the fossilized vomit from feces. The vomit contained a greater proportion of undigested food, had a more irregular and dispersed appearance, and possessed a distinct mineral composition. He also compared his specimens with fossilized vomit discovered and studied across Europe and North America over the past century. The preserved food fragments offered particularly valuable clues. Knaust found bivalve shells, serpulid shells (hard, tube-dwellings built by filter-feeding worms), crinoids (invertebrates which attached themselves to the sea floor by a stalk), and belemnites (the hard parts of squid-like cephalopods). Together, these remains suggested that the animal specialized in feeding on creatures with shells or hard external skeletons that inhabited the ocean floor. It also needed to be sufficiently large to regurgitate masses measuring 10 centimeters or more across. Knaust initially investigated whether the fossils could have been produced by invertebrates, including cephalopods (a group including squid, octopus, and cuttlefish). However, neither the dimensions nor the contents of the specimens supported this possibility. Fish were also ruled out because their vomit would have been too small. Larger predators, particularly the sharks and crocodiles that were common in these ancient waters, appeared to be more promising candidates. Knaust believes that one of the coprolites (feces) recovered near the vomit and ichthyosaur bone was probably deposited by a crocodile. However, Jurassic sharks and crocodiles primarily hunted fish rather than gathering shellfish from the seabed. Notably, the fossilized vomit contained no identifiable fish skeletal remains. The evidence ultimately pointed toward another large marine reptile. \"The plesiosaur most closely matches the size and feeding profile of the vomit producer,\" he said. Plesiosaurs ranked among the most successful marine reptiles in evolutionary history. Ranging from two to 13 meters in length, they persisted for more than 140 million years and endured multiple extinction events. Knaust attributes the fossilized vomit to a particular group known as cryptoclidid plesiosaurs. These marine reptiles reached lengths of four to eight meters and existed from the Middle Jurassic through the Early Cretaceous (approximately 174-100.5 million years ago). Although plesiosaur skeletons have been uncovered around the world, the United Kingdom is an especially rich source of their fossils. Knaust, an enthusiastic fossil hunter who enjoys exploring England's Jurassic Coast, believes that similar regurgitation behavior may have occurred around ancient Britain and along coastlines elsewhere. During the Jurassic Period, the area off Norway where the fossils were recovered and the ancient rock formations now exposed along southern England's coastal cliffs were part of the same narrow sea, resembling the present-day North Sea. For paleontologists, these unusual foss",
-   "facts": [
-    "The specimens were recovered approximately 50 kilometers off the coast of Norway from deposits that once formed in the shallow waters of ancient river deltas.",
-    "After examining more than 20 regurgitalites, the scientific term for fossilized vomit, ranging in size from a walnut to a mango, Knaust concluded that plesiosaurs most likely gathered shellfish from the seabed in deeper waters.",
-    "Over the past 30 years, he has examined several thousand meters of geological core samples extracted from North Sea wells operated by his employer, the Norwegian energy company Equinor ASA.",
-    "Most of the vomit fossils examined in this study were recovered during the development of an underwater CO2 storage site near the Troll gas and oil field.",
-    "It also needed to be sufficiently large to regurgitate masses measuring 10 centimeters or more across.",
-    "Ranging from two to 13 meters in length, they persisted for more than 140 million years and endured multiple extinction events.",
-    "These marine reptiles reached lengths of four to eight meters and existed from the Middle Jurassic through the Early Cretaceous (approximately 174-100.5 million years ago).",
-    "The material includes the Krossfjord, Fensfjord, Heather and Sognefjord formations (Viking Group) in quadrants 31 and 32 of the Troll Field area."
-   ],
-   "doi": [
-    "10.1017/S0016756826100806"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Dirk Knaust. The fate of supposed plesiosaur vomit from Jurassic delta deposits offshore Norway . Geological Magazine , 2026; 163 DOI: 10.1017/S0016756826100806",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 CUT",
-    "훅: secret"
    ]
   },
   {
-   "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261212075349.htm",
-   "summary": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving cancer treatments.",
-   "date": "2026-12-13",
+   "title": "Two natural molecules could rival Ozempic with fewer side effects",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261219011213.htm",
+   "summary": "Two naturally occurring peptides discovered by Stanford researchers can suppress appetite and promote weight loss in animals through entirely different pathways from Ozempic, without triggering signs of nausea. The findings could pave the way for more targeted weight-loss drugs with fewer unwanted side effects.",
+   "date": "2026-12-20",
    "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-14",
-   "text": "Scientists have uncovered the complete biological recipe for producing taxol (paclitaxel), a widely used cancer drug that is costly and difficult to manufacture. The discovery could lead to more efficient and affordable production methods at a time when the number of people diagnosed with cancer worldwide is expected to continue rising. Taxol is used to treat several forms of cancer, including breast, ovarian, and lung cancer. Current manufacturing methods involve extracting related compounds from plants and transforming them into the finished drug through a lengthy series of complex chemical reactions. This complicated process contributes to the high cost of the medicine. \"That is why it has been essential to understand how taxol can be produced biosynthetically, so that treatment can become more accessible to patients around the world,\" says Professor Sotirios Kampranis from the Department of Plant and Environmental Sciences, who is also the senior author of the study published in Nature Chemical Biology . Taxol was originally discovered in yew trees, which naturally produce the medicinal compound in their bark. Despite decades of pharmaceutical use, the precise sequence of biological reactions that enables these trees to manufacture the drug had never been fully established. Researchers have now pieced together the entire process, providing a comprehensive guide to recreating it in other organisms. \"We have tested numerous hypotheses to uncover the complete biological pathway for producing taxol from start to finish. We now have a blueprint, essentially a recipe, that can be used to produce taxol in plants, yeast or other systems. This could pave the way for new methods of producing taxol that make manufacturing easier and the final product more affordable,\" says Sotirios Kampranis. To reconstruct the production pathway, the research team identified genes in yew trees thought to be involved in making taxol and transferred them into a tobacco species known as Nicotiana benthamiana . The plant is a popular tool in biological research because it grows rapidly and is relatively easy to modify genetically. \"We introduced more than twenty of the yew tree genes into tobacco plants to demonstrate the entire biological process of taxol production step by step,\" says Zhen Fan, postdoctoral researcher at the Department of Plant and Environmental Sciences and co-first author of the study. The experiment was successful. The genetically engineered tobacco plants generated taxol at levels comparable to those occurring naturally in the bark of yew trees. \"The tobacco plant is an effective platform for growing taxol because it provides the same cellular environment as the yew tree but is a lot faster to grow and easier to engineer,\" says Sotirios Kampranis. Before tobacco plants can become a practical source of taxol on a commercial scale, researchers must find a way to permanently integrate the necessary yew tree genes into the plants' genetic makeup. Doing so would eliminate the need to repeatedly introduce the genes and could enable consistent drug production across large numbers of plants. \"That is the next major challenge. Large-scale production, for example in greenhouses, requires stable plants that permanently contain the yew genes, so that we do not have to introduce them every time,\" says Sotirios Kampranis. Tobacco plants are not the only promising option for manufacturing taxol. With the complete biological pathway now mapped, researchers can investigate alternative production systems, including yeast fermentation. \"Now that we have the crucial blueprint for biosynthetic taxol production, there is potential to produce it in many different ways. We also see fermented yeast cells as a promising solution,\" says Sotirios Kampranis. The discovery gives scientists a foundation for developing and refining a range of biological manufacturing methods. Regardless of which approach ultimately proves most effective, the ability to reproduce nature's recipe could help reduce production costs and improve access to an important cancer medicine, particularly in regions where treatment affordability remains a major barrier. \"In Denmark, hospitals and patients are not as dependent on low-cost taxol. But in many other parts of the world, affordable taxol treatment is crucial. Our discovery could ultimately contribute to cheaper taxol, making treatment more accessible in low-income countries,\" concludes Sotirios Kampranis. Materials provided by University of Copenhagen . Note: Content may be edited for style and length. Britain’s Forgotten Rainforests Could Hold the Secret to Fighting Extreme Flooding A Giant Supervolcano Is Hiding Hundreds of Cubic Kilometers of Magma A Tiny Molecular Upgrade to an mRNA Vaccine Could Transform How We Fight Cancer Glucose Monitors Are Booming Among Healthy People. Scientists See a Problem",
-   "facts": [],
-   "doi": [
-    "10.1038/s41589-026-02376-x"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Feiyan Liang, Zhen Fan, Aikaterini Koutsaviti, Mohamed A. Tammam, Matteo Soana, Yuman Xie, Yao-Tao Duan, Yong Zhao, Vassilios Roussis, Efstathia Ioannou, Sotirios C. Kampranis. Complete biosynthesis and production of paclitaxel in a plant host . Nature Chemical Biology , 2026; DOI: 10.1038/s41589-026-02376-x",
-   "catch_extra": [],
+   "first_seen": "2026-12-22",
    "sources": [
     "ScienceDaily 전체"
    ],
    "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261212075349.htm"
+    "https://www.sciencedaily.com/releases/2026/12/261219011213.htm"
+   ],
+   "format": "DOSE",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 DOSE",
+    "생활소재: ozempic, weight loss"
+   ],
+   "text": "Researchers at Stanford Medicine and collaborating institutions have identified two naturally occurring peptides that curb hunger and promote weight loss in animals without relying on GLP-1, the hormone mimicked by semaglutide, the active ingredient in Ozempic. Neither molecule triggered taste aversion in mice, a behavioral indicator of nausea. The first peptide, called BRP , was introduced in a study published in Nature in March 2025. The second, known as BRP3, was described in a Cell study published Dec. 1 and appears to target different brain cells than semaglutide. BRP appears to produce appetite suppression and weight reduction similar to those achieved with semaglutide. However, animal experiments suggest that the peptide can deliver these benefits without several of the drug's unwanted effects, including nausea, constipation, and substantial muscle loss. The more recently discovered peptide works through a related but distinct metabolic pathway. By engaging a different population of neurons, it could provide another targeted strategy for reducing body weight. \"The receptors targeted by semaglutide are found in the brain but also in the gut, pancreas and other tissues,\" said associate professor of pathology Katrin Svensson, PhD. \"That's why Ozempic has widespread effects including slowing the movement of food through the digestive tract and lowering blood sugar levels. In contrast, BRP appears to act specifically in the hypothalamus, which controls appetite and metabolism.\" Svensson has co-founded a company with the goal of advancing BRP into human clinical trials. She is the senior author of the BRP study, published March 5, 2025, in Nature . Senior research scientist Laetitia Coassolo, PhD, is the lead author. Artificial intelligence played an essential role in the discovery. The researchers used it to search for promising molecules among a group of proteins known as prohormones. These biologically inactive proteins are cut into smaller fragments called peptides by other proteins. Some of the resulting peptides serve as hormones, helping regulate complex biological processes such as energy metabolism throughout the brain and other organs. A single prohormone can give rise to numerous functional peptides, depending on where it is cut. Conventional protein isolation methods, however, make it challenging to distinguish peptide hormones (which are relatively rare) from the far more abundant fragments produced during normal protein breakdown and processing. The team concentrated on an enzyme called prohormone convertase 1/3, which cuts prohormones at specific amino acid sequences and has been implicated in human obesity. Among the molecules it produces is glucagon-like peptide 1, or GLP-1, a hormone that helps control hunger and blood sugar. Semaglutide reproduces the effects of this hormone. The researchers wondered whether artificial intelligence could help uncover other peptides that regulate energy metabolism. Rather than extracting proteins and peptides directly from tissues and using methods such as mass spectrometry to identify hundreds of thousands of molecules, the scientists developed an algorithm called Peptide Predictor. The program searched all 20,000 human protein-coding genes for sequences containing potential prohormone convertase cleavage sites. The researchers then narrowed their search to genes encoding proteins that are released outside cells, an important feature of hormones, and contain at least four potential cleavage sites. This reduced the pool of candidates to 373 prohormones that could be evaluated for biological activity. \"The algorithm was absolutely key to our findings,\" Svensson said. The algorithm estimated that prohormone convertase 1/3 could produce 2,683 distinct peptides from the 373 candidate proteins. Coassolo and Svensson prioritized molecules with sequences suggesting they might be active in the brain. They selected 100 peptides, including GLP-1, and tested how strongly each activated neurons grown in the laboratory. GLP-1 performed as anticipated, increasing neuronal activity to three times that of control cells. One particularly promising peptide, consisting of only 12 amino acids, increased activity tenfold. The scientists named the molecule BRP after the prohormone from which it originates, BPM/retinoic acid inducible neural specific 2, or BRINP2 (BRINP2-related peptide). The team subsequently tested BRP in lean mice and minipigs (which more closely mirror human metabolism and eating patterns than mice do). When the animals received an injection of BRP into muscle before feeding, they consumed up to 50% less food during the following hour. This appetite-suppressing effect was observed in both species. In a separate experiment, obese mice received daily BRP injections for 14 days. They lost an average of 3 grams, with nearly all of the reduction coming from body fat. In contrast, untreated control animals gained approximately 3 grams during the same period. The treated mice also showed improvements in glucose and insulin tolerance. Behavioral assessments revealed no differences in movement, water consumption, anxiety-like behavior, or fecal production among mice and pigs treated with BRP compared with controls. Additional investigations into the animals' physiology and brain activity confirmed that BRP engages metabolic and neural pathways distinct from those targeted by GLP-1 and semaglutide. The researchers are now working to identify the receptors on cell surfaces that interact with BRP and better understand the biological mechanisms responsible for its effects. They are also exploring ways to extend the duration of the peptide's activity in the body. If BRP proves effective for weight management in humans, a longer-lasting formulation could allow for a more convenient dosing schedule. Genetic research subsequently led Svensson's team to another promising molecule. Large studies using genetic information from biobanks have associated a gene called BRINP3 with body mass index in humans. This gene is related to BRINP2, which produces BRP. In the study published in Cell , Svensson and fellow senior author Niels Banhos Danneskiold-Samsøe of the University of Copenhagen examined a fragment of the BRINP3 protein containing 26 amino acids. Named BRP3, the peptide lowered food consumption and body weight in mice, including animals that had developed obesity through their diet. As with BRP, the effects of BRP3 did not require GLP-1 signaling, and treated mice showed no taste aversion. Researchers also identified BRP3 in human blood and tissue. Further evidence of its role in appetite regulation came from mice missing the BRINP3 gene, which were more susceptible to overeating and developing obesity than other mice. Despite their similarities, BRP and BRP3 have several important differences. BRP3 delays stomach emptying, much like semaglutide, whereas BRP does not. The two natural peptides also stimulate different areas of the brain. When researchers silenced the neurons activated by BRP3, the peptide could no longer suppress food intake. Semaglutide, however, retained its effect on eating. This finding indicates that the two molecules regulate appetite through separate neural pathways. The differences could have implications for future combination treatments. Obese mice receiving both BRP3 and semaglutide experienced greater weight loss than animals treated with BRP3 alone. \"BRP3 is produced in the gut and brain from a gene associated with body mass index in humans,\" Svensson said. \"We found that it suppresses appetite and slows gastric emptying, providing a biological connection between this gene and the regulation of feeding. We now want to understand how BRP3 coordinates these effects and whether this biology can provide a basis for developing pharmacological treatments.\" Although the animal experiments are encouraging, researchers still need to determine whether BRP and BRP3 can safely and effectively redu",
+   "doi": [
+    "10.1016/j.cell.2026.11.004",
+    "10.1038/s41586-025-08683-y"
+   ],
+   "journal_ref": "Journal References : Jameel Lone, Mahbuba Akter Lubna, Michelle To, Amanda Wiggenhorn, Vinicius Miessler de Andrade Carvalho, Fuu-Jiun Hwang, Laetitia Coassolo, Saranya C. Reghupaty, Zeyuan Zhang, Ramya Lakshminarasimhan, Sakura Tanaka, Quennie Nguyen, Jakob Sture Madsen, Ying Shao, Han Sun, Casper Møller Sigvardsen, Alberte Wollesen Breum, Laura Rose, Birgitte Rahbek Kornum, Kathrine Louise Jense",
+   "facts": [
+    "Researchers at Stanford Medicine and collaborating institutions have identified two naturally occurring peptides that curb hunger and promote weight loss in animals without relying on GLP-1, the hormone mimicked by semaglutide, the active ingredient in Ozempic.",
+    "The first peptide, called BRP , was introduced in a study published in Nature in March 2025.",
+    "The second, known as BRP3, was described in a Cell study published Dec. 1 and appears to target different brain cells than semaglutide.",
+    "She is the senior author of the BRP study, published March 5, 2025, in Nature .",
+    "The team concentrated on an enzyme called prohormone convertase 1/3, which cuts prohormones at specific amino acid sequences and has been implicated in human obesity.",
+    "Among the molecules it produces is glucagon-like peptide 1, or GLP-1, a hormone that helps control hunger and blood sugar.",
+    "The program searched all 20,000 human protein-coding genes for sequences containing potential prohormone convertase cleavage sites.",
+    "This reduced the pool of candidates to 373 prohormones that could be evaluated for biological activity.",
+    "The algorithm estimated that prohormone convertase 1/3 could produce 2,683 distinct peptides from the 373 candidate proteins.",
+    "They selected 100 peptides, including GLP-1, and tested how strongly each activated neurons grown in the laboratory."
+   ],
+   "sample": []
+  },
+  {
+   "title": "Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218015846.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261218015846.htm",
+   "summary": "A daily beetroot juice supplement may help protect pregnant women with chronic kidney disease and their babies from serious health complications. An early clinical trial found around 70% fewer serious adverse events among women receiving the supplement, with no safety concerns identified.",
+   "date": "2026-12-20",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-22",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261218015846.htm"
    ],
    "format": "DOSE",
    "catch": [
-    "과장 의심 단어"
+    "상관관계"
    ],
-   "score": 5,
+   "score": 6,
    "why": [
     "형식 DOSE",
-    "훅: secret"
-   ]
+    "생활소재: supplement, babies"
+   ],
+   "text": "Drinking beetroot juice daily may provide an inexpensive and readily available way to support kidney health during pregnancy in women with chronic kidney disease (CKD), according to a new study led by researchers at King's College London. The additional demands of pregnancy can be particularly challenging for women with kidney disease. Approximately half of those with moderate to severe CKD experience a deterioration in kidney function during pregnancy. Yet pregnancy outcomes for women with CKD have seen little improvement over the past three decades. Treatment options are also limited because many medications commonly prescribed for kidney disease are considered unsafe during pregnancy, often requiring women to discontinue them for at least nine months. In a study published in Kidney International Reports , scientists examined whether the nitrate naturally present in beetroot juice could provide a safe and practical alternative for supporting kidney function during pregnancy. Beetroot juice contains high concentrations of nitrate, which the body converts into nitric oxide. This molecule helps blood vessels relax and widen, allowing blood to circulate more easily. Researchers wanted to determine whether this effect could help the kidneys cope with the increased demands of pregnancy. The study involved 108 pregnant women with stage 2-5 chronic kidney disease recruited from eight hospitals across the UK. Before reaching 25 weeks of pregnancy, participants were randomly assigned to receive either standard care or a daily beetroot juice supplement containing dietary nitrate. Although the primary goal was to establish whether a larger clinical trial would be practical, the results revealed several encouraging signs of potential health benefits for mothers and their babies. Kate Bramham, Consultant Nephrologist at King's College Hospital, Professor at King's College London and senior author of the paper, said: \"For women living with chronic kidney disease, pregnancy has always meant navigating a difficult trade-off between preserving their own health and keeping their baby safe, often with few tools to do both. These results are an encouraging first step towards a low-cost, low-risk intervention that could genuinely make a difference for this group of women, who have been underserved by research for far too long.\" The overall number of serious adverse events was approximately 70% lower among women who received beetroot juice compared with those who received standard care. Roughly half of all serious adverse events recorded during the study involved newborn babies. Several additional findings were encouraging, particularly among participants with more advanced kidney disease. Researchers observed trends suggesting improved kidney function following pregnancy, fewer newborns requiring admission to neonatal care, and less need for medication to control blood pressure during pregnancy. The team also identified no safety concerns associated with taking beetroot juice supplements during pregnancy. In particular, supplementation was not associated with an increase in high blood potassium levels (hyperkalemia). Some online health advice recommends that pregnant women with CKD avoid beetroot juice because of concerns that it could raise blood potassium to potentially dangerous levels. However, the researchers observed no increase in hyperkalemia among participants who received the supplement. Dr. Priscilla Smith, nephrologist, King's College London PhD student and first author of the study, said: \"Pregnancy can put additional stress on the kidneys, and for women with chronic kidney disease there are currently limited options to protect kidney function during this time. Our findings suggest beetroot juice could offer a simple and accessible approach that is safe and worth exploring further.\" Despite the encouraging early results, the research team stresses that larger clinical trials are necessary to establish whether beetroot juice can significantly slow the decline in kidney function during pregnancy and deliver lasting health benefits for mothers and their babies. If subsequent studies confirm these findings, beetroot juice could provide an affordable and widely accessible option for women managing chronic kidney disease during pregnancy, a period when relatively few safe treatments are available. Dr. Andrew Webb, Clinical Senior Lecturer at King's College London and co-author of the study, said: \"By increasing nitric oxide production, dietary nitrate from beetroot juice may help improve blood vessel function and support kidney health. These early findings provide an important foundation for future research into protecting women with chronic kidney disease during pregnancy and their babies.\" The research received financial support from Kidney Research UK. Materials provided by King's College London . Note: Content may be edited for style and length. DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story Scientists Discover New Snake Species Hiding in Plain Sight for Nearly 60 Years",
+   "doi": [
+    "10.1016/j.ekir.2026.106704"
+   ],
+   "journal_ref": "Journal Reference : Priscilla Smith, Danielle Ashworth, Rachel Hung, Yanzhong Wang, Andrew J. Webb, Kathryn Dalrymple, Katherine Clark, Lucy C. Chappell, Kate Wiles, Kate Bramham, Priscilla Smith, Kate Bramham, Kate Wiles, Matthew Hall, Liz Lightstone, Philip Webster, Jenny Myers, Lucy Chappell, Laura McCabe, Jennifer Sparkes, Jorge Jesus-Silva, Alison Armitage, Laura Skinner, K. Bramham, P. Smith",
+   "facts": [
+    "Approximately half of those with moderate to severe CKD experience a deterioration in kidney function during pregnancy.",
+    "The study involved 108 pregnant women with stage 2-5 chronic kidney disease recruited from eight hospitals across the UK.",
+    "Before reaching 25 weeks of pregnancy, participants were randomly assigned to receive either standard care or a daily beetroot juice supplement containing dietary nitrate.",
+    "These results are an encouraging first step towards a low-cost, low-risk intervention that could genuinely make a difference for this group of women, who have been underserved by research for far too long.\" The overall number of serious adverse events was approximately 70% lower among women who received beetroot juice compared with those who received standard care.",
+    "Roughly half of all serious adverse events recorded during the study involved newborn babies.",
+    "DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story Scientists Discover New Snake Species Hiding in Plain Sight for Nearly 60 Years"
+   ],
+   "sample": []
   },
   {
-   "title": "A forgotten part of the female body may hold clues to infertility and cancer",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261212075347.htm",
-   "summary": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important implications for fertility and cancer research.",
-   "date": "2026-12-13",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-14",
-   "text": "A small, long-overlooked feature of female anatomy is revealing unexpected clues about how ovaries develop. Researchers at the University of Geneva (UNIGE) have discovered that the cells responsible for surrounding, protecting, and supporting developing egg cells arise from two distinct sources. One of these sources is associated with a little-known anatomical structure called the rete ovarii . Published in PNAS ( Proceedings of the National Academy of Sciences ), the findings advance our understanding of ovarian development and could open new directions in fertility and gynecological cancer research. The ovaries are central to female reproduction and the regulation of hormones. Positioned on either side of the uterus, they contain a supply of immature egg cells, known as oocytes, that is established before birth and gradually diminishes throughout life. By puberty, approximately 300,000 to 500,000 oocytes remain, housed within structures called ovarian follicles. Each follicle contains an oocyte encased in layers of specialized cells known as granulosa cells. These cells provide protection and support the growth and maturation of the developing egg. During a typical menstrual cycle, several follicles begin to grow, although usually only one matures fully and releases an egg during ovulation. Despite the importance of these processes, scientists still know relatively little about how the ovaries form, where their various cell types originate, and how those cells acquire specialized functions during embryonic development. A research team led by Serge Nef, full professor in the Department of Genetic Medicine and Development at the UNIGE Faculty of Medicine, has now uncovered an unexpected feature of this process: granulosa cells develop from two separate cellular populations. \"One previously known origin of these cells lies on the surface of the ovary,\" explains Chloé Mayère, postdoctoral researcher and co-first author of the study. \"By analyzing nearly 200,000 human and mouse cells, we showed that the cells lining this surface are not all alike. The surface is organized into several distinct regions, whose cells are already showing signs of specialization towards different functions. Some will give rise to granulosa cells, which surround the oocyte within the follicles, while others will form the stroma, the supporting tissue of the ovary.\" The most unexpected finding emerged when researchers turned their attention to the rete ovarii . This small network of ducts sits in a region where blood vessels pass between the ovary and neighboring tissues. Although anatomists have known about the structure for more than 150 years, its biological significance has received relatively little attention. \"The rete ovarii was first described in 1870, but gradually fell into obscurity as it was considered little more than a remnant of embryonic development,\" explains Cyril Djari, senior researcher, co-first author and co-corresponding author of the study. \"Its male counterpart, the rete testis, by contrast, has a well-established role in sperm transport.\" By combining advanced cell-tracing methods, microscopy, and computational analysis of biological data, the researchers were able to follow the developmental origins of different ovarian cell populations. They found that the same population of cells that gives rise to the rete ovarii also produces some of the granulosa cells found in ovarian follicles. Rather than representing an insignificant leftover from embryonic development, the rete ovarii is therefore associated with an important process in the formation of certain ovarian follicles. The researchers identified a similar pattern of early cellular organization in humans. This suggests that the biological mechanisms responsible for generating different ovarian cell populations are shared between mice and humans. Identifying two distinct sources of granulosa cells adds an important piece to the puzzle of how ovaries develop. The discovery also provides researchers with new opportunities to investigate fertility, disorders affecting ovarian development, and potentially certain gynecological cancers. One particularly intriguing possibility involves a gene expressed in both the rete ovarii and some ovarian cancer cells. \"We know, for example, that some ovarian cancer cells express a gene called PAX8, which is also expressed in cells of the rete ovarii - a structure that our findings are now bringing back into the spotlight,\" explains Serge Nef. \"We now aim to investigate these observations further through a new project supported by the Private Foundation of the HUG and carried out in collaboration with Professor Intidhar Labidi-Galy of HUG and UNIGE. The aim is to gain a better understanding of the characteristics of the rete ovarii in adult women and to explore its possible link with ovarian cancer.\" Materials provided by Université de Genève . Note: Content may be edited for style and length. Britain’s Forgotten Rainforests Could Hold the Secret to Fighting Extreme Flooding A Giant Supervolcano Is Hiding Hundreds of Cubic Kilometers of Magma A Tiny Molecular Upgrade to an mRNA Vaccine Could Transform How We Fight Cancer Glucose Monitors Are Booming Among Healthy People. Scientists See a Problem",
-   "facts": [
-    "By puberty, approximately 300,000 to 500,000 oocytes remain, housed within structures called ovarian follicles.",
-    "\"By analyzing nearly 200,000 human and mouse cells, we showed that the cells lining this surface are not all alike.",
-    "Although anatomists have known about the structure for more than 150 years, its biological significance has received relatively little attention.",
-    "\"The rete ovarii was first described in 1870, but gradually fell into obscurity as it was considered little more than a remnant of embryonic development,\" explains Cyril Djari, senior researcher, co-first author and co-corresponding author of the study.",
-    "\"We know, for example, that some ovarian cancer cells express a gene called PAX8, which is also expressed in cells of the rete ovarii - a structure that our findings are now bringing back into the spotlight,\" explains Serge Nef."
-   ],
-   "doi": [
-    "10.1073/pnas.2615939123"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Cyril Djari, Chloé Mayère, Maëva Guy, Aitana Perea-Gomez, Laura Bellutti, Paul Barreau, Herta Ademi, Agathe Rozier, Anthony S. Martinez, Tyler J. Gibson, Françoise Kühne, Cassandre Guérin, Dagmar Wilhelm, Gabriel Livera, Jennifer McKey, Marie-Christine Chaboissier, Serge Nef. Spatiotemporally primed coelomic epithelium and supporting-like cells establish the dual origin of gran",
-   "catch_extra": [],
+   "title": "Could greater adherence to national dietary guidelines extend life expectancy? Lessons from Canada",
+   "link": "https://medicalxpress.com/news/2026-12-greater-adherence-national-dietary-guidelines.html",
+   "key": "https://medicalxpress.com/news/2026-12-greater-adherence-national-dietary-guidelines.html",
+   "summary": "How can we extend life expectancy and reduce premature mortality? This question has long been central to public health and biomedical research. From nutritional supplements and intermittent fasting to emerging approaches in personalized nutrition, researchers have explored a wide range of dietary strategies that may improve health and longevity.",
+   "date": "2026-12-22",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-22",
    "sources": [
-    "ScienceDaily 전체"
+    "MedicalXpress"
    ],
    "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261212075347.htm"
+    "https://medicalxpress.com/news/2026-12-greater-adherence-national-dietary-guidelines.html"
    ],
-   "format": "CUT",
+   "format": "SCALE",
    "catch": [],
-   "score": 5,
+   "score": 6,
    "why": [
-    "형식 CUT",
-    "훅: unexpected"
-   ]
-  },
-  {
-   "title": "Global fossil fuel emissions are finally falling, but there’s a catch",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261208005303.htm",
-   "summary": "Global fossil fuel emissions are expected to fall in 2026, but rising emissions from land-use changes are pushing total carbon dioxide emissions even higher. Scientists say rapidly expanding clean energy technologies could help reverse this trend and bring the world closer to a critical climate turning point.",
-   "date": "2026-12-13",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-14",
-   "text": "Global carbon dioxide emissions from fossil fuels are expected to fall by 0.4% in 2026, according to the latest research from the Global Carbon Project. The projected decline reflects both the rapid expansion of renewable energy and disruptions to global energy markets caused by the Iran conflict. The 2026 Global Carbon Budget estimates that fossil fuel carbon dioxide (CO 2 ) emissions will reach 38.2 billion metric tons this year. Oil emissions are expected to fall by 1.9%, largely because of what researchers believe is a short-term response to the energy shock caused by the Iran conflict. Although worldwide energy demand continues to grow, expanding solar and wind power generation and the increasing adoption of electric vehicles are meeting roughly two-thirds of that additional demand. However, clean energy technologies are not yet expanding quickly enough to ensure a sustained reduction in global fossil CO 2 emissions. Despite the expected decline in fossil fuel emissions, a slight increase in emissions from land-use change (such as deforestation) is projected to push total global CO 2 emissions to 43.3 billion metric tons in 2026, compared with 42.8 billion metric tons in 2025. The remaining carbon budget (the amount of CO 2 that can be emitted before warming reaches 1.5°C above pre-industrial levels) has shrunk to just 150 billion metric tons. At current emission rates, this budget would be exhausted in less than four years. Carbon dioxide continues to accumulate rapidly in the atmosphere, intensifying the dangerous consequences of climate change. The researchers also examined the performance of natural carbon \"sinks\" (absorption of CO 2 by land and ocean). They found that carbon absorption by land had recovered to previous levels after weakening considerably during the 2023-24 El Niño weather pattern. However, the powerful El Niño of 2026 is expected to have a substantial impact over the coming year. The international research team included scientists from the University of Exeter, the University of East Anglia (UEA), CICERO Center for International Climate Research, Ludwig-Maximilian-University Munich (LMU), Alfred-Wegener-Institut, and more than 90 other institutions worldwide. \"A decline in fossil CO 2 emissions is encouraging, but a reduction driven partly by geopolitical shocks is not a sustainable climate solution,\" said Professor Pierre Friedlingstein, who led the study and serves as director of the Global Carbon Budget Office at the University of Exeter. \"The long-term answer remains the rapid deployment of clean energy technologies. While renewables and electric vehicles are increasingly offsetting growth in energy demand, further acceleration is needed if global emissions are to peak and enter a sustained decline.\" Professor Corinne Le Quéré, Royal Society Research Professor at UEA's School of Environmental Sciences, said: \"Clean technologies are making a real difference in reducing global emissions. Solar and wind power and electric vehicles are expanding rapidly, led by China. Countries on every continent are decreasing their emissions while growing their economies. A further acceleration could turn the tide on global emissions within a few years.\" Glen Peters, Research Professor at the CICERO Center for International Climate Research, said: \"A drop in emissions in one year is not a peak unless it is driven by structural change. Accelerated deployment of solar, wind, batteries, and electric vehicles are pushing emissions down in dozens of countries, and slowing emissions growth in many more, but the changes are not sufficient to lock in a peak in global emissions.\" Professor Julia Pongratz, at LMU's Department of Geography, said: \"Alongside reducing emissions, we need to scale up CO 2 removal to reach greenhouse gas neutrality. Afforestation and reforestation already remove substantial amounts of CO 2 , but these gains are still more than offset by emissions from deforestation, and novel carbon removal remains very limited. We need to act on all these fronts now.\" The 2026 Global Carbon Budget highlights several important differences in emissions trends across major economies and regions: China: Carbon emissions are expected to fall by 0.9% in 2026 after two consecutive years of modest emissions growth. Oil emissions are projected to decline substantially, while emissions from coal have increased slightly (0.3%) and renewable electricity generation continues to expand rapidly. Although China accounts for 32% of global fossil fuel emissions , it also leads the world in adopting clean energy technologies and strengthening natural carbon sinks through reforestation. China accounts for half of the emissions avoided worldwide through renewable energy and electric vehicles. It also removes more carbon than any other country through reforestation and afforestation (new forests). United States: Emissions are projected to fall by 1.3%, primarily because of a reduction in coal emissions (which spiked last year due to high natural gas prices and cold weather). India: Emissions are expected to rise by 4.4%, exceeding the country's average annual increase of 3.5% over the past decade. Rest of the world: Combined emissions are projected to fall by 0.7%. Reduced oil emissions account for the largest share of this decline, likely because of higher prices and restrictions on global supplies. The projections reveal contrasting trends among the three major fossil fuel sources. In 2026, global emissions from oil are expected to decrease by 1.9% and those from natural gas by 0.3%. Meanwhile, emissions from coal are projected to increase by 0.6%. Emissions generated by international aviation and shipping are each expected to fall by 1%. The reduction in aviation emissions is partly attributable to decreased activity in the Middle East. Although global CO 2 emissions associated with land-use change have declined over the past decade, they are projected to rebound to 5.1 billion metric tons in 2026. Much of this increase stems from forest degradation and peat fires (almost entirely ignited by human activities) in Southeast Asia, where the developing El Niño has contributed to drier conditions. Growth in total CO 2 emissions, which include both fossil fuel emissions and those resulting from land-use changes, has slowed considerably. Over the past decade, annual emissions growth averaged 0.3% per year, compared with the substantially higher rate recorded during the preceding decade (1.7% per year). Permanent deforestation remains a major source of atmospheric carbon dioxide. From 2016 through 2025, it released approximately 3.8 billion metric tons of CO 2 annually. Permanent carbon removal through reforestation and afforestation compensates for only about half of those emissions. China, the 27 countries of the European Union, and the United States account for the largest amounts of carbon captured through reforestation and afforestation. Together, these regions remove approximately 0.8 billion metric tons of CO 2 each year. Other countries, including Brazil, Russia, and Indonesia, also remove substantial amounts of atmospheric carbon dioxide through forest restoration and expansion. However, their carbon removal gains are more than canceled out by emissions resulting from deforestation. The contribution of newer carbon dioxide removal technologies remains extremely small. Current levels of novel carbon dioxide removal (excluding conventional means such as reforestation) compensate for less than 30 minutes' worth of annual global fossil CO 2 emissions. Atmospheric CO 2 concentrations are projected to reach 427.7 parts per million in 2026, placing them 54% above preindustrial levels. Renewable Energy Is Preventing Billions of Tons of Carbon Emissions The researchers also conducted a separate analysis that is currently in press in another peer-reviewed journal. Their findings suggest that the continued expansion of clean energy could bring the world closer to",
-   "facts": [
-    "Global carbon dioxide emissions from fossil fuels are expected to fall by 0.4% in 2026, according to the latest research from the Global Carbon Project.",
-    "The 2026 Global Carbon Budget estimates that fossil fuel carbon dioxide (CO 2 ) emissions will reach 38.2 billion metric tons this year.",
-    "Oil emissions are expected to fall by 1.9%, largely because of what researchers believe is a short-term response to the energy shock caused by the Iran conflict.",
-    "However, clean energy technologies are not yet expanding quickly enough to ensure a sustained reduction in global fossil CO 2 emissions.",
-    "Despite the expected decline in fossil fuel emissions, a slight increase in emissions from land-use change (such as deforestation) is projected to push total global CO 2 emissions to 43.3 billion metric tons in 2026, compared with 42.8 billion metric tons in 2025.",
-    "The remaining carbon budget (the amount of CO 2 that can be emitted before warming reaches 1.5°C above pre-industrial levels) has shrunk to just 150 billion metric tons.",
-    "The researchers also examined the performance of natural carbon \"sinks\" (absorption of CO 2 by land and ocean).",
-    "They found that carbon absorption by land had recovered to previous levels after weakening considerably during the 2023-24 El Niño weather pattern.",
-    "However, the powerful El Niño of 2026 is expected to have a substantial impact over the coming year.",
-    "The international research team included scientists from the University of Exeter, the University of East Anglia (UEA), CICERO Center for International Climate Research, Ludwig-Maximilian-University Munich (LMU), Alfred-Wegener-Institut, and more than 90 other institutions worldwide."
+    "형식 SCALE",
+    "생활소재: diet, supplement"
    ],
-   "doi": [
-    "10.5194/essd-2026-895"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Pierre Friedlingstein, Michael O'Sullivan, Robbie M. Andrew, Judith Hauck, Matthew W. Jones, Peter Landschützer, Corinne Le Quéré, Hongmei Li, Ingrid T. Luijkx, Are Olsen, Glen P. Peters, Wouter Peters, Julia Pongratz, Clemens Schwingshackl, Stephen Sitch, Josep G. Canadell, Philippe Ciais, Kjetil Aas, Simone R. Alin, Vivek Arora, Nicholas R. Bates, Kimberly Bedard, David Marti",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261208005303.htm"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 CUT",
-    "생활소재: cat"
-   ]
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-greater-adherence-national-dietary-guideline"
   },
   {
    "title": "Widely used osteoarthritis drug just failed its biggest clinical test yet",
@@ -737,86 +838,6 @@
    "why": [
     "형식 DOSE",
     "훅: unexpected"
-   ]
-  },
-  {
-   "title": "Ketamine is a confusingly effective 'miracle drug' for depression—a neuroscientist explains its curious biochemistry",
-   "link": "https://medicalxpress.com/news/2026-12-ketamine-effective-miracle-drug-depression.html",
-   "key": "https://medicalxpress.com/news/2026-12-ketamine-effective-miracle-drug-depression.html",
-   "summary": "Most people who have been exposed to ketamine know it as an anesthetic that sedated them for a hospital procedure, or as an analgesic that helped treat chronic pain. A smaller group knows it as a recreational drug, often called Special K, known for its dissociative and hallucinogenic effects and for its potential for abuse. Yet an even smaller group of people relies on this drug to simply stay alive, as it can lessen their risk of suicide.",
-   "date": "2026-12-15",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-16",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-ketamine-effective-miracle-drug-depression.h",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress",
-    "The Conversation"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-ketamine-effective-miracle-drug-depression.html",
-    "https://theconversation.com/ketamine-is-a-confusingly-effective-miracle-drug-for-depression-a-neuroscientist-explains-its-curious-biochemistry-297395"
-   ],
-   "format": "DOSE",
-   "catch": [
-    "과장 의심 단어"
-   ],
-   "score": 5,
-   "why": [
-    "형식 DOSE",
-    "2곳 보도"
-   ]
-  },
-  {
-   "title": "Practice reshapes the brain's insulation, not just connections",
-   "link": "https://medicalxpress.com/news/2026-12-reshapes-brain-insulation.html",
-   "key": "https://medicalxpress.com/news/2026-12-reshapes-brain-insulation.html",
-   "summary": "Practice does not just strengthen the connections between brain cells; it also reshapes the insulation that surrounds nerve fibers carrying electrical signals. As mice learn a new motor skill, the gaps in this insulation narrow and the insulation thickens. Researchers from Nagoya University in Japan and their collaborators are the first to show that these two changes occur together in a motor-learning circuit, aligning the timing of brain signals.",
-   "date": "2026-12-17",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-17",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-reshapes-brain-insulation.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-reshapes-brain-insulation.html"
-   ],
-   "format": "WEIGH",
-   "catch": [
-    "동물 실험"
-   ],
-   "score": 5,
-   "why": [
-    "형식 WEIGH",
-    "생활소재: brain, mice"
-   ]
-  },
-  {
-   "title": "Obesity linked to the most common form of stomach cancer for the first time",
-   "link": "https://medicalxpress.com/news/2026-12-obesity-linked-common-stomach-cancer.html",
-   "key": "https://medicalxpress.com/news/2026-12-obesity-linked-common-stomach-cancer.html",
-   "summary": "Obesity may increase the risk of cancer in both the upper and lower parts of the stomach, according to one of the largest studies to date examining the link published in The Lancet Oncology.",
-   "date": "2026-12-17",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-17",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-obesity-linked-common-stomach-cancer.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-obesity-linked-common-stomach-cancer.html"
-   ],
-   "format": "WEIGH",
-   "catch": [
-    "상관관계"
-   ],
-   "score": 5,
-   "why": [
-    "형식 WEIGH",
-    "훅: first time"
    ]
   },
   {
@@ -1105,73 +1126,50 @@
    ]
   },
   {
-   "title": "Marine heat waves that threaten some coral reefs can be forecast years in advance",
-   "link": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
-   "key": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
-   "summary": "A study published in Nature Communications by an international team of scientists from Pusan National University and the IBS Center for Climate Physics (ICCP) in South Korea shows that marine heat waves threatening coral reefs can be predicted months to years in advance.",
-   "date": "2026-12-14",
+   "title": "When an RNA-building enzyme works in reverse, it can skew experiments",
+   "link": "https://phys.org/news/2026-12-rna-enzyme-reverse-skew.html",
+   "key": "https://phys.org/news/2026-12-rna-enzyme-reverse-skew.html",
+   "summary": "RNA plays diverse roles in living organisms, from carrying genetic information to regulating gene expression and catalyzing chemical reactions. The ability to synthesize and modify RNA has become increasingly important in biological research and biotechnology. Among the molecular tools used for this purpose is T4 RNA ligase 1 (Rnl1), an enzyme derived from a virus that infects bacteria. Widely used to join RNA molecules together, the enzyme can also do the opposite: break them apart.",
+   "date": "2026-12-22",
    "source": "Phys.org",
-   "first_seen": "2026-12-14",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
-   "catch_extra": [],
+   "first_seen": "2026-12-22",
    "sources": [
     "Phys.org"
    ],
    "links": [
-    "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html"
+    "https://phys.org/news/2026-12-rna-enzyme-reverse-skew.html"
    ],
-   "format": "PRESS",
+   "format": "CUT",
    "catch": [],
-   "score": 4,
+   "score": 5,
    "why": [
-    "형식 PRESS"
-   ]
+    "형식 CUT",
+    "생활소재: cat"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-rna-enzyme-reverse-skew.html"
   },
   {
-   "title": "An unusual gamma-ray burst challenges the distinction between long and short bursts",
-   "link": "https://phys.org/news/2026-12-unusual-gamma-ray-distinction-short.html",
-   "key": "https://phys.org/news/2026-12-unusual-gamma-ray-distinction-short.html",
-   "summary": "Astronomers have discovered unusual properties in the gamma-ray burst GRB 261010A. Its long duration would normally suggest a collapsing massive star, but the uncovered properties hint that it may instead have come from a merger between compact objects. The paper was published in Progress in High Energy Astrophysics on Nov. 16.",
-   "date": "2026-12-13",
+   "title": "Insulin release hinges on direct contact between two cell structures",
+   "link": "https://phys.org/news/2026-12-insulin-hinges-contact-cell.html",
+   "key": "https://phys.org/news/2026-12-insulin-hinges-contact-cell.html",
+   "summary": "After every meal, blood sugar rises, and the body responds with a finely tuned signal: insulin. If this response becomes disrupted, diabetes can develop, which is a disease that affects millions of people worldwide. But how does insulin actually find its way out of the cell? University of Potsdam scientists together with partners from Bonn, Würzburg, Düsseldorf and Tübingen have discovered a previously unknown mechanism in fruit fly and mammalian cells: Two components of cells—peroxisomes and the Golgi apparatus—must come into direct contact for insulin to be released. These findings are published in the journal Science Advances.",
+   "date": "2026-12-22",
    "source": "Phys.org",
-   "first_seen": "2026-12-14",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-unusual-gamma-ray-distinction-short.html",
-   "catch_extra": [],
+   "first_seen": "2026-12-22",
    "sources": [
     "Phys.org"
    ],
    "links": [
-    "https://phys.org/news/2026-12-unusual-gamma-ray-distinction-short.html"
+    "https://phys.org/news/2026-12-insulin-hinges-contact-cell.html"
    ],
-   "format": "WEIGH",
+   "format": "SCALE",
    "catch": [],
-   "score": 4,
+   "score": 5,
    "why": [
-    "형식 WEIGH"
-   ]
-  },
-  {
-   "title": "This galaxy has lots of gas but refuses to form stars",
-   "link": "https://phys.org/news/2026-12-galaxy-lots-gas-stars.html",
-   "key": "https://phys.org/news/2026-12-galaxy-lots-gas-stars.html",
-   "summary": "Galaxies are like machines that take cold, dense molecular hydrogen and transform it into stars. Some galaxies are starburst galaxies, and they form stars at an extremely high rate, up to several hundred solar masses of stars every year. The Milky Way forms about 1 to 3 solar masses of stars per year, and that's considered to be a relatively normal star formation rate for a spiral galaxy.",
-   "date": "2026-12-15",
-   "source": "Phys.org",
-   "first_seen": "2026-12-15",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-galaxy-lots-gas-stars.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
+    "형식 SCALE",
+    "훅: actually"
    ],
-   "links": [
-    "https://phys.org/news/2026-12-galaxy-lots-gas-stars.html"
-   ],
-   "format": "WEIGH",
-   "catch": [],
-   "score": 4,
-   "why": [
-    "형식 WEIGH"
-   ]
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-insulin-hinges-contact-cell.html"
   },
   {
    "title": "GLP-1 drugs are forcing retailers to overhaul return policies for clothes",
