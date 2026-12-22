@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-12-21
 
-최근 8일 누적 752건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 797건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. A protein in nerve cells bends the rules of bundling
 - 점수 9 · CUT · Phys.org · 2026-12-22
@@ -48,7 +48,13 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Do you feel sluggish, tired or bloated, or want to lose weight? Your social media feed likely has a new detox product or diet plan its sellers claim can help. The idea of a detox is far from new. Its origins can be traced back to ancient Greece, China, India and Egypt. The belief was that toxins bui
 
-## 7. Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life
+## 7. A widely used tool may underestimate heart disease risk among breast cancer survivors
+- 점수 7 · PRESS · MedicalXpress · 2026-12-22
+- https://medicalxpress.com/news/2026-12-widely-tool-underestimate-heart-disease.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: A computational model commonly used to forecast the likelihood of patients developing heart failure, coronary heart disease or stroke may underestimate risk for survivors of breast cancer. In a new study, National Institutes of Health (NIH) researchers applied the Predicting the Risk of Cardiovascul
+
+## 8. Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life
 - 점수 6 · CUT · ScienceDaily 전체 · 2026-12-15
 - https://www.sciencedaily.com/releases/2026/12/261211205703.htm
 - DOI: 10.1016/j.cell.2026.08.043
@@ -59,20 +65,20 @@
   - "For decades, scientists have regarded 60°C (140°F) as their upper temperature limit for growth, with only a few known species capable of approaching that threshold."
   - "Earlier investigations had detected evidence of amoebae near geothermal springs, where water temperatures can climb above 140°F."
 
-## 8. Scientists uncover a surprising reason why some children struggle with math
+## 9. Scientists uncover a surprising reason why some children struggle with math
 - 점수 6 · PRESS · ScienceDaily 전체 · 2026-12-14
 - https://www.sciencedaily.com/releases/2026/12/261210215159.htm
 - DOI: 10.3390/jintelligence14070142
 - 요약: Mathematical success may depend on more than an ability to work with numbers, with researchers identifying language comprehension and logical reasoning as two of the strongest cognitive predictors of math skills. The findings could transform how educators identify and address the underlying causes o
   - "According to Hajovsky, what sets this study apart is its inclusion of 122 distinct test batteries in a single analysis."
 
-## 9. Exploring the role of microRNAs in epithelial tissue development and tumor suppression
+## 10. Exploring the role of microRNAs in epithelial tissue development and tumor suppression
 - 점수 6 · CUT · MedicalXpress · 2026-12-17
 - https://medicalxpress.com/news/2026-12-exploring-role-micrornas-epithelial-tissue.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A new Northwestern Medicine study published in Nature Communications has explored the role of a specific family of small, noncoding RNA molecules called miR-200 microRNAs, which are known for their potent ability to suppress tumor formation, and has for the first time detailed the family's role in r
 
-## 10. Astronomers accidentally discover the most chemically pristine galaxy ever seen
+## 11. Astronomers accidentally discover the most chemically pristine galaxy ever seen
 - 점수 6 · 형식? · ScienceDaily 전체 · 2026-12-17
 - https://www.sciencedaily.com/releases/2026/12/261217005624.htm
 - DOI: 10.1038/s41586-026-11349-y
@@ -83,7 +89,7 @@
   - ""Instead of only passing through the cosmic web, one particular line of sight intersected UMP-DLA-1," says Bosman."
   - "Much like a cloud partially blocking sunlight, UMP-DLA-1 absorbed some of the brilliant light from the distant quasar, leaving behind a distinctive signature that revealed the galaxy's existence."
 
-## 11. Your pet may not be the stress reliever you think it is
+## 12. Your pet may not be the stress reliever you think it is
 - 점수 6 · 형식? · ScienceDaily 전체 · 2026-12-17
 - https://www.sciencedaily.com/releases/2026/12/261215225742.htm
 - DOI: 10.3389/fpsyg.2026.1768288
@@ -92,40 +98,40 @@
   - "Over five consecutive days, participants received 10 notifications daily asking them about their current emotions, activities, and whether they were near or interacting with their pets."
   - "The study generated nearly 8,000 reports collected in real time, giving researchers a detailed picture of the emotional effects of human and animal interactions in everyday life."
 
-## 12. Mouse brain reveals potential neural circuit behind menopausal hot flashes
+## 13. Mouse brain reveals potential neural circuit behind menopausal hot flashes
 - 점수 6 · PRESS · MedicalXpress · 2026-12-18
 - https://medicalxpress.com/news/2026-12-mouse-brain-reveals-potential-neural.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: It's a cold day, and everyone is wearing jackets, yet a woman in her mid-40s still finds herself flushing red and breaking into a sweat. This isn't a unique experience, as millions of women experience hot flashes during the transition to menopause. Although 50% of the global population could experie
 
-## 13. Naked mole-rats 'borrow' a mechanism from the liver to protect their hearts
+## 14. Naked mole-rats 'borrow' a mechanism from the liver to protect their hearts
 - 점수 6 · CUT · MedicalXpress · 2026-12-18
 - https://medicalxpress.com/news/2026-12-naked-mole-rats-mechanism-liver.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A research group at the CECAD Cluster of Excellence on Aging Research at the University of Cologne has identified a mechanism by which naked mole-rats protect their hearts when oxygen levels are low—as is the case during a heart attack. To do this, the animals use amylase, an enzyme best known for b
 
-## 14. How altitude and ear canal temperature influence hearing aid acoustics
+## 15. How altitude and ear canal temperature influence hearing aid acoustics
 - 점수 6 · CUT · MedicalXpress · 2026-12-17
 - https://medicalxpress.com/news/2026-12-altitude-ear-canal-temperature-aid.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Hearing loss affects hundreds of millions of people worldwide, and hearing aids can substantially improve communication and quality of life. However, hearing aids remain underutilized, with the World Health Organization estimating that only about 15% of those who could benefit from them actually use
 
-## 15. Eating blueberries increases blood flow to brain regions linked to cognition, trial shows
+## 16. Eating blueberries increases blood flow to brain regions linked to cognition, trial shows
 - 점수 6 · SCALE · MedicalXpress · 2026-12-18
 - https://medicalxpress.com/news/2026-12-blueberries-blood-brain-regions-linked.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Could blueberries—known for their antioxidants, fiber and low glycemic index—help slow or prevent cognitive decline?
 
-## 16. The aging journey of a memory protein reveals a reversible mechanism of memory decline
+## 17. The aging journey of a memory protein reveals a reversible mechanism of memory decline
 - 점수 6 · 형식? · MedicalXpress · 2026-12-18
 - https://medicalxpress.com/news/2026-12-aging-journey-memory-protein-reveals.html
 - 주의: 동물 실험, 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Researchers from the School of Biomedical Sciences at the LKS Faculty of Medicine, the University of Hong Kong (HKUMed), have discovered that age-related memory decline is linked to a brain protein called Orb2. For the first time, the team tracked how this protein changes its structure throughout a 
 
-## 17. Scientists reveal the hidden cost of losing weight too quickly
+## 18. Scientists reveal the hidden cost of losing weight too quickly
 - 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-18
 - https://www.sciencedaily.com/releases/2026/12/261216074037.htm
 - DOI: 10.1016/j.clnu.2026.106856
@@ -137,7 +143,7 @@
   - "During the initial phase of weight loss, protein made up more than twice the proportion of weight lost under severe calorie restriction compared with a more moderate approach."
   - "The findings are particularly relevant at a time when medications designed to promote substantial weight loss, including GLP-1 treatments, are becoming increasingly popular."
 
-## 18. A few days of high-fat eating could fuel inflammation for weeks
+## 19. A few days of high-fat eating could fuel inflammation for weeks
 - 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-18
 - https://www.sciencedaily.com/releases/2026/12/261215075919.htm
 - DOI: 10.1038/s41586-026-11181-4
@@ -145,7 +151,7 @@
 - 요약: Just a few days of eating a high-fat diet can dramatically amplify inflammation in mice and leave the immune system primed to overreact weeks later. The discovery suggests that recent dietary choices may influence inflammation independently of body weight.
   - ""Diet, exercise, sleep -- they could all shape immune health in ways we don't yet appreciate." This work was supported in part by the National Institutes of Health (R01DK125260, P30DK116074, R35HL161241, R38HL143581, K38HL154202)."
 
-## 19. Your voice may reveal how fast your brain and body are aging
+## 20. Your voice may reveal how fast your brain and body are aging
 - 점수 6 · 형식? · ScienceDaily 전체 · 2026-12-18
 - https://www.sciencedaily.com/releases/2026/12/261213035442.htm
 - DOI: 10.1126/sciadv.aef9864
@@ -153,25 +159,25 @@
   - "The researchers examined data from 2,928 Spanish-speaking participants in Argentina, Chile, Colombia, Mexico, and Peru."
   - "Among participants with Alzheimer's disease, accelerated speech aging was associated with elevated blood plasma levels of p-tau217, one of the most important biomarkers of the biological changes underlying Alzheimer's disease."
 
-## 20. Potential new treatment strategy for pregnancy-related heart failure
+## 21. Potential new treatment strategy for pregnancy-related heart failure
 - 점수 6 · CUT · MedicalXpress · 2026-12-19
 - https://medicalxpress.com/news/2026-12-potential-treatment-strategy-pregnancy-heart.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Pregnancy-related heart failure (peripartum cardiomyopathy, PPCM) affects 1 in every 1,000 to 2,000 women who were previously free of heart disease. In severe cases, there is a risk of cardiogenic shock. Researchers at Hannover Medical School have shown in a study that the established drug levosimen
 
-## 21. Second delay for global climate framework for shipping
+## 22. Second delay for global climate framework for shipping
 - 점수 6 · CUT · Phys.org · 2026-12-21
 - https://phys.org/news/2026-12-delay-global-climate-framework-shipping.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The shipping industry is still waiting on a new global climate framework. This is the second postponement, as member states of the International Maritime Organization (IMO) have yet again been unable to agree. At the recent session of the IMO's Marine Environment Protection Committee (MEPC 85) in Lo
 
-## 22. Phase 3 trial shows unrelated donor transplants outperform standard care in children
+## 23. Phase 3 trial shows unrelated donor transplants outperform standard care in children
 - 점수 6 · SCALE · MedicalXpress · 2026-12-21
 - https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Failure-free survival was markedly better for children and young adults with newly diagnosed severe aplastic anemia who received a bone marrow transplant from highly matched unrelated donors than for those who received immunosuppressive therapy, the standard of care for patients without a matched re
 
-## 23. Two natural molecules could rival Ozempic with fewer side effects
+## 24. Two natural molecules could rival Ozempic with fewer side effects
 - 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-20
 - https://www.sciencedaily.com/releases/2026/12/261219011213.htm
 - DOI: 10.1016/j.cell.2026.11.004, 10.1038/s41586-025-08683-y
@@ -182,7 +188,7 @@
   - "She is the senior author of the BRP study, published March 5, 2025, in Nature ."
   - "The team concentrated on an enzyme called prohormone convertase 1/3, which cuts prohormones at specific amino acid sequences and has been implicated in human obesity."
 
-## 24. Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies
+## 25. Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies
 - 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-20
 - https://www.sciencedaily.com/releases/2026/12/261218015846.htm
 - DOI: 10.1016/j.ekir.2026.106704
@@ -193,12 +199,6 @@
   - "Before reaching 25 weeks of pregnancy, participants were randomly assigned to receive either standard care or a daily beetroot juice supplement containing dietary nitrate."
   - "These results are an encouraging first step towards a low-cost, low-risk intervention that could genuinely make a difference for this group of women, who have been underserved by research for far too long." The overall number of serious adverse events was approximately 70% lower among women who received beetroot juice compared with those who received standard care."
   - "Roughly half of all serious adverse events recorded during the study involved newborn babies."
-
-## 25. Could greater adherence to national dietary guidelines extend life expectancy? Lessons from Canada
-- 점수 6 · SCALE · MedicalXpress · 2026-12-22
-- https://medicalxpress.com/news/2026-12-greater-adherence-national-dietary-guidelines.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: How can we extend life expectancy and reduce premature mortality? This question has long been central to public health and biomedical research. From nutritional supplements and intermittent fasting to emerging approaches in personalized nutrition, researchers have explored a wide range of dietary st
 
 ## 26. Widely used osteoarthritis drug just failed its biggest clinical test yet
 - 점수 5 · DOSE · ScienceDaily 전체 · 2026-12-14
@@ -292,7 +292,15 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: After every meal, blood sugar rises, and the body responds with a finely tuned signal: insulin. If this response becomes disrupted, diabetes can develop, which is a disease that affects millions of people worldwide. But how does insulin actually find its way out of the cell? University of Potsdam sc
 
-## 39. GLP-1 drugs are forcing retailers to overhaul return policies for clothes
+## 39. 5 science-backed ways for parents to use positive psychology to help raise happy, resilient kids
+- 점수 5 · 형식? · The Conversation / Phys.org · 2026-12-21
+- https://theconversation.com/5-science-backed-ways-for-parents-to-use-positive-psychology-to-help-raise-happy-resilient-kids-295496
+- 주의: DOI 못 찾음
+- 요약: Parenting with positive psychology strategies encourages switching the attention from ‘what is wrong?’ to ‘what is going well?’
+  - "I have practiced and researched positive psychology for over 10 years."
+  - "The animated movie “ Inside Out 2 ” provides one way to explain this to children: Like the characters in the film with their archived memory balls, you can take a good memory and relive it whenever you need a boost of feeling good."
+
+## 40. GLP-1 drugs are forcing retailers to overhaul return policies for clothes
 - 점수 4 · DOSE · The Conversation · 2026-12-16
 - https://theconversation.com/glp-1-drugs-are-forcing-retailers-to-overhaul-return-policies-for-clothes-296804
 - 주의: DOI 못 찾음
@@ -302,15 +310,3 @@
   - "When online shopping soared during the COVID-19 pandemic, retailers responded by making returns easier and offering perks, such as free shipping."
   - "During the 2026 holiday season, consumers are expected to make 47% of their purchases online , up from 43% in 2025."
   - "The National Retail Federation estimates that almost one-fifth of all U.S. online sales were returned in 2025."
-
-## 40. Nearly 700 flu cases a week in Allegheny County: Why the holidays are sick season in Pittsburgh
-- 점수 4 · DOSE · The Conversation · 2026-12-17
-- https://theconversation.com/nearly-700-flu-cases-a-week-in-allegheny-county-why-the-holidays-are-sick-season-in-pittsburgh-299167
-- 대상: 1,400 people, 15 children, 358 children, 52 adults
-- 주의: DOI 못 찾음
-- 요약: An epidemiologist explains how flu, COVID-19 and RSV spread, how long people stay contagious and what vaccines and a family stay-home plan can do to limit transmission.
-  - "“It’s the most wonderful time of the year,” sang Andy Williams in his 1963 Christmas classic."
-  - "These include influenza, COVID-19, cold viruses, measles and respiratory syncytial virus, or RSV."
-  - "Measles is a particular concern this year: The Pennsylvania Department of Health has confirmed 1,930 measles cases in 46 counties in the state so far in 2026, including 412 hospitalizations and nine deaths."
-  - "The number of COVID-19 cases started to increase as a new variant, PJ.2.1, established itself in late October ."
-  - "People often describe it as feeling like “being hit by a bus.” In Allegheny County , public health officials are reporting nearly 700 influenza cases each week."

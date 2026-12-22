@@ -68,6 +68,8 @@
    "date": "2026-12-22",
    "source": "Phys.org",
    "first_seen": "2026-12-22",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-protein-nerve-cells-bundling.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -81,8 +83,7 @@
     "형식 CUT",
     "훅: turns out, shock",
     "생활소재: brain"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-protein-nerve-cells-bundling.html"
+   ]
   },
   {
    "title": "Losing muscle as you age could signal a 42% higher risk of dementia",
@@ -92,6 +93,20 @@
    "date": "2026-12-21",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-12-22",
+   "text": "Age-related muscle loss may provide an important clue to a person's risk of developing dementia, according to research from Curtin University. After reviewing more than 80 studies exploring the relationships between body weight, body fat, muscle health, and dementia, researchers discovered that people with sarcopenia, a condition characterized by declining muscle mass and strength, had a 42% higher risk of dementia. The analysis also uncovered an unexpected pattern in the relationship between obesity and dementia risk that depended on a person's age. Obesity during middle age, before age 65, was associated with a 9% higher risk of dementia. However, among adults aged 65 and older, obesity was associated with a 17% lower risk. Lead researcher Dr. Uraiporn Booranasuksakul, from Burapha University, explained that assessing dementia risk requires looking beyond the number on the scale. \"It's not just about how much you weigh - maintaining muscle strength and function also appears to be important as we age,\" Dr. Booranasuksakul said. \"Our findings suggest losing muscle could be an important warning sign for dementia risk.\" Sarcopenia occurs when people experience a more pronounced decline in muscle mass, strength, and physical function, particularly during older adulthood. According to Dr. Booranasuksakul, the results underscore the value of protecting muscle health at every stage of life. \"Maintaining muscle is an important part of healthy aging, and regular physical activity and good nutrition can help support muscle strength and function,\" she said. Corresponding author Professor Mario Siervo, from Curtin's School of Population Health, explained that the results challenge the notion that body weight alone is a reliable indicator of dementia risk. \"We found that obesity in middle age was linked to a higher risk of dementia, but this relationship changed in later life,\" Professor Siervo said. \"This does not mean people should gain weight as they get older. Rather, it shows us that the relationship between body weight, aging and dementia is complex.\" The research team also investigated a condition known as sarcopenic obesity, in which individuals have excess body fat alongside reduced muscle mass or impaired muscle function. However, just four studies qualified for inclusion in this portion of the analysis. The available evidence revealed no statistically significant association between sarcopenic obesity and dementia. Professor Siervo noted that further investigation is necessary to determine how the coexistence of declining muscle health and excess body fat might influence a person's likelihood of developing dementia. \"There is still a lot we don't know about how changes in muscle and body fat interact over time,\" Professor Siervo said. \"More long-term research is needed to understand whether having both low muscle mass and excess body fat increases dementia risk.\" The researchers emphasized the importance of maintaining a healthy balance of muscle and body fat throughout life. This includes avoiding unhealthy weight gain during middle age while preserving muscle strength and physical function into older adulthood. Professor Warren Harding AM, Chairman and Head of Research and Partnerships at Alzheimer's WA, praised the findings and commended Curtin University for its investment in dementia research. \"Dementia is a $2.8 trillion global challenge, and the findings from the World Health Organization and the Lancet Commission on the 14 lifestyle risk factors are powerful reminders of the importance of early detection and good eating, exercise, weight, hearing, vision and brain training,\" Professor Harding said. \"The Curtin findings around muscle mass and strength also reinforce the importance of exercise and underline the importance of good mobility and stability to reduce falls as people age.\" Researchers from Curtin University's School of Population Health and Dementia Centre of Excellence led the study, working alongside collaborators from Australia, the United Kingdom, Canada, Thailand, and Italy. The study, titled \"Sarcopenia, Obesity, Sarcopenic Obesity and Dementia Risk: A Systematic Review and Meta-Analysis of Cohort Studies,\" was published in the International Journal of Food Sciences and Nutrition. Materials provided by Curtin University . Note: Content may be edited for style and length. DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story Scientists Discover New Snake Species Hiding in Plain Sight for Nearly 60 Years",
+   "facts": [
+    "After reviewing more than 80 studies exploring the relationships between body weight, body fat, muscle health, and dementia, researchers discovered that people with sarcopenia, a condition characterized by declining muscle mass and strength, had a 42% higher risk of dementia.",
+    "Obesity during middle age, before age 65, was associated with a 9% higher risk of dementia.",
+    "However, among adults aged 65 and older, obesity was associated with a 17% lower risk.",
+    "\"Dementia is a $2.8 trillion global challenge, and the findings from the World Health Organization and the Lancet Commission on the 14 lifestyle risk factors are powerful reminders of the importance of early detection and good eating, exercise, weight, hearing, vision and brain training,\" Professor Harding said.",
+    "DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story Scientists Discover New Snake Species Hiding in Plain Sight for Nearly 60 Years"
+   ],
+   "doi": [
+    "10.1080/09637486.2026.2722926"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Uraiporn Booranasuksakul, Zhongyang Guan, Leticia Radin Pereira, Kostas Tsintzas, Ian Macdonald, Ellise Stirling, Sana Farzam, Lorenzo M. Donini, Alexandra M. Johnstone, Marc Sim, Blossom Stephan, Mario Siervo. Sarcopenia, obesity, sarcopenic obesity and dementia risk: a systematic review and meta-analysis of cohort studies . International Journal of Food Sciences and Nutrition",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -105,20 +120,7 @@
     "형식 WEIGH",
     "훅: surpris",
     "생활소재: dementia, brain"
-   ],
-   "text": "Age-related muscle loss may provide an important clue to a person's risk of developing dementia, according to research from Curtin University. After reviewing more than 80 studies exploring the relationships between body weight, body fat, muscle health, and dementia, researchers discovered that people with sarcopenia, a condition characterized by declining muscle mass and strength, had a 42% higher risk of dementia. The analysis also uncovered an unexpected pattern in the relationship between obesity and dementia risk that depended on a person's age. Obesity during middle age, before age 65, was associated with a 9% higher risk of dementia. However, among adults aged 65 and older, obesity was associated with a 17% lower risk. Lead researcher Dr. Uraiporn Booranasuksakul, from Burapha University, explained that assessing dementia risk requires looking beyond the number on the scale. \"It's not just about how much you weigh - maintaining muscle strength and function also appears to be important as we age,\" Dr. Booranasuksakul said. \"Our findings suggest losing muscle could be an important warning sign for dementia risk.\" Sarcopenia occurs when people experience a more pronounced decline in muscle mass, strength, and physical function, particularly during older adulthood. According to Dr. Booranasuksakul, the results underscore the value of protecting muscle health at every stage of life. \"Maintaining muscle is an important part of healthy aging, and regular physical activity and good nutrition can help support muscle strength and function,\" she said. Corresponding author Professor Mario Siervo, from Curtin's School of Population Health, explained that the results challenge the notion that body weight alone is a reliable indicator of dementia risk. \"We found that obesity in middle age was linked to a higher risk of dementia, but this relationship changed in later life,\" Professor Siervo said. \"This does not mean people should gain weight as they get older. Rather, it shows us that the relationship between body weight, aging and dementia is complex.\" The research team also investigated a condition known as sarcopenic obesity, in which individuals have excess body fat alongside reduced muscle mass or impaired muscle function. However, just four studies qualified for inclusion in this portion of the analysis. The available evidence revealed no statistically significant association between sarcopenic obesity and dementia. Professor Siervo noted that further investigation is necessary to determine how the coexistence of declining muscle health and excess body fat might influence a person's likelihood of developing dementia. \"There is still a lot we don't know about how changes in muscle and body fat interact over time,\" Professor Siervo said. \"More long-term research is needed to understand whether having both low muscle mass and excess body fat increases dementia risk.\" The researchers emphasized the importance of maintaining a healthy balance of muscle and body fat throughout life. This includes avoiding unhealthy weight gain during middle age while preserving muscle strength and physical function into older adulthood. Professor Warren Harding AM, Chairman and Head of Research and Partnerships at Alzheimer's WA, praised the findings and commended Curtin University for its investment in dementia research. \"Dementia is a $2.8 trillion global challenge, and the findings from the World Health Organization and the Lancet Commission on the 14 lifestyle risk factors are powerful reminders of the importance of early detection and good eating, exercise, weight, hearing, vision and brain training,\" Professor Harding said. \"The Curtin findings around muscle mass and strength also reinforce the importance of exercise and underline the importance of good mobility and stability to reduce falls as people age.\" Researchers from Curtin University's School of Population Health and Dementia Centre of Excellence led the study, working alongside collaborators from Australia, the United Kingdom, Canada, Thailand, and Italy. The study, titled \"Sarcopenia, Obesity, Sarcopenic Obesity and Dementia Risk: A Systematic Review and Meta-Analysis of Cohort Studies,\" was published in the International Journal of Food Sciences and Nutrition. Materials provided by Curtin University . Note: Content may be edited for style and length. DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story Scientists Discover New Snake Species Hiding in Plain Sight for Nearly 60 Years",
-   "doi": [
-    "10.1080/09637486.2026.2722926"
-   ],
-   "journal_ref": "Journal Reference : Uraiporn Booranasuksakul, Zhongyang Guan, Leticia Radin Pereira, Kostas Tsintzas, Ian Macdonald, Ellise Stirling, Sana Farzam, Lorenzo M. Donini, Alexandra M. Johnstone, Marc Sim, Blossom Stephan, Mario Siervo. Sarcopenia, obesity, sarcopenic obesity and dementia risk: a systematic review and meta-analysis of cohort studies . International Journal of Food Sciences and Nutrition",
-   "facts": [
-    "After reviewing more than 80 studies exploring the relationships between body weight, body fat, muscle health, and dementia, researchers discovered that people with sarcopenia, a condition characterized by declining muscle mass and strength, had a 42% higher risk of dementia.",
-    "Obesity during middle age, before age 65, was associated with a 9% higher risk of dementia.",
-    "However, among adults aged 65 and older, obesity was associated with a 17% lower risk.",
-    "\"Dementia is a $2.8 trillion global challenge, and the findings from the World Health Organization and the Lancet Commission on the 14 lifestyle risk factors are powerful reminders of the importance of early detection and good eating, exercise, weight, hearing, vision and brain training,\" Professor Harding said.",
-    "DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story Scientists Discover New Snake Species Hiding in Plain Sight for Nearly 60 Years"
-   ],
-   "sample": []
+   ]
   },
   {
    "title": "No food is good or bad, but putting morality on the dinner table can be harmful for everyone's health",
@@ -128,6 +130,8 @@
    "date": "2026-12-21",
    "source": "MedicalXpress",
    "first_seen": "2026-12-22",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-food-good-bad-morality-dinner.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress",
     "The Conversation"
@@ -143,8 +147,7 @@
     "형식 SCALE",
     "생활소재: diet",
     "2곳 보도"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-food-good-bad-morality-dinner.html"
+   ]
   },
   {
    "title": "Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link",
@@ -178,6 +181,20 @@
    "date": "2026-12-21",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-12-22",
+   "text": "Astronomers at The University of Texas at Austin have proposed a new explanation that could resolve two cosmic mysteries at once: the identity of the enigmatic Little Red Dots and the origins of globular clusters. Their new study suggests that these seemingly different astronomical objects may represent different stages in the same evolutionary process. Little Red Dots could be globular clusters in their infancy. Discovered in 2022 by the James Webb Space Telescope (JWST), Little Red Dots are compact, exceptionally bright objects that emit an unusual combination of red and ultraviolet light. They first appear in observations of the universe approximately 600 million years after the Big Bang and seemingly vanish 1.5 billion years later. One leading hypothesis suggests that Little Red Dots contain supermassive black holes surrounded by dense clouds of gas, where young stars are pulled apart and destroyed. Although this explanation accounts for many of their distinctive characteristics, it is not the only possibility. A young globular cluster containing an enormous star at its center could produce many of the same observable features. \"These may not be just a strange new JWST population with no connection to the universe around us today,\" said John Chisholm, an astronomer at UT Austin and lead author on the study. \"Instead, Little Red Dots may persist past the early universe, evolving into something relatively familiar.\" Globular clusters are tightly packed groups of ancient stars that orbit galaxies. Individual clusters can contain hundreds of thousands or even millions of stars, and approximately 150 are known to exist within the Milky Way alone. Despite more than a century of research, astronomers still do not fully understand how these remarkable stellar systems formed. \"We usually see them after billions of years of evolution, at a time when their massive stars are gone, their gas has been cleared out, and dynamical processes have changed their masses and structures,\" explained Danielle Berg, an astronomer at UT Austin and co-author on the study. \"That makes it very hard to reconstruct the original conditions they formed in.\" The stars within a globular cluster are roughly the same age, having formed during an intense period of star formation in the early universe. Scientists would ordinarily expect stars born during this period to have relatively simple chemical compositions. However, some globular clusters contain puzzling chemical signatures that challenge conventional explanations. These clusters have unusually high levels of helium, nitrogen, sodium, and aluminum, along with relatively low levels of carbon, oxygen, and magnesium. \"This specific pattern indicates nuclear fusion at very high temperatures, much higher than in the cores of even massive normal stars,\" said UT Austin's Mike Boylan-Kolchin, a co-author on the study. \"A supermassive star is precisely the kind of environment that could produce this combination.\" During the early stages of a globular cluster's development, frequent collisions between its stars could have produced an extraordinary stellar giant with a mass hundreds of thousands of times greater than that of the Sun. Successive mergers would gradually build a single supermassive star at the center of the cluster. Although such a star would survive for only a brief period, the extreme conditions inside its core could drive unusual nuclear reactions and produce the distinctive chemical elements found in globular clusters today. \"When they die, they would blow that material back out,\" explained Berg, \"seeding the next generation of stars with the chemical fingerprints we still see in globular clusters today.\" The short lifespan of these enormous stars could also explain why Little Red Dots appear to disappear relatively early in cosmic history, even if the stellar systems surrounding them continue to exist. \"In our model,\" added Chisholm, \"the supermassive star that helps make the object look like a Little Red Dot would live for only a short time. Once that star dies, the object may no longer look like a Little Red Dot, even if the cluster itself survives billions of years.\" Additional Evidence Linking Little Red Dots and Globular Clusters The unusual chemistry of globular clusters is not the only evidence supporting a possible connection. The distribution of Little Red Dots throughout the early universe is consistent with how globular clusters are distributed today. Computer models also indicate that Little Red Dots could evolve into objects with masses comparable to those of present-day globular clusters. The timing offers another important clue. Little Red Dots emerged during approximately the same period in cosmic history when astronomers believe the oldest globular clusters began to form. \"There's no single smoking gun at this point that says Little Red Dots are globular clusters, but it would explain a lot of diverse and surprising observations,\" said Boylan-Kolchin. \"Little Red Dots could be galaxies, they could involve black holes, or they could be something even more unexpected,\" continued Chisholm. \"Our work shows that forming globular clusters with supermassive stars should be part of that conversation.\" Additional UT Austin co-authors on the study are Lukas Furtak, Vasily Kokorev, and Julian Muñoz. Materials provided by University of Texas at Austin . Note: Content may be edited for style and length. DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story Scientists Discover New Snake Species Hiding in Plain Sight for Nearly 60 Years",
+   "facts": [
+    "Discovered in 2022 by the James Webb Space Telescope (JWST), Little Red Dots are compact, exceptionally bright objects that emit an unusual combination of red and ultraviolet light.",
+    "They first appear in observations of the universe approximately 600 million years after the Big Bang and seemingly vanish 1.5 billion years later.",
+    "Individual clusters can contain hundreds of thousands or even millions of stars, and approximately 150 are known to exist within the Milky Way alone.",
+    "\"A supermassive star is precisely the kind of environment that could produce this combination.\" During the early stages of a globular cluster's development, frequent collisions between its stars could have produced an extraordinary stellar giant with a mass hundreds of thousands of times greater than that of the Sun.",
+    "DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story Scientists Discover New Snake Species Hiding in Plain Sight for Nearly 60 Years"
+   ],
+   "doi": [
+    "10.3847/2041-8213/ae6dae"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : John Chisholm, Danielle A. Berg, Michael Boylan-Kolchin, Anna de Graaff, Lukas J. Furtak, Vasily Kokorev, Jorryt Matthee, Julian B. Muñoz, Rohan P. Naidu, Andreas A. C. Sander. Little Red Dots as Globular Clusters in Formation . The Astrophysical Journal Letters , 2026; 1004 (1): L4 DOI: 10.3847/2041-8213/ae6dae",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -190,20 +207,7 @@
    "why": [
     "형식 WEIGH",
     "훅: surpris, strange"
-   ],
-   "text": "Astronomers at The University of Texas at Austin have proposed a new explanation that could resolve two cosmic mysteries at once: the identity of the enigmatic Little Red Dots and the origins of globular clusters. Their new study suggests that these seemingly different astronomical objects may represent different stages in the same evolutionary process. Little Red Dots could be globular clusters in their infancy. Discovered in 2022 by the James Webb Space Telescope (JWST), Little Red Dots are compact, exceptionally bright objects that emit an unusual combination of red and ultraviolet light. They first appear in observations of the universe approximately 600 million years after the Big Bang and seemingly vanish 1.5 billion years later. One leading hypothesis suggests that Little Red Dots contain supermassive black holes surrounded by dense clouds of gas, where young stars are pulled apart and destroyed. Although this explanation accounts for many of their distinctive characteristics, it is not the only possibility. A young globular cluster containing an enormous star at its center could produce many of the same observable features. \"These may not be just a strange new JWST population with no connection to the universe around us today,\" said John Chisholm, an astronomer at UT Austin and lead author on the study. \"Instead, Little Red Dots may persist past the early universe, evolving into something relatively familiar.\" Globular clusters are tightly packed groups of ancient stars that orbit galaxies. Individual clusters can contain hundreds of thousands or even millions of stars, and approximately 150 are known to exist within the Milky Way alone. Despite more than a century of research, astronomers still do not fully understand how these remarkable stellar systems formed. \"We usually see them after billions of years of evolution, at a time when their massive stars are gone, their gas has been cleared out, and dynamical processes have changed their masses and structures,\" explained Danielle Berg, an astronomer at UT Austin and co-author on the study. \"That makes it very hard to reconstruct the original conditions they formed in.\" The stars within a globular cluster are roughly the same age, having formed during an intense period of star formation in the early universe. Scientists would ordinarily expect stars born during this period to have relatively simple chemical compositions. However, some globular clusters contain puzzling chemical signatures that challenge conventional explanations. These clusters have unusually high levels of helium, nitrogen, sodium, and aluminum, along with relatively low levels of carbon, oxygen, and magnesium. \"This specific pattern indicates nuclear fusion at very high temperatures, much higher than in the cores of even massive normal stars,\" said UT Austin's Mike Boylan-Kolchin, a co-author on the study. \"A supermassive star is precisely the kind of environment that could produce this combination.\" During the early stages of a globular cluster's development, frequent collisions between its stars could have produced an extraordinary stellar giant with a mass hundreds of thousands of times greater than that of the Sun. Successive mergers would gradually build a single supermassive star at the center of the cluster. Although such a star would survive for only a brief period, the extreme conditions inside its core could drive unusual nuclear reactions and produce the distinctive chemical elements found in globular clusters today. \"When they die, they would blow that material back out,\" explained Berg, \"seeding the next generation of stars with the chemical fingerprints we still see in globular clusters today.\" The short lifespan of these enormous stars could also explain why Little Red Dots appear to disappear relatively early in cosmic history, even if the stellar systems surrounding them continue to exist. \"In our model,\" added Chisholm, \"the supermassive star that helps make the object look like a Little Red Dot would live for only a short time. Once that star dies, the object may no longer look like a Little Red Dot, even if the cluster itself survives billions of years.\" Additional Evidence Linking Little Red Dots and Globular Clusters The unusual chemistry of globular clusters is not the only evidence supporting a possible connection. The distribution of Little Red Dots throughout the early universe is consistent with how globular clusters are distributed today. Computer models also indicate that Little Red Dots could evolve into objects with masses comparable to those of present-day globular clusters. The timing offers another important clue. Little Red Dots emerged during approximately the same period in cosmic history when astronomers believe the oldest globular clusters began to form. \"There's no single smoking gun at this point that says Little Red Dots are globular clusters, but it would explain a lot of diverse and surprising observations,\" said Boylan-Kolchin. \"Little Red Dots could be galaxies, they could involve black holes, or they could be something even more unexpected,\" continued Chisholm. \"Our work shows that forming globular clusters with supermassive stars should be part of that conversation.\" Additional UT Austin co-authors on the study are Lukas Furtak, Vasily Kokorev, and Julian Muñoz. Materials provided by University of Texas at Austin . Note: Content may be edited for style and length. DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story Scientists Discover New Snake Species Hiding in Plain Sight for Nearly 60 Years",
-   "doi": [
-    "10.3847/2041-8213/ae6dae"
-   ],
-   "journal_ref": "Journal Reference : John Chisholm, Danielle A. Berg, Michael Boylan-Kolchin, Anna de Graaff, Lukas J. Furtak, Vasily Kokorev, Jorryt Matthee, Julian B. Muñoz, Rohan P. Naidu, Andreas A. C. Sander. Little Red Dots as Globular Clusters in Formation . The Astrophysical Journal Letters , 2026; 1004 (1): L4 DOI: 10.3847/2041-8213/ae6dae",
-   "facts": [
-    "Discovered in 2022 by the James Webb Space Telescope (JWST), Little Red Dots are compact, exceptionally bright objects that emit an unusual combination of red and ultraviolet light.",
-    "They first appear in observations of the universe approximately 600 million years after the Big Bang and seemingly vanish 1.5 billion years later.",
-    "Individual clusters can contain hundreds of thousands or even millions of stars, and approximately 150 are known to exist within the Milky Way alone.",
-    "\"A supermassive star is precisely the kind of environment that could produce this combination.\" During the early stages of a globular cluster's development, frequent collisions between its stars could have produced an extraordinary stellar giant with a mass hundreds of thousands of times greater than that of the Sun.",
-    "DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story Scientists Discover New Snake Species Hiding in Plain Sight for Nearly 60 Years"
-   ],
-   "sample": []
+   ]
   },
   {
    "title": "Detox diets and foods might feel like they're doing us good, but what does the science say?",
@@ -213,6 +217,8 @@
    "date": "2026-12-21",
    "source": "MedicalXpress",
    "first_seen": "2026-12-22",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-detox-diets-foods-theyre-good.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -225,8 +231,30 @@
    "why": [
     "형식 SCALE",
     "생활소재: diet, social media"
+   ]
+  },
+  {
+   "title": "A widely used tool may underestimate heart disease risk among breast cancer survivors",
+   "link": "https://medicalxpress.com/news/2026-12-widely-tool-underestimate-heart-disease.html",
+   "key": "https://medicalxpress.com/news/2026-12-widely-tool-underestimate-heart-disease.html",
+   "summary": "A computational model commonly used to forecast the likelihood of patients developing heart failure, coronary heart disease or stroke may underestimate risk for survivors of breast cancer. In a new study, National Institutes of Health (NIH) researchers applied the Predicting the Risk of Cardiovascular Disease EVENTs (PREVENT) tool to more than 12,000 patients previously diagnosed with breast cancer, finding its predictions to be most inaccurate among the youngest women and those who were exposed to potentially heart-damaging cancer therapies.",
+   "date": "2026-12-22",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-22",
+   "sources": [
+    "MedicalXpress"
    ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-detox-diets-foods-theyre-good.html"
+   "links": [
+    "https://medicalxpress.com/news/2026-12-widely-tool-underestimate-heart-disease.html"
+   ],
+   "format": "PRESS",
+   "catch": [],
+   "score": 7,
+   "why": [
+    "형식 PRESS",
+    "훅: underestimat"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-widely-tool-underestimate-heart-disease.html"
   },
   {
    "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
@@ -713,25 +741,7 @@
    "date": "2026-12-20",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-12-22",
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261219011213.htm"
-   ],
-   "format": "DOSE",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 DOSE",
-    "생활소재: ozempic, weight loss"
-   ],
    "text": "Researchers at Stanford Medicine and collaborating institutions have identified two naturally occurring peptides that curb hunger and promote weight loss in animals without relying on GLP-1, the hormone mimicked by semaglutide, the active ingredient in Ozempic. Neither molecule triggered taste aversion in mice, a behavioral indicator of nausea. The first peptide, called BRP , was introduced in a study published in Nature in March 2025. The second, known as BRP3, was described in a Cell study published Dec. 1 and appears to target different brain cells than semaglutide. BRP appears to produce appetite suppression and weight reduction similar to those achieved with semaglutide. However, animal experiments suggest that the peptide can deliver these benefits without several of the drug's unwanted effects, including nausea, constipation, and substantial muscle loss. The more recently discovered peptide works through a related but distinct metabolic pathway. By engaging a different population of neurons, it could provide another targeted strategy for reducing body weight. \"The receptors targeted by semaglutide are found in the brain but also in the gut, pancreas and other tissues,\" said associate professor of pathology Katrin Svensson, PhD. \"That's why Ozempic has widespread effects including slowing the movement of food through the digestive tract and lowering blood sugar levels. In contrast, BRP appears to act specifically in the hypothalamus, which controls appetite and metabolism.\" Svensson has co-founded a company with the goal of advancing BRP into human clinical trials. She is the senior author of the BRP study, published March 5, 2025, in Nature . Senior research scientist Laetitia Coassolo, PhD, is the lead author. Artificial intelligence played an essential role in the discovery. The researchers used it to search for promising molecules among a group of proteins known as prohormones. These biologically inactive proteins are cut into smaller fragments called peptides by other proteins. Some of the resulting peptides serve as hormones, helping regulate complex biological processes such as energy metabolism throughout the brain and other organs. A single prohormone can give rise to numerous functional peptides, depending on where it is cut. Conventional protein isolation methods, however, make it challenging to distinguish peptide hormones (which are relatively rare) from the far more abundant fragments produced during normal protein breakdown and processing. The team concentrated on an enzyme called prohormone convertase 1/3, which cuts prohormones at specific amino acid sequences and has been implicated in human obesity. Among the molecules it produces is glucagon-like peptide 1, or GLP-1, a hormone that helps control hunger and blood sugar. Semaglutide reproduces the effects of this hormone. The researchers wondered whether artificial intelligence could help uncover other peptides that regulate energy metabolism. Rather than extracting proteins and peptides directly from tissues and using methods such as mass spectrometry to identify hundreds of thousands of molecules, the scientists developed an algorithm called Peptide Predictor. The program searched all 20,000 human protein-coding genes for sequences containing potential prohormone convertase cleavage sites. The researchers then narrowed their search to genes encoding proteins that are released outside cells, an important feature of hormones, and contain at least four potential cleavage sites. This reduced the pool of candidates to 373 prohormones that could be evaluated for biological activity. \"The algorithm was absolutely key to our findings,\" Svensson said. The algorithm estimated that prohormone convertase 1/3 could produce 2,683 distinct peptides from the 373 candidate proteins. Coassolo and Svensson prioritized molecules with sequences suggesting they might be active in the brain. They selected 100 peptides, including GLP-1, and tested how strongly each activated neurons grown in the laboratory. GLP-1 performed as anticipated, increasing neuronal activity to three times that of control cells. One particularly promising peptide, consisting of only 12 amino acids, increased activity tenfold. The scientists named the molecule BRP after the prohormone from which it originates, BPM/retinoic acid inducible neural specific 2, or BRINP2 (BRINP2-related peptide). The team subsequently tested BRP in lean mice and minipigs (which more closely mirror human metabolism and eating patterns than mice do). When the animals received an injection of BRP into muscle before feeding, they consumed up to 50% less food during the following hour. This appetite-suppressing effect was observed in both species. In a separate experiment, obese mice received daily BRP injections for 14 days. They lost an average of 3 grams, with nearly all of the reduction coming from body fat. In contrast, untreated control animals gained approximately 3 grams during the same period. The treated mice also showed improvements in glucose and insulin tolerance. Behavioral assessments revealed no differences in movement, water consumption, anxiety-like behavior, or fecal production among mice and pigs treated with BRP compared with controls. Additional investigations into the animals' physiology and brain activity confirmed that BRP engages metabolic and neural pathways distinct from those targeted by GLP-1 and semaglutide. The researchers are now working to identify the receptors on cell surfaces that interact with BRP and better understand the biological mechanisms responsible for its effects. They are also exploring ways to extend the duration of the peptide's activity in the body. If BRP proves effective for weight management in humans, a longer-lasting formulation could allow for a more convenient dosing schedule. Genetic research subsequently led Svensson's team to another promising molecule. Large studies using genetic information from biobanks have associated a gene called BRINP3 with body mass index in humans. This gene is related to BRINP2, which produces BRP. In the study published in Cell , Svensson and fellow senior author Niels Banhos Danneskiold-Samsøe of the University of Copenhagen examined a fragment of the BRINP3 protein containing 26 amino acids. Named BRP3, the peptide lowered food consumption and body weight in mice, including animals that had developed obesity through their diet. As with BRP, the effects of BRP3 did not require GLP-1 signaling, and treated mice showed no taste aversion. Researchers also identified BRP3 in human blood and tissue. Further evidence of its role in appetite regulation came from mice missing the BRINP3 gene, which were more susceptible to overeating and developing obesity than other mice. Despite their similarities, BRP and BRP3 have several important differences. BRP3 delays stomach emptying, much like semaglutide, whereas BRP does not. The two natural peptides also stimulate different areas of the brain. When researchers silenced the neurons activated by BRP3, the peptide could no longer suppress food intake. Semaglutide, however, retained its effect on eating. This finding indicates that the two molecules regulate appetite through separate neural pathways. The differences could have implications for future combination treatments. Obese mice receiving both BRP3 and semaglutide experienced greater weight loss than animals treated with BRP3 alone. \"BRP3 is produced in the gut and brain from a gene associated with body mass index in humans,\" Svensson said. \"We found that it suppresses appetite and slows gastric emptying, providing a biological connection between this gene and the regulation of feeding. We now want to understand how BRP3 coordinates these effects and whether this biology can provide a basis for developing pharmacological treatments.\" Although the animal experiments are encouraging, researchers still need to determine whether BRP and BRP3 can safely and effectively redu",
-   "doi": [
-    "10.1016/j.cell.2026.11.004",
-    "10.1038/s41586-025-08683-y"
-   ],
-   "journal_ref": "Journal References : Jameel Lone, Mahbuba Akter Lubna, Michelle To, Amanda Wiggenhorn, Vinicius Miessler de Andrade Carvalho, Fuu-Jiun Hwang, Laetitia Coassolo, Saranya C. Reghupaty, Zeyuan Zhang, Ramya Lakshminarasimhan, Sakura Tanaka, Quennie Nguyen, Jakob Sture Madsen, Ying Shao, Han Sun, Casper Møller Sigvardsen, Alberte Wollesen Breum, Laura Rose, Birgitte Rahbek Kornum, Kathrine Louise Jense",
    "facts": [
     "Researchers at Stanford Medicine and collaborating institutions have identified two naturally occurring peptides that curb hunger and promote weight loss in animals without relying on GLP-1, the hormone mimicked by semaglutide, the active ingredient in Ozempic.",
     "The first peptide, called BRP , was introduced in a study published in Nature in March 2025.",
@@ -744,7 +754,26 @@
     "The algorithm estimated that prohormone convertase 1/3 could produce 2,683 distinct peptides from the 373 candidate proteins.",
     "They selected 100 peptides, including GLP-1, and tested how strongly each activated neurons grown in the laboratory."
    ],
-   "sample": []
+   "doi": [
+    "10.1016/j.cell.2026.11.004",
+    "10.1038/s41586-025-08683-y"
+   ],
+   "sample": [],
+   "journal_ref": "Journal References : Jameel Lone, Mahbuba Akter Lubna, Michelle To, Amanda Wiggenhorn, Vinicius Miessler de Andrade Carvalho, Fuu-Jiun Hwang, Laetitia Coassolo, Saranya C. Reghupaty, Zeyuan Zhang, Ramya Lakshminarasimhan, Sakura Tanaka, Quennie Nguyen, Jakob Sture Madsen, Ying Shao, Han Sun, Casper Møller Sigvardsen, Alberte Wollesen Breum, Laura Rose, Birgitte Rahbek Kornum, Kathrine Louise Jense",
+   "catch_extra": [],
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261219011213.htm"
+   ],
+   "format": "DOSE",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 DOSE",
+    "생활소재: ozempic, weight loss"
+   ]
   },
   {
    "title": "Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies",
@@ -754,6 +783,21 @@
    "date": "2026-12-20",
    "source": "ScienceDaily 전체",
    "first_seen": "2026-12-22",
+   "text": "Drinking beetroot juice daily may provide an inexpensive and readily available way to support kidney health during pregnancy in women with chronic kidney disease (CKD), according to a new study led by researchers at King's College London. The additional demands of pregnancy can be particularly challenging for women with kidney disease. Approximately half of those with moderate to severe CKD experience a deterioration in kidney function during pregnancy. Yet pregnancy outcomes for women with CKD have seen little improvement over the past three decades. Treatment options are also limited because many medications commonly prescribed for kidney disease are considered unsafe during pregnancy, often requiring women to discontinue them for at least nine months. In a study published in Kidney International Reports , scientists examined whether the nitrate naturally present in beetroot juice could provide a safe and practical alternative for supporting kidney function during pregnancy. Beetroot juice contains high concentrations of nitrate, which the body converts into nitric oxide. This molecule helps blood vessels relax and widen, allowing blood to circulate more easily. Researchers wanted to determine whether this effect could help the kidneys cope with the increased demands of pregnancy. The study involved 108 pregnant women with stage 2-5 chronic kidney disease recruited from eight hospitals across the UK. Before reaching 25 weeks of pregnancy, participants were randomly assigned to receive either standard care or a daily beetroot juice supplement containing dietary nitrate. Although the primary goal was to establish whether a larger clinical trial would be practical, the results revealed several encouraging signs of potential health benefits for mothers and their babies. Kate Bramham, Consultant Nephrologist at King's College Hospital, Professor at King's College London and senior author of the paper, said: \"For women living with chronic kidney disease, pregnancy has always meant navigating a difficult trade-off between preserving their own health and keeping their baby safe, often with few tools to do both. These results are an encouraging first step towards a low-cost, low-risk intervention that could genuinely make a difference for this group of women, who have been underserved by research for far too long.\" The overall number of serious adverse events was approximately 70% lower among women who received beetroot juice compared with those who received standard care. Roughly half of all serious adverse events recorded during the study involved newborn babies. Several additional findings were encouraging, particularly among participants with more advanced kidney disease. Researchers observed trends suggesting improved kidney function following pregnancy, fewer newborns requiring admission to neonatal care, and less need for medication to control blood pressure during pregnancy. The team also identified no safety concerns associated with taking beetroot juice supplements during pregnancy. In particular, supplementation was not associated with an increase in high blood potassium levels (hyperkalemia). Some online health advice recommends that pregnant women with CKD avoid beetroot juice because of concerns that it could raise blood potassium to potentially dangerous levels. However, the researchers observed no increase in hyperkalemia among participants who received the supplement. Dr. Priscilla Smith, nephrologist, King's College London PhD student and first author of the study, said: \"Pregnancy can put additional stress on the kidneys, and for women with chronic kidney disease there are currently limited options to protect kidney function during this time. Our findings suggest beetroot juice could offer a simple and accessible approach that is safe and worth exploring further.\" Despite the encouraging early results, the research team stresses that larger clinical trials are necessary to establish whether beetroot juice can significantly slow the decline in kidney function during pregnancy and deliver lasting health benefits for mothers and their babies. If subsequent studies confirm these findings, beetroot juice could provide an affordable and widely accessible option for women managing chronic kidney disease during pregnancy, a period when relatively few safe treatments are available. Dr. Andrew Webb, Clinical Senior Lecturer at King's College London and co-author of the study, said: \"By increasing nitric oxide production, dietary nitrate from beetroot juice may help improve blood vessel function and support kidney health. These early findings provide an important foundation for future research into protecting women with chronic kidney disease during pregnancy and their babies.\" The research received financial support from Kidney Research UK. Materials provided by King's College London . Note: Content may be edited for style and length. DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story Scientists Discover New Snake Species Hiding in Plain Sight for Nearly 60 Years",
+   "facts": [
+    "Approximately half of those with moderate to severe CKD experience a deterioration in kidney function during pregnancy.",
+    "The study involved 108 pregnant women with stage 2-5 chronic kidney disease recruited from eight hospitals across the UK.",
+    "Before reaching 25 weeks of pregnancy, participants were randomly assigned to receive either standard care or a daily beetroot juice supplement containing dietary nitrate.",
+    "These results are an encouraging first step towards a low-cost, low-risk intervention that could genuinely make a difference for this group of women, who have been underserved by research for far too long.\" The overall number of serious adverse events was approximately 70% lower among women who received beetroot juice compared with those who received standard care.",
+    "Roughly half of all serious adverse events recorded during the study involved newborn babies.",
+    "DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story Scientists Discover New Snake Species Hiding in Plain Sight for Nearly 60 Years"
+   ],
+   "doi": [
+    "10.1016/j.ekir.2026.106704"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Priscilla Smith, Danielle Ashworth, Rachel Hung, Yanzhong Wang, Andrew J. Webb, Kathryn Dalrymple, Katherine Clark, Lucy C. Chappell, Kate Wiles, Kate Bramham, Priscilla Smith, Kate Bramham, Kate Wiles, Matthew Hall, Liz Lightstone, Philip Webster, Jenny Myers, Lucy Chappell, Laura McCabe, Jennifer Sparkes, Jorge Jesus-Silva, Alison Armitage, Laura Skinner, K. Bramham, P. Smith",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -768,44 +812,7 @@
    "why": [
     "형식 DOSE",
     "생활소재: supplement, babies"
-   ],
-   "text": "Drinking beetroot juice daily may provide an inexpensive and readily available way to support kidney health during pregnancy in women with chronic kidney disease (CKD), according to a new study led by researchers at King's College London. The additional demands of pregnancy can be particularly challenging for women with kidney disease. Approximately half of those with moderate to severe CKD experience a deterioration in kidney function during pregnancy. Yet pregnancy outcomes for women with CKD have seen little improvement over the past three decades. Treatment options are also limited because many medications commonly prescribed for kidney disease are considered unsafe during pregnancy, often requiring women to discontinue them for at least nine months. In a study published in Kidney International Reports , scientists examined whether the nitrate naturally present in beetroot juice could provide a safe and practical alternative for supporting kidney function during pregnancy. Beetroot juice contains high concentrations of nitrate, which the body converts into nitric oxide. This molecule helps blood vessels relax and widen, allowing blood to circulate more easily. Researchers wanted to determine whether this effect could help the kidneys cope with the increased demands of pregnancy. The study involved 108 pregnant women with stage 2-5 chronic kidney disease recruited from eight hospitals across the UK. Before reaching 25 weeks of pregnancy, participants were randomly assigned to receive either standard care or a daily beetroot juice supplement containing dietary nitrate. Although the primary goal was to establish whether a larger clinical trial would be practical, the results revealed several encouraging signs of potential health benefits for mothers and their babies. Kate Bramham, Consultant Nephrologist at King's College Hospital, Professor at King's College London and senior author of the paper, said: \"For women living with chronic kidney disease, pregnancy has always meant navigating a difficult trade-off between preserving their own health and keeping their baby safe, often with few tools to do both. These results are an encouraging first step towards a low-cost, low-risk intervention that could genuinely make a difference for this group of women, who have been underserved by research for far too long.\" The overall number of serious adverse events was approximately 70% lower among women who received beetroot juice compared with those who received standard care. Roughly half of all serious adverse events recorded during the study involved newborn babies. Several additional findings were encouraging, particularly among participants with more advanced kidney disease. Researchers observed trends suggesting improved kidney function following pregnancy, fewer newborns requiring admission to neonatal care, and less need for medication to control blood pressure during pregnancy. The team also identified no safety concerns associated with taking beetroot juice supplements during pregnancy. In particular, supplementation was not associated with an increase in high blood potassium levels (hyperkalemia). Some online health advice recommends that pregnant women with CKD avoid beetroot juice because of concerns that it could raise blood potassium to potentially dangerous levels. However, the researchers observed no increase in hyperkalemia among participants who received the supplement. Dr. Priscilla Smith, nephrologist, King's College London PhD student and first author of the study, said: \"Pregnancy can put additional stress on the kidneys, and for women with chronic kidney disease there are currently limited options to protect kidney function during this time. Our findings suggest beetroot juice could offer a simple and accessible approach that is safe and worth exploring further.\" Despite the encouraging early results, the research team stresses that larger clinical trials are necessary to establish whether beetroot juice can significantly slow the decline in kidney function during pregnancy and deliver lasting health benefits for mothers and their babies. If subsequent studies confirm these findings, beetroot juice could provide an affordable and widely accessible option for women managing chronic kidney disease during pregnancy, a period when relatively few safe treatments are available. Dr. Andrew Webb, Clinical Senior Lecturer at King's College London and co-author of the study, said: \"By increasing nitric oxide production, dietary nitrate from beetroot juice may help improve blood vessel function and support kidney health. These early findings provide an important foundation for future research into protecting women with chronic kidney disease during pregnancy and their babies.\" The research received financial support from Kidney Research UK. Materials provided by King's College London . Note: Content may be edited for style and length. DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story Scientists Discover New Snake Species Hiding in Plain Sight for Nearly 60 Years",
-   "doi": [
-    "10.1016/j.ekir.2026.106704"
-   ],
-   "journal_ref": "Journal Reference : Priscilla Smith, Danielle Ashworth, Rachel Hung, Yanzhong Wang, Andrew J. Webb, Kathryn Dalrymple, Katherine Clark, Lucy C. Chappell, Kate Wiles, Kate Bramham, Priscilla Smith, Kate Bramham, Kate Wiles, Matthew Hall, Liz Lightstone, Philip Webster, Jenny Myers, Lucy Chappell, Laura McCabe, Jennifer Sparkes, Jorge Jesus-Silva, Alison Armitage, Laura Skinner, K. Bramham, P. Smith",
-   "facts": [
-    "Approximately half of those with moderate to severe CKD experience a deterioration in kidney function during pregnancy.",
-    "The study involved 108 pregnant women with stage 2-5 chronic kidney disease recruited from eight hospitals across the UK.",
-    "Before reaching 25 weeks of pregnancy, participants were randomly assigned to receive either standard care or a daily beetroot juice supplement containing dietary nitrate.",
-    "These results are an encouraging first step towards a low-cost, low-risk intervention that could genuinely make a difference for this group of women, who have been underserved by research for far too long.\" The overall number of serious adverse events was approximately 70% lower among women who received beetroot juice compared with those who received standard care.",
-    "Roughly half of all serious adverse events recorded during the study involved newborn babies.",
-    "DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story Scientists Discover New Snake Species Hiding in Plain Sight for Nearly 60 Years"
-   ],
-   "sample": []
-  },
-  {
-   "title": "Could greater adherence to national dietary guidelines extend life expectancy? Lessons from Canada",
-   "link": "https://medicalxpress.com/news/2026-12-greater-adherence-national-dietary-guidelines.html",
-   "key": "https://medicalxpress.com/news/2026-12-greater-adherence-national-dietary-guidelines.html",
-   "summary": "How can we extend life expectancy and reduce premature mortality? This question has long been central to public health and biomedical research. From nutritional supplements and intermittent fasting to emerging approaches in personalized nutrition, researchers have explored a wide range of dietary strategies that may improve health and longevity.",
-   "date": "2026-12-22",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-22",
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-greater-adherence-national-dietary-guidelines.html"
-   ],
-   "format": "SCALE",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 SCALE",
-    "생활소재: diet, supplement"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-greater-adherence-national-dietary-guideline"
+   ]
   },
   {
    "title": "Widely used osteoarthritis drug just failed its biggest clinical test yet",
@@ -1133,6 +1140,8 @@
    "date": "2026-12-22",
    "source": "Phys.org",
    "first_seen": "2026-12-22",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-rna-enzyme-reverse-skew.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -1145,8 +1154,7 @@
    "why": [
     "형식 CUT",
     "생활소재: cat"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-rna-enzyme-reverse-skew.html"
+   ]
   },
   {
    "title": "Insulin release hinges on direct contact between two cell structures",
@@ -1156,6 +1164,8 @@
    "date": "2026-12-22",
    "source": "Phys.org",
    "first_seen": "2026-12-22",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-insulin-hinges-contact-cell.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -1168,8 +1178,41 @@
    "why": [
     "형식 SCALE",
     "훅: actually"
+   ]
+  },
+  {
+   "title": "5 science-backed ways for parents to use positive psychology to help raise happy, resilient kids",
+   "link": "https://theconversation.com/5-science-backed-ways-for-parents-to-use-positive-psychology-to-help-raise-happy-resilient-kids-295496",
+   "key": "https://theconversation.com/5-science-backed-ways-for-parents-to-use-positive-psychology-to-help-raise-happy-resilient-kids-295496",
+   "summary": "Parenting with positive psychology strategies encourages switching the attention from ‘what is wrong?’ to ‘what is going well?’",
+   "date": "2026-12-21",
+   "source": "The Conversation",
+   "first_seen": "2026-12-22",
+   "sources": [
+    "The Conversation",
+    "Phys.org"
    ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-insulin-hinges-contact-cell.html"
+   "links": [
+    "https://theconversation.com/5-science-backed-ways-for-parents-to-use-positive-psychology-to-help-raise-happy-resilient-kids-295496",
+    "https://phys.org/news/2026-12-sciencebacked-ways-parents-positive-psychology.html"
+   ],
+   "format": "",
+   "catch": [
+    "DOI 못 찾음"
+   ],
+   "score": 5,
+   "why": [
+    "훅: wrong",
+    "생활소재: kids",
+    "2곳 보도"
+   ],
+   "text": "To that end, parents’ instinct is often to help solve life’s problems for their kids. Teaching children problem-solving skills has great value, but clearing too many obstacles on their behalf can backfire. There’s another path to happiness that is often underused in parenting: noticing what is going well and using that to maximize the positive in children’s lives. This strategy is backed by a science called positive psychology . When people feel good, their attention broadens. They become more willing to build resources – like expanding their social network or learning new things – that help them be more resilient in life . It’s not surprising that happier children tend to earn better grades , have more positive attitudes toward school and learning , experience less bullying and have fewer symptoms of mental health problems . I have practiced and researched positive psychology for over 10 years. When I share what I’ve learned with parents, the most common response I hear is, “Why didn’t I think of doing this sooner!” Focusing on the good things helps kids come out of their shells and makes it easier to talk about hard stuff. Here are five positive psychology strategies that are easy for parents to incorporate into daily life and that can help kids flourish. We are all born with a unique set of strengths that can be cultivated over time. Doing what you are naturally good at can compensate for your weaknesses while boosting your well-being and reducing depression. For example, imagine a child is anxious about making friends because they feel shy about talking to people they don’t know well. Focusing on their strength of kindness can help them build and maintain relationships. You can help your child identify their top strengths . Pointing out strengths of characters in books and relating them to your kid’s life is one tactic. Free surveys can help your child recognize that they are humble, or a good leader, or love learning. Once they know their signature strengths, you can help them apply their strengths in everyday life . One child I worked with had a strength of zest: the ability to approach life with excitement. He named his zest “Orange Power” and used it to help his whole class stay motivated and have fun while learning. Research has long shown that being more mindful of people, events and things you are thankful for can help you feel happier and experience less anxiety and depression. A simple way to include gratitude practices in everyday life is for family members to incorporate talking about three things they are thankful for into routines, such as mealtime or bedtime. What you highlight can be big or small, from getting to visit grandparents for a holiday to receiving a good grade on a project, to petting a neighbor’s dog on the way home from school. To maximize the effects of this strategy, add details about what happened, where it took place and who was involved. You can also encourage your child to reflect on how they feel before and after they share. If describing feelings is difficult for your child, you can use a feelings wheel to guide their thoughts. For older children, parents can suggest they use a journal to document their gratitude reflections, whether that’s via an app or paper notebook. It takes a village to raise a thriving child. Even the best parents need help, especially on the days that feel overwhelming. Ideally, children will have trusted, supportive relationships in all facets of their lives, including home, school and community. The goal is to build a strong support network. Different relationships also serve different purposes. While teachers help children learn and cope with challenges at school, peers help children build social skills and have fun. To help children nurture positive relationships, parents can teach them empathy , boundary setting and communication skills . Most importantly, parents can model positive relationship skills , including showing children how to ask for help when needed. A cornerstone of positive psychology is the idea of flourishing : being filled with vitality and functioning well. Finding purpose in life, especially in ordinary activities, is a critical component of flourishing. As a step toward flourishing, try to help children find the “why” behind what they do. For example, parents can help children see that something as mundane as doing chores helps the whole family function, thus providing meaning to the task. Understanding that their own actions help others also promotes empathy. Another easy way to help children find purpose is through volunteering in the community. Parents can help their children identify a need in the neighborhood – like a litter-filled park – brainstorm ideas to improve it, and help them carry out the plan. Finally, helping children connect to something bigger than themselves , such as nature, spirituality or religion, can help build purpose in life and increase well-being. Savoring is the intentional practice of appreciating and prolonging positive experiences from the past, present and future. It can be as simple as eating a piece of chocolate slowly and describing to yourself or others how it feels, tastes and smells . It can be spending quiet time admiring the sunset and noticing how it makes you feel. When the present moment is difficult, you can choose to savor something from the past. The animated movie “ Inside Out 2 ” provides one way to explain this to children: Like the characters in the film with their archived memory balls, you can take a good memory and relive it whenever you need a boost of feeling good. Finally, you can savor the future by looking forward to an exciting event and building feelings of anticipation. Savoring becomes more powerful when you share the action with loved ones, so it’s useful for parents to practice savoring with their child. You may have noticed a theme through all five strategies: mindfulness . Parenting with positive psychology strategies is not about adding more activities to a family’s life. Instead, it’s about switching the attention from “what is wrong?” to “what is going well?” It is also about slowing down and giving the positive moments of life the emphasis they deserve. Backed by science, these strategies can be effective tools in your parenting kit for raising thriving children.",
+   "doi": [],
+   "facts": [
+    "I have practiced and researched positive psychology for over 10 years.",
+    "The animated movie “ Inside Out 2 ” provides one way to explain this to children: Like the characters in the film with their archived memory balls, you can take a good memory and relive it whenever you need a boost of feeling good."
+   ],
+   "sample": []
   },
   {
    "title": "GLP-1 drugs are forcing retailers to overhaul return policies for clothes",
@@ -1202,52 +1245,6 @@
    ],
    "links": [
     "https://theconversation.com/glp-1-drugs-are-forcing-retailers-to-overhaul-return-policies-for-clothes-296804"
-   ],
-   "format": "DOSE",
-   "catch": [
-    "DOI 못 찾음"
-   ],
-   "score": 4,
-   "why": [
-    "형식 DOSE"
-   ]
-  },
-  {
-   "title": "Nearly 700 flu cases a week in Allegheny County: Why the holidays are sick season in Pittsburgh",
-   "link": "https://theconversation.com/nearly-700-flu-cases-a-week-in-allegheny-county-why-the-holidays-are-sick-season-in-pittsburgh-299167",
-   "key": "https://theconversation.com/nearly-700-flu-cases-a-week-in-allegheny-county-why-the-holidays-are-sick-season-in-pittsburgh-299167",
-   "summary": "An epidemiologist explains how flu, COVID-19 and RSV spread, how long people stay contagious and what vaccines and a family stay-home plan can do to limit transmission.",
-   "date": "2026-12-17",
-   "source": "The Conversation",
-   "first_seen": "2026-12-18",
-   "text": "“It’s the most wonderful time of the year,” sang Andy Williams in his 1963 Christmas classic. It’s also the season of giving gifts, seasonal greetings and, unintentionally, respiratory viruses . Celebrations and time spent indoors together are when pathogens spread from one person to another. These include influenza, COVID-19, cold viruses, measles and respiratory syncytial virus, or RSV. Measles is a particular concern this year: The Pennsylvania Department of Health has confirmed 1,930 measles cases in 46 counties in the state so far in 2026, including 412 hospitalizations and nine deaths. For epidemiologists like me , the holiday season is also known as sick season. Cold and flu season began early this year, with flu cases diagnosed on the West Coast in early September . By the first week of October, flu cases in Allegheny County were already climbing , too. The number of COVID-19 cases started to increase as a new variant, PJ.2.1, established itself in late October . Combine an early start to respiratory virus season with a busy travel weekend at Thanksgiving , and that is a recipe for a lot of illness. Across the country , most states are reporting moderate to high levels of influenza-like illness. The Pennsylvania Department of Health classifies flu rates as very high . Flu symptoms , which include fever, chills, body aches, headache, cough, sore throat and runny nose, often hit suddenly, within a few days of exposure. People often describe it as feeling like “being hit by a bus.” In Allegheny County , public health officials are reporting nearly 700 influenza cases each week. The season also took off far earlier than last year’s : During one week in early October, county officials reported 124 flu cases, compared with 10 in the same week of 2025. Influenza spreads mainly through respiratory droplets in the air. When an infected person coughs, sneezes or talks, they release virus particles that others can breathe in. Flu can spread before someone feels sick, and some people who never develop symptoms may still pass the virus to close contacts. Most people with the flu are contagious from about one day before symptoms start until five to seven days after becoming sick. CDC guidance says people can return to work, school or holiday gatherings once they have been fever-free without medication for at least 24 hours and their symptoms are improving overall. Since respiratory virus season began in early October, 15 children nationwide have died from influenza . In Pennsylvania, more than 1,400 people , including 358 children, have been hospitalized with flu, and 52 adults have died. The new COVID-19 variant, PJ.2.1, or Perijove, is spreading throughout the country . It has 24 genetic changes compared with the variant it descended from, mostly in the spike protein, the part of the virus it uses to enter cells. Perijove is also making up a growing share of sequenced COVID-19 samples, a sign it may be outcompeting other variants. In Allegheny County, COVID-19 cases and hospitalizations are increasing , but there is no evidence that Perijove causes more severe illness than earlier variants. People with COVID-19 are reporting symptoms such as fever, cough, sore throat, fatigue and congestion. Like flu, COVID-19 spreads mainly through respiratory droplets. Most people with COVID-19 are contagious one to three days before symptoms start. The same return-to-activities guidance for flu applies to COVID-19. The updated COVID-19 vaccine is expected to protect against Perijove, particularly against severe disease. Several other viruses are also circulating in the region, including RSV, norovirus — the stomach bug — and enteroviruses, a large group that includes rhinoviruses, the most common cause of colds. RSV is very high in Allegheny County, according to the Pennsylvania Department of Health, and county data shows cases are rising . In healthy children and adults, RSV causes flu- and cold-like symptoms. However, in infants younger than 6 months, older adults and people with weakened immune systems, RSV can lead to more serious conditions , including pneumonia, bronchitis and respiratory failure. Vaccines that protect against influenza, COVID-19, measles and RSV are available – they provide an opportunity for your immune system to build up defenses before you are exposed to a pathogen that will make you sick. When enough people in a community are vaccinated, they create community or herd immunity , in which transmission of an infectious disease slows or even ends because fewer people are susceptible to it. When more people are vaccinated, the pathogen has fewer opportunities to infect people and continue to spread at epidemic rates. Yet across the country, the number of influenza vaccines distributed is down from previous years. About 36% of adults in Pennsylvania have received their annual flu vaccine. Fewer than 20% of adults have received a COVID-19 vaccine this fall. To avoid spreading illnesses this holiday season, I recommend that friends and family agree that sick people will stay home . If someone has a fever or a sore throat, they should rest and recover before celebrating with others. Throughout the holiday season, public health and preventive medicine professionals will monitor the number of new cases of disease, update data dashboards, report important news, and treat sick people. Sick season is often no holiday for medical professionals. There is much work to be done to protect the health and safety of our communities. Vaccines and a shared agreement to stay home when sick can lower the odds that a holiday gathering becomes the next place a virus spreads.",
-   "facts": [
-    "“It’s the most wonderful time of the year,” sang Andy Williams in his 1963 Christmas classic.",
-    "These include influenza, COVID-19, cold viruses, measles and respiratory syncytial virus, or RSV.",
-    "Measles is a particular concern this year: The Pennsylvania Department of Health has confirmed 1,930 measles cases in 46 counties in the state so far in 2026, including 412 hospitalizations and nine deaths.",
-    "The number of COVID-19 cases started to increase as a new variant, PJ.2.1, established itself in late October .",
-    "People often describe it as feeling like “being hit by a bus.” In Allegheny County , public health officials are reporting nearly 700 influenza cases each week.",
-    "The season also took off far earlier than last year’s : During one week in early October, county officials reported 124 flu cases, compared with 10 in the same week of 2025.",
-    "CDC guidance says people can return to work, school or holiday gatherings once they have been fever-free without medication for at least 24 hours and their symptoms are improving overall.",
-    "Since respiratory virus season began in early October, 15 children nationwide have died from influenza .",
-    "In Pennsylvania, more than 1,400 people , including 358 children, have been hospitalized with flu, and 52 adults have died.",
-    "The new COVID-19 variant, PJ.2.1, or Perijove, is spreading throughout the country ."
-   ],
-   "doi": [],
-   "sample": [
-    "1,400 people",
-    "15 children",
-    "358 children",
-    "52 adults"
-   ],
-   "catch_extra": [
-    "DOI 못 찾음"
-   ],
-   "sources": [
-    "The Conversation"
-   ],
-   "links": [
-    "https://theconversation.com/nearly-700-flu-cases-a-week-in-allegheny-county-why-the-holidays-are-sick-season-in-pittsburgh-299167"
    ],
    "format": "DOSE",
    "catch": [
