@@ -1,20 +1,20 @@
 {
  "week": "2026-12-21",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "status": [
   {
    "feed": "ScienceDaily 전체",
    "url": "https://www.sciencedaily.com/rss/all.xml",
    "ok": true,
    "items": 60,
-   "span_days": 8
+   "span_days": 9
   },
   {
    "feed": "ScienceDaily 별난연구",
    "url": "https://www.sciencedaily.com/rss/strange_offbeat.xml",
    "ok": true,
    "items": 60,
-   "span_days": 40
+   "span_days": 39
   },
   {
    "feed": "ScienceDaily 뇌·마음",
@@ -28,7 +28,7 @@
    "url": "https://www.sciencedaily.com/rss/plants_animals.xml",
    "ok": true,
    "items": 60,
-   "span_days": 36
+   "span_days": 34
   },
   {
    "feed": "ScienceDaily 건강",
@@ -56,7 +56,7 @@
    "url": "https://theconversation.com/us/articles.atom",
    "ok": true,
    "items": 50,
-   "span_days": 7
+   "span_days": 8
   }
  ],
  "top": [
@@ -241,6 +241,8 @@
    "date": "2026-12-22",
    "source": "MedicalXpress",
    "first_seen": "2026-12-22",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-widely-tool-underestimate-heart-disease.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -253,8 +255,53 @@
    "why": [
     "형식 PRESS",
     "훅: underestimat"
+   ]
+  },
+  {
+   "title": "Could a grocery prescription help lower blood pressure? A pilot program shows early promise",
+   "link": "https://medicalxpress.com/news/2026-12-grocery-prescription-blood-pressure-early.html",
+   "key": "https://medicalxpress.com/news/2026-12-grocery-prescription-blood-pressure-early.html",
+   "summary": "Food insecurity is a major issue across the globe, with 1 in 7 U.S. households (13.7%) experiencing food insecurity, or a lack of access to an affordable, nutritious diet, in 2024. A small-scale clinical trial called THRIVE investigated whether a \"food-is-medicine\" program with a culturally tailored intervention is feasible and can help Black and Hispanic adults with high blood pressure who live in neighborhoods with limited access to healthy foods.",
+   "date": "2026-12-23",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-23",
+   "sources": [
+    "MedicalXpress"
    ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-widely-tool-underestimate-heart-disease.html"
+   "links": [
+    "https://medicalxpress.com/news/2026-12-grocery-prescription-blood-pressure-early.html"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 7,
+   "why": [
+    "형식 SCALE",
+    "생활소재: diet"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-grocery-prescription-blood-pressure-early.ht"
+  },
+  {
+   "title": "Starting hormone therapy around menopause shows no clear dementia benefit",
+   "link": "https://medicalxpress.com/news/2026-12-hormone-therapy-menopause-dementia-benefit.html",
+   "key": "https://medicalxpress.com/news/2026-12-hormone-therapy-menopause-dementia-benefit.html",
+   "summary": "Menopausal hormone therapy (MHT), often called hormone replacement therapy, works wonders for women experiencing hot flashes, vaginal discomfort or sleep disturbances during the menopausal transition period when natural estrogen in the body starts to drop. Beyond the physical symptoms of menopause, women often grapple with brain fog and memory lapses. Could MHT shape the long-term course of these cognitive changes and influence a woman's risk of developing dementia? That's the question a recent study in Alzheimer's & Dementia explored.",
+   "date": "2026-12-22",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-23",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-hormone-therapy-menopause-dementia-benefit.html"
+   ],
+   "format": "DOSE",
+   "catch": [],
+   "score": 7,
+   "why": [
+    "형식 DOSE",
+    "생활소재: sleep, memory, dementia"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-hormone-therapy-menopause-dementia-benefit.h"
   },
   {
    "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
@@ -295,39 +342,6 @@
    "why": [
     "형식 CUT",
     "훅: bizarre"
-   ]
-  },
-  {
-   "title": "Scientists uncover a surprising reason why some children struggle with math",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261210215159.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261210215159.htm",
-   "summary": "Mathematical success may depend on more than an ability to work with numbers, with researchers identifying language comprehension and logical reasoning as two of the strongest cognitive predictors of math skills. The findings could transform how educators identify and address the underlying causes of mathematical difficulties.",
-   "date": "2026-12-14",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-15",
-   "text": "Why does math seem to click for some students while others find it frustrating? Research suggests that the answer may lie partly in a set of mental abilities that extend well beyond working with numbers. Dr. Daniel Hajovsky, an associate professor in the Department of Educational Psychology at Texas A&M University, investigates human intelligence and the mental processes involved in learning. In a study published in the Journal of Intelligence , Hajovsky and his colleagues explored how different cognitive abilities relate to mathematical performance. Two abilities emerged as particularly consistent predictors of math skills: comprehension knowledge and fluid reasoning. To determine which mental abilities are most closely associated with mathematical performance, the team examined results from an extensive collection of cognitive and academic assessments. Psychologists use groups of assessments known as test batteries to measure cognitive or behavioral abilities. The Wechsler cognitive test, for instance, is widely used to assess intellectual abilities in children. According to Hajovsky, what sets this study apart is its inclusion of 122 distinct test batteries in a single analysis. This broad approach enabled the team to explore how different cognitive abilities relate to mathematical knowledge, calculation, problem solving, and fluency. One of the strongest cognitive predictors of mathematical performance was comprehension knowledge. This ability encompasses vocabulary, language skills, and the capacity to use verbal reasoning to understand information. \"If someone wants to go to law school, they'll take the law school admission test. Part of that test requires strong reading comprehension skills and bringing in your own background knowledge or schemas of understanding to make sense of the new information you're learning. That's comprehension knowledge,\" he said. \"It's important for reading, it's important for writing and we see now it's important for mathematics.\" Another particularly important ability was fluid reasoning, which involves drawing logical conclusions from available information and recognizing patterns that can help solve unfamiliar problems. This includes both deductive and inductive reasoning. \"The example I like to use to explain fluid reasoning is, 'How well can a student learn a game when there are no prior rules or background knowledge required for it?'\" Hajovsky said. \"When you're reasoning internally, you're still using verbal knowledge and information, but fluid reasoning helps you figure out which information is relevant and what's irrelevant.\" Although general thinking abilities are important, they cannot fully explain why some students perform better in math than others. The researchers also found that fundamental mathematical skills play a critical role. \"We found in our study that number sense, which is this general understanding of math and how numbers are related to each other, was just as important and a strong foundation for later math skills,\" he said. \"Cognitive abilities are important for learning and academic outcomes, but it's not what fully makes up someone's math ability.\" Encouragingly, these abilities are not fixed. Hajovsky explained that they develop through experiences both within and outside the math classroom and can be strengthened with continued effort and practice. \"One of the most robust, consistent findings within psychology is something called the positive manifold. Performance on one mental task is positively correlated on a different mental task,\" he said. \"For example, how well someone can manipulate visual puzzles and mentally turn them is positively correlated with someone's vocabulary development. They're both tapping into this mental engine that drives performance on these unique cognitive tasks.\" Mathematics is cumulative, meaning that students must often master earlier concepts before they can successfully tackle more advanced material. Identifying learning difficulties early is therefore especially important to prevent those challenges from building over time. Hajovsky hopes that a better understanding of the cognitive abilities underlying mathematical performance will encourage the development of more effective screening methods. Rather than relying primarily on test scores, educators could examine the types of mistakes students make to identify specific weaknesses and tailor instruction to their individual needs. \"Instead of looking at a student's scores, we can pay attention to the pattern of errors they make so we can pinpoint where the greatest learning needs exist,\" he said. \"In other words, using error analysis to distinguish if math challenges stem from conceptual difficulties like language, reasoning or efficiency issues and adjusting instruction accordingly. This strategy could be helpful in improving math outcomes for all students.\" Materials provided by Texas A&M University . Original written by Emma Lawson. Note: Content may be edited for style and length. Britain’s Forgotten Rainforests Could Hold the Secret to Fighting Extreme Flooding A Giant Supervolcano Is Hiding Hundreds of Cubic Kilometers of Magma A Tiny Molecular Upgrade to an mRNA Vaccine Could Transform How We Fight Cancer Glucose Monitors Are Booming Among Healthy People. Scientists See a Problem",
-   "facts": [
-    "According to Hajovsky, what sets this study apart is its inclusion of 122 distinct test batteries in a single analysis."
-   ],
-   "doi": [
-    "10.3390/jintelligence14070142"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Christopher R. Niileksela, Daniel B. Hajovsky, Francisco Philippe Cocar-Montenegro, William Joel Schneider, Dawn P. Flanagan, Vincent C. Alfonso. Cognitive–Mathematics Relations: A Meta-Analysis of Norm-Referenced Standardized Test Batteries . Journal of Intelligence , 2026; 14 (7): 142 DOI: 10.3390/jintelligence14070142",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261210215159.htm"
-   ],
-   "format": "PRESS",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 PRESS",
-    "훅: surpris",
-    "생활소재: children"
    ]
   },
   {
@@ -662,30 +676,6 @@
    ]
   },
   {
-   "title": "Potential new treatment strategy for pregnancy-related heart failure",
-   "link": "https://medicalxpress.com/news/2026-12-potential-treatment-strategy-pregnancy-heart.html",
-   "key": "https://medicalxpress.com/news/2026-12-potential-treatment-strategy-pregnancy-heart.html",
-   "summary": "Pregnancy-related heart failure (peripartum cardiomyopathy, PPCM) affects 1 in every 1,000 to 2,000 women who were previously free of heart disease. In severe cases, there is a risk of cardiogenic shock. Researchers at Hannover Medical School have shown in a study that the established drug levosimendan is of limited use for PPCM patients.",
-   "date": "2026-12-19",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-19",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-potential-treatment-strategy-pregnancy-heart",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-potential-treatment-strategy-pregnancy-heart.html"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 CUT",
-    "훅: shock"
-   ]
-  },
-  {
    "title": "Second delay for global climate framework for shipping",
    "link": "https://phys.org/news/2026-12-delay-global-climate-framework-shipping.html",
    "key": "https://phys.org/news/2026-12-delay-global-climate-framework-shipping.html",
@@ -707,30 +697,6 @@
    "why": [
     "형식 CUT",
     "훅: failed to"
-   ]
-  },
-  {
-   "title": "Phase 3 trial shows unrelated donor transplants outperform standard care in children",
-   "link": "https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html",
-   "key": "https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html",
-   "summary": "Failure-free survival was markedly better for children and young adults with newly diagnosed severe aplastic anemia who received a bone marrow transplant from highly matched unrelated donors than for those who received immunosuppressive therapy, the standard of care for patients without a matched related donor. Immunosuppressive therapy has been the standard of care for four decades for this patient group, but this largest-ever prospective, randomized phase 3 trial shows that bone marrow transplant delivers superior results with a low risk of graft-versus-host disease (GVHD). The findings are published in the journal Blood.",
-   "date": "2026-12-21",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-21",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html"
-   ],
-   "format": "SCALE",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 SCALE",
-    "생활소재: children"
    ]
   },
   {
@@ -815,36 +781,93 @@
    ]
   },
   {
-   "title": "Widely used osteoarthritis drug just failed its biggest clinical test yet",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261212075400.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261212075400.htm",
-   "summary": "A widely prescribed osteoarthritis drug has failed a major clinical test, providing no meaningful improvement in knee pain, physical function, or joint inflammation. The unexpected findings have sent researchers back to the drawing board in their search for more effective treatments.",
-   "date": "2026-12-14",
+   "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261221073127.htm",
+   "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
+   "date": "2026-12-21",
    "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-15",
-   "text": "A widely prescribed medication for osteoarthritis has failed to provide meaningful relief for people with knee osteoarthritis, according to a major Australian clinical trial led by the University of Tasmania's Menzies Institute for Medical Research. The drug, diacerein, is derived from plants such as rhubarb and aloe vera and has long been recognized for its anti-inflammatory properties. It is commonly prescribed to treat osteoarthritis in Europe and Asia. Known as the DICKENS trial, the study is the largest of its kind worldwide to examine whether diacerein can reduce pain in patients with knee osteoarthritis who also experience inflammation within the joint (effusion synovitis). The research was led by Associate Professor Dawn Aitken, who heads the Musculoskeletal Research Group at Menzies. \"We designed this large trial to test Diacerein in a group of osteoarthritis patients who we thought would have the best chance at benefiting from the drug and found that it did not improve pain or function or decrease local knee inflammation.\" \"We were hoping that if the drug was effective, it could be included on the Australian Register of Therapeutic Goods (ARTG) as an approved treatment for osteoarthritis in Australia,\" Associate Professor Aitken said. \"Unfortunately, it's back to the drawing board to find more effective drug therapies.\" Osteoarthritis is the most widespread form of arthritis, affecting one in five Australians over the age of 45. It is a leading cause of pain, disability, and the need for joint replacement surgery. Yet despite the enormous burden of the condition, patients have remarkably few effective medication options. Aitken noted that the publication of the trial results in JAMA Internal Medicine , one of the world's most prestigious medical journals, reflects the importance and scientific rigor of the research. \"While the findings weren't what we expected or hoped for, publishing this work in JAMA Internal Medicine reinforces the global importance of high-quality research, and we are proud that Menzies is contributing to the global effort to better understand and treat osteoarthritis.\" Although the trial produced disappointing results, Aitken remains optimistic that other promising medications currently under development could eventually provide relief for people living with chronic pain. She also emphasized that several effective approaches are already available that do not rely on medication. \"Chronic pain has a huge impact on the lives of those who live with it, and the lack of effective drug treatments is frustrating. \"While we currently lack drug treatments for chronic pain, we know that the most effective therapies include education, exercise, weight management and psychological support.\" Despite the trial's findings, patients who currently take diacerein should consult their treating doctor before stopping the medication. The nationwide clinical trial recruited participants across four Australian cities: Hobart, Adelaide, Melbourne, and Perth. The study also involved collaboration with researchers from Monash University, the University of Adelaide, and the University of Western Australia. The research received funding from Australia's National Health and Medical Research Council, while TRB Chemedica International S.A supplied diacerein at no cost. Materials provided by University of Tasmania . Note: Content may be edited for style and length. Britain’s Forgotten Rainforests Could Hold the Secret to Fighting Extreme Flooding A Giant Supervolcano Is Hiding Hundreds of Cubic Kilometers of Magma A Tiny Molecular Upgrade to an mRNA Vaccine Could Transform How We Fight Cancer Glucose Monitors Are Booming Among Healthy People. Scientists See a Problem",
-   "facts": [
-    "\"Unfortunately, it's back to the drawing board to find more effective drug therapies.\" Osteoarthritis is the most widespread form of arthritis, affecting one in five Australians over the age of 45."
-   ],
-   "doi": [],
-   "sample": [],
-   "catch_extra": [
-    "DOI 못 찾음"
-   ],
+   "first_seen": "2026-12-23",
    "sources": [
     "ScienceDaily 전체"
    ],
    "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261212075400.htm"
+    "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
    ],
-   "format": "DOSE",
+   "format": "CUT",
    "catch": [
-    "DOI 못 찾음"
+    "동물 실험"
    ],
-   "score": 5,
+   "score": 6,
    "why": [
-    "형식 DOSE",
-    "훅: unexpected"
+    "형식 CUT",
+    "생활소재: alzheimer, brain, mice"
+   ],
+   "text": "The brain has a built-in cleanup system that may hold untapped potential for fighting Alzheimer's disease. Research from Baylor College of Medicine has revealed that increasing the production of a single protein can help brain cells remove existing amyloid plaques and preserve cognitive function in mice. Subsequent discoveries in 2026 have strengthened the case for targeting these often overlooked cells to combat neurodegenerative disease. The Baylor researchers focused on astrocytes, star-shaped cells that perform a wide range of essential functions in the brain. By increasing levels of a protein called Sox9, the team enhanced the cells' natural ability to engulf and remove amyloid plaques, abnormal protein deposits that are a defining feature of Alzheimer's disease. The findings, first published in November 2025 in Nature Neuroscience and appearing in the journal's January 2026 issue, point to a potential therapeutic strategy that harnesses the brain's own cellular machinery to protect against cognitive decline. Although neurons receive much of the attention in Alzheimer's research, they depend on a network of supporting cells to function properly. Astrocytes help regulate the chemical environment surrounding neurons, supply metabolic support, maintain connections between brain cells, and remove unwanted cellular material. However, these functions can change considerably as the brain grows older. \"Astrocytes perform diverse tasks that are essential for normal brain function, including facilitating brain communications and memory storage. As the brain ages, astrocytes show profound functional alterations; however, the role these alterations play in aging and neurodegeneration is not yet understood,\" said first author Dr. Dong-Joo Choi, who conducted the research while working at Baylor's Center for Cell and Gene Therapy and Department of Neurosurgery. Choi is now an assistant professor at the Center for Neuroimmunology and Glial Biology, Institute of Molecular Medicine at the University of Texas Health Science Center at Houston. To better understand how astrocytes change during aging and Alzheimer's disease, the researchers focused on Sox9, a protein that controls the activity of numerous genes in aging astrocytes. Sox9 belongs to a class of proteins called transcription factors, which help determine when specific genes are switched on or off. \"We manipulated the expression of the Sox9 gene to assess its role in maintaining astrocyte function in the aging brain and in Alzheimer's disease models,\" said corresponding author Dr. Benjamin Deneen, professor and Dr. Russell J. and Marian K. Blattner Chair in the Department of Neurosurgery, director of the Center for Cancer Neuroscience, a member of the Dan L Duncan Comprehensive Cancer Center at Baylor and a principal investigator at the Jan and Dan Duncan Neurological Research Institute at Texas Children's Hospital. One particularly important aspect of the research was the timing of the intervention. Rather than attempting to prevent Alzheimer's symptoms from developing, the scientists investigated whether astrocytes could help once signs of the disease were already present. \"An important point of our experimental design is that we worked with mouse models of Alzheimer's disease that had already developed cognitive impairment, such as memory deficits, and had amyloid plaques in the brain,\" Choi said. \"We believe these models are more relevant to what we see in many patients with Alzheimer's disease symptoms than other models in which these types of experiments are conducted before the plaques form.\" The researchers genetically modified the mice to either increase Sox9 production in astrocytes or eliminate it. Over the following six months, they monitored cognitive performance using tests that measured the animals' ability to recognize objects and locations. They then examined the brains to determine how much amyloid had accumulated. The results revealed a striking difference between the two groups. Eliminating Sox9 accelerated plaque buildup and reduced both the structural complexity of astrocytes and their ability to remove amyloid deposits. Increasing Sox9 production produced the opposite results. Astrocytes became more active, developed more complex structures, and cleared existing plaques more effectively. Crucially, the mice with increased Sox9 production also maintained their cognitive abilities, suggesting that enhancing the natural cleanup functions of astrocytes could help limit further memory decline. The researchers also identified a molecular mechanism behind these effects. Sox9 regulates a receptor called MEGF10, which helps astrocytes recognize and engulf material through a process known as phagocytosis. Phagocytosis, sometimes described as cellular eating, allows cells to surround and absorb unwanted material so it can be processed internally. Enhancing MEGF10 activity in astrocytes was also sufficient to preserve cognitive function in the experimental mice, highlighting another potential target for future treatments. \"We found that increasing Sox9 expression triggered astrocytes to ingest more amyloid plaques, clearing them from the brain like a vacuum cleaner,\" Deneen said. \"Most current treatments focus on neurons or try to prevent the formation of amyloid plaques. This study suggests that enhancing astrocytes' natural ability to clean up could be just as important.\" The discovery raises an intriguing possibility: instead of relying exclusively on medications that directly target harmful proteins, future treatments could encourage the brain's own cells to become more efficient at keeping their surroundings healthy. Recent Discoveries Reveal Additional Alzheimer's Defense Mechanisms Research published throughout 2026 has uncovered other ways in which astrocytes may help combat Alzheimer's disease, including by working alongside microglia, the brain's resident immune cells. In December 2026, a study led by researchers at the University of Connecticut Health Center and published in Science Advances identified a signaling protein called CXCL14 that astrocytes use to influence the behavior of microglia. An analysis of human and mouse data revealed that astrocytes generally produced less CXCL14 as Alzheimer's disease progressed. However, some astrocytes continued producing the protein and were concentrated around amyloid plaques. Increasing CXCL14 production in mouse astrocytes encouraged nearby microglia to respond to amyloid deposits, reduced early plaque accumulation, and limited damage to neuronal projections. It also helped suppress potentially harmful inflammatory signaling. A separate study published in June 2026 in Immunity identified an enzyme called PAD2 that appeared to interfere with the brain's natural defenses. Researchers found elevated levels of the enzyme in astrocytes surrounding amyloid plaques in both human Alzheimer's brain tissue and mouse models of the disease. Blocking PAD2 in mice improved amyloid removal by microglia, reduced inflammation, and improved learning and memory. Together, these discoveries suggest that astrocytes can influence Alzheimer's progression in multiple ways. Not only can they remove unwanted protein deposits themselves, but they can also regulate the cleanup activity of neighboring immune cells. Harnessing the brain's cellular cleanup system will require considerable precision. A December 2026 scientific review published in Brain Sciences highlighted the complex role of MEGF10, the receptor regulated by Sox9. In addition to helping astrocytes remove amyloid, MEGF10 participates in the elimination of synapses, the specialized connections through which neurons communicate. Although this is a normal part of maintaining healthy brain circuits, excessive synapse removal can contribute to cognitive impairment. An important challenge for researchers will therefore be finding ways to enhance beneficial plaque removal without inadvertently damaging the ",
+   "doi": [
+    "10.1016/j.immuni.2026.03.007",
+    "10.1038/s41593-025-02115-w",
+    "10.1126/sciadv.aeg6821"
+   ],
+   "journal_ref": "Journal References : Dong-Joo Choi, Sanjana Murali, Wookbong Kwon, Junsung Woo, Eun-Ah Christine Song, Yeunjung Ko, Debosmita Sardar, Brittney Lozzi, Yi-Ting Cheng, Michael R. Williamson, Teng-Wei Huang, Kaitlyn Sanchez, Joanna Jankowsky, Benjamin Deneen. Astrocytic Sox9 overexpression in Alzheimer’s disease mouse models promotes Aβ plaque phagocytosis and preserves cognitive function . Nature Neu",
+   "facts": [
+    "Subsequent discoveries in 2026 have strengthened the case for targeting these often overlooked cells to combat neurodegenerative disease.",
+    "By increasing levels of a protein called Sox9, the team enhanced the cells' natural ability to engulf and remove amyloid plaques, abnormal protein deposits that are a defining feature of Alzheimer's disease.",
+    "The findings, first published in November 2025 in Nature Neuroscience and appearing in the journal's January 2026 issue, point to a potential therapeutic strategy that harnesses the brain's own cellular machinery to protect against cognitive decline.",
+    "To better understand how astrocytes change during aging and Alzheimer's disease, the researchers focused on Sox9, a protein that controls the activity of numerous genes in aging astrocytes.",
+    "Sox9 belongs to a class of proteins called transcription factors, which help determine when specific genes are switched on or off.",
+    "\"We manipulated the expression of the Sox9 gene to assess its role in maintaining astrocyte function in the aging brain and in Alzheimer's disease models,\" said corresponding author Dr.",
+    "\"We believe these models are more relevant to what we see in many patients with Alzheimer's disease symptoms than other models in which these types of experiments are conducted before the plaques form.\" The researchers genetically modified the mice to either increase Sox9 production in astrocytes or eliminate it.",
+    "Eliminating Sox9 accelerated plaque buildup and reduced both the structural complexity of astrocytes and their ability to remove amyloid deposits.",
+    "Increasing Sox9 production produced the opposite results.",
+    "Crucially, the mice with increased Sox9 production also maintained their cognitive abilities, suggesting that enhancing the natural cleanup functions of astrocytes could help limit further memory decline."
+   ],
+   "sample": []
+  },
+  {
+   "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261221061308.htm",
+   "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
+   "date": "2026-12-23",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-23",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
+   ],
+   "format": "",
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 6,
+   "why": [
+    "훅: surpris",
+    "생활소재: aging, memory, brain"
+   ],
+   "text": "An unusual sea creature prized as a delicacy in parts of Asia could help scientists uncover new ways to combat aging. Experiments in older mice have shown that naturally occurring compounds extracted from sea squirts can improve memory, repair deteriorating connections between brain cells, reduce brain inflammation, and even stimulate the growth of thicker, darker hair. More recently, researchers have found encouraging evidence that similar compounds derived from seafood may also improve certain aspects of memory in humans. The possibility of a supplement that could counteract some of the most familiar consequences of growing older gained attention in 2022, when researchers from Xi'an Jiaotong-Liverpool University, Stanford University, Shanghai Jiao Tong University, and the University of Chinese Academy of Sciences published their findings in Frontiers in Molecular Biosciences . Their research focused on a group of marine animals known scientifically as Ascidiacea, or sea squirts. Despite their unusual appearance, these creatures are edible and are sometimes served raw in Korea (where it is known as meongge , or 멍게) and Japan ( hoya , or ホヤ). What makes sea squirts particularly interesting to scientists is their abundance of substances called plasmalogens. Plasmalogens are a specialized type of fatty molecule that forms part of the membranes surrounding cells. They help maintain the structure and function of these membranes, allowing cells to communicate and carry out many essential biological processes. Although plasmalogens occur naturally throughout the human body, they are especially abundant in the brain, heart, and immune cells. They are also important components of the membranes involved in communication between brain cells. Plasmalogen levels tend to decline as people grow older. Reduced levels have also been associated with several neurodegenerative conditions, including Alzheimer's disease and Parkinson's disease. This connection led researchers to an intriguing question: Could replenishing these naturally occurring molecules restore some of the functions that deteriorate with age? To find out, the international research team administered purified plasmalogens extracted from sea squirts to older female mice for two months. The preparation contained plasmalogens rich in omega-3 fatty acids, including DHA and EPA. The researchers observed striking changes in both the animals' cognitive abilities and their physical appearance. Within approximately three weeks of starting supplementation, the mice began growing visibly new black hair, which became increasingly thick and glossy as the experiment continued. Professor Lei Fu, the corresponding author of the study, explained: \"Our research suggests that plasmalogens may not just stop cognitive decline, but may reverse cognitive impairments in the aging brain. Additionally, aged mice fed with the plasmalogens grow new black hair that is thicker and glossier than aged mice not fed the supplement.\" The research provided the first detailed examination of how plasmalogen supplementation could influence several biological processes associated with natural brain aging in mice. To evaluate the animals' learning and memory, the scientists used a widely established behavioral test called the Morris water maze. The experiment involves placing mice in a pool containing a hidden platform where they can rest. Because mice generally prefer to avoid swimming, they are motivated to learn and remember the platform's location. As the animals repeat the task over five days, younger mice typically become increasingly efficient at navigating directly to the platform. Older mice, however, often struggle to learn its location and take considerably longer to reach it. The older animals receiving plasmalogens performed much better than those that received no supplements. Their behavior more closely resembled that of younger mice, suggesting improvements in both spatial learning and memory. To understand what was driving these changes, the researchers examined the animals' brains, paying particular attention to synapses. These are tiny junctions through which brain cells communicate with one another. The supplemented mice had more synapses and showed improvements in their structure compared with untreated animals of the same age. The ability of the brain to form, reorganize, and strengthen connections between neurons is known as synaptic plasticity. This remarkable feature of the nervous system makes it possible to acquire new skills, retain memories, and adapt to unfamiliar situations. Synaptic plasticity is particularly pronounced during childhood. As the brain ages, however, some connections deteriorate or disappear, making learning and remembering information more difficult. This deterioration can become especially severe in people with neurodegenerative diseases. The changes observed in mice receiving plasmalogens suggested that supplementation could help preserve these critical connections and support the formation of new ones. Researchers also detected an increase in biological activity associated with the growth and development of new neurons in the hippocampus, a brain region that plays a central role in learning and memory. Together, these findings suggest that plasmalogens might do more than simply protect existing brain cells from age-related damage. They may also help create conditions that support neural repair and regeneration. Another important discovery involved inflammation, a biological process increasingly recognized as a contributor to cognitive decline and neurodegenerative disease. The brain contains specialized immune cells called microglia, which normally protect nervous tissue, remove cellular debris, and respond to injury. However, these cells can become excessively active during aging. Persistent activation can trigger damaging inflammation that disrupts communication between neurons and contributes to the deterioration of healthy brain tissue. The older mice given plasmalogens showed substantially less microglial activation and brain inflammation than their untreated counterparts. This reduction in inflammation may help explain why the supplemented animals performed better in learning and memory experiments. By limiting damage associated with an overactive immune response, plasmalogens could help preserve the delicate networks necessary for normal brain function. Although the precise mechanisms responsible for the improvements remain incompletely understood, Fu identified several possible explanations. \"We found that plasmalogens significantly increase the number of molecules that aid the growth and development of neurons and synapses in the brain. This suggests that plasmalogens can promote neuroregeneration. \"There is also an increasing body of evidence that plasmalogens directly affect the structural properties of synapses. Plasmalogens may increase the fluidity and flexibility of synaptic membranes, affecting the transmission of impulses between neurons.\" In other words, plasmalogens may influence both the physical structure of brain cell membranes and the biological signals responsible for maintaining and rebuilding neural connections. Another possibility involves the gut microbiome, the vast community of microorganisms that inhabits the digestive system. These microorganisms communicate with the brain through immune, metabolic, hormonal, and nervous system pathways collectively known as the gut-brain axis. Changes in this communication system have been linked to brain inflammation, cognitive function, and neurodegenerative disease. \"Some studies have shown that dietary plasmalogens affect the microorganisms in the gut. It has been widely reported that the connection between the organisms in our gut and our brain influences neurodegeneration. It may be the plasmalogen's effect on this connection that causes the improvements in learning and memory seen in this study.\" Later Studies Reveal P",
+   "doi": [
+    "10.1016/j.ebiom.2017.02.012",
+    "10.3389/fmolb.2022.815320",
+    "10.3389/fnut.2026.1906996"
+   ],
+   "journal_ref": "Journal References : Jinxin Gu, Lixue Chen, Ran Sun, Jie-Li Wang, Juntao Wang, Yingjun Lin, Shuwen Lei, Yang Zhang, Dan Lv, Faqin Jiang, Yuru Deng, James P. Collman, Lei Fu. Plasmalogens Eliminate Aging-Associated Synaptic Defects and Microglia-Mediated Neuroinflammation in Mice . Frontiers in Molecular Biosciences , 2022; 9 DOI: 10.3389/fmolb.2022.815320 Rongzi Li, Wei Xiong, Boying Li, Yixuan Li",
+   "facts": [
+    "The possibility of a supplement that could counteract some of the most familiar consequences of growing older gained attention in 2022, when researchers from Xi'an Jiaotong-Liverpool University, Stanford University, Shanghai Jiao Tong University, and the University of Chinese Academy of Sciences published their findings in Frontiers in Molecular Biosciences .",
+    "The preparation contained plasmalogens rich in omega-3 fatty acids, including DHA and EPA.",
+    "In 2023, scientists at China Agricultural University reported that six weeks of plasmalogen supplementation improved memory in a mouse model of Alzheimer's disease.",
+    "Another study, published in 2024 in the same journal, uncovered a different potential benefit.",
+    "In August 2026, a study published in Frontiers in Nutrition examined the effects of plasmalogens extracted from scallops in 68 Japanese adults aged 40 and older.",
+    "In the randomized clinical trial, participants received either plasmalogens or a placebo for 12 weeks.",
+    "Among the 66 participants included in the final analysis, those receiving plasmalogens scored significantly higher on tests of verbal memory than those receiving the placebo.",
+    "The findings build on a smaller human trial published in 2020, which found improvements in combined verbal and visual memory scores among Japanese adults with mild forgetfulness who received plasmalogens extracted from sea squirts.",
+    "A larger 2017 study involving 328 people with mild Alzheimer's disease or mild cognitive impairment found no significant overall cognitive benefit compared with placebo, although some subgroup analyses suggested possible improvements."
+   ],
+   "sample": [
+    "328 people",
+    "66 participants"
    ]
   },
   {
@@ -1188,6 +1211,16 @@
    "date": "2026-12-21",
    "source": "The Conversation",
    "first_seen": "2026-12-22",
+   "text": "To that end, parents’ instinct is often to help solve life’s problems for their kids. Teaching children problem-solving skills has great value, but clearing too many obstacles on their behalf can backfire. There’s another path to happiness that is often underused in parenting: noticing what is going well and using that to maximize the positive in children’s lives. This strategy is backed by a science called positive psychology . When people feel good, their attention broadens. They become more willing to build resources – like expanding their social network or learning new things – that help them be more resilient in life . It’s not surprising that happier children tend to earn better grades , have more positive attitudes toward school and learning , experience less bullying and have fewer symptoms of mental health problems . I have practiced and researched positive psychology for over 10 years. When I share what I’ve learned with parents, the most common response I hear is, “Why didn’t I think of doing this sooner!” Focusing on the good things helps kids come out of their shells and makes it easier to talk about hard stuff. Here are five positive psychology strategies that are easy for parents to incorporate into daily life and that can help kids flourish. We are all born with a unique set of strengths that can be cultivated over time. Doing what you are naturally good at can compensate for your weaknesses while boosting your well-being and reducing depression. For example, imagine a child is anxious about making friends because they feel shy about talking to people they don’t know well. Focusing on their strength of kindness can help them build and maintain relationships. You can help your child identify their top strengths . Pointing out strengths of characters in books and relating them to your kid’s life is one tactic. Free surveys can help your child recognize that they are humble, or a good leader, or love learning. Once they know their signature strengths, you can help them apply their strengths in everyday life . One child I worked with had a strength of zest: the ability to approach life with excitement. He named his zest “Orange Power” and used it to help his whole class stay motivated and have fun while learning. Research has long shown that being more mindful of people, events and things you are thankful for can help you feel happier and experience less anxiety and depression. A simple way to include gratitude practices in everyday life is for family members to incorporate talking about three things they are thankful for into routines, such as mealtime or bedtime. What you highlight can be big or small, from getting to visit grandparents for a holiday to receiving a good grade on a project, to petting a neighbor’s dog on the way home from school. To maximize the effects of this strategy, add details about what happened, where it took place and who was involved. You can also encourage your child to reflect on how they feel before and after they share. If describing feelings is difficult for your child, you can use a feelings wheel to guide their thoughts. For older children, parents can suggest they use a journal to document their gratitude reflections, whether that’s via an app or paper notebook. It takes a village to raise a thriving child. Even the best parents need help, especially on the days that feel overwhelming. Ideally, children will have trusted, supportive relationships in all facets of their lives, including home, school and community. The goal is to build a strong support network. Different relationships also serve different purposes. While teachers help children learn and cope with challenges at school, peers help children build social skills and have fun. To help children nurture positive relationships, parents can teach them empathy , boundary setting and communication skills . Most importantly, parents can model positive relationship skills , including showing children how to ask for help when needed. A cornerstone of positive psychology is the idea of flourishing : being filled with vitality and functioning well. Finding purpose in life, especially in ordinary activities, is a critical component of flourishing. As a step toward flourishing, try to help children find the “why” behind what they do. For example, parents can help children see that something as mundane as doing chores helps the whole family function, thus providing meaning to the task. Understanding that their own actions help others also promotes empathy. Another easy way to help children find purpose is through volunteering in the community. Parents can help their children identify a need in the neighborhood – like a litter-filled park – brainstorm ideas to improve it, and help them carry out the plan. Finally, helping children connect to something bigger than themselves , such as nature, spirituality or religion, can help build purpose in life and increase well-being. Savoring is the intentional practice of appreciating and prolonging positive experiences from the past, present and future. It can be as simple as eating a piece of chocolate slowly and describing to yourself or others how it feels, tastes and smells . It can be spending quiet time admiring the sunset and noticing how it makes you feel. When the present moment is difficult, you can choose to savor something from the past. The animated movie “ Inside Out 2 ” provides one way to explain this to children: Like the characters in the film with their archived memory balls, you can take a good memory and relive it whenever you need a boost of feeling good. Finally, you can savor the future by looking forward to an exciting event and building feelings of anticipation. Savoring becomes more powerful when you share the action with loved ones, so it’s useful for parents to practice savoring with their child. You may have noticed a theme through all five strategies: mindfulness . Parenting with positive psychology strategies is not about adding more activities to a family’s life. Instead, it’s about switching the attention from “what is wrong?” to “what is going well?” It is also about slowing down and giving the positive moments of life the emphasis they deserve. Backed by science, these strategies can be effective tools in your parenting kit for raising thriving children.",
+   "facts": [
+    "I have practiced and researched positive psychology for over 10 years.",
+    "The animated movie “ Inside Out 2 ” provides one way to explain this to children: Like the characters in the film with their archived memory balls, you can take a good memory and relive it whenever you need a boost of feeling good."
+   ],
+   "doi": [],
+   "sample": [],
+   "catch_extra": [
+    "DOI 못 찾음"
+   ],
    "sources": [
     "The Conversation",
     "Phys.org"
@@ -1205,55 +1238,38 @@
     "훅: wrong",
     "생활소재: kids",
     "2곳 보도"
-   ],
-   "text": "To that end, parents’ instinct is often to help solve life’s problems for their kids. Teaching children problem-solving skills has great value, but clearing too many obstacles on their behalf can backfire. There’s another path to happiness that is often underused in parenting: noticing what is going well and using that to maximize the positive in children’s lives. This strategy is backed by a science called positive psychology . When people feel good, their attention broadens. They become more willing to build resources – like expanding their social network or learning new things – that help them be more resilient in life . It’s not surprising that happier children tend to earn better grades , have more positive attitudes toward school and learning , experience less bullying and have fewer symptoms of mental health problems . I have practiced and researched positive psychology for over 10 years. When I share what I’ve learned with parents, the most common response I hear is, “Why didn’t I think of doing this sooner!” Focusing on the good things helps kids come out of their shells and makes it easier to talk about hard stuff. Here are five positive psychology strategies that are easy for parents to incorporate into daily life and that can help kids flourish. We are all born with a unique set of strengths that can be cultivated over time. Doing what you are naturally good at can compensate for your weaknesses while boosting your well-being and reducing depression. For example, imagine a child is anxious about making friends because they feel shy about talking to people they don’t know well. Focusing on their strength of kindness can help them build and maintain relationships. You can help your child identify their top strengths . Pointing out strengths of characters in books and relating them to your kid’s life is one tactic. Free surveys can help your child recognize that they are humble, or a good leader, or love learning. Once they know their signature strengths, you can help them apply their strengths in everyday life . One child I worked with had a strength of zest: the ability to approach life with excitement. He named his zest “Orange Power” and used it to help his whole class stay motivated and have fun while learning. Research has long shown that being more mindful of people, events and things you are thankful for can help you feel happier and experience less anxiety and depression. A simple way to include gratitude practices in everyday life is for family members to incorporate talking about three things they are thankful for into routines, such as mealtime or bedtime. What you highlight can be big or small, from getting to visit grandparents for a holiday to receiving a good grade on a project, to petting a neighbor’s dog on the way home from school. To maximize the effects of this strategy, add details about what happened, where it took place and who was involved. You can also encourage your child to reflect on how they feel before and after they share. If describing feelings is difficult for your child, you can use a feelings wheel to guide their thoughts. For older children, parents can suggest they use a journal to document their gratitude reflections, whether that’s via an app or paper notebook. It takes a village to raise a thriving child. Even the best parents need help, especially on the days that feel overwhelming. Ideally, children will have trusted, supportive relationships in all facets of their lives, including home, school and community. The goal is to build a strong support network. Different relationships also serve different purposes. While teachers help children learn and cope with challenges at school, peers help children build social skills and have fun. To help children nurture positive relationships, parents can teach them empathy , boundary setting and communication skills . Most importantly, parents can model positive relationship skills , including showing children how to ask for help when needed. A cornerstone of positive psychology is the idea of flourishing : being filled with vitality and functioning well. Finding purpose in life, especially in ordinary activities, is a critical component of flourishing. As a step toward flourishing, try to help children find the “why” behind what they do. For example, parents can help children see that something as mundane as doing chores helps the whole family function, thus providing meaning to the task. Understanding that their own actions help others also promotes empathy. Another easy way to help children find purpose is through volunteering in the community. Parents can help their children identify a need in the neighborhood – like a litter-filled park – brainstorm ideas to improve it, and help them carry out the plan. Finally, helping children connect to something bigger than themselves , such as nature, spirituality or religion, can help build purpose in life and increase well-being. Savoring is the intentional practice of appreciating and prolonging positive experiences from the past, present and future. It can be as simple as eating a piece of chocolate slowly and describing to yourself or others how it feels, tastes and smells . It can be spending quiet time admiring the sunset and noticing how it makes you feel. When the present moment is difficult, you can choose to savor something from the past. The animated movie “ Inside Out 2 ” provides one way to explain this to children: Like the characters in the film with their archived memory balls, you can take a good memory and relive it whenever you need a boost of feeling good. Finally, you can savor the future by looking forward to an exciting event and building feelings of anticipation. Savoring becomes more powerful when you share the action with loved ones, so it’s useful for parents to practice savoring with their child. You may have noticed a theme through all five strategies: mindfulness . Parenting with positive psychology strategies is not about adding more activities to a family’s life. Instead, it’s about switching the attention from “what is wrong?” to “what is going well?” It is also about slowing down and giving the positive moments of life the emphasis they deserve. Backed by science, these strategies can be effective tools in your parenting kit for raising thriving children.",
-   "doi": [],
-   "facts": [
-    "I have practiced and researched positive psychology for over 10 years.",
-    "The animated movie “ Inside Out 2 ” provides one way to explain this to children: Like the characters in the film with their archived memory balls, you can take a good memory and relive it whenever you need a boost of feeling good."
-   ],
-   "sample": []
+   ]
   },
   {
-   "title": "GLP-1 drugs are forcing retailers to overhaul return policies for clothes",
-   "link": "https://theconversation.com/glp-1-drugs-are-forcing-retailers-to-overhaul-return-policies-for-clothes-296804",
-   "key": "https://theconversation.com/glp-1-drugs-are-forcing-retailers-to-overhaul-return-policies-for-clothes-296804",
-   "summary": "Retailers are reconsidering pandemic-era innovations that made online shopping so easy for consumers.",
-   "date": "2026-12-16",
+   "title": "Is the UN still fit for purpose, and how do we fix it?",
+   "link": "https://theconversation.com/is-the-un-still-fit-for-purpose-and-how-do-we-fix-it-297220",
+   "key": "https://theconversation.com/is-the-un-still-fit-for-purpose-and-how-do-we-fix-it-297220",
+   "summary": "The difficulty in finding a new UN chief underscores the problems facing whoever succeeds outgoing secretary-general António Guterres",
+   "date": "2026-12-23",
    "source": "The Conversation",
-   "first_seen": "2026-12-17",
-   "text": "Easy return policies have always been one of the biggest draws for online shopping. Not sure what’s right? Just order that sweater in two or three sizes and send back the ones that don’t fit. This practice has soared with apparel purchases in particular. The consultancy Coresight Research estimates that almost 1 in 4 apparel items were returned in 2023, the latest year of full data available – worth about US$38 billion. This problem has only gotten worse with the boom in GLP-1 drugs such as Ozempic, Wegovy, Zepbound and Mounjaro. These medicines change the one variable that apparel sizing relies on most – the customer’s body – and this can happen very quickly. Retailers are scrambling to curb the high costs that come with easy returns. As a marketing professor who studies Americans’ shopping habits, I’ve noticed a broad response across the retail industry to make it harder to return clothes. But some companies are also providing more tools for shoppers to get sizing right. When online shopping soared during the COVID-19 pandemic, retailers responded by making returns easier and offering perks, such as free shipping. This has contributed to a surge in online purchases ever since. During the 2026 holiday season, consumers are expected to make 47% of their purchases online , up from 43% in 2025. Over time, the convenient innovations stemming from the pandemic have become an embedded practice that carries a huge price tag for retailers. The National Retail Federation estimates that almost one-fifth of all U.S. online sales were returned in 2025. If you take as an example a $1 billion apparel company with a typical 20% return rate, a 5-10 percentage-point increase in that rate can erode approximately $20 million in a company’s gross profit, according to the CEO of Impact Analytics, a consultancy. The environmental cost is staggering as well, with transportation contributing a large share of the carbon footprint. One study, which looked at logistics data from two major U.S. apparel retailers from 2019-21, found that returns that traveled more than 1,000 miles (1,609 kilometers) generated 29,143 tons of carbon dioxide in 2021. Coresight has estimated that almost three-quarters of GLP-1 users in the U.S. have dropped at least one clothing size , while 42% have dropped two or more sizes. Nationwide, GLP-1-driven disruption can cost up to $5 billion a year in wasted inventory, according to the Impact Analytics estimate . Some companies have seen especially pronounced effects. Destination XL, a plus-size retailer, estimates a quarter of its customers are on GLP-1s. The wedding dress chain David’s Bridal has watched its average dress size slide from a large (12-14 U.S.) to small or medium (6-10 U.S.) as brides-to-be slim down before the big day. With the fluctuation of body sizes comes significant changes in how shoppers purchase apparel. One specific behavior is called bracketing: You order the same item in multiple sizes, or in different colors and styles, with the plan to keep only what fits and return the rest. This isn’t a new behavior, but it’s especially popular with younger shoppers. And with the increase of GLP-1 usage, it has become the new normal. ReturnPro, a logistics company, found 65% of GLP-1 users bracket their purchases – with men, in fact, bracketing at nearly double the rate of women. This practice is expensive for retailers in a way a normal return isn’t. Shipping three versions of a garment to someone who intends to keep only one is effectively a 66% return rate on that order. This creates tremendous costs for retailers. Retailers are taking various routes to manage the costs that result from bracketing, including offering smarter sizing tools and imposing tougher return policies. These sizing tools help consumers get the fit right the first time. True Fit, Zalando, Google and Perplexity are using artificial intelligence to improve size recommendations and offer virtual fitting experiences before the order is placed. J.Crew offers an online “fit assistant” tool to help consumers make more informed sizing decisions before purchasing. The goal is to increase consumer confidence while potentially reducing the need for bracketing and its associated costs. Some retailers are partnering with the shopping tech platform True Fit to use AI to identify when consumers place multiple sizes of the same item in their shopping cart. Consumers are then prompted to use a personalized sizing tool before completing their purchase. According to True Fit, this innovation reduced bracketing by 24% over one year. While True Fit reports that results from individual retailers have been mixed, it says some of its bigger retail partners have seen reductions of up to 40% in size-related returns. Another approach retailers are taking is to make bracketing less attractive to consumers. Retailers such as Zara and ASOS are charging customers $4 to $5 to return merchandise by mail while continuing to offer free returns in stores. Other retailers are identifying potentially problematic orders before they ship and adjusting their inventory to accommodate the growing demand for smaller sizes. Beyond those changes, some retailers are taking a more personalized approach by adapting to the evolving needs of consumers on GLP-1s. Rather than penalizing shoppers for purchasing multiple sizes or returning merchandise that no longer fits, David’s Bridal has introduced a “Fit Guarantee” that covers alterations if a bride’s dress size changes before her wedding day. This presents an opportunity, I believe, for retailers to rethink how they manage returns: By supporting consumers when their weight and appearance change, companies can carve out a competitive advantage and build customer loyalty. With holiday shopping season underway, a general rule is that shoppers can save a lot of money by paying a little more attention to the fine print in return policies. Seasonal spending in 2026 is expected to reach about $1 trillion , with an estimated 17% to 19% of all holiday purchases likely to be returned. So retailers are increasingly looking more broadly for ways to manage the costs associated with returns. Most important, not all merchandise is treated equally. Electronics, for example, often have shorter return windows, while returns on products such as cameras, drones and certain electronic devices may come with significant restocking fees. Additionally, many retailers are now charging consumers to return merchandise by mail while continuing to offer free returns in stores. They’re also investing in technology to better understand return patterns and identify potential fraud, so frequent returns may receive greater scrutiny. For shoppers who are experiencing changes in their clothing size, particularly those taking GLP-1 medications, they should consider seeking out retailers that offer fit guarantees, personalized sizing recommendations or generous exchange policies. Ordering three sizes of the same sweater seems convenient, but it may not be the most economical approach anymore. This article has been corrected to delete an earlier reference to the retailer Moosejaw. The company went out of business in 2024.",
-   "facts": [
-    "The consultancy Coresight Research estimates that almost 1 in 4 apparel items were returned in 2023, the latest year of full data available – worth about US$38 billion.",
-    "This problem has only gotten worse with the boom in GLP-1 drugs such as Ozempic, Wegovy, Zepbound and Mounjaro.",
-    "When online shopping soared during the COVID-19 pandemic, retailers responded by making returns easier and offering perks, such as free shipping.",
-    "During the 2026 holiday season, consumers are expected to make 47% of their purchases online , up from 43% in 2025.",
-    "The National Retail Federation estimates that almost one-fifth of all U.S. online sales were returned in 2025.",
-    "If you take as an example a $1 billion apparel company with a typical 20% return rate, a 5-10 percentage-point increase in that rate can erode approximately $20 million in a company’s gross profit, according to the CEO of Impact Analytics, a consultancy.",
-    "One study, which looked at logistics data from two major U.S. apparel retailers from 2019-21, found that returns that traveled more than 1,000 miles (1,609 kilometers) generated 29,143 tons of carbon dioxide in 2021.",
-    "Coresight has estimated that almost three-quarters of GLP-1 users in the U.S. have dropped at least one clothing size , while 42% have dropped two or more sizes.",
-    "Nationwide, GLP-1-driven disruption can cost up to $5 billion a year in wasted inventory, according to the Impact Analytics estimate .",
-    "Destination XL, a plus-size retailer, estimates a quarter of its customers are on GLP-1s."
-   ],
-   "doi": [],
-   "sample": [],
-   "catch_extra": [
-    "DOI 못 찾음"
-   ],
+   "first_seen": "2026-12-23",
    "sources": [
     "The Conversation"
    ],
    "links": [
-    "https://theconversation.com/glp-1-drugs-are-forcing-retailers-to-overhaul-return-policies-for-clothes-296804"
+    "https://theconversation.com/is-the-un-still-fit-for-purpose-and-how-do-we-fix-it-297220"
    ],
-   "format": "DOSE",
+   "format": "CUT",
    "catch": [
     "DOI 못 찾음"
    ],
-   "score": 4,
+   "score": 5,
    "why": [
-    "형식 DOSE"
-   ]
+    "형식 CUT",
+    "훅: secret"
+   ],
+   "text": "Having failed to agree a permanent secretary-general to replace outgoing chief António Guterres, the United Nations Security Council has been forced into recommending a caretaker leader. Pending approval from UN’s General Assembly, Guyanese diplomat Catherine Pollard will take over for an two-month period from Jan. 1, 2027. The to-do list awaiting both Pollard and whoever eventually takes on the permanent role is daunting. The UN is strapped for cash and hampered with an organizational structure that many see as outdated and prone to stifling action on some of the world’s most pressing matters. The difficulty the body has faced in selecting a leader ahead of Guterres’s term ending on Dec. 31, 2026, only underscores these issues. To assess the many challenges facing the UN and its next leader, The Conversation turned to leading experts across five continents and asked them a deceptively straightforward quesion: what needs to be fixed and how should one go about that?",
+   "doi": [],
+   "facts": [
+    "Pending approval from UN’s General Assembly, Guyanese diplomat Catherine Pollard will take over for an two-month period from Jan. 1, 2027.",
+    "The difficulty the body has faced in selecting a leader ahead of Guterres’s term ending on Dec. 31, 2026, only underscores these issues."
+   ],
+   "sample": []
   }
  ]
 }

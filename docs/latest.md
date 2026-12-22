@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-12-21
 
-최근 8일 누적 797건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 832건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. A protein in nerve cells bends the rules of bundling
 - 점수 9 · CUT · Phys.org · 2026-12-22
@@ -54,7 +54,19 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A computational model commonly used to forecast the likelihood of patients developing heart failure, coronary heart disease or stroke may underestimate risk for survivors of breast cancer. In a new study, National Institutes of Health (NIH) researchers applied the Predicting the Risk of Cardiovascul
 
-## 8. Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life
+## 8. Could a grocery prescription help lower blood pressure? A pilot program shows early promise
+- 점수 7 · SCALE · MedicalXpress · 2026-12-23
+- https://medicalxpress.com/news/2026-12-grocery-prescription-blood-pressure-early.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Food insecurity is a major issue across the globe, with 1 in 7 U.S. households (13.7%) experiencing food insecurity, or a lack of access to an affordable, nutritious diet, in 2024. A small-scale clinical trial called THRIVE investigated whether a "food-is-medicine" program with a culturally tailored
+
+## 9. Starting hormone therapy around menopause shows no clear dementia benefit
+- 점수 7 · DOSE · MedicalXpress · 2026-12-22
+- https://medicalxpress.com/news/2026-12-hormone-therapy-menopause-dementia-benefit.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Menopausal hormone therapy (MHT), often called hormone replacement therapy, works wonders for women experiencing hot flashes, vaginal discomfort or sleep disturbances during the menopausal transition period when natural estrogen in the body starts to drop. Beyond the physical symptoms of menopause, 
+
+## 10. Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life
 - 점수 6 · CUT · ScienceDaily 전체 · 2026-12-15
 - https://www.sciencedaily.com/releases/2026/12/261211205703.htm
 - DOI: 10.1016/j.cell.2026.08.043
@@ -65,20 +77,13 @@
   - "For decades, scientists have regarded 60°C (140°F) as their upper temperature limit for growth, with only a few known species capable of approaching that threshold."
   - "Earlier investigations had detected evidence of amoebae near geothermal springs, where water temperatures can climb above 140°F."
 
-## 9. Scientists uncover a surprising reason why some children struggle with math
-- 점수 6 · PRESS · ScienceDaily 전체 · 2026-12-14
-- https://www.sciencedaily.com/releases/2026/12/261210215159.htm
-- DOI: 10.3390/jintelligence14070142
-- 요약: Mathematical success may depend on more than an ability to work with numbers, with researchers identifying language comprehension and logical reasoning as two of the strongest cognitive predictors of math skills. The findings could transform how educators identify and address the underlying causes o
-  - "According to Hajovsky, what sets this study apart is its inclusion of 122 distinct test batteries in a single analysis."
-
-## 10. Exploring the role of microRNAs in epithelial tissue development and tumor suppression
+## 11. Exploring the role of microRNAs in epithelial tissue development and tumor suppression
 - 점수 6 · CUT · MedicalXpress · 2026-12-17
 - https://medicalxpress.com/news/2026-12-exploring-role-micrornas-epithelial-tissue.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A new Northwestern Medicine study published in Nature Communications has explored the role of a specific family of small, noncoding RNA molecules called miR-200 microRNAs, which are known for their potent ability to suppress tumor formation, and has for the first time detailed the family's role in r
 
-## 11. Astronomers accidentally discover the most chemically pristine galaxy ever seen
+## 12. Astronomers accidentally discover the most chemically pristine galaxy ever seen
 - 점수 6 · 형식? · ScienceDaily 전체 · 2026-12-17
 - https://www.sciencedaily.com/releases/2026/12/261217005624.htm
 - DOI: 10.1038/s41586-026-11349-y
@@ -89,7 +94,7 @@
   - ""Instead of only passing through the cosmic web, one particular line of sight intersected UMP-DLA-1," says Bosman."
   - "Much like a cloud partially blocking sunlight, UMP-DLA-1 absorbed some of the brilliant light from the distant quasar, leaving behind a distinctive signature that revealed the galaxy's existence."
 
-## 12. Your pet may not be the stress reliever you think it is
+## 13. Your pet may not be the stress reliever you think it is
 - 점수 6 · 형식? · ScienceDaily 전체 · 2026-12-17
 - https://www.sciencedaily.com/releases/2026/12/261215225742.htm
 - DOI: 10.3389/fpsyg.2026.1768288
@@ -98,40 +103,40 @@
   - "Over five consecutive days, participants received 10 notifications daily asking them about their current emotions, activities, and whether they were near or interacting with their pets."
   - "The study generated nearly 8,000 reports collected in real time, giving researchers a detailed picture of the emotional effects of human and animal interactions in everyday life."
 
-## 13. Mouse brain reveals potential neural circuit behind menopausal hot flashes
+## 14. Mouse brain reveals potential neural circuit behind menopausal hot flashes
 - 점수 6 · PRESS · MedicalXpress · 2026-12-18
 - https://medicalxpress.com/news/2026-12-mouse-brain-reveals-potential-neural.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: It's a cold day, and everyone is wearing jackets, yet a woman in her mid-40s still finds herself flushing red and breaking into a sweat. This isn't a unique experience, as millions of women experience hot flashes during the transition to menopause. Although 50% of the global population could experie
 
-## 14. Naked mole-rats 'borrow' a mechanism from the liver to protect their hearts
+## 15. Naked mole-rats 'borrow' a mechanism from the liver to protect their hearts
 - 점수 6 · CUT · MedicalXpress · 2026-12-18
 - https://medicalxpress.com/news/2026-12-naked-mole-rats-mechanism-liver.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A research group at the CECAD Cluster of Excellence on Aging Research at the University of Cologne has identified a mechanism by which naked mole-rats protect their hearts when oxygen levels are low—as is the case during a heart attack. To do this, the animals use amylase, an enzyme best known for b
 
-## 15. How altitude and ear canal temperature influence hearing aid acoustics
+## 16. How altitude and ear canal temperature influence hearing aid acoustics
 - 점수 6 · CUT · MedicalXpress · 2026-12-17
 - https://medicalxpress.com/news/2026-12-altitude-ear-canal-temperature-aid.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Hearing loss affects hundreds of millions of people worldwide, and hearing aids can substantially improve communication and quality of life. However, hearing aids remain underutilized, with the World Health Organization estimating that only about 15% of those who could benefit from them actually use
 
-## 16. Eating blueberries increases blood flow to brain regions linked to cognition, trial shows
+## 17. Eating blueberries increases blood flow to brain regions linked to cognition, trial shows
 - 점수 6 · SCALE · MedicalXpress · 2026-12-18
 - https://medicalxpress.com/news/2026-12-blueberries-blood-brain-regions-linked.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Could blueberries—known for their antioxidants, fiber and low glycemic index—help slow or prevent cognitive decline?
 
-## 17. The aging journey of a memory protein reveals a reversible mechanism of memory decline
+## 18. The aging journey of a memory protein reveals a reversible mechanism of memory decline
 - 점수 6 · 형식? · MedicalXpress · 2026-12-18
 - https://medicalxpress.com/news/2026-12-aging-journey-memory-protein-reveals.html
 - 주의: 동물 실험, 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Researchers from the School of Biomedical Sciences at the LKS Faculty of Medicine, the University of Hong Kong (HKUMed), have discovered that age-related memory decline is linked to a brain protein called Orb2. For the first time, the team tracked how this protein changes its structure throughout a 
 
-## 18. Scientists reveal the hidden cost of losing weight too quickly
+## 19. Scientists reveal the hidden cost of losing weight too quickly
 - 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-18
 - https://www.sciencedaily.com/releases/2026/12/261216074037.htm
 - DOI: 10.1016/j.clnu.2026.106856
@@ -143,7 +148,7 @@
   - "During the initial phase of weight loss, protein made up more than twice the proportion of weight lost under severe calorie restriction compared with a more moderate approach."
   - "The findings are particularly relevant at a time when medications designed to promote substantial weight loss, including GLP-1 treatments, are becoming increasingly popular."
 
-## 19. A few days of high-fat eating could fuel inflammation for weeks
+## 20. A few days of high-fat eating could fuel inflammation for weeks
 - 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-18
 - https://www.sciencedaily.com/releases/2026/12/261215075919.htm
 - DOI: 10.1038/s41586-026-11181-4
@@ -151,7 +156,7 @@
 - 요약: Just a few days of eating a high-fat diet can dramatically amplify inflammation in mice and leave the immune system primed to overreact weeks later. The discovery suggests that recent dietary choices may influence inflammation independently of body weight.
   - ""Diet, exercise, sleep -- they could all shape immune health in ways we don't yet appreciate." This work was supported in part by the National Institutes of Health (R01DK125260, P30DK116074, R35HL161241, R38HL143581, K38HL154202)."
 
-## 20. Your voice may reveal how fast your brain and body are aging
+## 21. Your voice may reveal how fast your brain and body are aging
 - 점수 6 · 형식? · ScienceDaily 전체 · 2026-12-18
 - https://www.sciencedaily.com/releases/2026/12/261213035442.htm
 - DOI: 10.1126/sciadv.aef9864
@@ -159,25 +164,13 @@
   - "The researchers examined data from 2,928 Spanish-speaking participants in Argentina, Chile, Colombia, Mexico, and Peru."
   - "Among participants with Alzheimer's disease, accelerated speech aging was associated with elevated blood plasma levels of p-tau217, one of the most important biomarkers of the biological changes underlying Alzheimer's disease."
 
-## 21. Potential new treatment strategy for pregnancy-related heart failure
-- 점수 6 · CUT · MedicalXpress · 2026-12-19
-- https://medicalxpress.com/news/2026-12-potential-treatment-strategy-pregnancy-heart.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Pregnancy-related heart failure (peripartum cardiomyopathy, PPCM) affects 1 in every 1,000 to 2,000 women who were previously free of heart disease. In severe cases, there is a risk of cardiogenic shock. Researchers at Hannover Medical School have shown in a study that the established drug levosimen
-
 ## 22. Second delay for global climate framework for shipping
 - 점수 6 · CUT · Phys.org · 2026-12-21
 - https://phys.org/news/2026-12-delay-global-climate-framework-shipping.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The shipping industry is still waiting on a new global climate framework. This is the second postponement, as member states of the International Maritime Organization (IMO) have yet again been unable to agree. At the recent session of the IMO's Marine Environment Protection Committee (MEPC 85) in Lo
 
-## 23. Phase 3 trial shows unrelated donor transplants outperform standard care in children
-- 점수 6 · SCALE · MedicalXpress · 2026-12-21
-- https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Failure-free survival was markedly better for children and young adults with newly diagnosed severe aplastic anemia who received a bone marrow transplant from highly matched unrelated donors than for those who received immunosuppressive therapy, the standard of care for patients without a matched re
-
-## 24. Two natural molecules could rival Ozempic with fewer side effects
+## 23. Two natural molecules could rival Ozempic with fewer side effects
 - 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-20
 - https://www.sciencedaily.com/releases/2026/12/261219011213.htm
 - DOI: 10.1016/j.cell.2026.11.004, 10.1038/s41586-025-08683-y
@@ -188,7 +181,7 @@
   - "She is the senior author of the BRP study, published March 5, 2025, in Nature ."
   - "The team concentrated on an enzyme called prohormone convertase 1/3, which cuts prohormones at specific amino acid sequences and has been implicated in human obesity."
 
-## 25. Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies
+## 24. Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies
 - 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-20
 - https://www.sciencedaily.com/releases/2026/12/261218015846.htm
 - DOI: 10.1016/j.ekir.2026.106704
@@ -200,12 +193,30 @@
   - "These results are an encouraging first step towards a low-cost, low-risk intervention that could genuinely make a difference for this group of women, who have been underserved by research for far too long." The overall number of serious adverse events was approximately 70% lower among women who received beetroot juice compared with those who received standard care."
   - "Roughly half of all serious adverse events recorded during the study involved newborn babies."
 
-## 26. Widely used osteoarthritis drug just failed its biggest clinical test yet
-- 점수 5 · DOSE · ScienceDaily 전체 · 2026-12-14
-- https://www.sciencedaily.com/releases/2026/12/261212075400.htm
-- 주의: DOI 못 찾음
-- 요약: A widely prescribed osteoarthritis drug has failed a major clinical test, providing no meaningful improvement in knee pain, physical function, or joint inflammation. The unexpected findings have sent researchers back to the drawing board in their search for more effective treatments.
-  - ""Unfortunately, it's back to the drawing board to find more effective drug therapies." Osteoarthritis is the most widespread form of arthritis, affecting one in five Australians over the age of 45."
+## 25. Boosting one protein helps the brain clear its own Alzheimer’s plaques
+- 점수 6 · CUT · ScienceDaily 전체 · 2026-12-21
+- https://www.sciencedaily.com/releases/2026/12/261221073127.htm
+- DOI: 10.1016/j.immuni.2026.03.007, 10.1038/s41593-025-02115-w, 10.1126/sciadv.aeg6821
+- 주의: 동물 실험
+- 요약: Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.
+  - "Subsequent discoveries in 2026 have strengthened the case for targeting these often overlooked cells to combat neurodegenerative disease."
+  - "By increasing levels of a protein called Sox9, the team enhanced the cells' natural ability to engulf and remove amyloid plaques, abnormal protein deposits that are a defining feature of Alzheimer's disease."
+  - "The findings, first published in November 2025 in Nature Neuroscience and appearing in the journal's January 2026 issue, point to a potential therapeutic strategy that harnesses the brain's own cellular machinery to protect against cognitive decline."
+  - "To better understand how astrocytes change during aging and Alzheimer's disease, the researchers focused on Sox9, a protein that controls the activity of numerous genes in aging astrocytes."
+  - "Sox9 belongs to a class of proteins called transcription factors, which help determine when specific genes are switched on or off."
+
+## 26. Stanford scientists discover a surprising seafood that may reverse signs of aging
+- 점수 6 · 형식? · ScienceDaily 전체 · 2026-12-23
+- https://www.sciencedaily.com/releases/2026/12/261221061308.htm
+- DOI: 10.1016/j.ebiom.2017.02.012, 10.3389/fmolb.2022.815320, 10.3389/fnut.2026.1906996
+- 대상: 328 people, 66 participants
+- 주의: 동물 실험
+- 요약: Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.
+  - "The possibility of a supplement that could counteract some of the most familiar consequences of growing older gained attention in 2022, when researchers from Xi'an Jiaotong-Liverpool University, Stanford University, Shanghai Jiao Tong University, and the University of Chinese Academy of Sciences published their findings in Frontiers in Molecular Biosciences ."
+  - "The preparation contained plasmalogens rich in omega-3 fatty acids, including DHA and EPA."
+  - "In 2023, scientists at China Agricultural University reported that six weeks of plasmalogen supplementation improved memory in a mouse model of Alzheimer's disease."
+  - "Another study, published in 2024 in the same journal, uncovered a different potential benefit."
+  - "In August 2026, a study published in Frontiers in Nutrition examined the effects of plasmalogens extracted from scallops in 68 Japanese adults aged 40 and older."
 
 ## 27. Mothers are carrying more of the Christmas mental load, new research finds
 - 점수 5 · WEIGH · Phys.org · 2026-12-18
@@ -300,13 +311,10 @@
   - "I have practiced and researched positive psychology for over 10 years."
   - "The animated movie “ Inside Out 2 ” provides one way to explain this to children: Like the characters in the film with their archived memory balls, you can take a good memory and relive it whenever you need a boost of feeling good."
 
-## 40. GLP-1 drugs are forcing retailers to overhaul return policies for clothes
-- 점수 4 · DOSE · The Conversation · 2026-12-16
-- https://theconversation.com/glp-1-drugs-are-forcing-retailers-to-overhaul-return-policies-for-clothes-296804
+## 40. Is the UN still fit for purpose, and how do we fix it?
+- 점수 5 · CUT · The Conversation · 2026-12-23
+- https://theconversation.com/is-the-un-still-fit-for-purpose-and-how-do-we-fix-it-297220
 - 주의: DOI 못 찾음
-- 요약: Retailers are reconsidering pandemic-era innovations that made online shopping so easy for consumers.
-  - "The consultancy Coresight Research estimates that almost 1 in 4 apparel items were returned in 2023, the latest year of full data available – worth about US$38 billion."
-  - "This problem has only gotten worse with the boom in GLP-1 drugs such as Ozempic, Wegovy, Zepbound and Mounjaro."
-  - "When online shopping soared during the COVID-19 pandemic, retailers responded by making returns easier and offering perks, such as free shipping."
-  - "During the 2026 holiday season, consumers are expected to make 47% of their purchases online , up from 43% in 2025."
-  - "The National Retail Federation estimates that almost one-fifth of all U.S. online sales were returned in 2025."
+- 요약: The difficulty in finding a new UN chief underscores the problems facing whoever succeeds outgoing secretary-general António Guterres
+  - "Pending approval from UN’s General Assembly, Guyanese diplomat Catherine Pollard will take over for an two-month period from Jan. 1, 2027."
+  - "The difficulty the body has faced in selecting a leader ahead of Guterres’s term ending on Dec. 31, 2026, only underscores these issues."
