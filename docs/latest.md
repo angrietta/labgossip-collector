@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-12-21
 
-최근 8일 누적 832건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 888건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. A protein in nerve cells bends the rules of bundling
 - 점수 9 · CUT · Phys.org · 2026-12-22
@@ -218,31 +218,37 @@
   - "Another study, published in 2024 in the same journal, uncovered a different potential benefit."
   - "In August 2026, a study published in Frontiers in Nutrition examined the effects of plasmalogens extracted from scallops in 68 Japanese adults aged 40 and older."
 
-## 27. Mothers are carrying more of the Christmas mental load, new research finds
+## 27. Fossils help explain why cave bear bones piled up in Iberian caves
+- 점수 6 · CUT · Phys.org · 2026-12-23
+- https://phys.org/news/2026-12-fossils-cave-bones-piled-iberian.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Cave bears inhabited much of Europe for hundreds of thousands of years, leaving abundant fossil remains in numerous caves. But why did so many of their skeletons accumulate in certain caves? Did the bears die during hibernation or become accidentally trapped, or were other carnivores responsible for
+
+## 28. Mothers are carrying more of the Christmas mental load, new research finds
 - 점수 5 · WEIGH · Phys.org · 2026-12-18
 - https://phys.org/news/2026-12-mothers-christmas-mental.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: From booking festive activities to checking that presents will arrive on time, mothers are more likely to shoulder the planning behind Christmas, according to a new survey of 1,005 U.S. parents published by the University of Bath's Institute for Policy Research.
 
-## 28. Growing hearts in heartless embryos: A potential new approach to addressing the donor organ shortage
+## 29. Growing hearts in heartless embryos: A potential new approach to addressing the donor organ shortage
 - 점수 5 · CUT · Phys.org · 2026-12-18
 - https://phys.org/news/2026-12-hearts-heartless-embryos-potential-approach.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Heart transplantation is a lifesaving treatment for patients with end-stage heart failure, yet only about 10% of patients receive a transplant due to a shortage of donor organs. Among the alternative sources of donor hearts currently being explored are pig hearts, but a major limitation to this appr
 
-## 29. A 7,000-year-old skull reveals evidence of violence and possible human trophies in Mesolithic Europe
+## 30. A 7,000-year-old skull reveals evidence of violence and possible human trophies in Mesolithic Europe
 - 점수 5 · CUT · Phys.org · 2026-12-18
 - https://phys.org/news/2026-12-year-skull-reveals-evidence-violence.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: An international research team led by the Catalan Institute of Human Palaeoecology and Social Evolution (IPHES-CERCA) has identified evidence of an episode of interpersonal violence followed by deliberate manipulation of the head in its analysis of an approximately 7,000-year-old human skull. The sk
 
-## 30. The complexity of the immigration legal system shapes the effective exercise of migrants' rights
+## 31. The complexity of the immigration legal system shapes the effective exercise of migrants' rights
 - 점수 5 · WEIGH · Phys.org · 2026-12-18
 - https://phys.org/news/2026-12-complexity-immigration-legal-effective-migrants.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The Spanish legal system places greater weight on control and security than on protecting the human rights of migrants. This is one of the main conclusions of a new report by the Universidad Carlos III de Madrid (UC3M) Observatory of New Trends, which analyzes how Spain's legal framework responds to
 
-## 31. What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer
+## 32. What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer
 - 점수 5 · 형식? · The Conversation / Phys.org · 2026-12-18
 - https://theconversation.com/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer-299417
 - 대상: 5,400 people
@@ -254,7 +260,7 @@
   - "These events, predominantly severe storms that brought destructive flooding to many communities, together caused more than $50 billion in damage and claimed more than 200 lives."
   - "Across Europe, long, dangerous summer heat waves were associated with an estimated 50,000 excess deaths in urban areas , and reduced economic output by approximately $128 billion ."
 
-## 32. Experiences of racism are linked to depression and suicidal thoughts among Colorado teens
+## 33. Experiences of racism are linked to depression and suicidal thoughts among Colorado teens
 - 점수 5 · 형식? · The Conversation / MedicalXpress · 2026-12-18
 - https://theconversation.com/experiences-of-racism-are-linked-to-depression-and-suicidal-thoughts-among-colorado-teens-298085
 - 대상: 120,000 people, 5 students
@@ -266,42 +272,36 @@
   - "In 2023, nearly a third of U.S. high schoolers reported they had experienced racism at school , including more than half of Asian American students and nearly half of Black and multiracial students."
   - "Broadly, the mental health of youth in Colorado has been improving since 2021."
 
-## 33. Experimental vaccine offers a new approach to preventing drug-resistant bacterial infections
+## 34. Experimental vaccine offers a new approach to preventing drug-resistant bacterial infections
 - 점수 5 · DOSE · Phys.org · 2026-12-19
 - https://phys.org/news/2026-12-experimental-vaccine-approach-drug-resistant.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Dozens of different bacteria, fungi and viruses can cause pneumonia, making therapeutic decisions difficult. Treating an infection caused by a particular bacterium, Klebsiella pneumoniae, is even more challenging for clinicians because the bacterium frequently develops resistance to several antibiot
 
-## 34. Birds may use ants as a natural defense against parasites
+## 35. Birds may use ants as a natural defense against parasites
 - 점수 5 · CUT · Phys.org · 2026-12-19
 - https://phys.org/news/2026-12-birds-ants-natural-defense-parasites.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: In the wild, the impact of infection with harmful viruses, bacteria and parasites has encouraged the evolution of self-medication and preventive medication in organisms. Anting, the application of ants or ant substitutes to plumage, has been reported in more than 200 bird species worldwide. Several 
 
-## 35. New chemistry strategy opens access to hard-to-make chiral 3D molecules for drug discovery
+## 36. New chemistry strategy opens access to hard-to-make chiral 3D molecules for drug discovery
 - 점수 5 · DOSE · Phys.org · 2026-12-19
 - https://phys.org/news/2026-12-chemistry-strategy-access-hard-chiral.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A long-standing problem in chemistry is constructing the desired form of certain target molecules. One example is a chiral tertiary alcohol, a structure with an alcohol group attached to a central carbon that also carries three different carbon-based groups. These structures are found in many biolog
 
-## 36. People in cities know less about nature than those in the countryside
+## 37. People in cities know less about nature than those in the countryside
 - 점수 5 · PRESS · Phys.org · 2026-12-20
 - https://phys.org/news/2026-12-people-cities-nature-countryside.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: People living in cities have less knowledge of nature than those living in rural areas, according to a new study by researchers at the University of Copenhagen, which for the first time provides a comprehensive picture of the Danish population's relationship with nature. The study also shows that pe
 
-## 37. When an RNA-building enzyme works in reverse, it can skew experiments
+## 38. When an RNA-building enzyme works in reverse, it can skew experiments
 - 점수 5 · CUT · Phys.org · 2026-12-22
 - https://phys.org/news/2026-12-rna-enzyme-reverse-skew.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: RNA plays diverse roles in living organisms, from carrying genetic information to regulating gene expression and catalyzing chemical reactions. The ability to synthesize and modify RNA has become increasingly important in biological research and biotechnology. Among the molecular tools used for this
-
-## 38. Insulin release hinges on direct contact between two cell structures
-- 점수 5 · SCALE · Phys.org · 2026-12-22
-- https://phys.org/news/2026-12-insulin-hinges-contact-cell.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: After every meal, blood sugar rises, and the body responds with a finely tuned signal: insulin. If this response becomes disrupted, diabetes can develop, which is a disease that affects millions of people worldwide. But how does insulin actually find its way out of the cell? University of Potsdam sc
 
 ## 39. 5 science-backed ways for parents to use positive psychology to help raise happy, resilient kids
 - 점수 5 · 형식? · The Conversation / Phys.org · 2026-12-21
