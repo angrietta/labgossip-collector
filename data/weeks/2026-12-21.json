@@ -1,20 +1,20 @@
 {
  "week": "2026-12-21",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "status": [
   {
    "feed": "ScienceDaily 전체",
    "url": "https://www.sciencedaily.com/rss/all.xml",
    "ok": true,
    "items": 60,
-   "span_days": 9
+   "span_days": 10
   },
   {
    "feed": "ScienceDaily 별난연구",
    "url": "https://www.sciencedaily.com/rss/strange_offbeat.xml",
    "ok": true,
    "items": 60,
-   "span_days": 39
+   "span_days": 37
   },
   {
    "feed": "ScienceDaily 뇌·마음",
@@ -28,14 +28,14 @@
    "url": "https://www.sciencedaily.com/rss/plants_animals.xml",
    "ok": true,
    "items": 60,
-   "span_days": 34
+   "span_days": 35
   },
   {
    "feed": "ScienceDaily 건강",
    "url": "https://www.sciencedaily.com/rss/top/health.xml",
    "ok": true,
    "items": 60,
-   "span_days": 13
+   "span_days": 14
   },
   {
    "feed": "Phys.org",
@@ -306,45 +306,140 @@
    ]
   },
   {
-   "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261211205703.htm",
-   "summary": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming a protective outer layer. Scientists uncovered special genetic and molecular adaptations that may explain its extraordinary heat tolerance.",
-   "date": "2026-12-15",
+   "title": "A bizarre contagious cancer is spreading from fish to fish",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261222065129.htm",
+   "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
+   "date": "2026-12-23",
    "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-15",
-   "text": "A microscopic organism discovered in California's volcanic hot springs has pushed the known limits of heat tolerance for complex cellular life. In a study published in the Cell Press journal Cell , researchers describe a previously unknown species of amoeba capable of feeding and reproducing in water heated to 63°C (145°F). The organism, found in Lassen Volcanic National Park, can even withstand exposure to temperatures as high as 70°C (158°F) by changing its shape and developing a protective outer layer. \"This finding pushes the bounds of what we thought was possible, which is incredibly exciting,\" says corresponding author Angela Oliverio of Syracuse University. \"There could be more eukaryotes that can survive at even higher temperatures than we know of.\" The ability to grow at extreme temperatures is not entirely unknown in nature. The current record holder is Methanopyrus kandleri , a relatively simple microorganism known as an archaeon that grows at 122°C (252°F) near deep-sea hydrothermal vents. However, organisms with more complex cells, collectively known as eukaryotes, are generally far less tolerant of extreme heat. This group includes animals, plants, fungi, and certain microorganisms. For decades, scientists have regarded 60°C (140°F) as their upper temperature limit for growth, with only a few known species capable of approaching that threshold. Earlier investigations had detected evidence of amoebae near geothermal springs, where water temperatures can climb above 140°F. These microscopic, single-celled organisms are capable of changing their shape, but their ability to withstand such intense heat had not been thoroughly investigated. Oliverio and her colleagues decided to put their thermal tolerance to the test. From 2023 to 2025, the team gathered microorganisms from geothermal streams in Lassen Volcanic National Park, located in California's Cascade Range. Water temperatures across the collection sites varied from approximately 47°C to 64°C (117°F to 147°F). One previously unidentified species proved especially remarkable during laboratory experiments. It grew vigorously at 57°C (135°F), matching the highest temperature at which amoebae were previously known to grow. The scientists then gradually increased the temperature. At 63°C (145°F), they observed the organism undergoing mitosis, the process through which eukaryotic cells divide. Rather than merely enduring the extreme conditions, the amoeba was actively reproducing beyond the accepted temperature limit for eukaryotic life. The team named the species Incendiamoeba cascadensis , a name that roughly translates to \"fire amoeba from the Cascades.\" The researchers also discovered that the organism has an additional survival strategy. When temperatures exceed 63°C (145°F), it alters its shape and develops an outer barrier that helps shield it from the heat. Individuals exposed to 70°C (158°F) were able to recover once they were returned to cooler conditions. To investigate the biological mechanisms behind this extraordinary resilience, the scientists sequenced the fire amoeba's genome. Compared with amoebae adapted to less extreme environments, the newly discovered species carries additional genes involved in maintaining proteins and repairing DNA. These genetic advantages may help protect essential cellular machinery from heat-related damage. The researchers also identified an unusual feature in the structure of the amoeba's proteins. Their surfaces contain a greater abundance of positively charged amino acids, a characteristic shared by some of the most heat-resistant bacteria and archaea, another group of single-celled microorganisms. This arrangement may help proteins retain their proper structure at high temperatures, reducing the likelihood that they will unfold or stick together. \"Even though these organisms are so different, there's convergence in how protein properties are selected for stability under high temperatures,\" says first author H. Beryl Rappaport, a doctoral student at Syracuse University. Although the fire amoeba has extended the previous temperature record for eukaryotic growth by just a few degrees, the implications could reach well beyond this individual species. Oliverio hopes the discovery will encourage scientists to investigate how organisms respond to extreme environmental conditions without allowing established biological limits to dictate their expectations. \"Every time we set a new world record in sports, it's amazing and celebrated, even if it's by milliseconds,\" Oliverio says. \"We should do the same for amoebae. These very small changes expand our understanding of what we think is possible.\" Funding for the research was provided by the National Science Foundation, the National Aeronautics and Space Administration, the American Philosophical Society, the National Institutes of Health, the Howard Hughes Medical Institute, the Water and Life Interface Institute, the Alfred P. Sloan Foundation, Syracuse University, the European Commission, the European Molecular Biology Laboratory, the Swiss National Science Foundation, the Gordon and Betty Moore Foundation, and the Department of Energy. Materials provided by Cell Press . Note: Content may be edited for style and length. Britain’s Forgotten Rainforests Could Hold the Secret to Fighting Extreme Flooding A Giant Supervolcano Is Hiding Hundreds of Cubic Kilometers of Magma A Tiny Molecular Upgrade to an mRNA Vaccine Could Transform How We Fight Cancer Glucose Monitors Are Booming Among Healthy People. Scientists See a Problem",
-   "facts": [
-    "In a study published in the Cell Press journal Cell , researchers describe a previously unknown species of amoeba capable of feeding and reproducing in water heated to 63°C (145°F).",
-    "The organism, found in Lassen Volcanic National Park, can even withstand exposure to temperatures as high as 70°C (158°F) by changing its shape and developing a protective outer layer.",
-    "The current record holder is Methanopyrus kandleri , a relatively simple microorganism known as an archaeon that grows at 122°C (252°F) near deep-sea hydrothermal vents.",
-    "For decades, scientists have regarded 60°C (140°F) as their upper temperature limit for growth, with only a few known species capable of approaching that threshold.",
-    "Earlier investigations had detected evidence of amoebae near geothermal springs, where water temperatures can climb above 140°F.",
-    "From 2023 to 2025, the team gathered microorganisms from geothermal streams in Lassen Volcanic National Park, located in California's Cascade Range.",
-    "Water temperatures across the collection sites varied from approximately 47°C to 64°C (117°F to 147°F).",
-    "It grew vigorously at 57°C (135°F), matching the highest temperature at which amoebae were previously known to grow.",
-    "At 63°C (145°F), they observed the organism undergoing mitosis, the process through which eukaryotic cells divide.",
-    "When temperatures exceed 63°C (145°F), it alters its shape and develops an outer barrier that helps shield it from the heat."
-   ],
-   "doi": [
-    "10.1016/j.cell.2026.08.043"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : H. Beryl Rappaport, Natalie A. Petek-Seoane, Tomáš Tyml, Jessica K. Niblo, Felix Mikus, Naomi E. Gilbert, Kurt LaButti, Godwin Ani, Ethan MacVicar, Rachel M. Shepherd, Ignacio de la Higuera, Samuel J. Lord, Gautam Dey, Gordon V. Wolfe, Omaya Dudin, Laura A. Katz, Kenneth M. Stedman, Shahar Sukenik, Kristen Skruber, Frederik Schulz, R. Dyche Mullins, Angela M. Oliverio. A geothe",
-   "catch_extra": [],
+   "first_seen": "2026-12-24",
    "sources": [
     "ScienceDaily 전체"
    ],
    "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
+    "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
    ],
    "format": "CUT",
-   "catch": [],
-   "score": 6,
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 7,
    "why": [
     "형식 CUT",
-    "훅: bizarre"
+    "훅: bizarre",
+    "생활소재: cat, fish"
+   ],
+   "text": "A mysterious disease that causes raised black lesions on catfish in Lake Memphremagog and other lakes across New England and Canada has turned out to be something remarkably unusual: the first known transmissible cancer in freshwater fish. Rather than developing independently in each infected fish, the cancer spreads when living tumor cells pass from one animal to another. In this way, the cancer cells behave more like infectious parasites than ordinary tumors. The discovery, published in the journal Nature , offers a rare glimpse into how cancer can spread through wild animal populations. It also raises important questions about the origins of the disease, its potential consequences for fish populations, and the fundamental biology of cancer in animals, including humans. Beginning in 2012, anglers and biologists noticed a dramatic rise in the number of brown bullhead catfish ( Ameiurus nebulosus ) sporting raised black patches in Lake Memphremagog, which straddles the border between Vermont and Quebec. By 2014, nearly one-third of the fish displayed these unusual skin lesions. \"At first, we thought this disease might be a virus, but that wasn't panning out,\" said Julie Dragon, a scientist at the University of Vermont and co-leader of the new study. Because brown bullhead are often used as indicators of environmental health, the team initially suspected that pollution or a pathogen associated with contamination might be responsible. Further investigation revealed that the fish had melanoma, a type of skin cancer. \"This was surprising,\" Dragon said, \"and we wanted to know how a bottom-dwelling fish was getting a cancer we associate with exposure to too much sunlight.\" Dragon, a researcher at the UVM Cancer Center in the Larner College of Medicine, and her colleagues began what she describes as a \"deep dive,\" into the genetic makeup of the tumors. They initially expected to identify a genetic mutation that predisposed the fish to developing cancer. The researchers used whole-genome sequencing to examine and compare the DNA of cancer cells and healthy tissue collected from affected fish. Surprisingly, tumors from different fish were genetically more similar to one another than they were to the fish in which they were growing. This is a defining feature of a clonally transmissible cancer. Instead of arising separately in each animal, the cancer originated from a common lineage of tumor cells capable of spreading between individuals and establishing new tumors. \"Hundreds of thousands of genetic variants are shared among tumor samples but absent from host fish, vastly exceeding levels seen in conventional cancers,\" the study reports. The finding represents only the fourth known type of transmissible cancer in the animal kingdom and the first identified in a fish or freshwater species. Other examples include the facial tumor disease affecting Tasmanian devils, a sexually transmissible tumor in dogs, and cancers resembling leukemia that occur in clams, mussels, and other bivalve mollusks. The researchers are now investigating how living cancer cells move from one fish to another. \"It seems to only happen in larger fish that are of spawning age,\" said Mark Henderson, a fish biologist and study co-leader in UVM's Rubenstein School of Environment and Natural Resources. \"Maybe some part of spawning behavior leads to the spreading of the cancer between animals.\" Brown bullhead gather in closely packed groups in shallow water during spawning. Direct physical contact during these gatherings could provide opportunities for cancer cells to transfer between fish. Another possible route involves the lake sediment. Brown bullhead lack scales and spend much of their time near the bottom, where they could encounter cancer cells that have detached from infected fish. The researchers also suggest that exposure to pollutants or hormonal changes may impair the fishes' immune defenses, increasing their susceptibility to the cancer. Naturally occurring arsenic is another factor under investigation. The long-term consequences for brown bullhead populations remain unclear. Transmissible cancers can have dramatically different effects depending on the species they infect. For example, contagious facial tumors have eliminated 90% of some Tasmanian devil populations. By contrast, a transmissible cancer affecting dogs has persisted alongside its hosts for thousands of years. Even brown bullhead with extensive tumors in Lake Memphremagog can survive for several years. However, scientists do not yet know how the disease will affect the population over time. Lake Memphremagog supplies drinking water to more than 175,000 people, but researchers emphasize that the cancer poses no known danger to humans. According to the team, the tumor cells cannot infect or survive in another species, and affected fish can safely be handled and studied. Nevertheless, the discovery raises broader questions about how environmental pollution, habitat stress, and climate change might shape the emergence and transmission of wildlife diseases. \"And, personally, I wouldn't eat the ones with tumors,\" says Henderson, who estimates that approximately 30% of the lake's brown bullhead are affected. Some environmental advocates have questioned whether contaminants leaking from the nearby Coventry Landfill could be responsible for the disease. However, the research team has found no evidence supporting that explanation. The cancer occurs throughout the 32-mile-long lake, including among separate populations of fish that do not reproduce with one another. Cases are not concentrated in South Bay near the landfill, a pattern that would be expected if the facility were responsible. Water quality testing also revealed that Lake Memphremagog contains similarly low concentrations of pollutants to those measured in other regional lakes and waterways. These include Lake Champlain, where transmissible melanoma has not been identified. The researchers have broadened their investigation to include bodies of water in Vermont, New Hampshire, Maine, and New Brunswick. They have since detected the same cancer in \"a few other ponds and lakes in this region,\" said Peter Emerson, a biologist for the State of Vermont and co-leader of the new study. According to Emerson, many of these locations have exceptionally clean water and are far from landfills or sources of toxic discharge. One potentially important clue, however, is the presence of unusually high concentrations of arsenic in the tumor cells. Arsenic is a toxic element and a known carcinogen, meaning it can cause cancer. The locations where the disease has been detected also appear to correspond with areas where surrounding soils contain higher concentrations of arsenic. \"Arsenic is found naturally throughout New England, and there are really high concentrations of it in Vermont's Northeast Kingdom as well as up through Maine, which is where we've also seen evidence of this cancer,\" says Henderson. The scientists are now investigating the evolutionary history of the catfish cancer, including how long it has existed and whether contagious cancers are more widespread than previously recognized. \"Our contention is that maybe it's not as rare as everyone thinks. We're just not seeing it,\" says Dragon. \"In the case of transmissible cancers, it may be that we don't see many simply because we aren't looking for them.\" Remarkably, some of the earliest possible evidence of the disease may be hidden in the journals of American writer and naturalist Henry David Thoreau. While visiting the Concord River in Massachusetts in July 1852, Thoreau recorded an unusual observation: \"one of these large pouts [catfish] had a very large velvet-black spot, which included the right pectoral fin; a kind of disease I have often observed on them.\" Six years later, Thoreau described another diseased catfish in the Assabet, a tributary of the Concord River, writing: \"I see a pout this afternoon in the Assabe",
+   "doi": [
+    "10.1038/s41586-026-10828-6"
+   ],
+   "journal_ref": "Journal Reference : Emily E. Curd, Samuel F. M. Hart, James Lubkowitz, Kirsten M. Tracy, Lucas Milazzo, Matthew Bodnar, Tom Jones, Mark J. Henderson, Peter Emerson, Julie A. Dragon. Brown bullhead catfish melanoma represents a novel transmissible cancer . Nature , 2026; 657 (8130): 245 DOI: 10.1038/s41586-026-10828-6",
+   "facts": [
+    "Beginning in 2012, anglers and biologists noticed a dramatic rise in the number of brown bullhead catfish ( Ameiurus nebulosus ) sporting raised black patches in Lake Memphremagog, which straddles the border between Vermont and Quebec.",
+    "By 2014, nearly one-third of the fish displayed these unusual skin lesions.",
+    "For example, contagious facial tumors have eliminated 90% of some Tasmanian devil populations.",
+    "Lake Memphremagog supplies drinking water to more than 175,000 people, but researchers emphasize that the cancer poses no known danger to humans.",
+    "\"And, personally, I wouldn't eat the ones with tumors,\" says Henderson, who estimates that approximately 30% of the lake's brown bullhead are affected.",
+    "The cancer occurs throughout the 32-mile-long lake, including among separate populations of fish that do not reproduce with one another.",
+    "Nearly half the head, from the snout backward diagonally, is covered with an inky-black kind of leprosy, like a crustaceous lichen.\" Researchers are currently surveying ponds and rivers across Massachusetts to better understand the geographical distribution of the cancer and determine whether the disease may have originated there."
+   ],
+   "sample": [
+    "175,000 people"
    ]
+  },
+  {
+   "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261222034052.htm",
+   "summary": "An enhanced Mediterranean diet combined with moderate exercise and professional support reduced the risk of type 2 diabetes by 31% in a major six-year clinical trial. The findings highlight how relatively modest lifestyle changes could help combat a growing global health crisis.",
+   "date": "2026-12-23",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-24",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261222034052.htm"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 7,
+   "why": [
+    "형식 SCALE",
+    "생활소재: diet, exercise"
+   ],
+   "text": "A Mediterranean diet may offer even greater protection against type 2 diabetes when combined with a few targeted lifestyle changes. A major clinical trial in Spain found that pairing the diet with moderate calorie reduction, regular physical activity, and professional weight management support lowered the relative risk of developing the disease by 31% compared with following a traditional Mediterranean diet alone. The findings come from PREDIMED-Plus , a large clinical trial involving the University of Navarra and more than 200 researchers from 22 other Spanish universities, hospitals, and research institutions. The research was carried out across more than 100 primary care centers within Spain's National Health System. The Mediterranean diet is already widely recognized for its health benefits. Built around vegetables, fruits, legumes, whole grains, nuts, olive oil, and fish, this eating pattern has been associated with better cardiovascular and metabolic health. Researchers wanted to determine whether combining it with additional lifestyle interventions could provide even greater protection against diabetes. PREDIMED-Plus, the largest nutrition trial conducted in Europe, began in 2013 after the University of Navarra received an Advanced Grant of more than €2 million from the European Research Council (ERC). Additional institutions joined the project between 2014 and 2016, bringing total funding to more than €15 million. Most of this financial support came from the Carlos III Health Institute (ISCIII) and the Center for Biomedical Research Network (CIBER) through its research areas of Physiopathology of Obesity and Nutrition (CIBEROBN), Epidemiology and Public Health (CIBERESP), and Diabetes and Associated Metabolic Diseases (CIBERDEM). Published in Annals of Internal Medicine , the study tracked 4,746 adults between the ages of 55 and 75 for six years. All participants had overweight or obesity and metabolic syndrome, but none had previously been diagnosed with cardiovascular disease or diabetes. Metabolic syndrome refers to a combination of health problems that can include elevated blood sugar, high blood pressure, excess abdominal fat, and abnormal cholesterol or triglyceride levels. Together, these factors increase the likelihood of developing type 2 diabetes and cardiovascular disease. To determine whether an enhanced Mediterranean diet could offer additional protection against diabetes, the researchers randomly assigned participants to two groups. The first group followed a Mediterranean diet with a planned reduction in daily energy intake (about 600 kcal fewer per day), a program of moderate physical activity (brisk walking, strength and balance training), and ongoing professional guidance to support weight management. The comparison group received advice on following a traditional Mediterranean diet without calorie restrictions or specific exercise recommendations. After six years, the estimated absolute risk of developing type 2 diabetes was 9.5% among participants in the intensive lifestyle intervention group, compared with 12% in the comparison group. The statistical analysis found that the incidence of diabetes was relatively lower by 31% in the intervention group. Participants receiving the more comprehensive intervention experienced additional benefits. They lost an average of 3.3 kg and reduced their waist circumference by 3.6 cm. In comparison, participants following the traditional Mediterranean diet lost an average of 0.6 kg and reduced their waist circumference by 0.3 cm. In practical terms, the intervention prevented approximately three cases of type 2 diabetes for every 100 people who participated, a difference that could have substantial public health implications if replicated on a larger scale. \"Diabetes is the first solid clinical outcome for which we have shown -- using the strongest available evidence -- that the Mediterranean diet with calorie reduction, physical activity and weight loss is a highly effective preventive tool,\" said Miguel Ángel Martínez-González, Professor of Preventive Medicine and Public Health at the University of Navarra, Adjunct Professor of Nutrition at Harvard University, and one of the project's principal investigators. \"Applied at scale in at-risk populations, these modest and sustained lifestyle changes could prevent thousands of new diagnoses every year. We hope soon to show similar evidence for other major public health challenges.\" According to estimates from the International Diabetes Federation , approximately 589 million adults worldwide live with diabetes, more than 90% of whom have type 2 diabetes. This puts the global number of people with type 2 diabetes at more than 530 million. Several factors are contributing to the rapid rise in cases, including urbanization (unhealthy diets, sedentary lifestyles, reduced physical activity), population aging, and increasing rates of overweight and obesity. Approximately 4.7 million adults in Spain live with diabetes (most of them type 2), placing the country among those with the highest diabetes prevalence in Europe. Across Europe, the disease affects more than 65 million people. In the United States, approximately 38.5 million people live with diabetes. The country's prevalence is considerably higher than the global average, and its healthcare spending per person with diabetes is among the highest in the world. Type 2 diabetes develops when the body becomes less responsive to insulin, the hormone that helps move glucose from the bloodstream into cells. Over time, the body may also struggle to produce enough insulin to maintain healthy blood sugar levels. Persistently elevated blood sugar can damage organs and blood vessels, increasing the risk of heart disease, kidney disease, and other metabolic complications. Experts consider prevention an essential part of addressing this growing public health emergency. The benefits of the Mediterranean diet may come partly from its ability to improve how efficiently the body responds to insulin and reduce inflammation. Physical activity and modest weight loss can provide additional metabolic benefits, potentially strengthening the effects of the dietary pattern. \"The Mediterranean diet acts synergistically to improve insulin sensitivity and reduce inflammation. With PREDIMED-Plus, we demonstrate that combining calorie control and physical activity enhances these benefits,\" explained Miguel Ruiz-Canela, Professor and Chair of the Preventive Medicine and Public Health Department at the University of Navarra's School of Medicine and co-first author of the study. \"It is a tasty, sustainable and culturally accepted approach that offers a practical and effective way to prevent type 2 diabetes -- a global disease that is, to a large extent, avoidable.\" Although the findings provide strong evidence for the benefits of the intervention among older adults with elevated metabolic risk, diabetes prevention was a secondary outcome of the larger clinical trial. Researchers also relied on participants to report how closely they followed their diets. The findings attracted international attention, with Annals of Internal Medicine publishing an accompanying editorial by Sharon J. Herring and Gina L. Tripicchio, nutrition and public health specialists at Temple University (Philadelphia, USA). The authors highlighted the clinical importance of the results and the potential for similar programs to serve as a practical model for preventing type 2 diabetes. However, introducing this approach in countries outside the Mediterranean region, including the United States, presents several challenges. These include unequal access to nutritious food, urban environments that may discourage physical activity, and limited availability of professional guidance and support. The editorial advocates for stronger public policies that make healthy food and supportive environments more accessible across different communities. At a time when medic",
+   "doi": [
+    "10.7326/ANNALS-25-00388",
+    "10.7326/ANNALS-25-02748"
+   ],
+   "journal_ref": "Journal References : Miguel Ruiz-Canela, Dolores Corella, Miguel Ángel Martínez-González, Nancy Babio, J. Alfredo Martínez, Luis Forga, Ángel M. Alonso-Gómez, Julia Wärnberg, Jesús Vioque, Dora Romaguera, José López-Miranda, Ramón Estruch, José Manuel Santos-Lozano, Luis Serra-Majem, Aurora Bueno-Cavanillas, Josep A. Tur, Vicente Martín-Sánchez, Antoni Riera-Mestre, Miguel Delgado-Rodríguez, Pilar",
+   "facts": [
+    "A Mediterranean diet may offer even greater protection against type 2 diabetes when combined with a few targeted lifestyle changes.",
+    "A major clinical trial in Spain found that pairing the diet with moderate calorie reduction, regular physical activity, and professional weight management support lowered the relative risk of developing the disease by 31% compared with following a traditional Mediterranean diet alone.",
+    "The findings come from PREDIMED-Plus , a large clinical trial involving the University of Navarra and more than 200 researchers from 22 other Spanish universities, hospitals, and research institutions.",
+    "The research was carried out across more than 100 primary care centers within Spain's National Health System.",
+    "PREDIMED-Plus, the largest nutrition trial conducted in Europe, began in 2013 after the University of Navarra received an Advanced Grant of more than €2 million from the European Research Council (ERC).",
+    "Additional institutions joined the project between 2014 and 2016, bringing total funding to more than €15 million.",
+    "Published in Annals of Internal Medicine , the study tracked 4,746 adults between the ages of 55 and 75 for six years.",
+    "Together, these factors increase the likelihood of developing type 2 diabetes and cardiovascular disease.",
+    "The first group followed a Mediterranean diet with a planned reduction in daily energy intake (about 600 kcal fewer per day), a program of moderate physical activity (brisk walking, strength and balance training), and ongoing professional guidance to support weight management.",
+    "After six years, the estimated absolute risk of developing type 2 diabetes was 9.5% among participants in the intensive lifestyle intervention group, compared with 12% in the comparison group."
+   ],
+   "sample": [
+    "100 people",
+    "4,746 adults"
+   ]
+  },
+  {
+   "title": "Plasma biomarkers and MRI could help predict cognitive decline in Parkinson's disease",
+   "link": "https://medicalxpress.com/news/2026-12-plasma-biomarkers-mri-cognitive-decline.html",
+   "key": "https://medicalxpress.com/news/2026-12-plasma-biomarkers-mri-cognitive-decline.html",
+   "summary": "Cognitive impairment (CI) is a common outcome in patients with Parkinson's disease (PD). The risk of dementia increases as Parkinson's disease progresses, particularly after 20 years. There are no effective treatments for CI, and it worsens a patient's quality of life. Early detection may provide opportunities for timely intervention and management. Unfortunately, there are no definitive ways to predict CI in patients with PD.",
+   "date": "2026-12-24",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-24",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-plasma-biomarkers-mri-cognitive-decline.html"
+   ],
+   "format": "PRESS",
+   "catch": [],
+   "score": 7,
+   "why": [
+    "형식 PRESS",
+    "훅: no effect",
+    "생활소재: dementia"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-plasma-biomarkers-mri-cognitive-decline.html"
+  },
+  {
+   "title": "Cardiac anatomy could influence the success of mitral valve replacement",
+   "link": "https://medicalxpress.com/news/2026-12-cardiac-anatomy-success-mitral-valve.html",
+   "key": "https://medicalxpress.com/news/2026-12-cardiac-anatomy-success-mitral-valve.html",
+   "summary": "If the mitral valve in the heart is leaking, blood can flow back in the wrong direction. For some patients, catheter-assisted mitral valve replacement is then an important treatment option. A research team at the Medical University of Vienna has now shown that certain anatomical features of the heart may be associated with an increased risk following the procedure.",
+   "date": "2026-12-23",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-24",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-cardiac-anatomy-success-mitral-valve.html"
+   ],
+   "format": "CUT",
+   "catch": [
+    "상관관계"
+   ],
+   "score": 7,
+   "why": [
+    "형식 CUT",
+    "훅: wrong",
+    "생활소재: cat"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-cardiac-anatomy-success-mitral-valve.html"
   },
   {
    "title": "Exploring the role of microRNAs in epithelial tissue development and tumor suppression",
@@ -517,59 +612,6 @@
    "why": [
     "형식 CUT",
     "훅: actually"
-   ]
-  },
-  {
-   "title": "Eating blueberries increases blood flow to brain regions linked to cognition, trial shows",
-   "link": "https://medicalxpress.com/news/2026-12-blueberries-blood-brain-regions-linked.html",
-   "key": "https://medicalxpress.com/news/2026-12-blueberries-blood-brain-regions-linked.html",
-   "summary": "Could blueberries—known for their antioxidants, fiber and low glycemic index—help slow or prevent cognitive decline?",
-   "date": "2026-12-18",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-18",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-blueberries-blood-brain-regions-linked.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-blueberries-blood-brain-regions-linked.html"
-   ],
-   "format": "SCALE",
-   "catch": [
-    "상관관계"
-   ],
-   "score": 6,
-   "why": [
-    "형식 SCALE",
-    "생활소재: brain"
-   ]
-  },
-  {
-   "title": "The aging journey of a memory protein reveals a reversible mechanism of memory decline",
-   "link": "https://medicalxpress.com/news/2026-12-aging-journey-memory-protein-reveals.html",
-   "key": "https://medicalxpress.com/news/2026-12-aging-journey-memory-protein-reveals.html",
-   "summary": "Researchers from the School of Biomedical Sciences at the LKS Faculty of Medicine, the University of Hong Kong (HKUMed), have discovered that age-related memory decline is linked to a brain protein called Orb2. For the first time, the team tracked how this protein changes its structure throughout a fruit fly's adult life and found that these age-related changes weaken the protein's ability to support long-term memory. By modifying the protein's structure, the researchers could reverse these age-related changes and restore memory function in older fruit flies.",
-   "date": "2026-12-18",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-18",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-aging-journey-memory-protein-reveals.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-aging-journey-memory-protein-reveals.html"
-   ],
-   "format": "",
-   "catch": [
-    "동물 실험",
-    "상관관계"
-   ],
-   "score": 6,
-   "why": [
-    "훅: first time",
-    "생활소재: aging, memory, brain"
    ]
   },
   {
@@ -828,53 +870,6 @@
    ]
   },
   {
-   "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261221061308.htm",
-   "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
-   "date": "2026-12-23",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-23",
-   "text": "An unusual sea creature prized as a delicacy in parts of Asia could help scientists uncover new ways to combat aging. Experiments in older mice have shown that naturally occurring compounds extracted from sea squirts can improve memory, repair deteriorating connections between brain cells, reduce brain inflammation, and even stimulate the growth of thicker, darker hair. More recently, researchers have found encouraging evidence that similar compounds derived from seafood may also improve certain aspects of memory in humans. The possibility of a supplement that could counteract some of the most familiar consequences of growing older gained attention in 2022, when researchers from Xi'an Jiaotong-Liverpool University, Stanford University, Shanghai Jiao Tong University, and the University of Chinese Academy of Sciences published their findings in Frontiers in Molecular Biosciences . Their research focused on a group of marine animals known scientifically as Ascidiacea, or sea squirts. Despite their unusual appearance, these creatures are edible and are sometimes served raw in Korea (where it is known as meongge , or 멍게) and Japan ( hoya , or ホヤ). What makes sea squirts particularly interesting to scientists is their abundance of substances called plasmalogens. Plasmalogens are a specialized type of fatty molecule that forms part of the membranes surrounding cells. They help maintain the structure and function of these membranes, allowing cells to communicate and carry out many essential biological processes. Although plasmalogens occur naturally throughout the human body, they are especially abundant in the brain, heart, and immune cells. They are also important components of the membranes involved in communication between brain cells. Plasmalogen levels tend to decline as people grow older. Reduced levels have also been associated with several neurodegenerative conditions, including Alzheimer's disease and Parkinson's disease. This connection led researchers to an intriguing question: Could replenishing these naturally occurring molecules restore some of the functions that deteriorate with age? To find out, the international research team administered purified plasmalogens extracted from sea squirts to older female mice for two months. The preparation contained plasmalogens rich in omega-3 fatty acids, including DHA and EPA. The researchers observed striking changes in both the animals' cognitive abilities and their physical appearance. Within approximately three weeks of starting supplementation, the mice began growing visibly new black hair, which became increasingly thick and glossy as the experiment continued. Professor Lei Fu, the corresponding author of the study, explained: \"Our research suggests that plasmalogens may not just stop cognitive decline, but may reverse cognitive impairments in the aging brain. Additionally, aged mice fed with the plasmalogens grow new black hair that is thicker and glossier than aged mice not fed the supplement.\" The research provided the first detailed examination of how plasmalogen supplementation could influence several biological processes associated with natural brain aging in mice. To evaluate the animals' learning and memory, the scientists used a widely established behavioral test called the Morris water maze. The experiment involves placing mice in a pool containing a hidden platform where they can rest. Because mice generally prefer to avoid swimming, they are motivated to learn and remember the platform's location. As the animals repeat the task over five days, younger mice typically become increasingly efficient at navigating directly to the platform. Older mice, however, often struggle to learn its location and take considerably longer to reach it. The older animals receiving plasmalogens performed much better than those that received no supplements. Their behavior more closely resembled that of younger mice, suggesting improvements in both spatial learning and memory. To understand what was driving these changes, the researchers examined the animals' brains, paying particular attention to synapses. These are tiny junctions through which brain cells communicate with one another. The supplemented mice had more synapses and showed improvements in their structure compared with untreated animals of the same age. The ability of the brain to form, reorganize, and strengthen connections between neurons is known as synaptic plasticity. This remarkable feature of the nervous system makes it possible to acquire new skills, retain memories, and adapt to unfamiliar situations. Synaptic plasticity is particularly pronounced during childhood. As the brain ages, however, some connections deteriorate or disappear, making learning and remembering information more difficult. This deterioration can become especially severe in people with neurodegenerative diseases. The changes observed in mice receiving plasmalogens suggested that supplementation could help preserve these critical connections and support the formation of new ones. Researchers also detected an increase in biological activity associated with the growth and development of new neurons in the hippocampus, a brain region that plays a central role in learning and memory. Together, these findings suggest that plasmalogens might do more than simply protect existing brain cells from age-related damage. They may also help create conditions that support neural repair and regeneration. Another important discovery involved inflammation, a biological process increasingly recognized as a contributor to cognitive decline and neurodegenerative disease. The brain contains specialized immune cells called microglia, which normally protect nervous tissue, remove cellular debris, and respond to injury. However, these cells can become excessively active during aging. Persistent activation can trigger damaging inflammation that disrupts communication between neurons and contributes to the deterioration of healthy brain tissue. The older mice given plasmalogens showed substantially less microglial activation and brain inflammation than their untreated counterparts. This reduction in inflammation may help explain why the supplemented animals performed better in learning and memory experiments. By limiting damage associated with an overactive immune response, plasmalogens could help preserve the delicate networks necessary for normal brain function. Although the precise mechanisms responsible for the improvements remain incompletely understood, Fu identified several possible explanations. \"We found that plasmalogens significantly increase the number of molecules that aid the growth and development of neurons and synapses in the brain. This suggests that plasmalogens can promote neuroregeneration. \"There is also an increasing body of evidence that plasmalogens directly affect the structural properties of synapses. Plasmalogens may increase the fluidity and flexibility of synaptic membranes, affecting the transmission of impulses between neurons.\" In other words, plasmalogens may influence both the physical structure of brain cell membranes and the biological signals responsible for maintaining and rebuilding neural connections. Another possibility involves the gut microbiome, the vast community of microorganisms that inhabits the digestive system. These microorganisms communicate with the brain through immune, metabolic, hormonal, and nervous system pathways collectively known as the gut-brain axis. Changes in this communication system have been linked to brain inflammation, cognitive function, and neurodegenerative disease. \"Some studies have shown that dietary plasmalogens affect the microorganisms in the gut. It has been widely reported that the connection between the organisms in our gut and our brain influences neurodegeneration. It may be the plasmalogen's effect on this connection that causes the improvements in learning and memory seen in this study.\" Later Studies Reveal P",
-   "facts": [
-    "The possibility of a supplement that could counteract some of the most familiar consequences of growing older gained attention in 2022, when researchers from Xi'an Jiaotong-Liverpool University, Stanford University, Shanghai Jiao Tong University, and the University of Chinese Academy of Sciences published their findings in Frontiers in Molecular Biosciences .",
-    "The preparation contained plasmalogens rich in omega-3 fatty acids, including DHA and EPA.",
-    "In 2023, scientists at China Agricultural University reported that six weeks of plasmalogen supplementation improved memory in a mouse model of Alzheimer's disease.",
-    "Another study, published in 2024 in the same journal, uncovered a different potential benefit.",
-    "In August 2026, a study published in Frontiers in Nutrition examined the effects of plasmalogens extracted from scallops in 68 Japanese adults aged 40 and older.",
-    "In the randomized clinical trial, participants received either plasmalogens or a placebo for 12 weeks.",
-    "Among the 66 participants included in the final analysis, those receiving plasmalogens scored significantly higher on tests of verbal memory than those receiving the placebo.",
-    "The findings build on a smaller human trial published in 2020, which found improvements in combined verbal and visual memory scores among Japanese adults with mild forgetfulness who received plasmalogens extracted from sea squirts.",
-    "A larger 2017 study involving 328 people with mild Alzheimer's disease or mild cognitive impairment found no significant overall cognitive benefit compared with placebo, although some subgroup analyses suggested possible improvements."
-   ],
-   "doi": [
-    "10.1016/j.ebiom.2017.02.012",
-    "10.3389/fmolb.2022.815320",
-    "10.3389/fnut.2026.1906996"
-   ],
-   "sample": [
-    "328 people",
-    "66 participants"
-   ],
-   "journal_ref": "Journal References : Jinxin Gu, Lixue Chen, Ran Sun, Jie-Li Wang, Juntao Wang, Yingjun Lin, Shuwen Lei, Yang Zhang, Dan Lv, Faqin Jiang, Yuru Deng, James P. Collman, Lei Fu. Plasmalogens Eliminate Aging-Associated Synaptic Defects and Microglia-Mediated Neuroinflammation in Mice . Frontiers in Molecular Biosciences , 2022; 9 DOI: 10.3389/fmolb.2022.815320 Rongzi Li, Wei Xiong, Boying Li, Yixuan Li",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
-   ],
-   "format": "",
-   "catch": [
-    "동물 실험"
-   ],
-   "score": 6,
-   "why": [
-    "훅: surpris",
-    "생활소재: aging, memory, brain"
-   ]
-  },
-  {
    "title": "Fossils help explain why cave bear bones piled up in Iberian caves",
    "link": "https://phys.org/news/2026-12-fossils-cave-bones-piled-iberian.html",
    "key": "https://phys.org/news/2026-12-fossils-cave-bones-piled-iberian.html",
@@ -882,6 +877,8 @@
    "date": "2026-12-23",
    "source": "Phys.org",
    "first_seen": "2026-12-23",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-fossils-cave-bones-piled-iberian.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -894,8 +891,7 @@
    "why": [
     "형식 CUT",
     "훅: accidental"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-fossils-cave-bones-piled-iberian.html"
+   ]
   },
   {
    "title": "Mothers are carrying more of the Christmas mental load, new research finds",
