@@ -1,13 +1,13 @@
 {
  "week": "2026-12-21",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "status": [
   {
    "feed": "ScienceDaily 전체",
    "url": "https://www.sciencedaily.com/rss/all.xml",
    "ok": true,
    "items": 60,
-   "span_days": 10
+   "span_days": 11
   },
   {
    "feed": "ScienceDaily 별난연구",
@@ -28,14 +28,14 @@
    "url": "https://www.sciencedaily.com/rss/plants_animals.xml",
    "ok": true,
    "items": 60,
-   "span_days": 35
+   "span_days": 33
   },
   {
    "feed": "ScienceDaily 건강",
    "url": "https://www.sciencedaily.com/rss/top/health.xml",
    "ok": true,
    "items": 60,
-   "span_days": 14
+   "span_days": 15
   },
   {
    "feed": "Phys.org",
@@ -84,6 +84,44 @@
     "훅: turns out, shock",
     "생활소재: brain"
    ]
+  },
+  {
+   "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261218221310.htm",
+   "summary": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
+   "date": "2026-12-24",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-25",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261218221310.htm"
+   ],
+   "format": "CUT",
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 9,
+   "why": [
+    "형식 CUT",
+    "훅: surpris",
+    "생활소재: aging, memory, brain"
+   ],
+   "text": "The sight of a delicious plate of lasagna or the smell of a holiday ham can make your stomach rumble before you take your first bite. While most people are familiar with how sensory experiences prepare the body for a meal, much less is understood about how information travels in the opposite direction, from the gut to the brain through a major communication pathway called the vagus nerve. The messages carried by this nerve extend well beyond hunger and fullness. New research in mice from Stanford Medicine and the Arc Institute in Palo Alto, California, has uncovered a crucial connection between intestinal bacteria and the decline in memory and cognitive function that accompanies aging. \"Although memory loss is common with age, it affects people differently and at different ages,\" said Christoph Thaiss, PhD, assistant professor of pathology. \"We wanted to understand why some very old people remain cognitively sharp while other people see significant declines beginning in their 50s or 60s. What we learned is that the timeline of memory decline is not hardwired; it's actively modulated in the body, and the gastrointestinal tract is a critical regulator of this process.\" The researchers discovered that the gut microbiome, the community of bacteria naturally residing in the intestines, undergoes significant changes as mice grow older. Certain bacterial species become more prevalent, prompting immune cells in the gut to launch an inflammatory response. This inflammation interferes with signals traveling through the vagus nerve to the hippocampus, a brain region essential for forming memories and navigating surroundings. Remarkably, activating the vagus nerve in older mice reversed their cognitive difficulties. The animals regained the ability to recognize unfamiliar objects and navigate mazes just as effectively as younger mice. \"The degree of reversibility of age-related cognitive decline in the animals just by altering gut-brain communication was a surprise,\" Thaiss said. \"We tend to think of memory decline as a brain-intrinsic process. But this study indicates that we can enhance memory formation and brain activity by changing the composition of the gastrointestinal tract -- a kind of remote control for the brain.\" The findings were published in the journal Nature . Thaiss, who also serves as a core investigator at the Arc Institute in Palo Alto, is a senior author alongside Maayan Levy, PhD, an assistant professor of pathology and innovation investigator at the Arc Institute. Timothy Cox, a graduate student at the University of Pennsylvania, is the study's lead author. \"Our study emphasizes that processes in the brain can be modulated through peripheral intervention,\" Levy said. \"Since the gastrointestinal tract is easily accessible orally, modulating the abundance of gut microbiome metabolites is a very appealing strategy to control brain function.\" The discovery that hundreds of bacterial species inhabit the human intestine was once considered surprising. Today, the gut microbiome attracts widespread public and scientific attention as evidence continues to reveal its importance for digestion and overall health. More than a decade ago, scientists demonstrated that modifying the gut microbiome of rodents could influence both social behavior and cognitive function. Thaiss and Levy wanted to determine whether similar mechanisms might contribute to memory problems associated with aging. The process through which the brain receives and interprets signals originating within the body is known as interoception. Information transmitted from the intestines through the vagus nerve is one example. Exteroception, by contrast, describes how the brain gathers information about the external environment, primarily through the five senses of taste, touch, smell, vision, and hearing. \"Exteroception is basically how we perceive the outside,\" Thaiss said. \"We have a lot of detailed knowledge about how this works. But we know much less about how the brain senses what is going on inside the body. We don't know how many internal senses there are, or even all of what they are sensing. It's clear that our exteroception capabilities decline with age -- we grow to need eyeglasses and hearing aids, for example. And this study shows that aging also affects interoception.\" To investigate whether intestinal bacteria contribute to the \"senior moments\" commonly associated with aging, the team placed young (2-month-old) mice in the same housing as older (18-month-old) mice. By living (and pooping) in a shared environment, both groups were exposed to each other's intestinal bacteria. One month later, the scientists analyzed the microbial communities in the animals' guts. The intestinal bacteria of the younger mice had shifted to resemble those of their older companions. The behavioral changes were equally striking. Young mice carrying these \"old\" microbiomes performed significantly worse than other young animals on tests of memory and spatial navigation. They showed less interest in unfamiliar objects and struggled to find their way out of mazes, displaying behavior typically seen in older mice. The researchers also examined young and old mice that had been raised under sterile conditions from birth (meaning neither group had gut bacteria). Young animals retained their ability to form memories, but their cognitive performance deteriorated after receiving microbiome transplants from older mice. Meanwhile, older animals that had spent their entire lives without gut bacteria showed no age-related decline in memory or cognition. They performed just as well as 2-month-old mice. Even more remarkably, administering broad-spectrum antibiotics for two weeks to young mice carrying \"old\" microbiomes (and, therefore, faltering cognitive abilities) reversed their cognitive difficulties. Following treatment, the animals explored unfamiliar objects enthusiastically and completed mazes as successfully as mice in the control group. \"The object recognition test is like cognitive recognition tests in humans, where you are shown a series of images, then have to remember which ones you've seen before after some time passes,\" Thaiss said. \"And the maze test is like people trying to recall where they parked their car at a large shopping center. What these tasks have in common, in mice and in people, is that they are very strongly dependent on activity in the hippocampus, because that is where memories are encoded.\" Further investigation revealed distinct shifts in the intestinal microbial communities of aging mice. One bacterial species, Parabacteroides goldsteinii , became increasingly abundant with age and was directly associated with declining cognitive performance. Introducing this bacterium into the intestines of young mice reduced their ability to recognize unfamiliar objects and navigate mazes. These memory problems were accompanied by lower levels of activity in the hippocampus. However, when older mice received a molecule that stimulates the vagus nerve, their performance on cognitive tests improved to levels that were indistinguishable from those of younger animals. Additional experiments linked the increasing abundance of Parabacteroides goldsteinii to higher levels of metabolic compounds known as medium-chain fatty acids. These compounds prompted intestinal immune cells called myeloid cells to trigger inflammation. The resulting inflammatory response suppressed vagus nerve signaling, reduced hippocampal activity, and interfered with the formation of lasting memories. \"The GI tract is arguably the first organ system to evolve during human evolutionary history, so the evolution of cognitive processes in the brain has undoubtedly been shaped by signals coming from the intestine,\" Levy said. \"It's likely that signals from the GI tract play an important role in contextualizing memory formation.\" Thaiss added, \"Basically, we've identified a three-step pathway toward cognitive decline that starts with ",
+   "doi": [
+    "10.1038/s41586-026-10191-6"
+   ],
+   "journal_ref": "Journal Reference : Timothy O. Cox, Ashwarya S. Devason, Alan de Araujo, Sydney Mason, Madhav Subramanian, Andrea F. M. Salvador, Hélène C. Descamps, Junwon Kim, Yixuan Zhu, Lev Litichevskiy, Sunhee Jung, Won-Suk Song, Adrián Cortés-Martín, Nathan T. Henderson, Kuei-Pin Huang, Thao Nguyen, Wisath Sae-Lee, Iboro C. Umana, Maria Sacta, Ryan J. Rahman, Stephen Wisser, J. Andrew D. Nelson, Ilona Golyn",
+   "facts": [
+    "\"We wanted to understand why some very old people remain cognitively sharp while other people see significant declines beginning in their 50s or 60s.",
+    "And this study shows that aging also affects interoception.\" To investigate whether intestinal bacteria contribute to the \"senior moments\" commonly associated with aging, the team placed young (2-month-old) mice in the same housing as older (18-month-old) mice.",
+    "They performed just as well as 2-month-old mice.",
+    "Funding was provided by the Arc Institute, the National Institutes of Health (grants NIH DK019525, T32AG000255, F30AG081097, T32HG000046, F30AG080958, DP2-AG-067511, DP2-AG-067492, DP1-DK-140021, R01-NS-134976 and R01-DK-129691), the Burroughs Wellcome Fund, the American Cancer Society, the Pew Scholar Award, the Searle Scholar Program, the Edward Mallinckrodt Jr.",
+    "The Faintest Supernova Ever Seen Just Broke a 30-Year Cosmic Rule NASA’s Powerful New Roman Space Telescope Unveils Its First Stunning Images A 20-Year Scientific Assumption Falls as MIT Unlocks New Crystal Structures Dinosaur’s 519-Foot Trail Reveals Secrets Hidden for 110 Million Years"
+   ],
+   "sample": []
   },
   {
    "title": "Losing muscle as you age could signal a 42% higher risk of dementia",
@@ -157,6 +195,8 @@
    "date": "2026-12-24",
    "source": "MedicalXpress",
    "first_seen": "2026-12-24",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-astrocytes-stars-brain-metastases.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -170,8 +210,7 @@
     "형식 CUT",
     "훅: turns out",
     "생활소재: brain"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-astrocytes-stars-brain-metastases.html"
+   ]
   },
   {
    "title": "Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link",
@@ -477,6 +516,8 @@
    "date": "2026-12-24",
    "source": "MedicalXpress",
    "first_seen": "2026-12-24",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-protein-buildup-neurodegenerative-diseases.h",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -491,8 +532,7 @@
    "why": [
     "형식 CUT",
     "생활소재: dementia, alzheimer, brain"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-protein-buildup-neurodegenerative-diseases.h"
+   ]
   },
   {
    "title": "Exploring the role of microRNAs in epithelial tissue development and tumor suppression",
@@ -828,51 +868,6 @@
    ]
   },
   {
-   "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261221073127.htm",
-   "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
-   "date": "2026-12-21",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-23",
-   "text": "The brain has a built-in cleanup system that may hold untapped potential for fighting Alzheimer's disease. Research from Baylor College of Medicine has revealed that increasing the production of a single protein can help brain cells remove existing amyloid plaques and preserve cognitive function in mice. Subsequent discoveries in 2026 have strengthened the case for targeting these often overlooked cells to combat neurodegenerative disease. The Baylor researchers focused on astrocytes, star-shaped cells that perform a wide range of essential functions in the brain. By increasing levels of a protein called Sox9, the team enhanced the cells' natural ability to engulf and remove amyloid plaques, abnormal protein deposits that are a defining feature of Alzheimer's disease. The findings, first published in November 2025 in Nature Neuroscience and appearing in the journal's January 2026 issue, point to a potential therapeutic strategy that harnesses the brain's own cellular machinery to protect against cognitive decline. Although neurons receive much of the attention in Alzheimer's research, they depend on a network of supporting cells to function properly. Astrocytes help regulate the chemical environment surrounding neurons, supply metabolic support, maintain connections between brain cells, and remove unwanted cellular material. However, these functions can change considerably as the brain grows older. \"Astrocytes perform diverse tasks that are essential for normal brain function, including facilitating brain communications and memory storage. As the brain ages, astrocytes show profound functional alterations; however, the role these alterations play in aging and neurodegeneration is not yet understood,\" said first author Dr. Dong-Joo Choi, who conducted the research while working at Baylor's Center for Cell and Gene Therapy and Department of Neurosurgery. Choi is now an assistant professor at the Center for Neuroimmunology and Glial Biology, Institute of Molecular Medicine at the University of Texas Health Science Center at Houston. To better understand how astrocytes change during aging and Alzheimer's disease, the researchers focused on Sox9, a protein that controls the activity of numerous genes in aging astrocytes. Sox9 belongs to a class of proteins called transcription factors, which help determine when specific genes are switched on or off. \"We manipulated the expression of the Sox9 gene to assess its role in maintaining astrocyte function in the aging brain and in Alzheimer's disease models,\" said corresponding author Dr. Benjamin Deneen, professor and Dr. Russell J. and Marian K. Blattner Chair in the Department of Neurosurgery, director of the Center for Cancer Neuroscience, a member of the Dan L Duncan Comprehensive Cancer Center at Baylor and a principal investigator at the Jan and Dan Duncan Neurological Research Institute at Texas Children's Hospital. One particularly important aspect of the research was the timing of the intervention. Rather than attempting to prevent Alzheimer's symptoms from developing, the scientists investigated whether astrocytes could help once signs of the disease were already present. \"An important point of our experimental design is that we worked with mouse models of Alzheimer's disease that had already developed cognitive impairment, such as memory deficits, and had amyloid plaques in the brain,\" Choi said. \"We believe these models are more relevant to what we see in many patients with Alzheimer's disease symptoms than other models in which these types of experiments are conducted before the plaques form.\" The researchers genetically modified the mice to either increase Sox9 production in astrocytes or eliminate it. Over the following six months, they monitored cognitive performance using tests that measured the animals' ability to recognize objects and locations. They then examined the brains to determine how much amyloid had accumulated. The results revealed a striking difference between the two groups. Eliminating Sox9 accelerated plaque buildup and reduced both the structural complexity of astrocytes and their ability to remove amyloid deposits. Increasing Sox9 production produced the opposite results. Astrocytes became more active, developed more complex structures, and cleared existing plaques more effectively. Crucially, the mice with increased Sox9 production also maintained their cognitive abilities, suggesting that enhancing the natural cleanup functions of astrocytes could help limit further memory decline. The researchers also identified a molecular mechanism behind these effects. Sox9 regulates a receptor called MEGF10, which helps astrocytes recognize and engulf material through a process known as phagocytosis. Phagocytosis, sometimes described as cellular eating, allows cells to surround and absorb unwanted material so it can be processed internally. Enhancing MEGF10 activity in astrocytes was also sufficient to preserve cognitive function in the experimental mice, highlighting another potential target for future treatments. \"We found that increasing Sox9 expression triggered astrocytes to ingest more amyloid plaques, clearing them from the brain like a vacuum cleaner,\" Deneen said. \"Most current treatments focus on neurons or try to prevent the formation of amyloid plaques. This study suggests that enhancing astrocytes' natural ability to clean up could be just as important.\" The discovery raises an intriguing possibility: instead of relying exclusively on medications that directly target harmful proteins, future treatments could encourage the brain's own cells to become more efficient at keeping their surroundings healthy. Recent Discoveries Reveal Additional Alzheimer's Defense Mechanisms Research published throughout 2026 has uncovered other ways in which astrocytes may help combat Alzheimer's disease, including by working alongside microglia, the brain's resident immune cells. In December 2026, a study led by researchers at the University of Connecticut Health Center and published in Science Advances identified a signaling protein called CXCL14 that astrocytes use to influence the behavior of microglia. An analysis of human and mouse data revealed that astrocytes generally produced less CXCL14 as Alzheimer's disease progressed. However, some astrocytes continued producing the protein and were concentrated around amyloid plaques. Increasing CXCL14 production in mouse astrocytes encouraged nearby microglia to respond to amyloid deposits, reduced early plaque accumulation, and limited damage to neuronal projections. It also helped suppress potentially harmful inflammatory signaling. A separate study published in June 2026 in Immunity identified an enzyme called PAD2 that appeared to interfere with the brain's natural defenses. Researchers found elevated levels of the enzyme in astrocytes surrounding amyloid plaques in both human Alzheimer's brain tissue and mouse models of the disease. Blocking PAD2 in mice improved amyloid removal by microglia, reduced inflammation, and improved learning and memory. Together, these discoveries suggest that astrocytes can influence Alzheimer's progression in multiple ways. Not only can they remove unwanted protein deposits themselves, but they can also regulate the cleanup activity of neighboring immune cells. Harnessing the brain's cellular cleanup system will require considerable precision. A December 2026 scientific review published in Brain Sciences highlighted the complex role of MEGF10, the receptor regulated by Sox9. In addition to helping astrocytes remove amyloid, MEGF10 participates in the elimination of synapses, the specialized connections through which neurons communicate. Although this is a normal part of maintaining healthy brain circuits, excessive synapse removal can contribute to cognitive impairment. An important challenge for researchers will therefore be finding ways to enhance beneficial plaque removal without inadvertently damaging the ",
-   "facts": [
-    "Subsequent discoveries in 2026 have strengthened the case for targeting these often overlooked cells to combat neurodegenerative disease.",
-    "By increasing levels of a protein called Sox9, the team enhanced the cells' natural ability to engulf and remove amyloid plaques, abnormal protein deposits that are a defining feature of Alzheimer's disease.",
-    "The findings, first published in November 2025 in Nature Neuroscience and appearing in the journal's January 2026 issue, point to a potential therapeutic strategy that harnesses the brain's own cellular machinery to protect against cognitive decline.",
-    "To better understand how astrocytes change during aging and Alzheimer's disease, the researchers focused on Sox9, a protein that controls the activity of numerous genes in aging astrocytes.",
-    "Sox9 belongs to a class of proteins called transcription factors, which help determine when specific genes are switched on or off.",
-    "\"We manipulated the expression of the Sox9 gene to assess its role in maintaining astrocyte function in the aging brain and in Alzheimer's disease models,\" said corresponding author Dr.",
-    "\"We believe these models are more relevant to what we see in many patients with Alzheimer's disease symptoms than other models in which these types of experiments are conducted before the plaques form.\" The researchers genetically modified the mice to either increase Sox9 production in astrocytes or eliminate it.",
-    "Eliminating Sox9 accelerated plaque buildup and reduced both the structural complexity of astrocytes and their ability to remove amyloid deposits.",
-    "Increasing Sox9 production produced the opposite results.",
-    "Crucially, the mice with increased Sox9 production also maintained their cognitive abilities, suggesting that enhancing the natural cleanup functions of astrocytes could help limit further memory decline."
-   ],
-   "doi": [
-    "10.1016/j.immuni.2026.03.007",
-    "10.1038/s41593-025-02115-w",
-    "10.1126/sciadv.aeg6821"
-   ],
-   "sample": [],
-   "journal_ref": "Journal References : Dong-Joo Choi, Sanjana Murali, Wookbong Kwon, Junsung Woo, Eun-Ah Christine Song, Yeunjung Ko, Debosmita Sardar, Brittney Lozzi, Yi-Ting Cheng, Michael R. Williamson, Teng-Wei Huang, Kaitlyn Sanchez, Joanna Jankowsky, Benjamin Deneen. Astrocytic Sox9 overexpression in Alzheimer’s disease mouse models promotes Aβ plaque phagocytosis and preserves cognitive function . Nature Neu",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
-   ],
-   "format": "CUT",
-   "catch": [
-    "동물 실험"
-   ],
-   "score": 6,
-   "why": [
-    "형식 CUT",
-    "생활소재: alzheimer, brain, mice"
-   ]
-  },
-  {
    "title": "Fossils help explain why cave bear bones piled up in Iberian caves",
    "link": "https://phys.org/news/2026-12-fossils-cave-bones-piled-iberian.html",
    "key": "https://phys.org/news/2026-12-fossils-cave-bones-piled-iberian.html",
@@ -904,6 +899,8 @@
    "date": "2026-12-24",
    "source": "Phys.org",
    "first_seen": "2026-12-24",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-tiger-stripes-turing-theory-gel.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -918,8 +915,7 @@
    "why": [
     "형식 CUT",
     "훅: secret"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-tiger-stripes-turing-theory-gel.html"
+   ]
   },
   {
    "title": "Ice Age remains reveal life at La Garma, from butchering animals to keeping house",
@@ -929,6 +925,8 @@
    "date": "2026-12-24",
    "source": "Phys.org",
    "first_seen": "2026-12-24",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-ice-age-reveal-life-la.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -941,8 +939,30 @@
    "why": [
     "형식 CUT",
     "생활소재: diet"
+   ]
+  },
+  {
+   "title": "Experts call for proactive action on aging levees",
+   "link": "https://phys.org/news/2026-12-experts-proactive-action-aging-levees.html",
+   "key": "https://phys.org/news/2026-12-experts-proactive-action-aging-levees.html",
+   "summary": "The number of people worldwide exposed to major floods is projected to grow from 1.6 billion to 1.9 billion by 2100, while the levees that keep floodwater away from homes, farms and cities are aging as seas rise, rainfall becomes more extreme and storm surges grow stronger. Yet efforts to adapt them remain largely reactive, triggered by catastrophic failures, according to a United Nations University report released today.",
+   "date": "2026-12-24",
+   "source": "Phys.org",
+   "first_seen": "2026-12-25",
+   "sources": [
+    "Phys.org"
    ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-ice-age-reveal-life-la.html"
+   "links": [
+    "https://phys.org/news/2026-12-experts-proactive-action-aging-levees.html"
+   ],
+   "format": "PRESS",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 PRESS",
+    "생활소재: cat, aging"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-experts-proactive-action-aging-levees.html"
   },
   {
    "title": "Mothers are carrying more of the Christmas mental load, new research finds",
@@ -1179,30 +1199,6 @@
    "why": [
     "형식 CUT",
     "생활소재: bird"
-   ]
-  },
-  {
-   "title": "New chemistry strategy opens access to hard-to-make chiral 3D molecules for drug discovery",
-   "link": "https://phys.org/news/2026-12-chemistry-strategy-access-hard-chiral.html",
-   "key": "https://phys.org/news/2026-12-chemistry-strategy-access-hard-chiral.html",
-   "summary": "A long-standing problem in chemistry is constructing the desired form of certain target molecules. One example is a chiral tertiary alcohol, a structure with an alcohol group attached to a central carbon that also carries three different carbon-based groups. These structures are found in many biologically active molecules and are important in medicinal chemistry. Similar to left and right hands, such molecules exist in two mirror-image forms, a property known as chirality. Controlling which form is produced can prove vital when designing new medicines.",
-   "date": "2026-12-19",
-   "source": "Phys.org",
-   "first_seen": "2026-12-20",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-chemistry-strategy-access-hard-chiral.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
-   ],
-   "links": [
-    "https://phys.org/news/2026-12-chemistry-strategy-access-hard-chiral.html"
-   ],
-   "format": "DOSE",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 DOSE",
-    "생활소재: alcohol"
    ]
   },
   {
