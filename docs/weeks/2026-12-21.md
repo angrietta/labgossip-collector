@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-12-21
 
-최근 8일 누적 871건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 918건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. A protein in nerve cells bends the rules of bundling
 - 점수 9 · CUT · Phys.org · 2026-12-22
@@ -25,13 +25,19 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: For many people, the holiday season can raise many questions about food and eating. Which food-based rituals should you participate in? Should you share a festive family meal or exchange sweets with your neighbors? What foods should you prepare? How much should you eat? Should you maintain the dieta
 
-## 4. Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link
+## 4. Astrocytes—rising stars in the fight against brain metastases
+- 점수 8 · CUT · MedicalXpress · 2026-12-24
+- https://medicalxpress.com/news/2026-12-astrocytes-stars-brain-metastases.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: When cancer spreads from the primary tumor to a distant organ, the relationships it forges with its new cellular neighbors may decide the fate of the disease. It now turns out that cancer cells trying to seed metastases in the brain initially meet with a chilly reception from a previously unrecogniz
+
+## 5. Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link
 - 점수 7 · DOSE · MedicalXpress · 2026-12-21
 - https://medicalxpress.com/news/2026-12-anticancer-drug-alzheimer-treatment-link.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: With Alzheimer's disease affecting roughly 1 in 9 South Carolinians age 65 and older, researchers at MUSC are tackling the challenge by exploring a new approach to treatment. In a study published in EMBO Reports, the team identified a mechanism that may help to explain why aging brain cells struggle
 
-## 5. James Webb’s mysterious Little Red Dots may not be what we thought
+## 6. James Webb’s mysterious Little Red Dots may not be what we thought
 - 점수 7 · WEIGH · ScienceDaily 전체 · 2026-12-21
 - https://www.sciencedaily.com/releases/2026/12/261219225145.htm
 - DOI: 10.3847/2041-8213/ae6dae
@@ -42,31 +48,31 @@
   - ""A supermassive star is precisely the kind of environment that could produce this combination." During the early stages of a globular cluster's development, frequent collisions between its stars could have produced an extraordinary stellar giant with a mass hundreds of thousands of times greater than that of the Sun."
   - "DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story Scientists Discover New Snake Species Hiding in Plain Sight for Nearly 60 Years"
 
-## 6. Detox diets and foods might feel like they're doing us good, but what does the science say?
+## 7. Detox diets and foods might feel like they're doing us good, but what does the science say?
 - 점수 7 · SCALE · MedicalXpress · 2026-12-21
 - https://medicalxpress.com/news/2026-12-detox-diets-foods-theyre-good.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Do you feel sluggish, tired or bloated, or want to lose weight? Your social media feed likely has a new detox product or diet plan its sellers claim can help. The idea of a detox is far from new. Its origins can be traced back to ancient Greece, China, India and Egypt. The belief was that toxins bui
 
-## 7. A widely used tool may underestimate heart disease risk among breast cancer survivors
+## 8. A widely used tool may underestimate heart disease risk among breast cancer survivors
 - 점수 7 · PRESS · MedicalXpress · 2026-12-22
 - https://medicalxpress.com/news/2026-12-widely-tool-underestimate-heart-disease.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A computational model commonly used to forecast the likelihood of patients developing heart failure, coronary heart disease or stroke may underestimate risk for survivors of breast cancer. In a new study, National Institutes of Health (NIH) researchers applied the Predicting the Risk of Cardiovascul
 
-## 8. Could a grocery prescription help lower blood pressure? A pilot program shows early promise
+## 9. Could a grocery prescription help lower blood pressure? A pilot program shows early promise
 - 점수 7 · SCALE · MedicalXpress · 2026-12-23
 - https://medicalxpress.com/news/2026-12-grocery-prescription-blood-pressure-early.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Food insecurity is a major issue across the globe, with 1 in 7 U.S. households (13.7%) experiencing food insecurity, or a lack of access to an affordable, nutritious diet, in 2024. A small-scale clinical trial called THRIVE investigated whether a "food-is-medicine" program with a culturally tailored
 
-## 9. Starting hormone therapy around menopause shows no clear dementia benefit
+## 10. Starting hormone therapy around menopause shows no clear dementia benefit
 - 점수 7 · DOSE · MedicalXpress · 2026-12-22
 - https://medicalxpress.com/news/2026-12-hormone-therapy-menopause-dementia-benefit.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Menopausal hormone therapy (MHT), often called hormone replacement therapy, works wonders for women experiencing hot flashes, vaginal discomfort or sleep disturbances during the menopausal transition period when natural estrogen in the body starts to drop. Beyond the physical symptoms of menopause, 
 
-## 10. A bizarre contagious cancer is spreading from fish to fish
+## 11. A bizarre contagious cancer is spreading from fish to fish
 - 점수 7 · CUT · ScienceDaily 전체 · 2026-12-23
 - https://www.sciencedaily.com/releases/2026/12/261222065129.htm
 - DOI: 10.1038/s41586-026-10828-6
@@ -79,7 +85,7 @@
   - "Lake Memphremagog supplies drinking water to more than 175,000 people, but researchers emphasize that the cancer poses no known danger to humans."
   - ""And, personally, I wouldn't eat the ones with tumors," says Henderson, who estimates that approximately 30% of the lake's brown bullhead are affected."
 
-## 11. This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%
+## 12. This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%
 - 점수 7 · SCALE · ScienceDaily 전체 · 2026-12-23
 - https://www.sciencedaily.com/releases/2026/12/261222034052.htm
 - DOI: 10.7326/ANNALS-25-00388, 10.7326/ANNALS-25-02748
@@ -91,26 +97,33 @@
   - "The research was carried out across more than 100 primary care centers within Spain's National Health System."
   - "PREDIMED-Plus, the largest nutrition trial conducted in Europe, began in 2013 after the University of Navarra received an Advanced Grant of more than €2 million from the European Research Council (ERC)."
 
-## 12. Plasma biomarkers and MRI could help predict cognitive decline in Parkinson's disease
+## 13. Plasma biomarkers and MRI could help predict cognitive decline in Parkinson's disease
 - 점수 7 · PRESS · MedicalXpress · 2026-12-24
 - https://medicalxpress.com/news/2026-12-plasma-biomarkers-mri-cognitive-decline.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Cognitive impairment (CI) is a common outcome in patients with Parkinson's disease (PD). The risk of dementia increases as Parkinson's disease progresses, particularly after 20 years. There are no effective treatments for CI, and it worsens a patient's quality of life. Early detection may provide op
 
-## 13. Cardiac anatomy could influence the success of mitral valve replacement
+## 14. Cardiac anatomy could influence the success of mitral valve replacement
 - 점수 7 · CUT · MedicalXpress · 2026-12-23
 - https://medicalxpress.com/news/2026-12-cardiac-anatomy-success-mitral-valve.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: If the mitral valve in the heart is leaking, blood can flow back in the wrong direction. For some patients, catheter-assisted mitral valve replacement is then an important treatment option. A research team at the Medical University of Vienna has now shown that certain anatomical features of the hear
 
-## 14. Exploring the role of microRNAs in epithelial tissue development and tumor suppression
+## 15. One protein's buildup is associated with three neurodegenerative diseases
+- 점수 7 · CUT · MedicalXpress · 2026-12-24
+- https://medicalxpress.com/news/2026-12-protein-buildup-neurodegenerative-diseases.html
+- 주의: 상관관계
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: One of the hallmarks of Alzheimer's disease is the buildup of protein deposits in the brain—tau tangles and amyloid plaques. But another protein also accumulates in the brains of many people with Alzheimer's: TDP-43, which is mainly associated with two other neurodegenerative diseases, amyotrophic l
+
+## 16. Exploring the role of microRNAs in epithelial tissue development and tumor suppression
 - 점수 6 · CUT · MedicalXpress · 2026-12-17
 - https://medicalxpress.com/news/2026-12-exploring-role-micrornas-epithelial-tissue.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A new Northwestern Medicine study published in Nature Communications has explored the role of a specific family of small, noncoding RNA molecules called miR-200 microRNAs, which are known for their potent ability to suppress tumor formation, and has for the first time detailed the family's role in r
 
-## 15. Astronomers accidentally discover the most chemically pristine galaxy ever seen
+## 17. Astronomers accidentally discover the most chemically pristine galaxy ever seen
 - 점수 6 · 형식? · ScienceDaily 전체 · 2026-12-17
 - https://www.sciencedaily.com/releases/2026/12/261217005624.htm
 - DOI: 10.1038/s41586-026-11349-y
@@ -121,7 +134,7 @@
   - ""Instead of only passing through the cosmic web, one particular line of sight intersected UMP-DLA-1," says Bosman."
   - "Much like a cloud partially blocking sunlight, UMP-DLA-1 absorbed some of the brilliant light from the distant quasar, leaving behind a distinctive signature that revealed the galaxy's existence."
 
-## 16. Your pet may not be the stress reliever you think it is
+## 18. Your pet may not be the stress reliever you think it is
 - 점수 6 · 형식? · ScienceDaily 전체 · 2026-12-17
 - https://www.sciencedaily.com/releases/2026/12/261215225742.htm
 - DOI: 10.3389/fpsyg.2026.1768288
@@ -130,24 +143,11 @@
   - "Over five consecutive days, participants received 10 notifications daily asking them about their current emotions, activities, and whether they were near or interacting with their pets."
   - "The study generated nearly 8,000 reports collected in real time, giving researchers a detailed picture of the emotional effects of human and animal interactions in everyday life."
 
-## 17. Mouse brain reveals potential neural circuit behind menopausal hot flashes
+## 19. Mouse brain reveals potential neural circuit behind menopausal hot flashes
 - 점수 6 · PRESS · MedicalXpress · 2026-12-18
 - https://medicalxpress.com/news/2026-12-mouse-brain-reveals-potential-neural.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: It's a cold day, and everyone is wearing jackets, yet a woman in her mid-40s still finds herself flushing red and breaking into a sweat. This isn't a unique experience, as millions of women experience hot flashes during the transition to menopause. Although 50% of the global population could experie
-
-## 18. Naked mole-rats 'borrow' a mechanism from the liver to protect their hearts
-- 점수 6 · CUT · MedicalXpress · 2026-12-18
-- https://medicalxpress.com/news/2026-12-naked-mole-rats-mechanism-liver.html
-- 주의: 동물 실험
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: A research group at the CECAD Cluster of Excellence on Aging Research at the University of Cologne has identified a mechanism by which naked mole-rats protect their hearts when oxygen levels are low—as is the case during a heart attack. To do this, the animals use amylase, an enzyme best known for b
-
-## 19. How altitude and ear canal temperature influence hearing aid acoustics
-- 점수 6 · CUT · MedicalXpress · 2026-12-17
-- https://medicalxpress.com/news/2026-12-altitude-ear-canal-temperature-aid.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Hearing loss affects hundreds of millions of people worldwide, and hearing aids can substantially improve communication and quality of life. However, hearing aids remain underutilized, with the World Health Organization estimating that only about 15% of those who could benefit from them actually use
 
 ## 20. Scientists reveal the hidden cost of losing weight too quickly
 - 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-18
@@ -224,31 +224,44 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Cave bears inhabited much of Europe for hundreds of thousands of years, leaving abundant fossil remains in numerous caves. But why did so many of their skeletons accumulate in certain caves? Did the bears die during hibernation or become accidentally trapped, or were other carnivores responsible for
 
-## 28. Mothers are carrying more of the Christmas mental load, new research finds
+## 28. How the tiger got its stripes: Putting Turing's theory to the test in a gel
+- 점수 6 · CUT · Phys.org · 2026-12-24
+- https://phys.org/news/2026-12-tiger-stripes-turing-theory-gel.html
+- 주의: 동물 실험
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: When you look at the striped markings of a tiger or a zebrafish, the wings of a butterfly or the ridges and valleys of a fingerprint, it is hard to believe that these patterns organized themselves naturally rather than being designed by a skilled artist. In 1952, British mathematician Alan Turing pr
+
+## 29. Ice Age remains reveal life at La Garma, from butchering animals to keeping house
+- 점수 6 · CUT · Phys.org · 2026-12-24
+- https://phys.org/news/2026-12-ice-age-reveal-life-la.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Over 10,000 years ago, an entrance to the La Garma cave in Cantabria, Spain, collapsed, permanently sealing away the lives and stories of people who may have lived there. Fast-forward to recent times: Animal remains found in the unusually well-preserved dwelling area inside the cave are helping scie
+
+## 30. Mothers are carrying more of the Christmas mental load, new research finds
 - 점수 5 · WEIGH · Phys.org · 2026-12-18
 - https://phys.org/news/2026-12-mothers-christmas-mental.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: From booking festive activities to checking that presents will arrive on time, mothers are more likely to shoulder the planning behind Christmas, according to a new survey of 1,005 U.S. parents published by the University of Bath's Institute for Policy Research.
 
-## 29. Growing hearts in heartless embryos: A potential new approach to addressing the donor organ shortage
+## 31. Growing hearts in heartless embryos: A potential new approach to addressing the donor organ shortage
 - 점수 5 · CUT · Phys.org · 2026-12-18
 - https://phys.org/news/2026-12-hearts-heartless-embryos-potential-approach.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Heart transplantation is a lifesaving treatment for patients with end-stage heart failure, yet only about 10% of patients receive a transplant due to a shortage of donor organs. Among the alternative sources of donor hearts currently being explored are pig hearts, but a major limitation to this appr
 
-## 30. A 7,000-year-old skull reveals evidence of violence and possible human trophies in Mesolithic Europe
+## 32. A 7,000-year-old skull reveals evidence of violence and possible human trophies in Mesolithic Europe
 - 점수 5 · CUT · Phys.org · 2026-12-18
 - https://phys.org/news/2026-12-year-skull-reveals-evidence-violence.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: An international research team led by the Catalan Institute of Human Palaeoecology and Social Evolution (IPHES-CERCA) has identified evidence of an episode of interpersonal violence followed by deliberate manipulation of the head in its analysis of an approximately 7,000-year-old human skull. The sk
 
-## 31. The complexity of the immigration legal system shapes the effective exercise of migrants' rights
+## 33. The complexity of the immigration legal system shapes the effective exercise of migrants' rights
 - 점수 5 · WEIGH · Phys.org · 2026-12-18
 - https://phys.org/news/2026-12-complexity-immigration-legal-effective-migrants.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The Spanish legal system places greater weight on control and security than on protecting the human rights of migrants. This is one of the main conclusions of a new report by the Universidad Carlos III de Madrid (UC3M) Observatory of New Trends, which analyzes how Spain's legal framework responds to
 
-## 32. What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer
+## 34. What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer
 - 점수 5 · 형식? · The Conversation / Phys.org · 2026-12-18
 - https://theconversation.com/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer-299417
 - 대상: 5,400 people
@@ -260,7 +273,7 @@
   - "These events, predominantly severe storms that brought destructive flooding to many communities, together caused more than $50 billion in damage and claimed more than 200 lives."
   - "Across Europe, long, dangerous summer heat waves were associated with an estimated 50,000 excess deaths in urban areas , and reduced economic output by approximately $128 billion ."
 
-## 33. Experiences of racism are linked to depression and suicidal thoughts among Colorado teens
+## 35. Experiences of racism are linked to depression and suicidal thoughts among Colorado teens
 - 점수 5 · 형식? · The Conversation / MedicalXpress · 2026-12-18
 - https://theconversation.com/experiences-of-racism-are-linked-to-depression-and-suicidal-thoughts-among-colorado-teens-298085
 - 대상: 120,000 people, 5 students
@@ -272,36 +285,24 @@
   - "In 2023, nearly a third of U.S. high schoolers reported they had experienced racism at school , including more than half of Asian American students and nearly half of Black and multiracial students."
   - "Broadly, the mental health of youth in Colorado has been improving since 2021."
 
-## 34. Experimental vaccine offers a new approach to preventing drug-resistant bacterial infections
+## 36. Experimental vaccine offers a new approach to preventing drug-resistant bacterial infections
 - 점수 5 · DOSE · Phys.org · 2026-12-19
 - https://phys.org/news/2026-12-experimental-vaccine-approach-drug-resistant.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Dozens of different bacteria, fungi and viruses can cause pneumonia, making therapeutic decisions difficult. Treating an infection caused by a particular bacterium, Klebsiella pneumoniae, is even more challenging for clinicians because the bacterium frequently develops resistance to several antibiot
 
-## 35. Birds may use ants as a natural defense against parasites
+## 37. Birds may use ants as a natural defense against parasites
 - 점수 5 · CUT · Phys.org · 2026-12-19
 - https://phys.org/news/2026-12-birds-ants-natural-defense-parasites.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: In the wild, the impact of infection with harmful viruses, bacteria and parasites has encouraged the evolution of self-medication and preventive medication in organisms. Anting, the application of ants or ant substitutes to plumage, has been reported in more than 200 bird species worldwide. Several 
 
-## 36. New chemistry strategy opens access to hard-to-make chiral 3D molecules for drug discovery
+## 38. New chemistry strategy opens access to hard-to-make chiral 3D molecules for drug discovery
 - 점수 5 · DOSE · Phys.org · 2026-12-19
 - https://phys.org/news/2026-12-chemistry-strategy-access-hard-chiral.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A long-standing problem in chemistry is constructing the desired form of certain target molecules. One example is a chiral tertiary alcohol, a structure with an alcohol group attached to a central carbon that also carries three different carbon-based groups. These structures are found in many biolog
-
-## 37. People in cities know less about nature than those in the countryside
-- 점수 5 · PRESS · Phys.org · 2026-12-20
-- https://phys.org/news/2026-12-people-cities-nature-countryside.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: People living in cities have less knowledge of nature than those living in rural areas, according to a new study by researchers at the University of Copenhagen, which for the first time provides a comprehensive picture of the Danish population's relationship with nature. The study also shows that pe
-
-## 38. When an RNA-building enzyme works in reverse, it can skew experiments
-- 점수 5 · CUT · Phys.org · 2026-12-22
-- https://phys.org/news/2026-12-rna-enzyme-reverse-skew.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: RNA plays diverse roles in living organisms, from carrying genetic information to regulating gene expression and catalyzing chemical reactions. The ability to synthesize and modify RNA has become increasingly important in biological research and biotechnology. Among the molecular tools used for this
 
 ## 39. 5 science-backed ways for parents to use positive psychology to help raise happy, resilient kids
 - 점수 5 · 형식? · The Conversation / Phys.org · 2026-12-21
