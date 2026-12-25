@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-12-21
 
-최근 8일 누적 891건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 729건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. A protein in nerve cells bends the rules of bundling
 - 점수 9 · CUT · Phys.org · 2026-12-22
@@ -129,37 +129,43 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: One of the hallmarks of Alzheimer's disease is the buildup of protein deposits in the brain—tau tangles and amyloid plaques. But another protein also accumulates in the brains of many people with Alzheimer's: TDP-43, which is mainly associated with two other neurodegenerative diseases, amyotrophic l
 
-## 17. Exploring the role of microRNAs in epithelial tissue development and tumor suppression
-- 점수 6 · CUT · MedicalXpress · 2026-12-17
-- https://medicalxpress.com/news/2026-12-exploring-role-micrornas-epithelial-tissue.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: A new Northwestern Medicine study published in Nature Communications has explored the role of a specific family of small, noncoding RNA molecules called miR-200 microRNAs, which are known for their potent ability to suppress tumor formation, and has for the first time detailed the family's role in r
+## 17. Scientists find a surprisingly effective way to reduce irregular heartbeats
+- 점수 7 · CUT · ScienceDaily 전체 · 2026-12-25
+- https://www.sciencedaily.com/releases/2026/12/261219011215.htm
+- DOI: 10.1136/bmj-2026-091648
+- 대상: 295 patients
+- 요약: Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ. Patients who participated in a year-long exercise program spent 45% less time experiencing the abnormal heart rhythm than those receiving standard care al
+  - "To help fill this gap, researchers recruited patients with non-permanent atrial fibrillation (average age 64; 70% men) who had not met recommended physical activity targets during the previous three months."
+  - "These targets include 150 minutes of moderate-intensity physical activity (e.g. brisk walking, riding a bike, dancing) or 75 minutes of vigorous-intensity physical activity (e.g. running, swimming, aerobics)."
+  - "Researchers then randomly assigned patients to receive either a 12-month exercise intervention (supervised exercise sessions and e-health-based exercise training) alongside standard medical care or standard care alone."
+  - "Between March 2022 and October 2024, the researchers enrolled and assigned 295 patients, with 147 joining the exercise group and 148 receiving usual care alone."
+  - "During the year of monitoring, researchers documented 45,759 episodes of atrial fibrillation (19,878 in the exercise group and 25,881 in the usual care group)."
 
-## 18. Astronomers accidentally discover the most chemically pristine galaxy ever seen
-- 점수 6 · 형식? · ScienceDaily 전체 · 2026-12-17
-- https://www.sciencedaily.com/releases/2026/12/261217005624.htm
-- DOI: 10.1038/s41586-026-11349-y
-- 요약: Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.
-  - "Known as UMP-DLA-1, the tiny galaxy consists almost entirely of hydrogen and helium produced during the Big Bang."
-  - "Observed as it existed when the Universe was just 1.1 billion years old, UMP-DLA-1 has the lowest concentration of heavy elements ever measured in a galaxy."
-  - "Astronomers were not specifically searching for UMP-DLA-1 when they encountered it."
-  - ""Instead of only passing through the cosmic web, one particular line of sight intersected UMP-DLA-1," says Bosman."
-  - "Much like a cloud partially blocking sunlight, UMP-DLA-1 absorbed some of the brilliant light from the distant quasar, leaving behind a distinctive signature that revealed the galaxy's existence."
-
-## 19. Your pet may not be the stress reliever you think it is
-- 점수 6 · 형식? · ScienceDaily 전체 · 2026-12-17
-- https://www.sciencedaily.com/releases/2026/12/261215225742.htm
-- DOI: 10.3389/fpsyg.2026.1768288
+## 18. Ozempic may become less effective every time you stop and restart it
+- 점수 7 · WEIGH · ScienceDaily 전체 · 2026-12-25
+- https://www.sciencedaily.com/releases/2026/12/261218015849.htm
+- DOI: 10.1172/jci.insight.205174
+- 대상: 8 adults
 - 주의: 동물 실험
-- 요약: Cats and dogs appear to offer similar emotional benefits, but scientists have uncovered a surprising difference in how interactions with them may affect stressed owners. The findings challenge the popular belief that pets improve emotional well-being by relieving stress.
-  - "Over five consecutive days, participants received 10 notifications daily asking them about their current emotions, activities, and whether they were near or interacting with their pets."
-  - "The study generated nearly 8,000 reports collected in real time, giving researchers a detailed picture of the emotional effects of human and animal interactions in everyday life."
+- 요약: A new study in mice suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits, potentially by triggering a hidden biological mechanism that protects muscle mass. Even after two months of resumed consistent treatment, mice previously given the drug 
+  - "Taking popular GLP-1 weight-loss medications such as Ozempic and Wegovy inconsistently could make them substantially less effective over time, according to a new preclinical study led by researchers at the Perelman School of Medicine at the University of Pennsylvania."
+  - "More than half of GLP-1 users stop treatment within 24 months, and many eventually resume taking the medication."
+  - ""Since stopping and starting is so common, my colleagues and I thought it was worth investigating whether or not the GLP-1s work as well each time," said Leung."
+  - "Following 62 consecutive days of semaglutide use at the end of the experiment, mice in the intermittent treatment group still weighed 20 percent more than those that had received the medication continuously."
+  - "The new findings suggest that certain GLP-1 medications may behave similarly."
 
-## 20. Mouse brain reveals potential neural circuit behind menopausal hot flashes
+## 19. Mouse brain reveals potential neural circuit behind menopausal hot flashes
 - 점수 6 · PRESS · MedicalXpress · 2026-12-18
 - https://medicalxpress.com/news/2026-12-mouse-brain-reveals-potential-neural.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: It's a cold day, and everyone is wearing jackets, yet a woman in her mid-40s still finds herself flushing red and breaking into a sweat. This isn't a unique experience, as millions of women experience hot flashes during the transition to menopause. Although 50% of the global population could experie
+
+## 20. Naked mole-rats 'borrow' a mechanism from the liver to protect their hearts
+- 점수 6 · CUT · MedicalXpress · 2026-12-18
+- https://medicalxpress.com/news/2026-12-naked-mole-rats-mechanism-liver.html
+- 주의: 동물 실험
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: A research group at the CECAD Cluster of Excellence on Aging Research at the University of Cologne has identified a mechanism by which naked mole-rats protect their hearts when oxygen levels are low—as is the case during a heart attack. To do this, the animals use amylase, an enzyme best known for b
 
 ## 21. Scientists reveal the hidden cost of losing weight too quickly
 - 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-18

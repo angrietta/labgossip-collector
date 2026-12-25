@@ -1,13 +1,13 @@
 {
  "week": "2026-12-21",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "status": [
   {
    "feed": "ScienceDaily 전체",
    "url": "https://www.sciencedaily.com/rss/all.xml",
    "ok": true,
    "items": 60,
-   "span_days": 11
+   "span_days": 10
   },
   {
    "feed": "ScienceDaily 별난연구",
@@ -28,28 +28,28 @@
    "url": "https://www.sciencedaily.com/rss/plants_animals.xml",
    "ok": true,
    "items": 60,
-   "span_days": 33
+   "span_days": 35
   },
   {
    "feed": "ScienceDaily 건강",
    "url": "https://www.sciencedaily.com/rss/top/health.xml",
    "ok": true,
    "items": 60,
-   "span_days": 15
+   "span_days": 14
   },
   {
    "feed": "Phys.org",
    "url": "https://phys.org/rss-feed/",
    "ok": true,
    "items": 30,
-   "span_days": 1
+   "span_days": 2
   },
   {
    "feed": "MedicalXpress",
    "url": "https://medicalxpress.com/rss-feed/",
    "ok": true,
    "items": 30,
-   "span_days": 1
+   "span_days": 2
   },
   {
    "feed": "The Conversation",
@@ -536,102 +536,88 @@
    ]
   },
   {
-   "title": "Exploring the role of microRNAs in epithelial tissue development and tumor suppression",
-   "link": "https://medicalxpress.com/news/2026-12-exploring-role-micrornas-epithelial-tissue.html",
-   "key": "https://medicalxpress.com/news/2026-12-exploring-role-micrornas-epithelial-tissue.html",
-   "summary": "A new Northwestern Medicine study published in Nature Communications has explored the role of a specific family of small, noncoding RNA molecules called miR-200 microRNAs, which are known for their potent ability to suppress tumor formation, and has for the first time detailed the family's role in regulating epithelial tissue development.",
-   "date": "2026-12-17",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-17",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-exploring-role-micrornas-epithelial-tissue.h",
-   "catch_extra": [],
+   "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261219011215.htm",
+   "summary": "Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ. Patients who participated in a year-long exercise program spent 45% less time experiencing the abnormal heart rhythm than those receiving standard care alone. They also experienced improved cardiovascular fitness, fewer hospital admissions, and a reduced need for heart rhythm procedures.",
+   "date": "2026-12-25",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-26",
    "sources": [
-    "MedicalXpress"
+    "ScienceDaily 전체"
    ],
    "links": [
-    "https://medicalxpress.com/news/2026-12-exploring-role-micrornas-epithelial-tissue.html"
+    "https://www.sciencedaily.com/releases/2026/12/261219011215.htm"
    ],
    "format": "CUT",
    "catch": [],
-   "score": 6,
+   "score": 7,
    "why": [
     "형식 CUT",
-    "훅: first time"
+    "훅: surpris",
+    "생활소재: exercise"
+   ],
+   "text": "A structured exercise program can significantly reduce the amount of time patients experience atrial fibrillation (an irregular and often rapid heart rate), according to a Norwegian clinical trial published in The BMJ . Participants who completed a year of supervised exercise sessions and home-based training experienced better cardiorespiratory fitness and fewer hospital admissions than those receiving standard medical care alone. However, the exercise program did not produce additional improvements in patient-reported quality of life. Atrial fibrillation (AF) is a common heart rhythm disorder that interferes with the heart's ability to pump blood efficiently. Without treatment, it can lead to blood clots, stroke, or heart failure. High blood pressure, obesity, diabetes, and physical inactivity are among the major risk factors. The prevalence of the condition is expected to increase sharply over the coming decades. Investigating the Benefits of Exercise for Atrial Fibrillation Although current treatment guidelines recommend personalized exercise programs for managing AF, relatively few patients participate. Opportunities for referrals are scarce, and structured training programs remain limited. There is also a shortage of evidence from long-term exercise studies that use continuous heart rhythm monitoring to measure outcomes. To help fill this gap, researchers recruited patients with non-permanent atrial fibrillation (average age 64; 70% men) who had not met recommended physical activity targets during the previous three months. These targets include 150 minutes of moderate-intensity physical activity (e.g. brisk walking, riding a bike, dancing) or 75 minutes of vigorous-intensity physical activity (e.g. running, swimming, aerobics). Each participant received a heart rhythm monitor capable of continuously detecting episodes of atrial fibrillation. Researchers then randomly assigned patients to receive either a 12-month exercise intervention (supervised exercise sessions and e-health-based exercise training) alongside standard medical care or standard care alone. Between March 2022 and October 2024, the researchers enrolled and assigned 295 patients, with 147 joining the exercise group and 148 receiving usual care alone. During the year of monitoring, researchers documented 45,759 episodes of atrial fibrillation (19,878 in the exercise group and 25,881 in the usual care group). The overall atrial fibrillation burden (proportion of time spent in AF) was 3.9% among patients participating in the exercise program, compared with 7.1% among those receiving usual care alone. This represents a 45% relative reduction in the time patients experienced the abnormal heart rhythm. Although quality of life related to AF improved in both groups, there was no significant difference between them. However, after 12 months, patients in the exercise group demonstrated greater cardiorespiratory fitness. They also had fewer hospital admissions related to AF and underwent fewer procedures to control their heart rhythm. The researchers acknowledge several limitations, including challenges associated with continuous monitoring, the fact that participants and researchers were not blinded to treatment assignments, and uncertainty about whether the results would extend to other patient populations and healthcare systems. Nevertheless, the program required relatively modest healthcare staffing resources and was found to be \"feasible and effective in terms of improved cardiorespiratory fitness and several patient-relevant outcomes.\" \"Our findings may therefore reassure patients and clinicians that exercise can be safely incorporated into management of these conditions and encourage its adoption despite the presence of atrial fibrillation,\" they conclude. In an accompanying editorial, Australian researchers describe the trial as an important advance toward making exercise a core component of treatment for people living with AF. They emphasize that the next challenge will be developing an approach to care that can be integrated into modern healthcare systems while accommodating the individual needs and preferences of patients. Materials provided by BMJ Group . Note: Content may be edited for style and length. Quantum Physics Reveals a Shortcut to Breaking Chemical Bonds CERN Physicists Close In on One of the Higgs Boson’s Best-Kept Secrets Scientists Develop “Electric Gauze” That Heals Wounds Nearly Twice As Fast Common Medications Like Benadryl May Increase Your Risk of a Dangerous Heart Condition",
+   "doi": [
+    "10.1136/bmj-2026-091648"
+   ],
+   "journal_ref": "Journal Reference : Bjarne M Nes, Andreas B Sellevold, Jon Magne Letnes, Kristin E Johnson, Rune Byrkjeland, Fedelix P Brown, Ingrid H Langmo, Turid Follestad, Marius Flasnes, Håvard Dalen, Ulrik Wisløff, Pål Tande, Maja-Lisa Løchen, Arnljot Tveit, Bente Morseth, Marius Myrstad, Jan Pål Loennechen. Effect of long term exercise on arrhythmia burden in patients with non-permanent atrial fibrillation",
+   "facts": [
+    "To help fill this gap, researchers recruited patients with non-permanent atrial fibrillation (average age 64; 70% men) who had not met recommended physical activity targets during the previous three months.",
+    "These targets include 150 minutes of moderate-intensity physical activity (e.g. brisk walking, riding a bike, dancing) or 75 minutes of vigorous-intensity physical activity (e.g. running, swimming, aerobics).",
+    "Researchers then randomly assigned patients to receive either a 12-month exercise intervention (supervised exercise sessions and e-health-based exercise training) alongside standard medical care or standard care alone.",
+    "Between March 2022 and October 2024, the researchers enrolled and assigned 295 patients, with 147 joining the exercise group and 148 receiving usual care alone.",
+    "During the year of monitoring, researchers documented 45,759 episodes of atrial fibrillation (19,878 in the exercise group and 25,881 in the usual care group).",
+    "The overall atrial fibrillation burden (proportion of time spent in AF) was 3.9% among patients participating in the exercise program, compared with 7.1% among those receiving usual care alone.",
+    "This represents a 45% relative reduction in the time patients experienced the abnormal heart rhythm.",
+    "However, after 12 months, patients in the exercise group demonstrated greater cardiorespiratory fitness.",
+    "Quantum Physics Reveals a Shortcut to Breaking Chemical Bonds CERN Physicists Close In on One of the Higgs Boson’s Best-Kept Secrets Scientists Develop “Electric Gauze” That Heals Wounds Nearly Twice As Fast Common Medications Like Benadryl May Increase Your Risk of a Dangerous Heart Condition"
+   ],
+   "sample": [
+    "295 patients"
    ]
   },
   {
-   "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261217005624.htm",
-   "summary": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
-   "date": "2026-12-17",
+   "title": "Ozempic may become less effective every time you stop and restart it",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261218015849.htm",
+   "summary": "A new study in mice suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits, potentially by triggering a hidden biological mechanism that protects muscle mass. Even after two months of resumed consistent treatment, mice previously given the drug intermittently remained 20% heavier than those treated continuously.",
+   "date": "2026-12-25",
    "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-18",
-   "text": "An international team of astronomers using the Gemini South telescope in Chile has discovered the most chemically pristine galaxy ever observed. Known as UMP-DLA-1, the tiny galaxy consists almost entirely of hydrogen and helium produced during the Big Bang. It represents a previously unobserved class of galaxy, offering scientists an unprecedented opportunity to investigate how stars form in environments containing exceptionally small amounts of heavier elements. The familiar saying, \"We are all stardust,\" has a firm foundation in science. Most of the atoms that make up our bodies were forged through nuclear reactions inside stars. However, the early Universe was very different. Before stars began producing elements essential to life, such as carbon, oxygen, and iron, ordinary matter consisted almost entirely of hydrogen and helium. Astronomers collectively refer to elements heavier than helium as 'metals'. By looking far enough into the cosmic past, researchers expect to encounter galaxies containing almost none of these heavier elements. An international research team co-led by Sarah Bosman (University of Heidelberg and Max Planck Institute for Astronomy) and Frederick Davies (Max Planck Institute for Astronomy) has now found such a galaxy using the Gemini South telescope in Chile. Observed as it existed when the Universe was just 1.1 billion years old, UMP-DLA-1 has the lowest concentration of heavy elements ever measured in a galaxy. Its discovery provides the first opportunity to directly investigate star formation under such chemically primitive conditions. Gemini South is one of two telescopes that make up the International Gemini Observatory. Operated by NSF NOIRLab, the observatory is an international collaboration led by the U.S. National Science Foundation in partnership with Canada, Chile, Brazil, Argentina, and the Republic of Korea. The researchers describe their findings in a paper appearing in Nature . Astronomers were not specifically searching for UMP-DLA-1 when they encountered it. The discovery occurred during observations for a research program known as GHOSTLy, which uses the Gemini High-Resolution Optical SpecTrograph (GHOST) installed on Gemini South. The program aims to map and understand the vast cosmic web that forms the underlying structure of the Universe. By analyzing light from extremely bright, distant objects, including active black holes, researchers can determine where material associated with galaxies and galaxy clusters absorbs light along the cosmic web's filaments. \"Instead of only passing through the cosmic web, one particular line of sight intersected UMP-DLA-1,\" says Bosman. The background light originated from a quasar. Quasars are powered by supermassive black holes at the centers of galaxies, where enormous amounts of energy are released as surrounding gas falls toward the black hole. Much like a cloud partially blocking sunlight, UMP-DLA-1 absorbed some of the brilliant light from the distant quasar, leaving behind a distinctive signature that revealed the galaxy's existence. Researchers estimate that UMP-DLA-1 likely contains fewer than 10,000 stars. By comparison, our Milky Way is home to between 100 billion and 400 billion stars. Such a small, developing galaxy produces too little starlight to be detected directly, even by today's most advanced telescopes. Its fortunate alignment with a luminous background object made the discovery possible, while GHOST's exceptional sensitivity and resolution allowed astronomers to examine its composition in detail. The extraordinary scarcity of heavy elements in UMP-DLA-1 places it in a class of galaxy that astronomers have never previously observed. Its concentrations of carbon and oxygen are so low that the efficient formation of smaller, low-mass stars is not possible. [1] Carbon is particularly scarce. Its relative abundance in UMP-DLA-1 is approximately 11,000 times lower than in our Solar System. Astronomers predict that stars forming in environments with so few heavy elements develop through processes that differ substantially from those occurring in more chemically enriched regions of the Universe. Until now, scientists have been unable to directly test models describing star formation under these extreme conditions. What makes the discovery especially remarkable is that UMP-DLA-1 retained its primitive chemical composition 1.1 billion years after the Big Bang. The first stars are thought to have emerged within the first 100 million years of cosmic history, meaning that roughly a billion years had already passed since their appearance. Some hypotheses suggest that when these early stars exploded at the ends of their lives, they dispersed heavy elements throughout much of the Universe. However, the existence of UMP-DLA-1 demonstrates that reservoirs of nearly pristine primordial gas persisted much longer than anticipated. \"Before the discovery of UMP-DLA-1, such a pristine galaxy was not expected to exist at this epoch in the Universe,\" says Bosman. \"This implies a possible change of direction in our hunt to find examples of completely pristine first-generation stars.\" Rather than concentrating exclusively on increasingly distant objects to probe earlier periods of cosmic history, astronomers may also be able to locate young, chemically primitive galaxies that continued to form long after the Universe's first generation of stars appeared. Because UMP-DLA-1's stellar population is thought to consist exclusively of massive stars, the galaxy also offers a rare opportunity to examine the chemical legacy of ancient massive stars that formed with very few heavy elements. These stars disappeared long before the present day, and their distinctive chemical signatures have previously been inaccessible to direct observation. The researchers discovered that UMP-DLA-1 contains an unusually high proportion of oxygen relative to carbon. They suggest that this chemical pattern may closely reflect the relative quantities of elements produced and released by the Universe's first generation of stars or an early portion of its second generation. \"Astronomy allows us to look back in time, and this galaxy offers one of the clearest views yet of the Universe before it became enriched with the elements that make planets and life possible,\" says Martin Still, NSF Program Director for the International Gemini Observatory. \"Discoveries like this showcase the scientific value of the International Gemini Observatory and the importance of sustained international partnerships in advancing humanity's understanding of where we come from.\" The researchers anticipate that future high-resolution astronomical surveys will uncover additional galaxies with exceptionally low concentrations of heavy elements, similar to UMP-DLA-1. Compiling a comprehensive catalog of these galaxies and analyzing their chemical signatures could help scientists reconstruct how the Universe evolved from its relatively simple primordial composition into the chemically diverse cosmos we observe today. These discoveries could also reveal more about the generations of stars whose lives and deaths ultimately produced the elements necessary for life on Earth. The research team includes S. E. I. Bosman (University of Heidelberg/Max Planck Institute for Astronomy [MPIA], DEU), F. B. Davies (MPIA, DEU), L. Welsh (Durham University, GBR/Italian National Institute for Astrophysics [INAF], ITA), E. P. Farina (International Gemini Observatory/NSF NOIRLab, USA), P. Gaikwad (Indian Institute of Technology Indore, IND), B. Spina (University of Heidelberg, DEU), B. Maity (MPIA, DEU), R. Cooke (Durham University, GBR), K. Protušová (University of Heidelberg, DEU), V. D'Odorico (INAF/Institute for Fundamental Physics of the Universe, ITA), E. Bañados (MPIA, DEU), J. S. Bolton (University of Nottingham, GBR), R. L. Davies (Swinburne University of Technology, AUS), X. Fan (University of Arizona, USA), M. G. Haehnelt (Kavli Institute for ",
-   "facts": [
-    "Known as UMP-DLA-1, the tiny galaxy consists almost entirely of hydrogen and helium produced during the Big Bang.",
-    "Observed as it existed when the Universe was just 1.1 billion years old, UMP-DLA-1 has the lowest concentration of heavy elements ever measured in a galaxy.",
-    "Astronomers were not specifically searching for UMP-DLA-1 when they encountered it.",
-    "\"Instead of only passing through the cosmic web, one particular line of sight intersected UMP-DLA-1,\" says Bosman.",
-    "Much like a cloud partially blocking sunlight, UMP-DLA-1 absorbed some of the brilliant light from the distant quasar, leaving behind a distinctive signature that revealed the galaxy's existence.",
-    "Researchers estimate that UMP-DLA-1 likely contains fewer than 10,000 stars.",
-    "By comparison, our Milky Way is home to between 100 billion and 400 billion stars.",
-    "The extraordinary scarcity of heavy elements in UMP-DLA-1 places it in a class of galaxy that astronomers have never previously observed.",
-    "Its concentrations of carbon and oxygen are so low that the efficient formation of smaller, low-mass stars is not possible. [1] Carbon is particularly scarce.",
-    "Its relative abundance in UMP-DLA-1 is approximately 11,000 times lower than in our Solar System."
-   ],
-   "doi": [
-    "10.1038/s41586-026-11349-y"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Sarah E. I. Bosman, Frederick B. Davies, Louise Welsh, Emanuele P. Farina, Prakash Gaikwad, Benedetta Spina, Barun Maity, Ryan Cooke, Klaudia Protušová, Valentina D’Odorico, Eduardo Bañados, James S. Bolton, Rebecca L. Davies, Xiaohui Fan, Martin G. Haehnelt, Joseph F. Hennawi, Tahlia J. Hill, Seyeon Hwang, Vid Iršič, Laura Keating, Girish Kulkarni, Samuel Lai, Emma V. Ryan-Web",
-   "catch_extra": [],
+   "first_seen": "2026-12-26",
    "sources": [
     "ScienceDaily 전체"
    ],
    "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
+    "https://www.sciencedaily.com/releases/2026/12/261218015849.htm"
    ],
-   "format": "",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "훅: unexpected, accidental, secret"
-   ]
-  },
-  {
-   "title": "Your pet may not be the stress reliever you think it is",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261215225742.htm",
-   "summary": "Cats and dogs appear to offer similar emotional benefits, but scientists have uncovered a surprising difference in how interactions with them may affect stressed owners. The findings challenge the popular belief that pets improve emotional well-being by relieving stress.",
-   "date": "2026-12-17",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-18",
-   "text": "Are cats or dogs better for our emotional well-being? Researchers in the Netherlands have taken a fresh look at this long-standing debate by exploring how spending time with pets influences our emotions and what might explain these benefits. Although both cats and dogs appear to improve their owners' moods in similar ways, the researchers uncovered preliminary evidence of a surprising difference in how the two animals affect people during stressful moments. Their findings were published in Frontiers in Psychology . \"Our findings indicate that stress-buffering is not the mechanism causing momentary emotional well-being when interacting with a pet. Interaction with either species did not act as a buffer for negative emotions,\" said corresponding author Dr. Mayke Janssens, an assistant professor of psychology at The Open University. \"In cats, we even observed that a higher level of interaction was associated with a stronger link between stress and negative emotions in owners.\" To capture how pets influence their owners' feelings throughout the day, the researchers asked participants to complete brief questionnaires delivered through a mobile app. Over five consecutive days, participants received 10 notifications daily asking them about their current emotions, activities, and whether they were near or interacting with their pets. The study generated nearly 8,000 reports collected in real time, giving researchers a detailed picture of the emotional effects of human and animal interactions in everyday life. Overall, spending time interacting with pets was associated with better emotional well-being. During moments of greater interaction, owners reported more positive emotions and fewer negative feelings. These benefits were remarkably similar among people who owned cats and those who owned dogs. \"Dog owners were probably more likely to identify as 'dog people,' whereas cat owners were more likely to identify as 'cat people,'\" said first author Dr. Sanne Peeters, a researcher at The Open University. \"It's possible that this owner-pet 'match' partly explains why the findings were so similar for dogs and cats.\" The researchers then examined whether actively engaging with a pet offered greater protection against the emotional effects of stress than simply having the animal nearby. Contrary to what many pet owners might expect, interacting with a cat or dog during stressful moments did not lessen the negative impact of stress on their mood. \"The positive effects of pet interaction on well-being appear to be genuine, but they don't seem to happen because pets help people handle stress better at the exact moment the stress occurs,\" Janssens said. \"Interacting more intensively with the companion animal did not provide additional emotional benefits beyond those that may arise from the animal simply being present.\" The findings suggest that something other than stress buffering, which refers to reducing the harmful effects of stress, may explain why interacting with pets makes people feel better. Scientists have yet to pinpoint the underlying mechanism, and the explanation may vary depending on the circumstances in which people engage with their animals. \"It could be that interacting with a pet provides a sense of companionship and that pets help people feel more connected and less alone, which in turn could contribute to improved emotional well-being,\" said Janssens. One unexpected finding emerged when the researchers examined cats and dogs separately. Among cat owners experiencing stress, greater interaction with their pets was sometimes associated with more intense negative emotions rather than emotional relief. \"One speculative explanation is that because interactions with cats are often more passive and less demanding in nature, a higher level of interaction might be more emotionally evocative. This might not match the need for support in stressful moments,\" Peeters pointed out. The researchers emphasize that the reason behind this observation remains unclear and that the results should be treated with caution. Relatively few cat owners participated in the study compared with dog owners, and the association between cat interactions and stronger negative emotions during stress did not appear consistently across all analyses. For dog owners, interacting with their pets during stressful situations was not associated with an increase in negative emotions. However, these interactions did not appear to reduce those feelings either. Despite the potential difference in how cats and dogs affect stressed owners, the researchers believe that choosing the ideal companion animal may depend more on individual preferences and personality than on the species itself. \"I wouldn't say that one species makes a 'better' pet than the other,\" concluded Peeters. \"Instead, it's more likely about owner personality and preference. The main conclusion is that interacting with dogs and cats appears to provide similar emotional benefits.\" Materials provided by Frontiers . Note: Content may be edited for style and length. Britain’s Forgotten Rainforests Could Hold the Secret to Fighting Extreme Flooding A Giant Supervolcano Is Hiding Hundreds of Cubic Kilometers of Magma A Tiny Molecular Upgrade to an mRNA Vaccine Could Transform How We Fight Cancer Glucose Monitors Are Booming Among Healthy People. Scientists See a Problem",
-   "facts": [
-    "Over five consecutive days, participants received 10 notifications daily asking them about their current emotions, activities, and whether they were near or interacting with their pets.",
-    "The study generated nearly 8,000 reports collected in real time, giving researchers a detailed picture of the emotional effects of human and animal interactions in everyday life."
-   ],
-   "doi": [
-    "10.3389/fpsyg.2026.1768288"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Sanne Peeters, Nele Jacobs, Karin Hediger, Jannes Eshuis, Mayke Janssens. Human-animal interaction: understanding the role of dog and cat interactions in emotional wellbeing . Frontiers in Psychology , 2026; 17 DOI: 10.3389/fpsyg.2026.1768288",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261215225742.htm"
-   ],
-   "format": "",
+   "format": "WEIGH",
    "catch": [
     "동물 실험"
    ],
-   "score": 6,
+   "score": 7,
    "why": [
-    "훅: surpris",
-    "생활소재: dog, cat, pets"
+    "형식 WEIGH",
+    "생활소재: ozempic, mice"
+   ],
+   "text": "Taking popular GLP-1 weight-loss medications such as Ozempic and Wegovy inconsistently could make them substantially less effective over time, according to a new preclinical study led by researchers at the Perelman School of Medicine at the University of Pennsylvania. The findings, published in JCI Insight , revealed that overweight mice lost progressively less weight each time treatment was interrupted and restarted. \"The effectiveness of these medications may depend heavily on consistency,\" said Thomas H. Leung, MD, PhD, the Herman Beerman, MD, II Professor in Dermatology at Penn. \"Taking GLP-1s may be one of those decisions that people need to discuss and make with their doctor, knowing that taking the drug requires a long-term commitment, and it may not be the best fit for people who struggle with taking medication daily or weekly.\" The popularity of GLP-1 medications has soared in recent years, with approximately 1 in 8 adults in the United States reporting having used them for weight loss. However, maintaining treatment remains a significant challenge. More than half of GLP-1 users stop treatment within 24 months, and many eventually resume taking the medication. \"Since stopping and starting is so common, my colleagues and I thought it was worth investigating whether or not the GLP-1s work as well each time,\" said Leung. To explore this question, the researchers monitored two groups of overweight mice over four months. The first received semaglutide, the active ingredient in Ozempic and Wegovy, continuously throughout the study. The other underwent three rounds of a \"stop-and-start\" treatment schedule (two weeks on, two weeks off the drug) before receiving uninterrupted treatment during the final two months. Initially, both groups lost approximately the same amount of weight. However, the mice receiving intermittent treatment quickly regained weight whenever the medication was withdrawn. Each time treatment resumed, they failed to reach the lowest weight achieved during the previous cycle. The difference persisted even after the researchers restored regular treatment. Following 62 consecutive days of semaglutide use at the end of the experiment, mice in the intermittent treatment group still weighed 20 percent more than those that had received the medication continuously. The need for consistent use to maintain a medication's full benefits is not unique to weight-loss drugs. Minoxidil, a treatment used to stimulate hair regrowth, can also produce diminishing benefits when used irregularly. The new findings suggest that certain GLP-1 medications may behave similarly. Changes in body composition may help explain why semaglutide becomes less effective after repeated interruptions. The researchers describe a typical pattern in which approximately 60 percent of the weight lost during GLP-1 treatment comes from fat, while the remaining 40 percent comes from lean mass, which includes muscle. However, when weight returns after treatment stops, it consists almost entirely of fat. As a result, repeated cycles of weight loss and regain may leave the body with proportionally less muscle and more fat when treatment resumes. By monitoring body composition with MRI, the researchers identified what Leung describes as a potential \"muscle floor.\" \"The body seems to receive a biological signal that it cannot afford to lose more muscle mass,\" he explained. \"Once that muscle percentage hits a certain low point, the body may resist further weight loss to protect itself.\" Although additional studies, particularly in humans, are needed to confirm the findings, the research underscores the potential importance of helping patients maintain muscle mass while taking GLP-1 medications. Clinicians may be able to support muscle preservation through exercise and nutritional strategies. Researchers also hope to determine whether the same pattern of \"diminishing returns\" occurs with other popular weight-loss medications, including tirzepatide (brand name Zepbound), which promotes weight loss by targeting both GLP-1 and additional receptors. Materials provided by University of Pennsylvania School of Medicine . Note: Content may be edited for style and length. Quantum Physics Reveals a Shortcut to Breaking Chemical Bonds CERN Physicists Close In on One of the Higgs Boson’s Best-Kept Secrets Scientists Develop “Electric Gauze” That Heals Wounds Nearly Twice As Fast Common Medications Like Benadryl May Increase Your Risk of a Dangerous Heart Condition",
+   "doi": [
+    "10.1172/jci.insight.205174"
+   ],
+   "journal_ref": "Journal Reference : Anna J. Son, Emmanuel Rapp, Alex Wiezorek, Max G. Leung, Ronadip R. Banerjee, Thomas H. Leung. Cycling GLP-1 receptor agonist treatment induces therapeutic resistance and increased adiposity . JCI Insight , 2026; 11 (10) DOI: 10.1172/jci.insight.205174",
+   "facts": [
+    "Taking popular GLP-1 weight-loss medications such as Ozempic and Wegovy inconsistently could make them substantially less effective over time, according to a new preclinical study led by researchers at the Perelman School of Medicine at the University of Pennsylvania.",
+    "More than half of GLP-1 users stop treatment within 24 months, and many eventually resume taking the medication.",
+    "\"Since stopping and starting is so common, my colleagues and I thought it was worth investigating whether or not the GLP-1s work as well each time,\" said Leung.",
+    "Following 62 consecutive days of semaglutide use at the end of the experiment, mice in the intermittent treatment group still weighed 20 percent more than those that had received the medication continuously.",
+    "The new findings suggest that certain GLP-1 medications may behave similarly.",
+    "The researchers describe a typical pattern in which approximately 60 percent of the weight lost during GLP-1 treatment comes from fat, while the remaining 40 percent comes from lean mass, which includes muscle.",
+    "\"Once that muscle percentage hits a certain low point, the body may resist further weight loss to protect itself.\" Although additional studies, particularly in humans, are needed to confirm the findings, the research underscores the potential importance of helping patients maintain muscle mass while taking GLP-1 medications.",
+    "Researchers also hope to determine whether the same pattern of \"diminishing returns\" occurs with other popular weight-loss medications, including tirzepatide (brand name Zepbound), which promotes weight loss by targeting both GLP-1 and additional receptors.",
+    "Quantum Physics Reveals a Shortcut to Breaking Chemical Bonds CERN Physicists Close In on One of the Higgs Boson’s Best-Kept Secrets Scientists Develop “Electric Gauze” That Heals Wounds Nearly Twice As Fast Common Medications Like Benadryl May Increase Your Risk of a Dangerous Heart Condition"
+   ],
+   "sample": [
+    "8 adults"
    ]
   },
   {
@@ -656,6 +642,32 @@
    "why": [
     "형식 PRESS",
     "생활소재: brain, mouse"
+   ]
+  },
+  {
+   "title": "Naked mole-rats 'borrow' a mechanism from the liver to protect their hearts",
+   "link": "https://medicalxpress.com/news/2026-12-naked-mole-rats-mechanism-liver.html",
+   "key": "https://medicalxpress.com/news/2026-12-naked-mole-rats-mechanism-liver.html",
+   "summary": "A research group at the CECAD Cluster of Excellence on Aging Research at the University of Cologne has identified a mechanism by which naked mole-rats protect their hearts when oxygen levels are low—as is the case during a heart attack. To do this, the animals use amylase, an enzyme best known for breaking down starch in saliva and in the gut, to access stored sugar reserves. They use these reserves to continue supplying their hearts with energy in the event of reduced blood flow.",
+   "date": "2026-12-18",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-18",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-naked-mole-rats-mechanism-liver.html",
+   "catch_extra": [],
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-naked-mole-rats-mechanism-liver.html"
+   ],
+   "format": "CUT",
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 6,
+   "why": [
+    "형식 CUT",
+    "생활소재: aging"
    ]
   },
   {
