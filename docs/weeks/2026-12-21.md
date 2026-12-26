@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-12-21
 
-최근 8일 누적 729건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 731건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. A protein in nerve cells bends the rules of bundling
 - 점수 9 · CUT · Phys.org · 2026-12-22
