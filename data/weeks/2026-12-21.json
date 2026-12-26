@@ -1,6 +1,6 @@
 {
  "week": "2026-12-21",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "status": [
   {
    "feed": "ScienceDaily 전체",
@@ -42,14 +42,14 @@
    "url": "https://phys.org/rss-feed/",
    "ok": true,
    "items": 30,
-   "span_days": 2
+   "span_days": 3
   },
   {
    "feed": "MedicalXpress",
    "url": "https://medicalxpress.com/rss-feed/",
    "ok": true,
    "items": 30,
-   "span_days": 2
+   "span_days": 3
   },
   {
    "feed": "The Conversation",
@@ -623,158 +623,27 @@
    ]
   },
   {
-   "title": "Mouse brain reveals potential neural circuit behind menopausal hot flashes",
-   "link": "https://medicalxpress.com/news/2026-12-mouse-brain-reveals-potential-neural.html",
-   "key": "https://medicalxpress.com/news/2026-12-mouse-brain-reveals-potential-neural.html",
-   "summary": "It's a cold day, and everyone is wearing jackets, yet a woman in her mid-40s still finds herself flushing red and breaking into a sweat. This isn't a unique experience, as millions of women experience hot flashes during the transition to menopause. Although 50% of the global population could experience hot flashes in their lifetime, there are several missing pieces in our understanding of the neural pathways involved with the phenomenon.",
-   "date": "2026-12-18",
+   "title": "Potential new treatment strategy for pregnancy-related heart failure",
+   "link": "https://medicalxpress.com/news/2026-12-potential-treatment-strategy-pregnancy-heart.html",
+   "key": "https://medicalxpress.com/news/2026-12-potential-treatment-strategy-pregnancy-heart.html",
+   "summary": "Pregnancy-related heart failure (peripartum cardiomyopathy, PPCM) affects 1 in every 1,000 to 2,000 women who were previously free of heart disease. In severe cases, there is a risk of cardiogenic shock. Researchers at Hannover Medical School have shown in a study that the established drug levosimendan is of limited use for PPCM patients.",
+   "date": "2026-12-19",
    "source": "MedicalXpress",
-   "first_seen": "2026-12-18",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-mouse-brain-reveals-potential-neural.html",
+   "first_seen": "2026-12-19",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-potential-treatment-strategy-pregnancy-heart",
    "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
    "links": [
-    "https://medicalxpress.com/news/2026-12-mouse-brain-reveals-potential-neural.html"
-   ],
-   "format": "PRESS",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 PRESS",
-    "생활소재: brain, mouse"
-   ]
-  },
-  {
-   "title": "Naked mole-rats 'borrow' a mechanism from the liver to protect their hearts",
-   "link": "https://medicalxpress.com/news/2026-12-naked-mole-rats-mechanism-liver.html",
-   "key": "https://medicalxpress.com/news/2026-12-naked-mole-rats-mechanism-liver.html",
-   "summary": "A research group at the CECAD Cluster of Excellence on Aging Research at the University of Cologne has identified a mechanism by which naked mole-rats protect their hearts when oxygen levels are low—as is the case during a heart attack. To do this, the animals use amylase, an enzyme best known for breaking down starch in saliva and in the gut, to access stored sugar reserves. They use these reserves to continue supplying their hearts with energy in the event of reduced blood flow.",
-   "date": "2026-12-18",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-18",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-naked-mole-rats-mechanism-liver.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-naked-mole-rats-mechanism-liver.html"
+    "https://medicalxpress.com/news/2026-12-potential-treatment-strategy-pregnancy-heart.html"
    ],
    "format": "CUT",
-   "catch": [
-    "동물 실험"
-   ],
+   "catch": [],
    "score": 6,
    "why": [
     "형식 CUT",
-    "생활소재: aging"
-   ]
-  },
-  {
-   "title": "Scientists reveal the hidden cost of losing weight too quickly",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261216074037.htm",
-   "summary": "Losing weight too quickly could mean sacrificing more than just unwanted fat. Researchers discovered that protein accounted for more than twice the proportion of early weight loss in men following a severely calorie-restricted diet compared with a more moderate diet. This loss could affect skeletal muscle and vital organs, potentially compromising strength and physical function.",
-   "date": "2026-12-18",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-19",
-   "text": "Losing weight too quickly may come at an unexpected cost. Researchers from Curtin University and the University of Aberdeen's Rowett Institute have discovered that drastically cutting calories can increase the loss of body protein, raising concerns about the preservation of muscle and other important tissues during weight loss. When the body loses protein during weight loss, it draws on reserves found in skeletal muscles and vital organs. Excessive protein loss could therefore compromise physical strength, mobility, and the ability of organs to function properly. Professor Alexandra Johnstone led the research in Aberdeen as part of an ongoing international research partnership supported by the Curtin-Calgary-Aberdeen strategic alliance. Published in the journal Clinical Nutrition , the study took place at the Rowett Institute's Human Nutrition Unit in Scotland. Researchers examined how 18 men with obesity responded to three different approaches to weight loss: fasting, very-low-calorie diets, and more moderate low-calorie diets. Participants lived at the research facility under carefully controlled conditions. During the early stages of weight loss, protein represented 8.5 percent of the total weight lost by participants on a very-low-calorie diet. In contrast, protein accounted for only 4.2 percent of the weight lost by those following a more moderate diet. The results indicate that drastically reducing calorie intake can accelerate the loss of body protein. During the initial phase of weight loss, protein made up more than twice the proportion of weight lost under severe calorie restriction compared with a more moderate approach. Lead author Professor Mario Siervo, from Curtin University's School of Population Health and Dementia Centre of Excellence at enAble Institute, emphasized that successful weight loss should not be measured solely by how many pounds a person sheds. \"Our research shows the faster and more severely people restrict their energy intake, the greater the rate of protein loss,\" Professor Siervo said. \"Losing weight isn't just about the number on the scales. It's also important to consider what the body is losing along the way.\" One advantage of conducting the study in a residential research facility was that scientists could closely control and monitor participants' diets and physical activity. According to Professor Johnstone, this gave the team an opportunity to examine how the body responds over time to different degrees of calorie restriction. Rather than experiencing a constant rate of protein loss, participants appeared to undergo a gradual biological adjustment as their weight decreased. \"The study allowed us to track protein loss throughout the weight-loss process, rather than simply comparing participants' weight at the beginning and end. \"We found that protein loss reduced as weight loss continued, suggesting the body gradually adapts to lower energy intake. This is an important consideration when developing approaches to weight loss that also protect lean tissue,\" Professor Johnstone said. The findings are particularly relevant at a time when medications designed to promote substantial weight loss, including GLP-1 treatments, are becoming increasingly popular. Although reducing excess body fat can offer important health benefits, preserving lean tissue is also essential. Skeletal muscle plays a critical role in maintaining strength, mobility, balance, and metabolic health. Professor Siervo explained that the growing availability of treatments capable of producing rapid weight loss makes understanding the body's response to that process increasingly important. \"With the growing use of medications that can produce significant and fast weight loss, we need to better understand what happens to the body during that process,\" Professor Siervo said. \"An important question is how we can help people lose weight while preserving their muscle and physical function.\" Although none of the participants were studied while taking weight loss medications, the results could provide a foundation for future investigations into ways to limit protein loss among people undergoing medically assisted weight loss. The researchers suggest that losing weight more gradually through a moderate reduction in calorie intake may help limit the loss of body protein. However, additional research is necessary to determine which strategies are most effective at preserving lean tissue during weight loss. The study's small sample size and exclusively male population also limit how broadly the findings can be applied. Although the carefully controlled living conditions allowed the researchers to monitor and adjust food intake and physical activity, larger investigations are needed to establish whether similar patterns occur in other populations. The team emphasized the importance of including women and people using weight loss medications in future studies. Ultimately, a better understanding of how the body loses protein could help researchers develop weight loss strategies that reduce excess fat while protecting muscle and maintaining physical function. The study, 'Rate and extent of weight loss determine the severity and adaptation of nitrogen loss in men with obesity: a controlled residential study of fasting, very-low- and low-calorie diets,' has been published in Clinical Nutrition . Materials provided by Curtin University . Original written by Laura Thomas. Note: Content may be edited for style and length. Britain’s Forgotten Rainforests Could Hold the Secret to Fighting Extreme Flooding A Giant Supervolcano Is Hiding Hundreds of Cubic Kilometers of Magma A Tiny Molecular Upgrade to an mRNA Vaccine Could Transform How We Fight Cancer Glucose Monitors Are Booming Among Healthy People. Scientists See a Problem",
-   "facts": [
-    "Researchers examined how 18 men with obesity responded to three different approaches to weight loss: fasting, very-low-calorie diets, and more moderate low-calorie diets.",
-    "During the early stages of weight loss, protein represented 8.5 percent of the total weight lost by participants on a very-low-calorie diet.",
-    "In contrast, protein accounted for only 4.2 percent of the weight lost by those following a more moderate diet.",
-    "During the initial phase of weight loss, protein made up more than twice the proportion of weight lost under severe calorie restriction compared with a more moderate approach.",
-    "The findings are particularly relevant at a time when medications designed to promote substantial weight loss, including GLP-1 treatments, are becoming increasingly popular."
-   ],
-   "doi": [
-    "10.1016/j.clnu.2026.106856"
-   ],
-   "sample": [
-    "18 men"
-   ],
-   "journal_ref": "Journal Reference : Mario Siervo, Peter Faber, Alexandra M. Johnstone. Rate and extent of weight loss determine the severity and adaptation of nitrogen loss in men with obesity: A controlled residential study of fasting, very-low- and low-calorie diets . Clinical Nutrition , 2026; 67: 106856 DOI: 10.1016/j.clnu.2026.106856",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261216074037.htm"
-   ],
-   "format": "SCALE",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 SCALE",
-    "생활소재: diet, weight loss"
-   ]
-  },
-  {
-   "title": "A few days of high-fat eating could fuel inflammation for weeks",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261215075919.htm",
-   "summary": "Just a few days of eating a high-fat diet can dramatically amplify inflammation in mice and leave the immune system primed to overreact weeks later. The discovery suggests that recent dietary choices may influence inflammation independently of body weight.",
-   "date": "2026-12-18",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-19",
-   "text": "Eating a high-fat diet for just a few days may be enough to dramatically alter how the immune system responds to irritation, according to researchers at UC San Francisco (UCSF). In experiments with mice, the researchers discovered that even a brief period of high-fat eating significantly worsened skin inflammation caused by an irritating cream. Surprisingly, the effects persisted even after the animals resumed a low-fat diet and their skin had healed. When exposed to the cream again, the mice experienced an unusually strong inflammatory reaction. The findings suggest that recent dietary choices may be just as influential as body weight in determining the severity of inflammation. \"Long-term dietary habits absolutely matter for health, but our study unearthed a much more real-time influence of diet,\" said Sagar Bapat, MD, PhD, professor of pathology at UCSF and corresponding author of the paper, which was published in Nature . \"Breakfast, lunch, dinner -- they all can have a tremendous and rapid impact on the immune system.\" The discovery emerged from a series of laboratory experiments investigating obesity. The research was led by Zewen \"Owen\" Jiang, PhD, co-first author of the paper, during his time as a graduate student at UCSF. Jiang and his colleagues raised two groups of mice on food pellets containing either high or low levels of fat. To examine how diet influenced their immune responses, the researchers treated one ear of each mouse with imiquimod, a cream that induces skin inflammation. The obese mice that had regularly consumed high-fat food developed severe inflammation. In contrast, animals raised on a low-fat diet experienced relatively mild reactions. \"For many years, we've known that obesity is tied to more severe inflammation. But we wanted to know whether it was the extra weight or simply the bad diet that was driving the stronger response,\" Jiang said. To distinguish the effects of diet from those of obesity, the researchers investigated whether four days of high-fat eating could be enough to produce an excessive immune response. They placed mice previously raised on low-fat food on a high-fat diet and applied imiquimod to one ear three days later. Despite being of normal weight, these mice developed inflammation as severe as that observed in the obese animals. The reverse was also true. When obese mice were switched to regular food for just four days, the severity of their inflammatory reactions decreased substantially. The researchers then investigated whether the effects of a high-fat diet disappeared once the animals resumed their previous eating habits. Several weeks after the normal-weight mice had returned to a low-fat diet and their inflammation had resolved, the researchers applied imiquimod again to the previously affected ear. The second exposure produced an unusually severe inflammatory response. Jiang and Bapat discovered that consuming high-fat food caused immune cells responsible for rapid responses to accumulate in the skin, intensifying the reaction to the cream. Even after the inflammation cleared, another type of immune cell, known as memory T cells, remained in the affected tissue. These cellular changes effectively left the skin primed to mount a stronger inflammatory response when it encountered the irritant again. The effects were not limited to the skin. After feeding mice a high-fat diet for only a few days, the researchers observed a similarly intensified inflammatory response to irritation in the lungs. Although the experiments were conducted in mice, the findings raise broader questions about how quickly everyday lifestyle choices might influence immune health. \"The diet of a laboratory mouse doesn't map neatly onto what we eat, but it's striking how quickly the immune system responds to what's happening in the body right now,\" said Jiang. \"Diet, exercise, sleep -- they could all shape immune health in ways we don't yet appreciate.\" This work was supported in part by the National Institutes of Health (R01DK125260, P30DK116074, R35HL161241, R38HL143581, K38HL154202). For all funding and disclosures, see the paper. Materials provided by University of California - San Francisco . Note: Content may be edited for style and length. Britain’s Forgotten Rainforests Could Hold the Secret to Fighting Extreme Flooding A Giant Supervolcano Is Hiding Hundreds of Cubic Kilometers of Magma A Tiny Molecular Upgrade to an mRNA Vaccine Could Transform How We Fight Cancer Glucose Monitors Are Booming Among Healthy People. Scientists See a Problem",
-   "facts": [
-    "\"Diet, exercise, sleep -- they could all shape immune health in ways we don't yet appreciate.\" This work was supported in part by the National Institutes of Health (R01DK125260, P30DK116074, R35HL161241, R38HL143581, K38HL154202)."
-   ],
-   "doi": [
-    "10.1038/s41586-026-11181-4"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Zewen Jiang, John M. Tayeri, Im-Hong Sun, Joy Li, E. Dean Merrill, Longhui Qiu, Dongliang Zhang, Vrinda Johri, Megan E. Dobson, Ruriko Watanabe, Mazharul Maishan, Margaret M. Lowe, Chihiro Tabuchi, Sarah G. Gayer, Arum Yoo, Nandini U. Borkar, Jiaxi Wang, Han Yin, Shin Shyan Chuah, Preetal Deshpande, Brittany Davidson, Jessica Tsui, Nicholas F. Kuhn, Tristan Courau, Sophie Curio",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261215075919.htm"
-   ],
-   "format": "SCALE",
-   "catch": [
-    "동물 실험"
-   ],
-   "score": 6,
-   "why": [
-    "형식 SCALE",
-    "생활소재: diet, mice"
-   ]
-  },
-  {
-   "title": "Your voice may reveal how fast your brain and body are aging",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261213035442.htm",
-   "summary": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function. Speech even reflected the cumulative effects of lifelong social hardships.",
-   "date": "2026-12-18",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-19",
-   "text": "The way people speak may reveal far more than their age. A large international study suggests that everyday speech contains valuable clues about how the brain and body are aging, cognitive health, dementia, and even the accumulated effects of challenging life circumstances. Published in the leading international journal Science Advances , the study introduces a \"speech clock\" that uses machine learning to estimate a person's chronological age by examining hundreds of characteristics of their speech. The difference between a person's actual age and the age estimated from their speech (called the speech age gap) was linked to several independent indicators of biological aging, brain health, cognitive function, social adversity, and dementia. The researchers examined data from 2,928 Spanish-speaking participants in Argentina, Chile, Colombia, Mexico, and Peru. The participants included healthy adults as well as individuals with mild cognitive impairment, Alzheimer's disease, and various forms of frontotemporal dementia. Instead of focusing on a single vocal characteristic, the team used machine learning to examine hundreds of features related to both how people speak and what they say. These included speaking speed, pauses, pitch, emotional expression, vocabulary, the precision with which people conveyed meaning, and how much they said and organized their thoughts. The models combined this information to estimate each participant's chronological age and calculate their individual speech age gap. Participants whose speech sounded older than their actual age tended to show evidence of accelerated aging across multiple biological and clinical measures. Their speech age gaps were associated with estimates of brain age obtained through imaging techniques that examine both the structure and function of the brain. The researchers also identified a connection with epigenetic aging using three independent DNA methylation clocks. These biological clocks estimate how old the body appears at a molecular level by examining chemical changes in DNA associated with aging. People with more advanced speech aging also tended to perform worse on assessments of overall cognitive health, executive function, everyday functional abilities, and several types of memory. Notably, these associations extended beyond language skills. Speech age was also linked to performance on cognitive tests that did not involve language. The speech clock could also distinguish healthy participants from those living with dementia. Healthy individuals had the smallest speech age gaps, while progressively larger differences appeared among people with Alzheimer's disease and different forms of frontotemporal dementia. Combining multiple speech characteristics into a single measure proved more effective at distinguishing clinical groups than analyzing individual vocal or language features alone. Among participants with Alzheimer's disease, accelerated speech aging was associated with elevated blood plasma levels of p-tau217, one of the most important biomarkers of the biological changes underlying Alzheimer's disease. The speech clock also reflected differences in cognitive and clinical functioning. The researchers discovered that speech may carry information about a person's social environment as well. In both healthy individuals and those with Alzheimer's disease or other forms of dementia, more advanced speech aging was linked to greater cumulative social adversity. Researchers refer to this collection of lifelong influences as the social exposome, which encompasses educational opportunities, financial circumstances, food insecurity, access to healthcare, and experiences during childhood. \"Our voice appears to contain much more information about aging than we previously recognized,\" said Agustin Ibanez, Professor in Brain Health at the Global Brain Health Institute and School of Medicine, Trinity College Dublin, and senior author of the study. \"It captures both the passage of chronological time and signals coming from cognition, the brain, systemic biology, and even our accumulated social environment. This raises the possibility that something as simple and accessible as speech clocks, maybe combined with biomarkers, could eventually complement much more expensive measures of aging.\" The findings could have significant implications for how scientists and healthcare professionals assess aging. Many existing methods for measuring biological age rely on expensive or specialized resources, including MRI scanners, blood samples, molecular laboratory tests, and clinical assessments. Speech recordings, by comparison, can be collected remotely, repeatedly, noninvasively, and at very little cost. This accessibility could be especially valuable in countries and communities where advanced medical and diagnostic technologies are not widely available. The fact that the research involved participants from five Latin American countries (a region historically underrepresented in dementia research) is also significant. The findings suggest that sophisticated biomarkers of aging may not need to rely exclusively on costly technologies developed in settings with abundant resources. Despite the promising results, the researchers caution that the speech clock is not yet a diagnostic tool for dementia. Because the study primarily examined participants at a single point in time, it cannot determine whether people whose speech appears older than expected are more likely to experience cognitive decline or develop dementia in the future. Before the technology can be introduced into clinical practice, researchers will need to follow participants over extended periods, validate the approach across additional languages and cultures, and evaluate its effectiveness in more natural, everyday speaking situations. \"The broader finding is nevertheless striking in that a person's voice may provide a remarkably compact readout of multiple dimensions of aging,\" added Prof. Ibanez. \"From chronological age to brain aging, epigenetic aging, cognition, Alzheimer's-related pathology, social exposures, and dementia phenotypes, information traditionally obtained through very different and often expensive measurements appears to converge, at least partly, in the way we speak. \"If confirmed longitudinally and across populations, speech could ultimately become one of the most scalable tools for monitoring healthy and accelerated aging -- potentially transforming an everyday human behavior into a window onto the biology of aging.\" Materials provided by Trinity College Dublin . Note: Content may be edited for style and length. Britain’s Forgotten Rainforests Could Hold the Secret to Fighting Extreme Flooding A Giant Supervolcano Is Hiding Hundreds of Cubic Kilometers of Magma A Tiny Molecular Upgrade to an mRNA Vaccine Could Transform How We Fight Cancer Glucose Monitors Are Booming Among Healthy People. Scientists See a Problem",
-   "facts": [
-    "The researchers examined data from 2,928 Spanish-speaking participants in Argentina, Chile, Colombia, Mexico, and Peru.",
-    "Among participants with Alzheimer's disease, accelerated speech aging was associated with elevated blood plasma levels of p-tau217, one of the most important biomarkers of the biological changes underlying Alzheimer's disease."
-   ],
-   "doi": [
-    "10.1126/sciadv.aef9864"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Hernan Hernandez, Lizeth Katherine Pedraza, Hernando Santamaria-Garcia, Sebastian Moguilner, Agustina Legaz, Pavel Prado, Jhosmary Cuadros, Lucía Amoruso, Liset Gonzalez, Damián Dellavale, Juan Pablo Espinoza–Puelles, Javier Palma Espinosa, Cecilia Jarne, Fabio Mattiussi, Matías Caccia, Alejandro Sosa Welford, Nicolás Pelella, Jeremías Inchauspe, Franco J. Ferrante, Gonzalo Pér",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261213035442.htm"
-   ],
-   "format": "",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "훅: surpris",
-    "생활소재: aging, dementia, brain"
+    "훅: shock"
    ]
   },
   {
@@ -799,6 +668,30 @@
    "why": [
     "형식 CUT",
     "훅: failed to"
+   ]
+  },
+  {
+   "title": "Phase 3 trial shows unrelated donor transplants outperform standard care in children",
+   "link": "https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html",
+   "key": "https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html",
+   "summary": "Failure-free survival was markedly better for children and young adults with newly diagnosed severe aplastic anemia who received a bone marrow transplant from highly matched unrelated donors than for those who received immunosuppressive therapy, the standard of care for patients without a matched related donor. Immunosuppressive therapy has been the standard of care for four decades for this patient group, but this largest-ever prospective, randomized phase 3 trial shows that bone marrow transplant delivers superior results with a low risk of graft-versus-host disease (GVHD). The findings are published in the journal Blood.",
+   "date": "2026-12-21",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-21",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html",
+   "catch_extra": [],
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 SCALE",
+    "생활소재: children"
    ]
   },
   {
@@ -883,6 +776,98 @@
    ]
   },
   {
+   "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261221073127.htm",
+   "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
+   "date": "2026-12-21",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-23",
+   "text": "The brain has a built-in cleanup system that may hold untapped potential for fighting Alzheimer's disease. Research from Baylor College of Medicine has revealed that increasing the production of a single protein can help brain cells remove existing amyloid plaques and preserve cognitive function in mice. Subsequent discoveries in 2026 have strengthened the case for targeting these often overlooked cells to combat neurodegenerative disease. The Baylor researchers focused on astrocytes, star-shaped cells that perform a wide range of essential functions in the brain. By increasing levels of a protein called Sox9, the team enhanced the cells' natural ability to engulf and remove amyloid plaques, abnormal protein deposits that are a defining feature of Alzheimer's disease. The findings, first published in November 2025 in Nature Neuroscience and appearing in the journal's January 2026 issue, point to a potential therapeutic strategy that harnesses the brain's own cellular machinery to protect against cognitive decline. Although neurons receive much of the attention in Alzheimer's research, they depend on a network of supporting cells to function properly. Astrocytes help regulate the chemical environment surrounding neurons, supply metabolic support, maintain connections between brain cells, and remove unwanted cellular material. However, these functions can change considerably as the brain grows older. \"Astrocytes perform diverse tasks that are essential for normal brain function, including facilitating brain communications and memory storage. As the brain ages, astrocytes show profound functional alterations; however, the role these alterations play in aging and neurodegeneration is not yet understood,\" said first author Dr. Dong-Joo Choi, who conducted the research while working at Baylor's Center for Cell and Gene Therapy and Department of Neurosurgery. Choi is now an assistant professor at the Center for Neuroimmunology and Glial Biology, Institute of Molecular Medicine at the University of Texas Health Science Center at Houston. To better understand how astrocytes change during aging and Alzheimer's disease, the researchers focused on Sox9, a protein that controls the activity of numerous genes in aging astrocytes. Sox9 belongs to a class of proteins called transcription factors, which help determine when specific genes are switched on or off. \"We manipulated the expression of the Sox9 gene to assess its role in maintaining astrocyte function in the aging brain and in Alzheimer's disease models,\" said corresponding author Dr. Benjamin Deneen, professor and Dr. Russell J. and Marian K. Blattner Chair in the Department of Neurosurgery, director of the Center for Cancer Neuroscience, a member of the Dan L Duncan Comprehensive Cancer Center at Baylor and a principal investigator at the Jan and Dan Duncan Neurological Research Institute at Texas Children's Hospital. One particularly important aspect of the research was the timing of the intervention. Rather than attempting to prevent Alzheimer's symptoms from developing, the scientists investigated whether astrocytes could help once signs of the disease were already present. \"An important point of our experimental design is that we worked with mouse models of Alzheimer's disease that had already developed cognitive impairment, such as memory deficits, and had amyloid plaques in the brain,\" Choi said. \"We believe these models are more relevant to what we see in many patients with Alzheimer's disease symptoms than other models in which these types of experiments are conducted before the plaques form.\" The researchers genetically modified the mice to either increase Sox9 production in astrocytes or eliminate it. Over the following six months, they monitored cognitive performance using tests that measured the animals' ability to recognize objects and locations. They then examined the brains to determine how much amyloid had accumulated. The results revealed a striking difference between the two groups. Eliminating Sox9 accelerated plaque buildup and reduced both the structural complexity of astrocytes and their ability to remove amyloid deposits. Increasing Sox9 production produced the opposite results. Astrocytes became more active, developed more complex structures, and cleared existing plaques more effectively. Crucially, the mice with increased Sox9 production also maintained their cognitive abilities, suggesting that enhancing the natural cleanup functions of astrocytes could help limit further memory decline. The researchers also identified a molecular mechanism behind these effects. Sox9 regulates a receptor called MEGF10, which helps astrocytes recognize and engulf material through a process known as phagocytosis. Phagocytosis, sometimes described as cellular eating, allows cells to surround and absorb unwanted material so it can be processed internally. Enhancing MEGF10 activity in astrocytes was also sufficient to preserve cognitive function in the experimental mice, highlighting another potential target for future treatments. \"We found that increasing Sox9 expression triggered astrocytes to ingest more amyloid plaques, clearing them from the brain like a vacuum cleaner,\" Deneen said. \"Most current treatments focus on neurons or try to prevent the formation of amyloid plaques. This study suggests that enhancing astrocytes' natural ability to clean up could be just as important.\" The discovery raises an intriguing possibility: instead of relying exclusively on medications that directly target harmful proteins, future treatments could encourage the brain's own cells to become more efficient at keeping their surroundings healthy. Recent Discoveries Reveal Additional Alzheimer's Defense Mechanisms Research published throughout 2026 has uncovered other ways in which astrocytes may help combat Alzheimer's disease, including by working alongside microglia, the brain's resident immune cells. In December 2026, a study led by researchers at the University of Connecticut Health Center and published in Science Advances identified a signaling protein called CXCL14 that astrocytes use to influence the behavior of microglia. An analysis of human and mouse data revealed that astrocytes generally produced less CXCL14 as Alzheimer's disease progressed. However, some astrocytes continued producing the protein and were concentrated around amyloid plaques. Increasing CXCL14 production in mouse astrocytes encouraged nearby microglia to respond to amyloid deposits, reduced early plaque accumulation, and limited damage to neuronal projections. It also helped suppress potentially harmful inflammatory signaling. A separate study published in June 2026 in Immunity identified an enzyme called PAD2 that appeared to interfere with the brain's natural defenses. Researchers found elevated levels of the enzyme in astrocytes surrounding amyloid plaques in both human Alzheimer's brain tissue and mouse models of the disease. Blocking PAD2 in mice improved amyloid removal by microglia, reduced inflammation, and improved learning and memory. Together, these discoveries suggest that astrocytes can influence Alzheimer's progression in multiple ways. Not only can they remove unwanted protein deposits themselves, but they can also regulate the cleanup activity of neighboring immune cells. Harnessing the brain's cellular cleanup system will require considerable precision. A December 2026 scientific review published in Brain Sciences highlighted the complex role of MEGF10, the receptor regulated by Sox9. In addition to helping astrocytes remove amyloid, MEGF10 participates in the elimination of synapses, the specialized connections through which neurons communicate. Although this is a normal part of maintaining healthy brain circuits, excessive synapse removal can contribute to cognitive impairment. An important challenge for researchers will therefore be finding ways to enhance beneficial plaque removal without inadvertently damaging the ",
+   "facts": [
+    "Subsequent discoveries in 2026 have strengthened the case for targeting these often overlooked cells to combat neurodegenerative disease.",
+    "By increasing levels of a protein called Sox9, the team enhanced the cells' natural ability to engulf and remove amyloid plaques, abnormal protein deposits that are a defining feature of Alzheimer's disease.",
+    "The findings, first published in November 2025 in Nature Neuroscience and appearing in the journal's January 2026 issue, point to a potential therapeutic strategy that harnesses the brain's own cellular machinery to protect against cognitive decline.",
+    "To better understand how astrocytes change during aging and Alzheimer's disease, the researchers focused on Sox9, a protein that controls the activity of numerous genes in aging astrocytes.",
+    "Sox9 belongs to a class of proteins called transcription factors, which help determine when specific genes are switched on or off.",
+    "\"We manipulated the expression of the Sox9 gene to assess its role in maintaining astrocyte function in the aging brain and in Alzheimer's disease models,\" said corresponding author Dr.",
+    "\"We believe these models are more relevant to what we see in many patients with Alzheimer's disease symptoms than other models in which these types of experiments are conducted before the plaques form.\" The researchers genetically modified the mice to either increase Sox9 production in astrocytes or eliminate it.",
+    "Eliminating Sox9 accelerated plaque buildup and reduced both the structural complexity of astrocytes and their ability to remove amyloid deposits.",
+    "Increasing Sox9 production produced the opposite results.",
+    "Crucially, the mice with increased Sox9 production also maintained their cognitive abilities, suggesting that enhancing the natural cleanup functions of astrocytes could help limit further memory decline."
+   ],
+   "doi": [
+    "10.1016/j.immuni.2026.03.007",
+    "10.1038/s41593-025-02115-w",
+    "10.1126/sciadv.aeg6821"
+   ],
+   "sample": [],
+   "journal_ref": "Journal References : Dong-Joo Choi, Sanjana Murali, Wookbong Kwon, Junsung Woo, Eun-Ah Christine Song, Yeunjung Ko, Debosmita Sardar, Brittney Lozzi, Yi-Ting Cheng, Michael R. Williamson, Teng-Wei Huang, Kaitlyn Sanchez, Joanna Jankowsky, Benjamin Deneen. Astrocytic Sox9 overexpression in Alzheimer’s disease mouse models promotes Aβ plaque phagocytosis and preserves cognitive function . Nature Neu",
+   "catch_extra": [],
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
+   ],
+   "format": "CUT",
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 6,
+   "why": [
+    "형식 CUT",
+    "생활소재: alzheimer, brain, mice"
+   ]
+  },
+  {
+   "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261221061308.htm",
+   "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
+   "date": "2026-12-23",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-23",
+   "text": "An unusual sea creature prized as a delicacy in parts of Asia could help scientists uncover new ways to combat aging. Experiments in older mice have shown that naturally occurring compounds extracted from sea squirts can improve memory, repair deteriorating connections between brain cells, reduce brain inflammation, and even stimulate the growth of thicker, darker hair. More recently, researchers have found encouraging evidence that similar compounds derived from seafood may also improve certain aspects of memory in humans. The possibility of a supplement that could counteract some of the most familiar consequences of growing older gained attention in 2022, when researchers from Xi'an Jiaotong-Liverpool University, Stanford University, Shanghai Jiao Tong University, and the University of Chinese Academy of Sciences published their findings in Frontiers in Molecular Biosciences . Their research focused on a group of marine animals known scientifically as Ascidiacea, or sea squirts. Despite their unusual appearance, these creatures are edible and are sometimes served raw in Korea (where it is known as meongge , or 멍게) and Japan ( hoya , or ホヤ). What makes sea squirts particularly interesting to scientists is their abundance of substances called plasmalogens. Plasmalogens are a specialized type of fatty molecule that forms part of the membranes surrounding cells. They help maintain the structure and function of these membranes, allowing cells to communicate and carry out many essential biological processes. Although plasmalogens occur naturally throughout the human body, they are especially abundant in the brain, heart, and immune cells. They are also important components of the membranes involved in communication between brain cells. Plasmalogen levels tend to decline as people grow older. Reduced levels have also been associated with several neurodegenerative conditions, including Alzheimer's disease and Parkinson's disease. This connection led researchers to an intriguing question: Could replenishing these naturally occurring molecules restore some of the functions that deteriorate with age? To find out, the international research team administered purified plasmalogens extracted from sea squirts to older female mice for two months. The preparation contained plasmalogens rich in omega-3 fatty acids, including DHA and EPA. The researchers observed striking changes in both the animals' cognitive abilities and their physical appearance. Within approximately three weeks of starting supplementation, the mice began growing visibly new black hair, which became increasingly thick and glossy as the experiment continued. Professor Lei Fu, the corresponding author of the study, explained: \"Our research suggests that plasmalogens may not just stop cognitive decline, but may reverse cognitive impairments in the aging brain. Additionally, aged mice fed with the plasmalogens grow new black hair that is thicker and glossier than aged mice not fed the supplement.\" The research provided the first detailed examination of how plasmalogen supplementation could influence several biological processes associated with natural brain aging in mice. To evaluate the animals' learning and memory, the scientists used a widely established behavioral test called the Morris water maze. The experiment involves placing mice in a pool containing a hidden platform where they can rest. Because mice generally prefer to avoid swimming, they are motivated to learn and remember the platform's location. As the animals repeat the task over five days, younger mice typically become increasingly efficient at navigating directly to the platform. Older mice, however, often struggle to learn its location and take considerably longer to reach it. The older animals receiving plasmalogens performed much better than those that received no supplements. Their behavior more closely resembled that of younger mice, suggesting improvements in both spatial learning and memory. To understand what was driving these changes, the researchers examined the animals' brains, paying particular attention to synapses. These are tiny junctions through which brain cells communicate with one another. The supplemented mice had more synapses and showed improvements in their structure compared with untreated animals of the same age. The ability of the brain to form, reorganize, and strengthen connections between neurons is known as synaptic plasticity. This remarkable feature of the nervous system makes it possible to acquire new skills, retain memories, and adapt to unfamiliar situations. Synaptic plasticity is particularly pronounced during childhood. As the brain ages, however, some connections deteriorate or disappear, making learning and remembering information more difficult. This deterioration can become especially severe in people with neurodegenerative diseases. The changes observed in mice receiving plasmalogens suggested that supplementation could help preserve these critical connections and support the formation of new ones. Researchers also detected an increase in biological activity associated with the growth and development of new neurons in the hippocampus, a brain region that plays a central role in learning and memory. Together, these findings suggest that plasmalogens might do more than simply protect existing brain cells from age-related damage. They may also help create conditions that support neural repair and regeneration. Another important discovery involved inflammation, a biological process increasingly recognized as a contributor to cognitive decline and neurodegenerative disease. The brain contains specialized immune cells called microglia, which normally protect nervous tissue, remove cellular debris, and respond to injury. However, these cells can become excessively active during aging. Persistent activation can trigger damaging inflammation that disrupts communication between neurons and contributes to the deterioration of healthy brain tissue. The older mice given plasmalogens showed substantially less microglial activation and brain inflammation than their untreated counterparts. This reduction in inflammation may help explain why the supplemented animals performed better in learning and memory experiments. By limiting damage associated with an overactive immune response, plasmalogens could help preserve the delicate networks necessary for normal brain function. Although the precise mechanisms responsible for the improvements remain incompletely understood, Fu identified several possible explanations. \"We found that plasmalogens significantly increase the number of molecules that aid the growth and development of neurons and synapses in the brain. This suggests that plasmalogens can promote neuroregeneration. \"There is also an increasing body of evidence that plasmalogens directly affect the structural properties of synapses. Plasmalogens may increase the fluidity and flexibility of synaptic membranes, affecting the transmission of impulses between neurons.\" In other words, plasmalogens may influence both the physical structure of brain cell membranes and the biological signals responsible for maintaining and rebuilding neural connections. Another possibility involves the gut microbiome, the vast community of microorganisms that inhabits the digestive system. These microorganisms communicate with the brain through immune, metabolic, hormonal, and nervous system pathways collectively known as the gut-brain axis. Changes in this communication system have been linked to brain inflammation, cognitive function, and neurodegenerative disease. \"Some studies have shown that dietary plasmalogens affect the microorganisms in the gut. It has been widely reported that the connection between the organisms in our gut and our brain influences neurodegeneration. It may be the plasmalogen's effect on this connection that causes the improvements in learning and memory seen in this study.\" Later Studies Reveal P",
+   "facts": [
+    "The possibility of a supplement that could counteract some of the most familiar consequences of growing older gained attention in 2022, when researchers from Xi'an Jiaotong-Liverpool University, Stanford University, Shanghai Jiao Tong University, and the University of Chinese Academy of Sciences published their findings in Frontiers in Molecular Biosciences .",
+    "The preparation contained plasmalogens rich in omega-3 fatty acids, including DHA and EPA.",
+    "In 2023, scientists at China Agricultural University reported that six weeks of plasmalogen supplementation improved memory in a mouse model of Alzheimer's disease.",
+    "Another study, published in 2024 in the same journal, uncovered a different potential benefit.",
+    "In August 2026, a study published in Frontiers in Nutrition examined the effects of plasmalogens extracted from scallops in 68 Japanese adults aged 40 and older.",
+    "In the randomized clinical trial, participants received either plasmalogens or a placebo for 12 weeks.",
+    "Among the 66 participants included in the final analysis, those receiving plasmalogens scored significantly higher on tests of verbal memory than those receiving the placebo.",
+    "The findings build on a smaller human trial published in 2020, which found improvements in combined verbal and visual memory scores among Japanese adults with mild forgetfulness who received plasmalogens extracted from sea squirts.",
+    "A larger 2017 study involving 328 people with mild Alzheimer's disease or mild cognitive impairment found no significant overall cognitive benefit compared with placebo, although some subgroup analyses suggested possible improvements."
+   ],
+   "doi": [
+    "10.1016/j.ebiom.2017.02.012",
+    "10.3389/fmolb.2022.815320",
+    "10.3389/fnut.2026.1906996"
+   ],
+   "sample": [
+    "328 people",
+    "66 participants"
+   ],
+   "journal_ref": "Journal References : Jinxin Gu, Lixue Chen, Ran Sun, Jie-Li Wang, Juntao Wang, Yingjun Lin, Shuwen Lei, Yang Zhang, Dan Lv, Faqin Jiang, Yuru Deng, James P. Collman, Lei Fu. Plasmalogens Eliminate Aging-Associated Synaptic Defects and Microglia-Mediated Neuroinflammation in Mice . Frontiers in Molecular Biosciences , 2022; 9 DOI: 10.3389/fmolb.2022.815320 Rongzi Li, Wei Xiong, Boying Li, Yixuan Li",
+   "catch_extra": [],
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
+   ],
+   "format": "",
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 6,
+   "why": [
+    "훅: surpris",
+    "생활소재: aging, memory, brain"
+   ]
+  },
+  {
    "title": "Fossils help explain why cave bear bones piled up in Iberian caves",
    "link": "https://phys.org/news/2026-12-fossils-cave-bones-piled-iberian.html",
    "key": "https://phys.org/news/2026-12-fossils-cave-bones-piled-iberian.html",
@@ -957,6 +942,44 @@
    ]
   },
   {
+   "title": "Scientists discover a surprisingly human trait in baboons",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261222065115.htm",
+   "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
+   "date": "2026-12-24",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-25",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261222065115.htm"
+   ],
+   "format": "SCALE",
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 6,
+   "why": [
+    "형식 SCALE",
+    "훅: surpris",
+    "생활소재: monkey"
+   ],
+   "text": "For some monkeys, the satisfaction of learning something new may be a reward in itself. An intriguing experiment has revealed that certain baboons voluntarily choose challenging tasks over easier ones, even when doing so means passing up guaranteed food rewards. The findings, published on December 9, 2026, in the open-access journal PLOS One , come from a study conducted by Noëmon Baudouin of Paris Sciences et Lettres University in France and colleagues. Researchers have long known that many primates are curious about their surroundings and actively seek out new information. However, a more complex form of curiosity, the motivation to learn simply for the pleasure of learning, had previously been documented only in humans. Baudouin and colleagues designed a series of experiments to investigate whether baboons might also be driven by a desire to develop and improve their abilities. The study involved 22 baboons living at the CNRS Primatology Station in France. Using a touchscreen, the monkeys could select from several tasks that offered food rewards for correctly identifying a symbol. The challenges differed in difficulty, with anywhere from zero to three incorrect symbols appearing alongside the correct answer. The baboons participated entirely of their own accord and were free to enter or leave the testing area whenever they wanted. Once each animal had completed 1,500 trials, the researchers used mathematical models to investigate what motivated their choices. As might be expected, the monkeys generally favored the easiest challenge, selecting it approximately two-thirds of the time. However, two baboons, named Mako and Lome, displayed a different pattern. Both showed a preference for more demanding tasks, despite having access to easier alternatives. The behavior of Mako and Lome suggests that some baboons are willing to sacrifice immediate benefits in exchange for a more challenging experience. This is consistent with a form of curiosity in which the opportunity to learn and improve may itself provide satisfaction. The researchers caution, however, that their experiment involved a relatively small group of captive baboons with extensive training. Further studies could investigate whether similar behavior occurs when animals encounter challenges resembling those they might face in the wild. Such experiments could also make it easier to compare learning motivations across different species. Noëmon Baudouin adds: \"Most of our baboons did the sensible thing and picked the task that gave a reward every time. But two of them kept choosing harder tasks, giving up easy food for a challenge they could get better at. That's what we'd expect if some monkeys find learning itself rewarding.\" \"Our study suggests that some baboons enjoy learning for the sake of it, while others don't seem to care, and just try to maximize short-term rewards. Analogies with humans are tempting but premature.\" An important feature of the experiment was that the baboons could decide for themselves whether to participate, allowing researchers to explore their natural preferences without requiring them to complete particular tasks. Nicolas Claidière adds: \"The baboons come to our testing booths whenever they like and leave whenever they want. Nobody forces them to perform experiments, which is exactly what makes their choices meaningful.\" Although the findings offer tantalizing evidence that the desire to learn may not be exclusively human, scientists have yet to establish whether baboons can recognize their own improvements and actively seek opportunities to make further progress. Hugo Mercier adds: \"We can't yet say these baboons are tracking their own progress. Task difficulty is an indirect measure. The next step is to design experiments that measure learning progress directly.\" This research received funding from the Agence Nationale de la Recherche (ANR) through EUR FrontCog grants ANR-17-EURE-0017 and ANR-10-IDEX-0001-02 awarded to PSL University, SCALUP grant ANR-21-CE28-0016-01 awarded to Hugo Mercier, and PACE grant ANR-25-CE28-0318 awarded to Hugo Mercier and Nicolas Claidière. Materials provided by PLOS . Note: Content may be edited for style and length. Quantum Physics Reveals a Shortcut to Breaking Chemical Bonds CERN Physicists Close In on One of the Higgs Boson’s Best-Kept Secrets Scientists Develop “Electric Gauze” That Heals Wounds Nearly Twice As Fast Common Medications Like Benadryl May Increase Your Risk of a Dangerous Heart Condition",
+   "doi": [
+    "10.1371/journal.pone.0362752"
+   ],
+   "journal_ref": "Journal Reference : Noëmon Baudouin, Alexandr Ten, Hugo Mercier, Nicolas Claidière. Do Guinea baboons learn for the sake of it? Evidence consistent with curiosity driven by learning progress in Papio papio . PLOS One , 2026; 21 (12): e0362752 DOI: 10.1371/journal.pone.0362752",
+   "facts": [
+    "The findings, published on December 9, 2026, in the open-access journal PLOS One , come from a study conducted by Noëmon Baudouin of Paris Sciences et Lettres University in France and colleagues.",
+    "The study involved 22 baboons living at the CNRS Primatology Station in France.",
+    "Once each animal had completed 1,500 trials, the researchers used mathematical models to investigate what motivated their choices.",
+    "The next step is to design experiments that measure learning progress directly.\" This research received funding from the Agence Nationale de la Recherche (ANR) through EUR FrontCog grants ANR-17-EURE-0017 and ANR-10-IDEX-0001-02 awarded to PSL University, SCALUP grant ANR-21-CE28-0016-01 awarded to Hugo Mercier, and PACE grant ANR-25-CE28-0318 awarded to Hugo Mercier and Nicolas Claidière.",
+    "Quantum Physics Reveals a Shortcut to Breaking Chemical Bonds CERN Physicists Close In on One of the Higgs Boson’s Best-Kept Secrets Scientists Develop “Electric Gauze” That Heals Wounds Nearly Twice As Fast Common Medications Like Benadryl May Increase Your Risk of a Dangerous Heart Condition"
+   ],
+   "sample": []
+  },
+  {
    "title": "Experts call for proactive action on aging levees",
    "link": "https://phys.org/news/2026-12-experts-proactive-action-aging-levees.html",
    "key": "https://phys.org/news/2026-12-experts-proactive-action-aging-levees.html",
@@ -978,194 +1001,6 @@
    "why": [
     "형식 PRESS",
     "생활소재: cat, aging"
-   ]
-  },
-  {
-   "title": "Mothers are carrying more of the Christmas mental load, new research finds",
-   "link": "https://phys.org/news/2026-12-mothers-christmas-mental.html",
-   "key": "https://phys.org/news/2026-12-mothers-christmas-mental.html",
-   "summary": "From booking festive activities to checking that presents will arrive on time, mothers are more likely to shoulder the planning behind Christmas, according to a new survey of 1,005 U.S. parents published by the University of Bath's Institute for Policy Research.",
-   "date": "2026-12-18",
-   "source": "Phys.org",
-   "first_seen": "2026-12-18",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-mothers-christmas-mental.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
-   ],
-   "links": [
-    "https://phys.org/news/2026-12-mothers-christmas-mental.html"
-   ],
-   "format": "WEIGH",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 WEIGH"
-   ]
-  },
-  {
-   "title": "Growing hearts in heartless embryos: A potential new approach to addressing the donor organ shortage",
-   "link": "https://phys.org/news/2026-12-hearts-heartless-embryos-potential-approach.html",
-   "key": "https://phys.org/news/2026-12-hearts-heartless-embryos-potential-approach.html",
-   "summary": "Heart transplantation is a lifesaving treatment for patients with end-stage heart failure, yet only about 10% of patients receive a transplant due to a shortage of donor organs. Among the alternative sources of donor hearts currently being explored are pig hearts, but a major limitation to this approach is the risk of immune rejection in human patients.",
-   "date": "2026-12-18",
-   "source": "Phys.org",
-   "first_seen": "2026-12-18",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-hearts-heartless-embryos-potential-approach.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
-   ],
-   "links": [
-    "https://phys.org/news/2026-12-hearts-heartless-embryos-potential-approach.html"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 CUT"
-   ]
-  },
-  {
-   "title": "A 7,000-year-old skull reveals evidence of violence and possible human trophies in Mesolithic Europe",
-   "link": "https://phys.org/news/2026-12-year-skull-reveals-evidence-violence.html",
-   "key": "https://phys.org/news/2026-12-year-skull-reveals-evidence-violence.html",
-   "summary": "An international research team led by the Catalan Institute of Human Palaeoecology and Social Evolution (IPHES-CERCA) has identified evidence of an episode of interpersonal violence followed by deliberate manipulation of the head in its analysis of an approximately 7,000-year-old human skull. The skull was recovered from the archaeological site of Drigge, in the south of the island of Rügen in northeastern Germany. The study reveals that an individual, probably male, sustained several cranial injuries around the time of death and that the scalp was subsequently carefully removed. The combination of this evidence has led researchers to propose the hypothesis that the head may have been used a",
-   "date": "2026-12-18",
-   "source": "Phys.org",
-   "first_seen": "2026-12-19",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-year-skull-reveals-evidence-violence.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
-   ],
-   "links": [
-    "https://phys.org/news/2026-12-year-skull-reveals-evidence-violence.html"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 CUT",
-    "생활소재: cat"
-   ]
-  },
-  {
-   "title": "The complexity of the immigration legal system shapes the effective exercise of migrants' rights",
-   "link": "https://phys.org/news/2026-12-complexity-immigration-legal-effective-migrants.html",
-   "key": "https://phys.org/news/2026-12-complexity-immigration-legal-effective-migrants.html",
-   "summary": "The Spanish legal system places greater weight on control and security than on protecting the human rights of migrants. This is one of the main conclusions of a new report by the Universidad Carlos III de Madrid (UC3M) Observatory of New Trends, which analyzes how Spain's legal framework responds to migration flows.",
-   "date": "2026-12-18",
-   "source": "Phys.org",
-   "first_seen": "2026-12-19",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-complexity-immigration-legal-effective-migrants.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
-   ],
-   "links": [
-    "https://phys.org/news/2026-12-complexity-immigration-legal-effective-migrants.html"
-   ],
-   "format": "WEIGH",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 WEIGH",
-    "생활소재: exercise"
-   ]
-  },
-  {
-   "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer",
-   "link": "https://theconversation.com/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer-299417",
-   "key": "https://theconversation.com/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer-299417",
-   "summary": "In November 2026, Earth crossed a temperature threshold that sounded alarm bells around the world. For the first time in modern recordkeeping, the average global surface air temperature for an entire month was more than 2 degrees Celsius (3.6 degrees Fahrenheit) warmer than in the preindustrial era.",
-   "date": "2026-12-18",
-   "source": "The Conversation",
-   "first_seen": "2026-12-19",
-   "text": "In November 2026, Earth crossed a temperature threshold that sounded alarm bells around the world. For the first time in modern recordkeeping, the average global surface air temperature for an entire month was more than 2 degrees Celsius (3.6 degrees Fahrenheit) warmer than in the preindustrial era. Two degrees might seem small, but rising temperatures have consequences that are becoming increasingly evident in everyday life. Higher temperatures contribute to more frequent and intense heat waves , heavier rainfall and flooding in many regions, greater risks of drought and wildfire , accelerating glacier and ice-sheet loss , and rising sea levels that threaten coastal communities . Warmer oceans can trigger widespread coral bleaching and disrupt fisheries , threatening the livelihoods of communities that depend on marine resources. Agriculture and food security also face increasing risks from extreme heat, water shortages and changing rainfall patterns. By mid-December 2026, the United States had experienced many flooding events and 21 “billion-dollar disasters” for the year – weather disasters that did more than US$1 billion in damage each. These events, predominantly severe storms that brought destructive flooding to many communities, together caused more than $50 billion in damage and claimed more than 200 lives. Across Europe, long, dangerous summer heat waves were associated with an estimated 50,000 excess deaths in urban areas , and reduced economic output by approximately $128 billion . On Aug. 26, a massive collapse of glacier ice and rock in the Himalayas triggered catastrophic flash floods across Nepal and neighboring China, killing nearly 5,400 people and causing an estimated $4.8 billion in damage and recovery costs . The precise role of climate change in this disaster remains uncertain; however, warming has contributed to glacier instability, making such disasters more likely in the future. Understanding Earth’s rising temperatures starts with humans. The climate is fundamentally governed by the balance between energy received from the Sun and energy radiated back into space. When more energy enters than leaves, the planet accumulates heat. Humans have essentially thrown a blanket around the planet, trapping more heat near the surface. Starting in the late 1800s , humans began burning fossil fuels – coal and, later, oil and natural gas – on a wide scale. Burning fossil fuels releases carbon dioxide , a greenhouse gas, into the atmosphere, where it lingers for decades to centuries and accumulates. Greenhouse gases absorb some of the infrared radiation emitted by Earth’s surface, reducing the amount of heat escaping into space , and that raises temperatures on Earth. A recent study estimated that greenhouse gases from human activities contributed approximately 1.2 C to 1.9 C (2.1 F to 3.4 F) of warming during the 2010s relative to preindustrial levels. However, this warming was partly offset by the cooling effects of human-produced aerosols , including certain air pollutants, that bounced some radiation that would have reached Earth back into space. As a result, humans have felt less warming than greenhouse gases have actually caused. Every few years, a natural climate pattern known as El Niño boosts that long-term warming trend, and 2026 was a very strong El Niño year. During El Niño , ocean temperatures rise in the eastern tropical Pacific as the trade winds that push warm surface water westward weaken. The interactions between that warmer ocean water and atmospheric winds affect weather patterns around the world. El Niño typically influences global average temperature by approximately 0.1 C to 0.2 C (0.2 F to 0.4 F). However, the El Niño of 2026-2027 is extraordinary – it’s likely to be the strongest on record . It provided an additional boost to global temperatures, contributing to November’s record-breaking warmth. In addition, unusual atmospheric circulation patterns, particularly over northern continents and the Arctic, and low to no snow cover in those areas also contributed to the exceptional monthly temperature increase . When global warming exceeded 2 C in November, it attracted attention because that’s the level countries around the world vowed in 2015 to avoid passing longterm as part of the global Paris climate agreement . Countries also promised to try to avoid warming exceeding 1.5 C (2.7 F). 2026 was likely to be the fourth year , after 2023, 2024 and 2025, with global temperatures exceeding or close to that lower threshold, according to the European Union’s Copernicus Climate Service. One month doesn’t mean the 2 C threshold agreed to has officially been crossed. That requires sustained warming over several years, not a single hot month or year. It’s important to understand that those limits are also not scientifically established boundaries separating a safe climate from a dangerous one – they were practical benchmarks to help the world take action on the risks ahead. Temperatures are rising, and as people around the world saw in 2026, the risks of extreme weather, marine heat waves and higher sea levels are rising, too. El Niño’s warming influence is temporary. This one will continue influencing global temperatures into 2027 but then fade . The planet could see a quick swing later in the year from El Niño to its cooler counterpart, La Niña . However, the underlying warming fueled by human activities will continue. The real significance of November’s heat record may be the glimpse it offered of the conditions the world may increasingly experience in the decades ahead.",
-   "facts": [
-    "In November 2026, Earth crossed a temperature threshold that sounded alarm bells around the world.",
-    "For the first time in modern recordkeeping, the average global surface air temperature for an entire month was more than 2 degrees Celsius (3.6 degrees Fahrenheit) warmer than in the preindustrial era.",
-    "By mid-December 2026, the United States had experienced many flooding events and 21 “billion-dollar disasters” for the year – weather disasters that did more than US$1 billion in damage each.",
-    "These events, predominantly severe storms that brought destructive flooding to many communities, together caused more than $50 billion in damage and claimed more than 200 lives.",
-    "Across Europe, long, dangerous summer heat waves were associated with an estimated 50,000 excess deaths in urban areas , and reduced economic output by approximately $128 billion .",
-    "On Aug. 26, a massive collapse of glacier ice and rock in the Himalayas triggered catastrophic flash floods across Nepal and neighboring China, killing nearly 5,400 people and causing an estimated $4.8 billion in damage and recovery costs .",
-    "Starting in the late 1800s , humans began burning fossil fuels – coal and, later, oil and natural gas – on a wide scale.",
-    "A recent study estimated that greenhouse gases from human activities contributed approximately 1.2 C to 1.9 C (2.1 F to 3.4 F) of warming during the 2010s relative to preindustrial levels.",
-    "Every few years, a natural climate pattern known as El Niño boosts that long-term warming trend, and 2026 was a very strong El Niño year.",
-    "El Niño typically influences global average temperature by approximately 0.1 C to 0.2 C (0.2 F to 0.4 F)."
-   ],
-   "doi": [],
-   "sample": [
-    "5,400 people"
-   ],
-   "catch_extra": [
-    "DOI 못 찾음"
-   ],
-   "sources": [
-    "The Conversation",
-    "Phys.org"
-   ],
-   "links": [
-    "https://theconversation.com/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer-299417",
-    "https://phys.org/news/2026-12-drove-extraordinary-storms-el-nio.html"
-   ],
-   "format": "",
-   "catch": [
-    "DOI 못 찾음"
-   ],
-   "score": 5,
-   "why": [
-    "훅: first time",
-    "2곳 보도"
-   ]
-  },
-  {
-   "title": "Experiences of racism are linked to depression and suicidal thoughts among Colorado teens",
-   "link": "https://theconversation.com/experiences-of-racism-are-linked-to-depression-and-suicidal-thoughts-among-colorado-teens-298085",
-   "key": "https://theconversation.com/experiences-of-racism-are-linked-to-depression-and-suicidal-thoughts-among-colorado-teens-298085",
-   "summary": "Black, Asian American and Latino high school students in Colorado are far more likely than their white classmates to report experiences of racism. The more of those experiences they report, the more likely they are to report mental health concerns, such as feeling depressed and experiencing suicidal thoughts, according to our analysis of the 2023 Healthy Kids Colorado Survey.",
-   "date": "2026-12-18",
-   "source": "The Conversation",
-   "first_seen": "2026-12-19",
-   "text": "Black, Asian American and Latino high school students in Colorado are far more likely than their white classmates to report experiences of racism. The more of those experiences they report, the more likely they are to report mental health concerns, such as feeling depressed and experiencing suicidal thoughts, according to our analysis of the 2023 Healthy Kids Colorado Survey. As public health researchers at the Colorado School of Public Health , we wanted to understand how experiences of racism differ for youth by racial and ethnic backgrounds, and whether those experiences were linked to worse mental health. The Healthy Kids Colorado Survey is the state’s most comprehensive look at the health and well-being of young people. In 2023, more than 120,000 young people at 344 middle and high schools across Colorado completed the survey. Researchers have long described racism as a chronic stressor . For example, a large review of nearly 300 studies found that experiencing racism was linked to poorer health, with the strongest links to mental health, including depression and anxiety. That matters for youth because stress can disrupt the development of self-esteem, independence and the brain itself. Racism is also common in teens’ daily lives. In 2023, nearly a third of U.S. high schoolers reported they had experienced racism at school , including more than half of Asian American students and nearly half of Black and multiracial students. Broadly, the mental health of youth in Colorado has been improving since 2021. That year, at the height of the pandemic, 40% of Colorado high schoolers reported persistent feelings of sadness or hopelessness in the past year, according to the statewide survey. By 2025 that percentage had decreased dramatically, to 22% . In parallel to self-reported mental health concerns, youth suicide deaths in Colorado held statistically steady from 2015 through 2023 , and in 2024 the rate for 10- to 18-year-olds fell to its lowest level since 2007 . Yet suicide remains a leading cause of death for Americans ages 10 to 24 , and Colorado’s overall suicide rate is about 50% above the national rate . Colorado’s higher-than-average suicide rate is often considered to be due to a number of factors, including rural areas with lower access to resources broadly, including healthcare and mental health providers, as well as limiting social interactions, which are important for people to be connected to a supportive community . High firearm access also means that people are able to access an extraordinarily fatal means in times of crisis. National data of suicide deaths for youth and young adults ages 10-24 show the trends in suicide deaths have been uneven. From 2018 to 2024, youth suicide rates have decreased slightly . These gains in declining suicide rates have been within white (14% decrease), American Indian and Alaska Native (27% decrease) and Asian (10% decrease) youth populations. However, there have been concerning increases among Black (27% increase), multiracial (22% increase) and Latino (4% increase) youth. These racial and ethnic differences are part of the reason we wanted to look more closely at the experiences of youth in Colorado. We help administer the state’s Healthy Kids Colorado Survey , a biennial statewide survey of Colorado middle and high school students, and that gave us the opportunity to ask about one issue similar surveys rarely capture – young people’s self-reported experiences of racism and discrimination. In the 2023 survey, high school students were asked about experiences related to their race or ethnicity. These were: In our study, we analyzed 2023 survey responses from nearly 50,000 Colorado high schoolers . We limited our examination to three specific racial or ethnic minority populations of teens in Colorado: those identifying solely as Black, Latino or Asian American. We found that racism was far from rare . About 40% of Black students reported at least one of the four experiences, as did about 32% of Asian American students and 25% of Latino students. Among white students, about 4% reported experiences of racism or discrimination. Which of the four experiences students reported also depended on their racial and ethnic identity. About 1 in 5 Black students reported that people assumed they were less intelligent, and 1 in 5 observed that security guards or clerks followed them. Asian American and Latino students most often saw their family treated unfairly, at 23% and 16%, respectively. We were also interested in whether teens reported multiple experiences of racism. Many did. Compared with peers who reported no racism, students reporting three or more types of these experiences were more likely to report poor mental health or that they had considered suicide. For example, Black students had about four times the odds of depressive symptoms and of attempting suicide. Asian American students had nearly eight times the odds of seriously considering suicide. Latino students had about five times the odds of making a suicide plan. One of the best ways to support young people is to ensure they have caring adults with whom they can share concerns and get advice and support. National research finds that students who feel connected to their school, and whose parents or guardians are engaged in their lives, report better mental health . Having another adult, beyond the parent or guardian relationship, whom a teen can go to for help and advice is a well-established protective factor against negative outcomes in adolescence, including poor mental health. In 2025, 78% of Colorado high schoolers said they had an adult to turn to for help with a serious problem . That still leaves about 1 in 5 students who don’t feel they have this in their life. Parents, coaches, teachers and other adults can help by asking young people what they are experiencing, listening without minimizing their concerns or stressors, and taking what they say seriously. Schools have a role, too. Colorado’s school-based health center program, which supports behavioral health of students, dates back to 1987. In 2022, lawmakers invested additional funds to help schools hire health professionals to provide these services. In 2024, Colorado started a program that helps schools build trauma-informed mental health systems . In 2025, Colorado received federal funding to help expand mental health services for students statewide . Schools can build on these mental health supports and integrate students’ experiences of racism into trauma-informed care . If you or someone you know is struggling with mental health, call or text 988, or chat at 988Colorado.com for free, confidential support 24/7.",
-   "facts": [
-    "The more of those experiences they report, the more likely they are to report mental health concerns, such as feeling depressed and experiencing suicidal thoughts, according to our analysis of the 2023 Healthy Kids Colorado Survey.",
-    "In 2023, more than 120,000 young people at 344 middle and high schools across Colorado completed the survey.",
-    "For example, a large review of nearly 300 studies found that experiencing racism was linked to poorer health, with the strongest links to mental health, including depression and anxiety.",
-    "In 2023, nearly a third of U.S. high schoolers reported they had experienced racism at school , including more than half of Asian American students and nearly half of Black and multiracial students.",
-    "Broadly, the mental health of youth in Colorado has been improving since 2021.",
-    "That year, at the height of the pandemic, 40% of Colorado high schoolers reported persistent feelings of sadness or hopelessness in the past year, according to the statewide survey.",
-    "By 2025 that percentage had decreased dramatically, to 22% .",
-    "In parallel to self-reported mental health concerns, youth suicide deaths in Colorado held statistically steady from 2015 through 2023 , and in 2024 the rate for 10- to 18-year-olds fell to its lowest level since 2007 .",
-    "Yet suicide remains a leading cause of death for Americans ages 10 to 24 , and Colorado’s overall suicide rate is about 50% above the national rate .",
-    "High firearm access also means that people are able to access an extraordinarily fatal means in times of crisis."
-   ],
-   "doi": [],
-   "sample": [
-    "120,000 people",
-    "5 students"
-   ],
-   "catch_extra": [
-    "DOI 못 찾음"
-   ],
-   "sources": [
-    "The Conversation",
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://theconversation.com/experiences-of-racism-are-linked-to-depression-and-suicidal-thoughts-among-colorado-teens-298085",
-    "https://medicalxpress.com/news/2026-12-racism-linked-depression-suicidal-thoughts.html"
-   ],
-   "format": "",
-   "catch": [
-    "상관관계",
-    "DOI 못 찾음"
-   ],
-   "score": 5,
-   "why": [
-    "생활소재: kids, teen",
-    "2곳 보도"
    ]
   },
   {
@@ -1215,6 +1050,102 @@
    "why": [
     "형식 CUT",
     "생활소재: bird"
+   ]
+  },
+  {
+   "title": "New chemistry strategy opens access to hard-to-make chiral 3D molecules for drug discovery",
+   "link": "https://phys.org/news/2026-12-chemistry-strategy-access-hard-chiral.html",
+   "key": "https://phys.org/news/2026-12-chemistry-strategy-access-hard-chiral.html",
+   "summary": "A long-standing problem in chemistry is constructing the desired form of certain target molecules. One example is a chiral tertiary alcohol, a structure with an alcohol group attached to a central carbon that also carries three different carbon-based groups. These structures are found in many biologically active molecules and are important in medicinal chemistry. Similar to left and right hands, such molecules exist in two mirror-image forms, a property known as chirality. Controlling which form is produced can prove vital when designing new medicines.",
+   "date": "2026-12-19",
+   "source": "Phys.org",
+   "first_seen": "2026-12-20",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-chemistry-strategy-access-hard-chiral.html",
+   "catch_extra": [],
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-chemistry-strategy-access-hard-chiral.html"
+   ],
+   "format": "DOSE",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 DOSE",
+    "생활소재: alcohol"
+   ]
+  },
+  {
+   "title": "People in cities know less about nature than those in the countryside",
+   "link": "https://phys.org/news/2026-12-people-cities-nature-countryside.html",
+   "key": "https://phys.org/news/2026-12-people-cities-nature-countryside.html",
+   "summary": "People living in cities have less knowledge of nature than those living in rural areas, according to a new study by researchers at the University of Copenhagen, which for the first time provides a comprehensive picture of the Danish population's relationship with nature. The study also shows that people across Denmark do not agree on what should be classified as nature.",
+   "date": "2026-12-20",
+   "source": "Phys.org",
+   "first_seen": "2026-12-21",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-people-cities-nature-countryside.html",
+   "catch_extra": [],
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-people-cities-nature-countryside.html"
+   ],
+   "format": "PRESS",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 PRESS",
+    "훅: first time"
+   ]
+  },
+  {
+   "title": "When an RNA-building enzyme works in reverse, it can skew experiments",
+   "link": "https://phys.org/news/2026-12-rna-enzyme-reverse-skew.html",
+   "key": "https://phys.org/news/2026-12-rna-enzyme-reverse-skew.html",
+   "summary": "RNA plays diverse roles in living organisms, from carrying genetic information to regulating gene expression and catalyzing chemical reactions. The ability to synthesize and modify RNA has become increasingly important in biological research and biotechnology. Among the molecular tools used for this purpose is T4 RNA ligase 1 (Rnl1), an enzyme derived from a virus that infects bacteria. Widely used to join RNA molecules together, the enzyme can also do the opposite: break them apart.",
+   "date": "2026-12-22",
+   "source": "Phys.org",
+   "first_seen": "2026-12-22",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-rna-enzyme-reverse-skew.html",
+   "catch_extra": [],
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-rna-enzyme-reverse-skew.html"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 CUT",
+    "생활소재: cat"
+   ]
+  },
+  {
+   "title": "Insulin release hinges on direct contact between two cell structures",
+   "link": "https://phys.org/news/2026-12-insulin-hinges-contact-cell.html",
+   "key": "https://phys.org/news/2026-12-insulin-hinges-contact-cell.html",
+   "summary": "After every meal, blood sugar rises, and the body responds with a finely tuned signal: insulin. If this response becomes disrupted, diabetes can develop, which is a disease that affects millions of people worldwide. But how does insulin actually find its way out of the cell? University of Potsdam scientists together with partners from Bonn, Würzburg, Düsseldorf and Tübingen have discovered a previously unknown mechanism in fruit fly and mammalian cells: Two components of cells—peroxisomes and the Golgi apparatus—must come into direct contact for insulin to be released. These findings are published in the journal Science Advances.",
+   "date": "2026-12-22",
+   "source": "Phys.org",
+   "first_seen": "2026-12-22",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-insulin-hinges-contact-cell.html",
+   "catch_extra": [],
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-insulin-hinges-contact-cell.html"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 SCALE",
+    "훅: actually"
    ]
   },
   {
@@ -1286,6 +1217,87 @@
    "why": [
     "형식 CUT",
     "훅: secret"
+   ]
+  },
+  {
+   "title": "A year ago, protests rocked Iran – despite a turbulent 12 months, Islamic Republic exudes control",
+   "link": "https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067",
+   "key": "https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067",
+   "summary": "On Dec. 28, 2025, market traders went on strike, sparking a mass movement against the government that was brutally suppressed.",
+   "date": "2026-12-21",
+   "source": "The Conversation",
+   "first_seen": "2026-12-22",
+   "sources": [
+    "The Conversation"
+   ],
+   "links": [
+    "https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067"
+   ],
+   "format": "WEIGH",
+   "catch": [
+    "DOI 못 찾음"
+   ],
+   "score": 4,
+   "why": [
+    "형식 WEIGH"
+   ],
+   "text": "On Dec. 28, 2025, shopkeepers in Tehran’s Grand Bazaar pulled down their shutters. The Iranian rial had fallen to a new low of 1.45 million to the American dollar , and soaring prices and the cost of living pushed small business proprietors into action. Their strike was the opening act in what has become one of the most turbulent years in modern Iranian history. Protests soon spread far and wide across the nation, only to be swiftly and forcefully contained. Then, in late February, the U.S. and Israel launched a war in the country and assassinated Supreme Leader Ayatollah Ali Khamenei. Iran’s economy has suffered further decline under the pressure of a devastating war that is yet to be resolved. Indeed, 12 months on from that first protest, the same dollar now costs around 3 million rials – double what it was a year ago. By the very measure that brought people onto the streets last winter, life in Iran has become considerably more challenging. Yet the nationwide demonstrations of a year ago have not returned. As an expert on protest persistence and Iran, I believe that’s largely a result of the consolidation of political domestic power by the country’s security services, particularly by the powerful Islamic Revolutionary Guard Corps . That has allowed a government buffeted by multiple crises to retain extensive control, particularly with a populace more concerned with daily economic hardship than political agitation. The protests of late 2025 to early 2026 spread from the bazaar to university campuses and then to all of Iran’s 31 provinces. What began as a strike over economic grievances developed into a broader movement, with political demands including women’s rights , an end to austerity measures and the desire for stability in the aftermath of years of regional conflict and isolation . The state’s security response, accompanied by a nationwide internet blackout , brought the unrest to an end within weeks – but at significant human cost. Just how significant remains disputed. The government’s official figure is 3,117 dead , of whom it says 2,427 were civilians and members of the security forces, with the remainder described as “ terrorists .” Rights groups and the families of those killed tell a different story, reporting a far higher toll and describe most of the dead as ordinary citizens . Narratives over the crackdown notwithstanding, subsequent foreign and domestic shocks have posed fundamental questions to the sustainability of the Islamic Republic. The war and death of the ayatollah in February saw the succession of Mojtaba Khamenei , his son, as the new supreme leader of Iran. Meanwhile, Iranians have seen the country’s economy suffer deeply. U.S.-imposed sanctions have translated into higher prices and inflation, and a U.S. naval blockade has prevented the vital export of Iranian oil to partners in East Asia. Extensive academic research describes how periods of leadership transition often coincide with a loss of power for the ruling authorities, making them vulnerable. Yet the Islamic Revolution has persisted. It has lasted well beyond the tenure of any single leader, and the latest transition of power has not resulted in the infighting and challenges that many had predicted. While major economic and political grievances clearly remain, the willingness for people to act on them in the streets appears to have fallen sharply. As for why, one reason is due to the effect of war itself. External attack has a long history of drawing Iranians together. Iraq’s invasion in 1980 helped consolidate a revolutionary state that was then less than two years old and helped push Iranians — even critics — to unite under existing leadership. In 2026, the conflict with the U.S. and Israel appears to have produced a similar rally-around-the-flag effect. Crucially, this sentiment is not confined to the government’s traditional supporters. In Persian language media and in conversations inside the country, many who were critical of the authorities last winter now describe the conflict as a defense of Iran itself. The state, meanwhile, has turned that sentiment into organization. The government’s Janfada campaign , meaning “those who sacrifice their lives for Iran,” has registered 33 million people , according to government figures. It’s aim is to promote unity and national preparedness among citizens. In September, the authorities reported that 313,000 people joined a rally in Tehran , where men, women and young people pledged to defend the country and volunteer military training was put on public display. Beyond its borders, Iran has continued to assert itself, including with an effective closure of the Strait of Hormuz that has demonstrated the Islamic Republic’s significant regional leverage. Yet while national unity explains part of the picture of a lack of widespread protests, another reason is that the risks are too high for most people – and with little obvious reward. For many Iranians, national survival now appears to come before domestic grievance, and expressions of discontent have remained small and local rather than national. People have also drawn lessons from last winter. The large-scale protests resolved little, despite predictions from some quarters that the government would fall . At the same time, the government appears to have strategically allowed small expressions of discontent before they snowball into something larger. Analyzing data from the Armed Conflict Location and Event Data project for six countries in the Middle East and North Africa, I found that between January 2016 and April 2026, 90.9% of protests in Iran ended with no recorded state response – even when I included last winter’s unrest. That is a higher rate of nonintervention by authorities than seen at protests in Turkey, Iraq, Egypt and Saudi Arabia, and close to Morocco’s. Small, local and economic protests have generally been tolerated; it is large-scale, nationwide disruptive mobilization that carries real risk. Many Iranians appear to understand that distinction. Their choice is in no doubt shaped less by fear than by calculation: The cost of collective action on a national scale remains high, and its returns uncertain. A year ago, the shutters coming down in Tehran’s Grand Bazaar were read by many as a sign that the Islamic Republic’s days were numbered. The year since has suggested otherwise. The more important question now is how the war ends. If it ends on terms Tehran can present as a victory, the consequences at home could be significant. A state that has withstood mass protest, external attack and a change of supreme leader in a single year would emerge with greater confidence, a mobilized base of supporters and a powerful national narrative. In that scenario, the calculation facing ordinary Iranians would shift further still: Mass protest and collective action could become not only more costly, I believe, but also harder to justify in the eyes of a public that has rallied to the nation’s defense. In other words, it may depend less on sentiment on the streets of Tehran than on the outcome of the war.",
+   "doi": [],
+   "facts": [
+    "On Dec. 28, 2025, shopkeepers in Tehran’s Grand Bazaar pulled down their shutters.",
+    "The Iranian rial had fallen to a new low of 1.45 million to the American dollar , and soaring prices and the cost of living pushed small business proprietors into action.",
+    "Indeed, 12 months on from that first protest, the same dollar now costs around 3 million rials – double what it was a year ago.",
+    "The protests of late 2025 to early 2026 spread from the bazaar to university campuses and then to all of Iran’s 31 provinces.",
+    "The government’s official figure is 3,117 dead , of whom it says 2,427 were civilians and members of the security forces, with the remainder described as “ terrorists .” Rights groups and the families of those killed tell a different story, reporting a far higher toll and describe most of the dead as ordinary citizens .",
+    "Iraq’s invasion in 1980 helped consolidate a revolutionary state that was then less than two years old and helped push Iranians — even critics — to unite under existing leadership.",
+    "In 2026, the conflict with the U.S. and Israel appears to have produced a similar rally-around-the-flag effect.",
+    "The government’s Janfada campaign , meaning “those who sacrifice their lives for Iran,” has registered 33 million people , according to government figures.",
+    "In September, the authorities reported that 313,000 people joined a rally in Tehran , where men, women and young people pledged to defend the country and volunteer military training was put on public display.",
+    "Analyzing data from the Armed Conflict Location and Event Data project for six countries in the Middle East and North Africa, I found that between January 2016 and April 2026, 90.9% of protests in Iran ended with no recorded state response – even when I included last winter’s unrest."
+   ],
+   "sample": [
+    "313,000 people"
+   ]
+  },
+  {
+   "title": "Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI-generated tracks",
+   "link": "https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325",
+   "key": "https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325",
+   "summary": "People overwhelmingly say they favor human-made music. But experiments suggest that actually listening to AI-generated songs can soften that preference.",
+   "date": "2026-12-19",
+   "source": "The Conversation",
+   "first_seen": "2026-12-19",
+   "sources": [
+    "The Conversation"
+   ],
+   "links": [
+    "https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325"
+   ],
+   "format": "",
+   "catch": [
+    "DOI 못 찾음"
+   ],
+   "score": 3,
+   "why": [
+    "훅: actually",
+    "생활소재: music"
+   ],
+   "text": "The scale of the artificial intelligence music ban recently implemented by the streaming service Tidal is enormous. The policy took effect on Dec. 9, 2026, and Tidal has said it expects to remove approximately 29 million tracks from its existing catalog and turn away another 80,000 to 85,000 songs each day. The decision comes amid growing resistance to generative AI within the music industry . Yet some AI-generated songs have attracted millions of streams , while the creators behind some AI-generated artists have secured lucrative record deals . As a marketing professor who studies consumer psychology and technology , I find this contradiction particularly intriguing. In research published in September 2026 , my colleague Joshua Poe and I explored why some people who express disdain for AI-generated music nevertheless enjoy listening to it. Our findings suggest that Tidal may be protecting human musicians from an uncomfortable reality: AI-generated music can be surprisingly enjoyable , even to those who would prefer it didn’t exist. Creating a song once required some combination of musical ability, equipment, time and money. Today AI music generators such as Suno can produce a remarkably convincing song within seconds from a simple written prompt. With the barriers to music production all but eliminated, streaming platforms are facing an unprecedented influx of new material. In July 2026, French streaming service Deezer reported that approximately 90,000 fully AI-generated tracks were being uploaded daily , accounting for more than half of new music submissions the prior month. Tidal, meanwhile, reported that 43% of the tracks delivered to its platform over a recent three-month period were entirely AI-generated. Much of this music goes unheard. According to Tidal , 96% of its identified AI-generated tracks hadn’t received a single stream over three months. The finding is consistent with a 2026 study of Spotify , in which researchers found that 93% of AI-generated tracks had fewer than 1,000 plays. They attributed the low engagement, in part, to the sheer volume of AI-generated music being uploaded, often by a small number of prolific creators hoping to land a hit. Deezer has also identified widespread fraudulent streaming activity involving AI-generated songs, whereby artificial streams can divert royalties away from legitimate artists. Still, dismissing all AI-generated music as unwanted digital clutter overlooks some notable successes. For example, in November 2025, the AI-generated country act Breaking Rust topped Billboard’s Country Digital Song Sales chart with its song “Walk My Walk.” By April 2026, another of its songs, “Livin’ on Borrowed Time,” had accumulated more than 23 million Spotify streams. A video featuring an AI-generated version of comedian Theo Von, accompanied by the reggae-inspired AI-generated song “Smooth Off Your Shoulder,” was posted to X on Dec. 5, 2026, where it accrued over 6 million views. And on the very day Tidal’s AI ban took effect, nine of the top 10 songs on iTunes’ Christian and Gospel chart were reportedly AI generated . Yet there’s a difference between a song going viral and people claiming to like listening to AI-generated music. In an initial survey of 194 U.S. adults, my colleague and I found that nearly 88% preferred the idea of listening to human-created music over AI-generated music. Only 3% preferred the latter . But would those preferences hold up once people heard an actual AI-generated song? To find out, we conducted an experiment in which 367 participants listened to the same AI-generated R&B song . But there was a catch: We told half of the respondents that the song was generated by AI and the other half that it was created by humans. Before hearing the song, participants rated how good they expected it to be. Unsurprisingly, those who believed it was created by humans had considerably higher expectations. But after listening to just 60 seconds of the song, participants rated its quality again – and this time, those who knew it was AI-generated rated it quite highly and about as favorably as those who believed it was human-made. A similar pattern emerged across later experiments involving different musical genres, from hip-hop and folk to pop and indie-rock . However, when participants read the lyrics of a song presented as a poem, instead of listening to them set to music, their initial aversion toward AI authorship persisted. Part of the distinction could be due to the fact that music has a remarkable capacity to elicit immediate emotional responses. A catchy melody can get stuck in your head, a powerful chorus can give you goosebumps and a compelling rhythm can make you want to dance. None of these experiences necessarily requires an appreciation of the humans who created the music. In the moment, a bop may simply be a bop, regardless of who – or what – created it. Reading a poem , on the other hand, often involves interpreting its meaning and contemplating the experiences or intentions of its author. Knowing that a machine generated an intimate reflection on heartbreak might fundamentally alter how a reader experiences it . This isn’t to say that listeners don’t care about the stories behind their favorite songs. Instead, the immediate pleasure of listening can temporarily overshadow concerns about where a song came from. Music streaming platforms are taking markedly different approaches to this tension. Earlier this year, Bandcamp prohibited music generated entirely or substantially by AI. Deezer labels fully AI-generated music and excludes it from algorithmic recommendations. Meanwhile, Spotify and Apple Music have pursued greater transparency regarding AI’s involvement in music production without imposing comparable blanket bans. Tidal initially adopted a less restrictive approach, cutting off royalties over the summer in an effort to discourage uploads. This measure didn’t sufficiently slow the influx , but the platform’s subsequent decision to ban AI music altogether may represent something beyond an attempt to manage an unwieldy catalog. For years, Tidal has sought to differentiate itself from its considerably larger competitors through superior sound quality and an artist-first identity. It now has an opportunity to differentiate itself along another dimension: the authenticity of its music. In an industry where competing services offer largely overlapping catalogs, the absence of AI content could itself become a selling point. Tidal’s decision may also help strengthen its relationships with musicians, reassure consumers who are concerned about AI and communicate a broader commitment to the value of human artistry. Of course, enforcing such a policy presents considerable challenges. Musicians have long incorporated new technologies into their creative processes. Plus, there is an important distinction between an artist using AI to assist with production and someone generating an entire song from a written prompt. To that end, Tidal’s new policy still permits AI-assisted music under certain conditions. To identify entirely AI-generated recordings, the company uses audio detection technology, alongside information supplied by music distributors. But even these distinctions can get messy. Tidal acknowledges that a musician who supplies their own recorded vocals to an AI music generator could still have the resulting recording flagged. Overall, as AI becomes increasingly embedded in music production, appreciating musicianship may involve more than appreciating music. The two have historically gone hand in hand, but AI is forcing more and more listeners – and the companies that serve them – to reckon with the distinction.",
+   "doi": [],
+   "facts": [
+    "The policy took effect on Dec. 9, 2026, and Tidal has said it expects to remove approximately 29 million tracks from its existing catalog and turn away another 80,000 to 85,000 songs each day.",
+    "In research published in September 2026 , my colleague Joshua Poe and I explored why some people who express disdain for AI-generated music nevertheless enjoy listening to it.",
+    "In July 2026, French streaming service Deezer reported that approximately 90,000 fully AI-generated tracks were being uploaded daily , accounting for more than half of new music submissions the prior month.",
+    "Tidal, meanwhile, reported that 43% of the tracks delivered to its platform over a recent three-month period were entirely AI-generated.",
+    "According to Tidal , 96% of its identified AI-generated tracks hadn’t received a single stream over three months.",
+    "The finding is consistent with a 2026 study of Spotify , in which researchers found that 93% of AI-generated tracks had fewer than 1,000 plays.",
+    "For example, in November 2025, the AI-generated country act Breaking Rust topped Billboard’s Country Digital Song Sales chart with its song “Walk My Walk.” By April 2026, another of its songs, “Livin’ on Borrowed Time,” had accumulated more than 23 million Spotify streams.",
+    "A video featuring an AI-generated version of comedian Theo Von, accompanied by the reggae-inspired AI-generated song “Smooth Off Your Shoulder,” was posted to X on Dec. 5, 2026, where it accrued over 6 million views.",
+    "And on the very day Tidal’s AI ban took effect, nine of the top 10 songs on iTunes’ Christian and Gospel chart were reportedly AI generated .",
+    "In an initial survey of 194 U.S. adults, my colleague and I found that nearly 88% preferred the idea of listening to human-created music over AI-generated music."
+   ],
+   "sample": [
+    "367 participants"
    ]
   }
  ]

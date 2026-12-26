@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-12-21
 
-최근 8일 누적 731건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 586건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. A protein in nerve cells bends the rules of bundling
 - 점수 9 · CUT · Phys.org · 2026-12-22
@@ -154,54 +154,25 @@
   - "Following 62 consecutive days of semaglutide use at the end of the experiment, mice in the intermittent treatment group still weighed 20 percent more than those that had received the medication continuously."
   - "The new findings suggest that certain GLP-1 medications may behave similarly."
 
-## 19. Mouse brain reveals potential neural circuit behind menopausal hot flashes
-- 점수 6 · PRESS · MedicalXpress · 2026-12-18
-- https://medicalxpress.com/news/2026-12-mouse-brain-reveals-potential-neural.html
+## 19. Potential new treatment strategy for pregnancy-related heart failure
+- 점수 6 · CUT · MedicalXpress · 2026-12-19
+- https://medicalxpress.com/news/2026-12-potential-treatment-strategy-pregnancy-heart.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: It's a cold day, and everyone is wearing jackets, yet a woman in her mid-40s still finds herself flushing red and breaking into a sweat. This isn't a unique experience, as millions of women experience hot flashes during the transition to menopause. Although 50% of the global population could experie
+- 요약: Pregnancy-related heart failure (peripartum cardiomyopathy, PPCM) affects 1 in every 1,000 to 2,000 women who were previously free of heart disease. In severe cases, there is a risk of cardiogenic shock. Researchers at Hannover Medical School have shown in a study that the established drug levosimen
 
-## 20. Naked mole-rats 'borrow' a mechanism from the liver to protect their hearts
-- 점수 6 · CUT · MedicalXpress · 2026-12-18
-- https://medicalxpress.com/news/2026-12-naked-mole-rats-mechanism-liver.html
-- 주의: 동물 실험
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: A research group at the CECAD Cluster of Excellence on Aging Research at the University of Cologne has identified a mechanism by which naked mole-rats protect their hearts when oxygen levels are low—as is the case during a heart attack. To do this, the animals use amylase, an enzyme best known for b
-
-## 21. Scientists reveal the hidden cost of losing weight too quickly
-- 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-18
-- https://www.sciencedaily.com/releases/2026/12/261216074037.htm
-- DOI: 10.1016/j.clnu.2026.106856
-- 대상: 18 men
-- 요약: Losing weight too quickly could mean sacrificing more than just unwanted fat. Researchers discovered that protein accounted for more than twice the proportion of early weight loss in men following a severely calorie-restricted diet compared with a more moderate diet. This loss could affect skeletal 
-  - "Researchers examined how 18 men with obesity responded to three different approaches to weight loss: fasting, very-low-calorie diets, and more moderate low-calorie diets."
-  - "During the early stages of weight loss, protein represented 8.5 percent of the total weight lost by participants on a very-low-calorie diet."
-  - "In contrast, protein accounted for only 4.2 percent of the weight lost by those following a more moderate diet."
-  - "During the initial phase of weight loss, protein made up more than twice the proportion of weight lost under severe calorie restriction compared with a more moderate approach."
-  - "The findings are particularly relevant at a time when medications designed to promote substantial weight loss, including GLP-1 treatments, are becoming increasingly popular."
-
-## 22. A few days of high-fat eating could fuel inflammation for weeks
-- 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-18
-- https://www.sciencedaily.com/releases/2026/12/261215075919.htm
-- DOI: 10.1038/s41586-026-11181-4
-- 주의: 동물 실험
-- 요약: Just a few days of eating a high-fat diet can dramatically amplify inflammation in mice and leave the immune system primed to overreact weeks later. The discovery suggests that recent dietary choices may influence inflammation independently of body weight.
-  - ""Diet, exercise, sleep -- they could all shape immune health in ways we don't yet appreciate." This work was supported in part by the National Institutes of Health (R01DK125260, P30DK116074, R35HL161241, R38HL143581, K38HL154202)."
-
-## 23. Your voice may reveal how fast your brain and body are aging
-- 점수 6 · 형식? · ScienceDaily 전체 · 2026-12-18
-- https://www.sciencedaily.com/releases/2026/12/261213035442.htm
-- DOI: 10.1126/sciadv.aef9864
-- 요약: Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed sig
-  - "The researchers examined data from 2,928 Spanish-speaking participants in Argentina, Chile, Colombia, Mexico, and Peru."
-  - "Among participants with Alzheimer's disease, accelerated speech aging was associated with elevated blood plasma levels of p-tau217, one of the most important biomarkers of the biological changes underlying Alzheimer's disease."
-
-## 24. Second delay for global climate framework for shipping
+## 20. Second delay for global climate framework for shipping
 - 점수 6 · CUT · Phys.org · 2026-12-21
 - https://phys.org/news/2026-12-delay-global-climate-framework-shipping.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The shipping industry is still waiting on a new global climate framework. This is the second postponement, as member states of the International Maritime Organization (IMO) have yet again been unable to agree. At the recent session of the IMO's Marine Environment Protection Committee (MEPC 85) in Lo
 
-## 25. Two natural molecules could rival Ozempic with fewer side effects
+## 21. Phase 3 trial shows unrelated donor transplants outperform standard care in children
+- 점수 6 · SCALE · MedicalXpress · 2026-12-21
+- https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Failure-free survival was markedly better for children and young adults with newly diagnosed severe aplastic anemia who received a bone marrow transplant from highly matched unrelated donors than for those who received immunosuppressive therapy, the standard of care for patients without a matched re
+
+## 22. Two natural molecules could rival Ozempic with fewer side effects
 - 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-20
 - https://www.sciencedaily.com/releases/2026/12/261219011213.htm
 - DOI: 10.1016/j.cell.2026.11.004, 10.1038/s41586-025-08683-y
@@ -212,7 +183,7 @@
   - "She is the senior author of the BRP study, published March 5, 2025, in Nature ."
   - "The team concentrated on an enzyme called prohormone convertase 1/3, which cuts prohormones at specific amino acid sequences and has been implicated in human obesity."
 
-## 26. Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies
+## 23. Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies
 - 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-20
 - https://www.sciencedaily.com/releases/2026/12/261218015846.htm
 - DOI: 10.1016/j.ekir.2026.106704
@@ -224,24 +195,61 @@
   - "These results are an encouraging first step towards a low-cost, low-risk intervention that could genuinely make a difference for this group of women, who have been underserved by research for far too long." The overall number of serious adverse events was approximately 70% lower among women who received beetroot juice compared with those who received standard care."
   - "Roughly half of all serious adverse events recorded during the study involved newborn babies."
 
-## 27. Fossils help explain why cave bear bones piled up in Iberian caves
+## 24. Boosting one protein helps the brain clear its own Alzheimer’s plaques
+- 점수 6 · CUT · ScienceDaily 전체 · 2026-12-21
+- https://www.sciencedaily.com/releases/2026/12/261221073127.htm
+- DOI: 10.1016/j.immuni.2026.03.007, 10.1038/s41593-025-02115-w, 10.1126/sciadv.aeg6821
+- 주의: 동물 실험
+- 요약: Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.
+  - "Subsequent discoveries in 2026 have strengthened the case for targeting these often overlooked cells to combat neurodegenerative disease."
+  - "By increasing levels of a protein called Sox9, the team enhanced the cells' natural ability to engulf and remove amyloid plaques, abnormal protein deposits that are a defining feature of Alzheimer's disease."
+  - "The findings, first published in November 2025 in Nature Neuroscience and appearing in the journal's January 2026 issue, point to a potential therapeutic strategy that harnesses the brain's own cellular machinery to protect against cognitive decline."
+  - "To better understand how astrocytes change during aging and Alzheimer's disease, the researchers focused on Sox9, a protein that controls the activity of numerous genes in aging astrocytes."
+  - "Sox9 belongs to a class of proteins called transcription factors, which help determine when specific genes are switched on or off."
+
+## 25. Stanford scientists discover a surprising seafood that may reverse signs of aging
+- 점수 6 · 형식? · ScienceDaily 전체 · 2026-12-23
+- https://www.sciencedaily.com/releases/2026/12/261221061308.htm
+- DOI: 10.1016/j.ebiom.2017.02.012, 10.3389/fmolb.2022.815320, 10.3389/fnut.2026.1906996
+- 대상: 328 people, 66 participants
+- 주의: 동물 실험
+- 요약: Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.
+  - "The possibility of a supplement that could counteract some of the most familiar consequences of growing older gained attention in 2022, when researchers from Xi'an Jiaotong-Liverpool University, Stanford University, Shanghai Jiao Tong University, and the University of Chinese Academy of Sciences published their findings in Frontiers in Molecular Biosciences ."
+  - "The preparation contained plasmalogens rich in omega-3 fatty acids, including DHA and EPA."
+  - "In 2023, scientists at China Agricultural University reported that six weeks of plasmalogen supplementation improved memory in a mouse model of Alzheimer's disease."
+  - "Another study, published in 2024 in the same journal, uncovered a different potential benefit."
+  - "In August 2026, a study published in Frontiers in Nutrition examined the effects of plasmalogens extracted from scallops in 68 Japanese adults aged 40 and older."
+
+## 26. Fossils help explain why cave bear bones piled up in Iberian caves
 - 점수 6 · CUT · Phys.org · 2026-12-23
 - https://phys.org/news/2026-12-fossils-cave-bones-piled-iberian.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Cave bears inhabited much of Europe for hundreds of thousands of years, leaving abundant fossil remains in numerous caves. But why did so many of their skeletons accumulate in certain caves? Did the bears die during hibernation or become accidentally trapped, or were other carnivores responsible for
 
-## 28. How the tiger got its stripes: Putting Turing's theory to the test in a gel
+## 27. How the tiger got its stripes: Putting Turing's theory to the test in a gel
 - 점수 6 · CUT · Phys.org · 2026-12-24
 - https://phys.org/news/2026-12-tiger-stripes-turing-theory-gel.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: When you look at the striped markings of a tiger or a zebrafish, the wings of a butterfly or the ridges and valleys of a fingerprint, it is hard to believe that these patterns organized themselves naturally rather than being designed by a skilled artist. In 1952, British mathematician Alan Turing pr
 
-## 29. Ice Age remains reveal life at La Garma, from butchering animals to keeping house
+## 28. Ice Age remains reveal life at La Garma, from butchering animals to keeping house
 - 점수 6 · CUT · Phys.org · 2026-12-24
 - https://phys.org/news/2026-12-ice-age-reveal-life-la.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Over 10,000 years ago, an entrance to the La Garma cave in Cantabria, Spain, collapsed, permanently sealing away the lives and stories of people who may have lived there. Fast-forward to recent times: Animal remains found in the unusually well-preserved dwelling area inside the cave are helping scie
+
+## 29. Scientists discover a surprisingly human trait in baboons
+- 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-24
+- https://www.sciencedaily.com/releases/2026/12/261222065115.htm
+- DOI: 10.1371/journal.pone.0362752
+- 주의: 동물 실험
+- 요약: Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.
+  - "The findings, published on December 9, 2026, in the open-access journal PLOS One , come from a study conducted by Noëmon Baudouin of Paris Sciences et Lettres University in France and colleagues."
+  - "The study involved 22 baboons living at the CNRS Primatology Station in France."
+  - "Once each animal had completed 1,500 trials, the researchers used mathematical models to investigate what motivated their choices."
+  - "The next step is to design experiments that measure learning progress directly." This research received funding from the Agence Nationale de la Recherche (ANR) through EUR FrontCog grants ANR-17-EURE-0017 and ANR-10-IDEX-0001-02 awarded to PSL University, SCALUP grant ANR-21-CE28-0016-01 awarded to Hugo Mercier, and PACE grant ANR-25-CE28-0318 awarded to Hugo Mercier and Nicolas Claidière."
+  - "Quantum Physics Reveals a Shortcut to Breaking Chemical Bonds CERN Physicists Close In on One of the Higgs Boson’s Best-Kept Secrets Scientists Develop “Electric Gauze” That Heals Wounds Nearly Twice As Fast Common Medications Like Benadryl May Increase Your Risk of a Dangerous Heart Condition"
 
 ## 30. Experts call for proactive action on aging levees
 - 점수 6 · PRESS · Phys.org · 2026-12-24
@@ -249,68 +257,44 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The number of people worldwide exposed to major floods is projected to grow from 1.6 billion to 1.9 billion by 2100, while the levees that keep floodwater away from homes, farms and cities are aging as seas rise, rainfall becomes more extreme and storm surges grow stronger. Yet efforts to adapt them
 
-## 31. Mothers are carrying more of the Christmas mental load, new research finds
-- 점수 5 · WEIGH · Phys.org · 2026-12-18
-- https://phys.org/news/2026-12-mothers-christmas-mental.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: From booking festive activities to checking that presents will arrive on time, mothers are more likely to shoulder the planning behind Christmas, according to a new survey of 1,005 U.S. parents published by the University of Bath's Institute for Policy Research.
-
-## 32. Growing hearts in heartless embryos: A potential new approach to addressing the donor organ shortage
-- 점수 5 · CUT · Phys.org · 2026-12-18
-- https://phys.org/news/2026-12-hearts-heartless-embryos-potential-approach.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Heart transplantation is a lifesaving treatment for patients with end-stage heart failure, yet only about 10% of patients receive a transplant due to a shortage of donor organs. Among the alternative sources of donor hearts currently being explored are pig hearts, but a major limitation to this appr
-
-## 33. A 7,000-year-old skull reveals evidence of violence and possible human trophies in Mesolithic Europe
-- 점수 5 · CUT · Phys.org · 2026-12-18
-- https://phys.org/news/2026-12-year-skull-reveals-evidence-violence.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: An international research team led by the Catalan Institute of Human Palaeoecology and Social Evolution (IPHES-CERCA) has identified evidence of an episode of interpersonal violence followed by deliberate manipulation of the head in its analysis of an approximately 7,000-year-old human skull. The sk
-
-## 34. The complexity of the immigration legal system shapes the effective exercise of migrants' rights
-- 점수 5 · WEIGH · Phys.org · 2026-12-18
-- https://phys.org/news/2026-12-complexity-immigration-legal-effective-migrants.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: The Spanish legal system places greater weight on control and security than on protecting the human rights of migrants. This is one of the main conclusions of a new report by the Universidad Carlos III de Madrid (UC3M) Observatory of New Trends, which analyzes how Spain's legal framework responds to
-
-## 35. What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer
-- 점수 5 · 형식? · The Conversation / Phys.org · 2026-12-18
-- https://theconversation.com/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer-299417
-- 대상: 5,400 people
-- 주의: DOI 못 찾음
-- 요약: In November 2026, Earth crossed a temperature threshold that sounded alarm bells around the world. For the first time in modern recordkeeping, the average global surface air temperature for an entire month was more than 2 degrees Celsius (3.6 degrees Fahrenheit) warmer than in the preindustrial era.
-  - "In November 2026, Earth crossed a temperature threshold that sounded alarm bells around the world."
-  - "For the first time in modern recordkeeping, the average global surface air temperature for an entire month was more than 2 degrees Celsius (3.6 degrees Fahrenheit) warmer than in the preindustrial era."
-  - "By mid-December 2026, the United States had experienced many flooding events and 21 “billion-dollar disasters” for the year – weather disasters that did more than US$1 billion in damage each."
-  - "These events, predominantly severe storms that brought destructive flooding to many communities, together caused more than $50 billion in damage and claimed more than 200 lives."
-  - "Across Europe, long, dangerous summer heat waves were associated with an estimated 50,000 excess deaths in urban areas , and reduced economic output by approximately $128 billion ."
-
-## 36. Experiences of racism are linked to depression and suicidal thoughts among Colorado teens
-- 점수 5 · 형식? · The Conversation / MedicalXpress · 2026-12-18
-- https://theconversation.com/experiences-of-racism-are-linked-to-depression-and-suicidal-thoughts-among-colorado-teens-298085
-- 대상: 120,000 people, 5 students
-- 주의: 상관관계, DOI 못 찾음
-- 요약: Black, Asian American and Latino high school students in Colorado are far more likely than their white classmates to report experiences of racism. The more of those experiences they report, the more likely they are to report mental health concerns, such as feeling depressed and experiencing suicidal
-  - "The more of those experiences they report, the more likely they are to report mental health concerns, such as feeling depressed and experiencing suicidal thoughts, according to our analysis of the 2023 Healthy Kids Colorado Survey."
-  - "In 2023, more than 120,000 young people at 344 middle and high schools across Colorado completed the survey."
-  - "For example, a large review of nearly 300 studies found that experiencing racism was linked to poorer health, with the strongest links to mental health, including depression and anxiety."
-  - "In 2023, nearly a third of U.S. high schoolers reported they had experienced racism at school , including more than half of Asian American students and nearly half of Black and multiracial students."
-  - "Broadly, the mental health of youth in Colorado has been improving since 2021."
-
-## 37. Experimental vaccine offers a new approach to preventing drug-resistant bacterial infections
+## 31. Experimental vaccine offers a new approach to preventing drug-resistant bacterial infections
 - 점수 5 · DOSE · Phys.org · 2026-12-19
 - https://phys.org/news/2026-12-experimental-vaccine-approach-drug-resistant.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Dozens of different bacteria, fungi and viruses can cause pneumonia, making therapeutic decisions difficult. Treating an infection caused by a particular bacterium, Klebsiella pneumoniae, is even more challenging for clinicians because the bacterium frequently develops resistance to several antibiot
 
-## 38. Birds may use ants as a natural defense against parasites
+## 32. Birds may use ants as a natural defense against parasites
 - 점수 5 · CUT · Phys.org · 2026-12-19
 - https://phys.org/news/2026-12-birds-ants-natural-defense-parasites.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: In the wild, the impact of infection with harmful viruses, bacteria and parasites has encouraged the evolution of self-medication and preventive medication in organisms. Anting, the application of ants or ant substitutes to plumage, has been reported in more than 200 bird species worldwide. Several 
 
-## 39. 5 science-backed ways for parents to use positive psychology to help raise happy, resilient kids
+## 33. New chemistry strategy opens access to hard-to-make chiral 3D molecules for drug discovery
+- 점수 5 · DOSE · Phys.org · 2026-12-19
+- https://phys.org/news/2026-12-chemistry-strategy-access-hard-chiral.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: A long-standing problem in chemistry is constructing the desired form of certain target molecules. One example is a chiral tertiary alcohol, a structure with an alcohol group attached to a central carbon that also carries three different carbon-based groups. These structures are found in many biolog
+
+## 34. People in cities know less about nature than those in the countryside
+- 점수 5 · PRESS · Phys.org · 2026-12-20
+- https://phys.org/news/2026-12-people-cities-nature-countryside.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: People living in cities have less knowledge of nature than those living in rural areas, according to a new study by researchers at the University of Copenhagen, which for the first time provides a comprehensive picture of the Danish population's relationship with nature. The study also shows that pe
+
+## 35. When an RNA-building enzyme works in reverse, it can skew experiments
+- 점수 5 · CUT · Phys.org · 2026-12-22
+- https://phys.org/news/2026-12-rna-enzyme-reverse-skew.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: RNA plays diverse roles in living organisms, from carrying genetic information to regulating gene expression and catalyzing chemical reactions. The ability to synthesize and modify RNA has become increasingly important in biological research and biotechnology. Among the molecular tools used for this
+
+## 36. Insulin release hinges on direct contact between two cell structures
+- 점수 5 · SCALE · Phys.org · 2026-12-22
+- https://phys.org/news/2026-12-insulin-hinges-contact-cell.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: After every meal, blood sugar rises, and the body responds with a finely tuned signal: insulin. If this response becomes disrupted, diabetes can develop, which is a disease that affects millions of people worldwide. But how does insulin actually find its way out of the cell? University of Potsdam sc
+
+## 37. 5 science-backed ways for parents to use positive psychology to help raise happy, resilient kids
 - 점수 5 · 형식? · The Conversation / Phys.org · 2026-12-21
 - https://theconversation.com/5-science-backed-ways-for-parents-to-use-positive-psychology-to-help-raise-happy-resilient-kids-295496
 - 주의: DOI 못 찾음
@@ -318,10 +302,34 @@
   - "I have practiced and researched positive psychology for over 10 years."
   - "The animated movie “ Inside Out 2 ” provides one way to explain this to children: Like the characters in the film with their archived memory balls, you can take a good memory and relive it whenever you need a boost of feeling good."
 
-## 40. Is the UN still fit for purpose, and how do we fix it?
+## 38. Is the UN still fit for purpose, and how do we fix it?
 - 점수 5 · CUT · The Conversation · 2026-12-23
 - https://theconversation.com/is-the-un-still-fit-for-purpose-and-how-do-we-fix-it-297220
 - 주의: DOI 못 찾음
 - 요약: The difficulty in finding a new UN chief underscores the problems facing whoever succeeds outgoing secretary-general António Guterres
   - "Pending approval from UN’s General Assembly, Guyanese diplomat Catherine Pollard will take over for an two-month period from Jan. 1, 2027."
   - "The difficulty the body has faced in selecting a leader ahead of Guterres’s term ending on Dec. 31, 2026, only underscores these issues."
+
+## 39. A year ago, protests rocked Iran – despite a turbulent 12 months, Islamic Republic exudes control
+- 점수 4 · WEIGH · The Conversation · 2026-12-21
+- https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067
+- 대상: 313,000 people
+- 주의: DOI 못 찾음
+- 요약: On Dec. 28, 2025, market traders went on strike, sparking a mass movement against the government that was brutally suppressed.
+  - "On Dec. 28, 2025, shopkeepers in Tehran’s Grand Bazaar pulled down their shutters."
+  - "The Iranian rial had fallen to a new low of 1.45 million to the American dollar , and soaring prices and the cost of living pushed small business proprietors into action."
+  - "Indeed, 12 months on from that first protest, the same dollar now costs around 3 million rials – double what it was a year ago."
+  - "The protests of late 2025 to early 2026 spread from the bazaar to university campuses and then to all of Iran’s 31 provinces."
+  - "The government’s official figure is 3,117 dead , of whom it says 2,427 were civilians and members of the security forces, with the remainder described as “ terrorists .” Rights groups and the families of those killed tell a different story, reporting a far higher toll and describe most of the dead as ordinary citizens ."
+
+## 40. Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI-generated tracks
+- 점수 3 · 형식? · The Conversation · 2026-12-19
+- https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325
+- 대상: 367 participants
+- 주의: DOI 못 찾음
+- 요약: People overwhelmingly say they favor human-made music. But experiments suggest that actually listening to AI-generated songs can soften that preference.
+  - "The policy took effect on Dec. 9, 2026, and Tidal has said it expects to remove approximately 29 million tracks from its existing catalog and turn away another 80,000 to 85,000 songs each day."
+  - "In research published in September 2026 , my colleague Joshua Poe and I explored why some people who express disdain for AI-generated music nevertheless enjoy listening to it."
+  - "In July 2026, French streaming service Deezer reported that approximately 90,000 fully AI-generated tracks were being uploaded daily , accounting for more than half of new music submissions the prior month."
+  - "Tidal, meanwhile, reported that 43% of the tracks delivered to its platform over a recent three-month period were entirely AI-generated."
+  - "According to Tidal , 96% of its identified AI-generated tracks hadn’t received a single stream over three months."
