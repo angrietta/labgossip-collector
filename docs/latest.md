@@ -1,18 +1,198 @@
-# LAB GOSSIP 후보 2026-12-21
+# LAB GOSSIP 후보 2026-12-28
 
-최근 8일 누적 599건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 505건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
-## 1. A protein in nerve cells bends the rules of bundling
-- 점수 9 · CUT · Phys.org · 2026-12-22
+## 1. Weight-loss drugs trim costs and racial gaps, while surgery lasts longer
+- 점수 6 · DOSE · MedicalXpress · 2026-12-22
+- https://medicalxpress.com/news/2026-12-weight-loss-drugs-trim-racial.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: For older adults with obesity, weight-loss surgery appears to pack more value and add more healthy years of life than GLP-1 drugs, but the medication holds the advantage when it comes to narrowing racial gaps in health outcomes, a University of Michigan–led study finds.
+
+## 2. Women are more resilient to age-related brain changes, study suggests
+- 점수 6 · WEIGH · MedicalXpress · 2026-12-22
+- https://medicalxpress.com/news/2026-12-women-resilient-age-brain.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Women are twice as likely to develop Alzheimer's disease compared to men, but emerging evidence suggests that women are less impacted by early pathological changes in the brain, potentially delaying diagnosis and care. Findings from researchers at the University of Pittsburgh, published in Alzheimer
+
+## 3. Scientists find the molecular switch behind a natural defense against Alzheimer's disease
+- 점수 6 · WEIGH · MedicalXpress · 2026-12-23
+- https://medicalxpress.com/news/2026-12-scientists-molecular-natural-defense-alzheimer.html
+- 주의: 상관관계
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Scientists at the Buck Institute for Research on Aging have identified a molecular mechanism that may explain why people who carry two copies of the APOE2 gene variant are so strikingly resistant to Alzheimer's disease. Publishing in Nature Communications, the team reports that APOE2, which is assoc
+
+## 4. African alcohol sachet bans failed to sustain reductions in availability
+- 점수 6 · DOSE · MedicalXpress · 2026-12-24
+- https://medicalxpress.com/news/2026-12-african-alcohol-sachet-sustain-reductions.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Alcohol sachet bans in Malawi and Uganda failed to limit the availability of cheap alcohol in the long term, a new study led by the University of Stirling's Institute for Social Marketing and Health has found.
+
+## 5. Beyond diet and exercise: Why social connections matter for heart health
+- 점수 6 · SCALE · MedicalXpress · 2026-12-24
+- https://medicalxpress.com/news/2026-12-diet-social-heart-health.html
+- 주의: 상관관계
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Eating a nutritious diet, being physically active, and having controlled blood pressure and healthy cholesterol levels are associated with heart health. Social connections deserve attention alongside those familiar measures of cardiovascular health, says Francisco Lopez-Jimenez, M.D., a cardiologist
+
+## 6. Brain cell map points to obesity drugs with fewer nausea-related side effects
+- 점수 6 · WEIGH · MedicalXpress · 2026-12-25
+- https://medicalxpress.com/news/2026-12-brain-cell-obesity-drugs-nausea.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: A new atlas of cell populations in the human hindbrain, a region critical for regulating appetite and food intake, identifies the neurons that carry the receptors targeted by modern obesity drugs. The findings, published recently in Molecular Metabolism, suggest opportunities for developing obesity 
+
+## 7. Q&A: What happens when you stop drinking for Dry January?
+- 점수 6 · DOSE · MedicalXpress · 2026-12-24
+- https://medicalxpress.com/news/2026-12-qa-dry-january.html
+- 주의: 상관관계
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: New research published in Alcohol and Alcoholism has found that one month without alcohol is connected to better sleep, mood and health. Researchers at Brown University analyzed 16 studies involving more than 150,000 people and found that most participants in Dry January continued to drink less afte
+
+## 8. 16,000 whales have found an unexpected feeding paradise in the Arctic
+- 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-26
+- https://www.sciencedaily.com/releases/2026/12/261215225731.htm
+- DOI: 10.3389/fmars.2026.1839547
+- 대상: 50 individuals
+- 주의: 동물 실험
+- 요약: Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a shifting abundance of fish, their arrival could dramatically reshape the Arctic food web.
+  - ""Here we show that rising ocean temperatures and declining sea-ice cover have facilitated the widespread occurrence of baleen whales along the East Greenland coast, as far north as 70°N," said Prof Mads Peter Heide-Jørgensen from the Greenland Institute of Natural Resources."
+  - "Since the 1990s, sea surface temperatures east of Greenland have increased by approximately 2°C."
+  - "Beginning in the mid-2000s, the northern boundary of open water during summer expanded considerably as the sea ice retreated, leaving much less pack ice along Greenland's eastern coastline."
+  - "In August 2015 and again in 2024, researchers carried out the first systematic aerial surveys of baleen whales in waters extending up to 50 kilometers from the East Greenland coast."
+  - "They supplemented these findings with additional aerial observations from the summer of 2022, accounts from Inuit hunters collected between 2023 and 2025, and records from vessels participating in North Atlantic Sighting Surveys dating back to 1987."
+
+## 9. Three-state pilot study tracks in-person care after people order abortion pills online
+- 점수 5 · DOSE · MedicalXpress · 2026-12-20
+- https://medicalxpress.com/news/2026-12-state-tracks-person-people-abortion.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Today, the Guttmacher Institute released findings from a pilot study that is part of a major new research initiative, the Online Medication Abortion Study (OMAS). Published as a research letter in JAMA Network Open, the study provides insights into the in-person care-seeking behavior of 2,508 people
+
+## 10. Japanese scientists discover a powerful anti-aging compound in aged garlic
+- 점수 5 · 형식? · ScienceDaily 전체 · 2026-12-20
+- https://www.sciencedaily.com/releases/2026/12/261218015847.htm
+- DOI: 10.1016/j.cmet.2026.04.006
+- 주의: 동물 실험
+- 요약: Scientists have discovered that a natural compound in aged garlic extract activates a surprising biological pathway connecting fat tissue, the brain, and muscles. The compound significantly improved muscle strength and reduced frailty in aging mice, offering a promising new avenue for combating age-
+  - "Scientists have discovered that S-1-propenyl-L-cysteine (S1PC), a biologically active compound present in aged garlic extract, promotes communication between fat tissue and the brain."
+  - "Published in Cell Metabolism , the study was conducted by researchers from the Institute for Research on Productive Aging (IRPA) in Tokyo, a nonprofit organization established in 2019 to study aging, and Wakunaga Pharmaceutical, Co., Ltd. in Hiroshima, a global leader in aged garlic extract products."
+  - "Their investigation focused on S1PC, which they discovered activates an enzyme called liver kinase B1 (LKB1), an important regulator of cellular metabolism."
+  - "The compound encourages LKB1 to assemble into a protein complex, triggering a biological pathway involving SIRT1."
+  - "To determine whether these biological changes translate into measurable physical benefits, the researchers administered S1PC to older mice over an extended period."
+
+## 11. Scientists discover a better way to make materials glow in the dark
+- 점수 5 · CUT · ScienceDaily 전체 · 2026-12-21
+- https://www.sciencedaily.com/releases/2026/12/261218015834.htm
+- DOI: 10.1038/s41467-026-80034-5
+- 주의: 과장 의심 단어
+- 요약: Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies.
+  - "In 2017, the team reported the first example of an OLPL material ."
+  - "By 2021, they had achieved a tenfold improvement in performance by combining three different organic compounds, each serving a distinct purpose as an electron donor, acceptor, or trap."
+  - "They examined the light emitted by these materials using advanced 'slow spectroscopy' techniques developed by the research unit in 2025."
+  - "Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return 30-Year Study Challenges What We Know About Ultra-Processed Foods Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life"
+
+## 12. Why do some people develop an irregular heartbeat 40 years too early?
+- 점수 5 · CUT · ScienceDaily 전체 · 2026-12-20
+- https://www.sciencedaily.com/releases/2026/12/261217005702.htm
+- DOI: 10.1038/s41467-026-73113-0
+- 대상: 500,000 participants
+- 요약: Scientists have uncovered how rare mutations and common variations in our DNA can combine to disrupt the heart’s natural rhythm, potentially triggering atrial fibrillation at a surprisingly young age. The discovery could pave the way for earlier detection and prevention of life-threatening strokes.
+  - "An estimated 10 million Americans live with atrial fibrillation (AFib), according to the National Institutes of Health's National Heart, Lung, and Blood Institute."
+  - "However, Darbar estimates that roughly 20% of AFib is attributable to genetics."
+  - "Biobank, an extensive health and genetic database containing information from more than 500,000 participants, reinforced this finding."
+  - "People carrying a high burden of common genetic risk variants were approximately twice as likely to develop early-onset AFib."
+  - "This approach might, for instance, reveal which individuals are especially likely to develop AFib in their 30s or 40s."
+
+## 13. A protein in nerve cells bends the rules of bundling
+- 점수 5 · CUT · Phys.org · 2026-12-22
 - https://phys.org/news/2026-12-protein-nerve-cells-bundling.html
+- 이미 본 소재: 2026-12-21 보드에 있었음
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: You know the old trick—a single twig breaks, but a bundle of twigs is strong. It turns out that our nerve cells use a similar idea, with a clever twist. In a paper published on Nov. 11 in Biomacromolecules, researchers from Japan found that a protein called TRIM46 can both bundle microtubules—tiny f
 
-## 2. Stanford scientists discover a surprising way to reverse memory loss through the gut
-- 점수 9 · CUT · ScienceDaily 전체 · 2026-12-24
+## 14. Lung cancer may trigger immune attack on hormone-producing brain cells during treatment
+- 점수 5 · CUT · MedicalXpress · 2026-12-22
+- https://medicalxpress.com/news/2026-12-lung-cancer-trigger-immune-hormone.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Cancer immunotherapy can rarely trigger arginine vasopressin deficiency, a condition that causes excessive urination and thirst. Researchers report a patient with lung adenocarcinoma who developed this condition during anti-PD-L1 treatment. The tumor showed abnormal expression of rabphilin-3A (RPH3A
+
+## 15. An alternative treatment for drug-resistant E. coli could help keep a key antibiotic in reserve
+- 점수 5 · DOSE · MedicalXpress · 2026-12-22
+- https://medicalxpress.com/news/2026-12-alternative-treatment-drug-resistant-coli.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Doctors often rely on a class of heavy-duty antibiotics called carbapenems (like meropenem) to treat bloodstream infections caused by E. coli bacteria that are resistant to standard antibiotics. However, overusing carbapenems can encourage bacteria to become resistant to these drugs, making the infe
+
+## 16. Canada eases access to tax relief for people with celiac disease
+- 점수 5 · SCALE · MedicalXpress · 2026-12-22
+- https://medicalxpress.com/news/2026-12-canada-eases-access-tax-relief.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: For people with celiac disease, a gluten-free diet isn't a lifestyle choice—it's a treatment plan. But the foods that celiac patients depend on typically cost considerably more than their gluten-containing counterparts, putting treatment out of reach for many.
+
+## 17. NASA's new sun-watching quartet just nailed a solar storm arrival time to within 30 minutes
+- 점수 5 · PRESS · Phys.org · 2026-12-22
+- https://phys.org/news/2026-12-nasa-sun-quartet-solar-storm.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Solar storms are potentially among the most hazardous things to come at us from space, but we've long had trouble tracking them. For decades, space forecasters have been unable to predict exactly when a severe solar storm will hit Earth, largely because they only had the equivalent of a relatively b
+
+## 18. Making space for child‑led play is a gift both parents and children can enjoy
+- 점수 5 · SCALE · Phys.org · 2026-12-22
+- https://phys.org/news/2026-12-space-childled-play-gift-parents.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: For many families, the holiday season brings excitement, favorite foods, traditions and special time together. Yet alongside the joy and celebration, the festive period can add significant stress and pressure for parents.
+
+## 19. Widespread misclassification of childhood obesity in Africa may mask millions in medical costs
+- 점수 5 · WEIGH · MedicalXpress · 2026-12-22
+- https://medicalxpress.com/news/2026-12-widespread-misclassification-childhood-obesity-africa.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: The current obesity monitoring standard—body mass index, or BMI as it is more commonly known—misclassifies 70% of urban schoolchildren living with obesity in certain low- and middle-income African countries, likely costing millions of dollars and thousands of healthy life years annually, finds a dat
+
+## 20. Reverse shocks may explain soft X-rays from a supernova
+- 점수 5 · WEIGH · Phys.org · 2026-12-23
+- https://phys.org/news/2026-12-reverse-soft-rays-supernova.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: The early emission from a supernova shock breakout offers a unique window into the final stages of a massive star's evolution. A research team led by Professor Li Zhuo from the Department of Astronomy at Peking University's School of Physics and the Kavli Institute for Astronomy and Astrophysics has
+
+## 21. Solving the mystery of slow beta decays: The curious case of potassium-54
+- 점수 5 · PRESS · Phys.org · 2026-12-23
+- https://phys.org/news/2026-12-mystery-beta-decays-curious-case.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: The nuclear decays that help forge gold and platinum run slower than theory predicts, and the reason has long been debated. Now UT physicists and colleagues have used new theory calculations and powerful tools at Michigan State University's Facility for Rare Isotope Beams (FRIB) to help explain that
+
+## 22. Dinosaur tail preserves tooth marks from a Pyrenees predator's meal
+- 점수 5 · CUT · Phys.org · 2026-12-23
+- https://phys.org/news/2026-12-dinosaur-tail-tooth-pyrenees-predator.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: A research team led by the Institut Català de Paleontologia Miquel Crusafont (ICP-CERCA) has described one of the most unusual dinosaur fossils discovered in the Pyrenees. It is a semiarticulated fragment of the tail of a herbivorous dinosaur from the hadrosaur group, whose members are popularly kno
+
+## 23. Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach
+- 점수 5 · CUT · Phys.org · 2026-12-23
+- https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Scientists have recently developed a strategy to build functional nanoparticles directly inside tumor cell mitochondria, triggering pyroptosis and activating long-lasting antitumor immunity. The research, carried out by Professor Han Wei's team from the Hefei Institutes of Physical Science of the Ch
+
+## 24. Eating less sugar early in life may protect your mental health for decades
+- 점수 5 · SCALE · ScienceDaily 전체 · 2026-12-23
+- https://www.sciencedaily.com/releases/2026/12/261218221256.htm
+- DOI: 10.1002/gps3.70038
+- 요약: A historical experiment involving British sugar rationing suggests that limiting sugar during pregnancy and early childhood may offer lasting protection against anxiety and depression. People exposed to sugar restrictions throughout their first 1,000 days had substantially lower risks of both condit
+  - "Research published in General Psychiatry found that individuals who experienced sugar rationing during the first 1,000 days after conception were less likely to develop anxiety and depression later in life."
+  - "In September 1953, the United Kingdom ended sugar rationing, leading to a sharp increase in sugar consumption while the availability of other foods remained relatively unchanged."
+  - "The team examined data from 66,223 UK Biobank participants born around the time rationing ended."
+  - "Overall, people exposed to sugar rationing had a 17% lower risk of anxiety and a 14% lower risk of depression than those who experienced no rationing."
+  - "This group had approximately 24% and 21% lower relative risks of anxiety and depression, respectively."
+
+## 25. Eating more fiber helps lower blood pressure, and we may finally know why
+- 점수 5 · CUT · ScienceDaily 전체 · 2026-12-24
+- https://www.sciencedaily.com/releases/2026/12/261220024136.htm
+- DOI: 10.1038/s44161-026-00914-3
+- 요약: Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and treat hypertension.
+  - "Large-scale genetic analyses revealed associations between the acidity-sensing receptor, known as GPR65, and several cardiovascular conditions, including hypertension, heart enlargement, and heart failure."
+  - "Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return 30-Year Study Challenges What We Know About Ultra-Processed Foods Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life"
+
+## 26. Stanford scientists discover a surprising way to reverse memory loss through the gut
+- 점수 5 · CUT · ScienceDaily 전체 · 2026-12-24
 - https://www.sciencedaily.com/releases/2026/12/261218221310.htm
 - DOI: 10.1038/s41586-026-10191-6
 - 주의: 동물 실험
+- 이미 본 소재: 2026-12-21 보드에 있었음
 - 요약: Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.
   - ""We wanted to understand why some very old people remain cognitively sharp while other people see significant declines beginning in their 50s or 60s."
   - "And this study shows that aging also affects interoception." To investigate whether intestinal bacteria contribute to the "senior moments" commonly associated with aging, the team placed young (2-month-old) mice in the same housing as older (18-month-old) mice."
@@ -20,10 +200,77 @@
   - "Funding was provided by the Arc Institute, the National Institutes of Health (grants NIH DK019525, T32AG000255, F30AG081097, T32HG000046, F30AG080958, DP2-AG-067511, DP2-AG-067492, DP1-DK-140021, R01-NS-134976 and R01-DK-129691), the Burroughs Wellcome Fund, the American Cancer Society, the Pew Scholar Award, the Searle Scholar Program, the Edward Mallinckrodt Jr."
   - "The Faintest Supernova Ever Seen Just Broke a 30-Year Cosmic Rule NASA’s Powerful New Roman Space Telescope Unveils Its First Stunning Images A 20-Year Scientific Assumption Falls as MIT Unlocks New Crystal Structures Dinosaur’s 519-Foot Trail Reveals Secrets Hidden for 110 Million Years"
 
-## 3. Losing muscle as you age could signal a 42% higher risk of dementia
-- 점수 8 · WEIGH · ScienceDaily 전체 · 2026-12-21
+## 27. An unlikely transformation: Turning plastic waste into food ingredients
+- 점수 5 · SCALE · Phys.org · 2026-12-24
+- https://phys.org/news/2026-12-plastic-food-ingredients.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Every year, the United States produces more than 40 million metric tons of plastic waste. A team of MIT engineers wants to turn some of that plastic into something that can be eaten.
+
+## 28. A common dietary fat may be fueling chronic itching
+- 점수 5 · SCALE · ScienceDaily 전체 · 2026-12-25
+- https://www.sciencedaily.com/releases/2026/12/261214215235.htm
+- DOI: 10.1038/s42003-026-11087-x
+- 주의: 동물 실험
+- 요약: A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves, setting off a chain reaction that produces itch. Disrupting this pathway significantly reduced itching i
+  - ""We wanted to explore connections between linoleic acid and itch." The research team focused on a molecule produced from linoleic acid called 9-keto-12,13-epoxy octadecenoic acid (EKODE)."
+  - "These nerve cells contain specialized ion channels, including TRPV1 and TRPA1, that play important roles in detecting pain, temperature, and itch."
+  - "The experiments revealed that EKODE attaches to and activates a receptor called GPR35 on sensory nerve cells."
+  - "The team also confirmed the presence of the GPR35 receptor on "TRPV1" and "TRPA1" sensory neurons in both rodents and humans."
+  - "They compared the responses to EKODE in mice that possessed the GPR35 receptor with those in mice genetically modified to lack it."
+
+## 29. Honeybees maintain cooling behavior even when some workers are impaired
+- 점수 5 · CUT · Phys.org · 2026-12-26
+- https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Honeybees are social, highly organized insects that work together to complete shared tasks. Like other social animals, they need to rapidly adapt to unexpected changes to ensure that the collective needs of their colony are met.
+
+## 30. Researchers develop new ways to understand binding in complex proteins
+- 점수 4 · CUT · Phys.org · 2026-12-20
+- https://phys.org/news/2026-12-ways-complex-proteins.html
+- 주의: 상관관계
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Amyloids, long chains of misfolded proteins associated with diseases like Alzheimer's, clump together to form plaques. These plaques can bind sugars, metals and proteins naturally found in the body, creating amyloid coronas. Rice University's Angel Martí recently published a paper in Biophysical Jou
+
+## 31. Cleaner shipping fuels could be warming the planet more than previously thought
+- 점수 4 · CUT · Phys.org · 2026-12-20
+- https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: In 2020, the International Maritime Organization (IMO) brought in new rules that cut the sulfur content of ship fuels, reducing sulfur dioxide emissions from shipping by roughly 80%. While this was good news for air quality, it also removed many of the tiny sulfate particles that form from these emi
+
+## 32. Fossil hunters uncover Japan's oldest known mammal relative
+- 점수 4 · CUT · Phys.org · 2026-12-21
+- https://phys.org/news/2026-12-fossil-hunters-uncover-japan-oldest.html
+- 주의: 동물 실험
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Late Triassic Japan has yielded plenty of fossil plants, insects and even fish, but what exactly walked on land is less clear. Now, paleontologists working in Japan may have just discovered the country's first dicynodont, a plant-eating relative of early mammals.
+
+## 33. Scientists found the missing nutrients bees need, boosting colonies up to 15-fold
+- 점수 4 · SCALE · ScienceDaily 전체 · 2026-12-21
+- https://www.sciencedaily.com/releases/2026/12/261220203223.htm
+- DOI: 10.1016/j.isci.2026.115264, 10.1038/s41586-025-09431-y, 10.1098/rspb.2024.3078
+- 주의: 동물 실험
+- 요약: Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.
+  - "In controlled feeding trials, researchers found that an engineered food supplement containing essential nutrients normally obtained from pollen enabled honeybee colonies to raise up to 15 times as many larvae to the pupal stage as colonies receiving control diets."
+  - "The breakthrough, first reported in the journal Nature in August 2025, emerged from a study led by the University of Oxford in collaboration with Royal Botanic Gardens Kew, the University of Greenwich, and the Technical University of Denmark."
+  - "Further research published in 2026 has strengthened the case for improving honeybee nutrition."
+  - "The researchers identified six compounds that together accounted for most of the sterols present in honeybee tissues: 24-methylenecholesterol, campesterol, isofucosterol, β-sitosterol, cholesterol, and desmosterol."
+  - "A separate study published in April 2025 in Proceedings of the Royal Society B found that removing this compound from an otherwise nutritionally complete diet substantially reduced brood production and impaired nerve and muscle function in adult honeybees."
+
+## 34. These 3 common sleep habits may be quietly aging your brain
+- 점수 4 · 형식? · ScienceDaily 전체 · 2026-12-21
+- https://www.sciencedaily.com/releases/2026/12/261220024145.htm
+- DOI: 10.1002/alz.71457
+- 주의: 상관관계
+- 요약: Scientists have linked three common sleep habits to brain damage associated with aging and an increased risk of dementia. Getting too little sleep, frequently napping during the day, and struggling to sleep may be important warning signs for long-term brain health.
+  - "The study, published in Alzheimer's & Dementia , analyzed brain scans and questionnaire data from more than 23,000 middle-aged and older adults drawn from a large biomedical database."
+  - "Between 2006 and 2010, participants answered questions about five aspects of their sleep: how long they slept, how often they napped during the day, difficulty sleeping, unintentional daytime dozing, and snoring."
+  - "Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return 30-Year Study Challenges What We Know About Ultra-Processed Foods Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life"
+
+## 35. Losing muscle as you age could signal a 42% higher risk of dementia
+- 점수 4 · WEIGH · ScienceDaily 전체 · 2026-12-21
 - https://www.sciencedaily.com/releases/2026/12/261215075926.htm
 - DOI: 10.1080/09637486.2026.2722926
+- 이미 본 소재: 2026-12-21 보드에 있었음
 - 요약: Researchers have linked age-related muscle loss to a 42% higher risk of dementia, uncovering a potentially important warning sign of declining brain health. The findings also reveal a surprising shift in how body weight relates to dementia risk as we age.
   - "After reviewing more than 80 studies exploring the relationships between body weight, body fat, muscle health, and dementia, researchers discovered that people with sarcopenia, a condition characterized by declining muscle mass and strength, had a 42% higher risk of dementia."
   - "Obesity during middle age, before age 65, was associated with a 9% higher risk of dementia."
@@ -31,299 +278,58 @@
   - ""Dementia is a $2.8 trillion global challenge, and the findings from the World Health Organization and the Lancet Commission on the 14 lifestyle risk factors are powerful reminders of the importance of early detection and good eating, exercise, weight, hearing, vision and brain training," Professor Harding said."
   - "DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story Scientists Discover New Snake Species Hiding in Plain Sight for Nearly 60 Years"
 
-## 4. No food is good or bad, but putting morality on the dinner table can be harmful for everyone's health
-- 점수 8 · SCALE · MedicalXpress / The Conversation · 2026-12-21
-- https://medicalxpress.com/news/2026-12-food-good-bad-morality-dinner.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: For many people, the holiday season can raise many questions about food and eating. Which food-based rituals should you participate in? Should you share a festive family meal or exchange sweets with your neighbors? What foods should you prepare? How much should you eat? Should you maintain the dieta
+## 36. Are we starting statins too late? A study of nearly 20,000 young adults offers clues
+- 점수 4 · CUT · ScienceDaily 전체 · 2026-12-24
+- https://www.sciencedaily.com/releases/2026/12/261223070714.htm
+- DOI: 10.7326/ANNALS-26-00190, 10.7326/ANNALS-26-04660
+- 대상: 20,000 adults
+- 요약: A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering treatment earlier in life could offer meaningful heart protection.
+  - "Taking statins before the age of 40 may help protect some young adults from serious cardiovascular problems, with potential benefits emerging within just five years."
+  - "A study of nearly 20,000 young adults at high risk of cardiovascular disease found that those who consistently took statins were less likely to experience major cardiovascular events than those who did not take the medication."
+  - "Researchers from The University of Hong Kong and their colleagues examined electronic health records from Hong Kong covering 19,900 individual adults between the ages of 18 and 39 who were at high risk of cardiovascular disease (contributing 351,994 eligible person-trials between January 2008 and December 2021, with follow-up through December 2022)."
+  - "Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return 30-Year Study Challenges What We Know About Ultra-Processed Foods Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life"
 
-## 5. Astrocytes—rising stars in the fight against brain metastases
-- 점수 8 · CUT · MedicalXpress · 2026-12-24
-- https://medicalxpress.com/news/2026-12-astrocytes-stars-brain-metastases.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: When cancer spreads from the primary tumor to a distant organ, the relationships it forges with its new cellular neighbors may decide the fate of the disease. It now turns out that cancer cells trying to seed metastases in the brain initially meet with a chilly reception from a previously unrecogniz
+## 37. Scientists develop $60 blood test that detects lung cancer with remarkable accuracy
+- 점수 4 · CUT · ScienceDaily 건강 · 2026-12-26
+- https://www.sciencedaily.com/releases/2026/12/261213035452.htm
+- DOI: 10.1038/s41698-026-01547-2
+- 대상: 103 participants, 51 people, 52 individuals
+- 요약: A simple $60 blood test can identify lung cancer with remarkable accuracy by detecting the chemical fingerprints that tumors leave in the bloodstream. The technology eliminates the need for costly DNA sequencing and could also help doctors monitor treatment effectiveness.
+  - "In patients with stages 2 through 4 lung cancer, the test achieved a sensitivity of 93.1% and a specificity of 90.3% when distinguishing between people with the disease and healthy individuals."
+  - "The study involved 103 participants, including 51 people with lung cancer and 52 healthy individuals."
+  - "After training their analytical model, the researchers identified a characteristic signature spanning 170 regions of the genome."
+  - "The test currently takes two to three days to complete and costs approximately $60 per sample."
+  - "Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return 30-Year Study Challenges What We Know About Ultra-Processed Foods Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life"
 
-## 6. Scientists accidentally discover a 100-million-year-old flower hidden inside a rock
-- 점수 8 · CUT · ScienceDaily 전체 · 2026-12-26
-- https://www.sciencedaily.com/releases/2026/12/261216074035.htm
-- DOI: 10.1002/ajb2.70286
-- 요약: A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkably preserved 100-million-year-old fossil, officially named To
-  - "A remarkably preserved flower that bloomed when dinosaurs roamed Earth has been discovered hidden inside a rock collected more than 130 years ago."
-  - "In a study published in the American Journal of Botany , researchers from the United States and United Kingdom describe the extraordinary fossil, which dates to the mid-Cretaceous period (around 100 million years ago)."
-  - "Between the 1870s and 1890s, Leo Lesquereux, a pioneer in the study of American fossil plants, collected and published descriptions of specimens from the Dakota Formation in Kansas."
-  - "With this insight, we were able to assess its most likely affinities, establishing the oldest record of the classic monocot flower morphology of five concentric rings of three organs each." Monocots make up approximately 20% of all known flowering plants."
-  - "Despite its remarkable complexity, the entire flower measured no more than 1.5 millimeters tall and just 1.2 millimeters across."
+## 38. Scientists discover a hidden weakness in one of the deadliest forms of breast cancer
+- 점수 3 · CUT · ScienceDaily 건강 · 2026-12-22
+- https://www.sciencedaily.com/releases/2026/12/261212075355.htm
+- DOI: 10.1038/s44321-026-00496-4
+- 요약: Researchers have uncovered a hidden vulnerability in triple-negative breast cancer that could help prevent dormant cancer cells from developing into deadly secondary tumors. Remarkably, a drug already used to treat other forms of breast cancer showed promising results against this vulnerability in l
+  - "Researchers at Adelaide University and the Olivia Newton-John Cancer Research Institute discovered a molecular mechanism that fuels the progression of triple-negative breast cancer (TNBC)."
+  - "The study, published in EMBO Molecular Medicine, revealed that patients with reduced levels of a naturally occurring molecule called miR-342, combined with increased activity in a cancer-promoting pathway known as E2F, faced a greater likelihood of developing metastatic disease."
+  - "In preclinical models, restoring miR-342 levels substantially limited the spread of breast cancer to distant organs, including the lungs and bones."
+  - "The researchers also discovered that palbociclib, a CDK4/6 inhibitor already used to treat advanced hormone receptor-positive breast cancer, significantly suppressed metastatic tumor growth in models with reduced miR-342 levels."
+  - "These findings suggest that testing tumors for miR-342 could help doctors determine which women with triple-negative breast cancer are most likely to respond to CDK4/6 inhibitors."
 
-## 7. Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link
-- 점수 7 · DOSE · MedicalXpress · 2026-12-21
-- https://medicalxpress.com/news/2026-12-anticancer-drug-alzheimer-treatment-link.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: With Alzheimer's disease affecting roughly 1 in 9 South Carolinians age 65 and older, researchers at MUSC are tackling the challenge by exploring a new approach to treatment. In a study published in EMBO Reports, the team identified a mechanism that may help to explain why aging brain cells struggle
-
-## 8. James Webb’s mysterious Little Red Dots may not be what we thought
-- 점수 7 · WEIGH · ScienceDaily 전체 · 2026-12-21
-- https://www.sciencedaily.com/releases/2026/12/261219225145.htm
-- DOI: 10.3847/2041-8213/ae6dae
-- 요약: Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars. This surprising connection could explain both the apparent disappearance of these enigmatic cosmic objects and the strange chemical
-  - "Discovered in 2022 by the James Webb Space Telescope (JWST), Little Red Dots are compact, exceptionally bright objects that emit an unusual combination of red and ultraviolet light."
-  - "They first appear in observations of the universe approximately 600 million years after the Big Bang and seemingly vanish 1.5 billion years later."
-  - "Individual clusters can contain hundreds of thousands or even millions of stars, and approximately 150 are known to exist within the Milky Way alone."
-  - ""A supermassive star is precisely the kind of environment that could produce this combination." During the early stages of a globular cluster's development, frequent collisions between its stars could have produced an extraordinary stellar giant with a mass hundreds of thousands of times greater than that of the Sun."
-  - "DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story Scientists Discover New Snake Species Hiding in Plain Sight for Nearly 60 Years"
-
-## 9. Detox diets and foods might feel like they're doing us good, but what does the science say?
-- 점수 7 · SCALE · MedicalXpress · 2026-12-21
-- https://medicalxpress.com/news/2026-12-detox-diets-foods-theyre-good.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Do you feel sluggish, tired or bloated, or want to lose weight? Your social media feed likely has a new detox product or diet plan its sellers claim can help. The idea of a detox is far from new. Its origins can be traced back to ancient Greece, China, India and Egypt. The belief was that toxins bui
-
-## 10. A widely used tool may underestimate heart disease risk among breast cancer survivors
-- 점수 7 · PRESS · MedicalXpress · 2026-12-22
-- https://medicalxpress.com/news/2026-12-widely-tool-underestimate-heart-disease.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: A computational model commonly used to forecast the likelihood of patients developing heart failure, coronary heart disease or stroke may underestimate risk for survivors of breast cancer. In a new study, National Institutes of Health (NIH) researchers applied the Predicting the Risk of Cardiovascul
-
-## 11. Could a grocery prescription help lower blood pressure? A pilot program shows early promise
-- 점수 7 · SCALE · MedicalXpress · 2026-12-23
-- https://medicalxpress.com/news/2026-12-grocery-prescription-blood-pressure-early.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Food insecurity is a major issue across the globe, with 1 in 7 U.S. households (13.7%) experiencing food insecurity, or a lack of access to an affordable, nutritious diet, in 2024. A small-scale clinical trial called THRIVE investigated whether a "food-is-medicine" program with a culturally tailored
-
-## 12. Starting hormone therapy around menopause shows no clear dementia benefit
-- 점수 7 · DOSE · MedicalXpress · 2026-12-22
-- https://medicalxpress.com/news/2026-12-hormone-therapy-menopause-dementia-benefit.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Menopausal hormone therapy (MHT), often called hormone replacement therapy, works wonders for women experiencing hot flashes, vaginal discomfort or sleep disturbances during the menopausal transition period when natural estrogen in the body starts to drop. Beyond the physical symptoms of menopause, 
-
-## 13. A bizarre contagious cancer is spreading from fish to fish
-- 점수 7 · CUT · ScienceDaily 전체 · 2026-12-23
-- https://www.sciencedaily.com/releases/2026/12/261222065129.htm
-- DOI: 10.1038/s41586-026-10828-6
-- 대상: 175,000 people
-- 주의: 동물 실험
-- 요약: Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.
-  - "Beginning in 2012, anglers and biologists noticed a dramatic rise in the number of brown bullhead catfish ( Ameiurus nebulosus ) sporting raised black patches in Lake Memphremagog, which straddles the border between Vermont and Quebec."
-  - "By 2014, nearly one-third of the fish displayed these unusual skin lesions."
-  - "For example, contagious facial tumors have eliminated 90% of some Tasmanian devil populations."
-  - "Lake Memphremagog supplies drinking water to more than 175,000 people, but researchers emphasize that the cancer poses no known danger to humans."
-  - ""And, personally, I wouldn't eat the ones with tumors," says Henderson, who estimates that approximately 30% of the lake's brown bullhead are affected."
-
-## 14. This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%
-- 점수 7 · SCALE · ScienceDaily 전체 · 2026-12-23
-- https://www.sciencedaily.com/releases/2026/12/261222034052.htm
-- DOI: 10.7326/ANNALS-25-00388, 10.7326/ANNALS-25-02748
-- 대상: 100 people, 4,746 adults
-- 요약: An enhanced Mediterranean diet combined with moderate exercise and professional support reduced the risk of type 2 diabetes by 31% in a major six-year clinical trial. The findings highlight how relatively modest lifestyle changes could help combat a growing global health crisis.
-  - "A Mediterranean diet may offer even greater protection against type 2 diabetes when combined with a few targeted lifestyle changes."
-  - "A major clinical trial in Spain found that pairing the diet with moderate calorie reduction, regular physical activity, and professional weight management support lowered the relative risk of developing the disease by 31% compared with following a traditional Mediterranean diet alone."
-  - "The findings come from PREDIMED-Plus , a large clinical trial involving the University of Navarra and more than 200 researchers from 22 other Spanish universities, hospitals, and research institutions."
-  - "The research was carried out across more than 100 primary care centers within Spain's National Health System."
-  - "PREDIMED-Plus, the largest nutrition trial conducted in Europe, began in 2013 after the University of Navarra received an Advanced Grant of more than €2 million from the European Research Council (ERC)."
-
-## 15. Plasma biomarkers and MRI could help predict cognitive decline in Parkinson's disease
-- 점수 7 · PRESS · MedicalXpress · 2026-12-24
-- https://medicalxpress.com/news/2026-12-plasma-biomarkers-mri-cognitive-decline.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Cognitive impairment (CI) is a common outcome in patients with Parkinson's disease (PD). The risk of dementia increases as Parkinson's disease progresses, particularly after 20 years. There are no effective treatments for CI, and it worsens a patient's quality of life. Early detection may provide op
-
-## 16. Cardiac anatomy could influence the success of mitral valve replacement
-- 점수 7 · CUT · MedicalXpress · 2026-12-23
-- https://medicalxpress.com/news/2026-12-cardiac-anatomy-success-mitral-valve.html
-- 주의: 상관관계
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: If the mitral valve in the heart is leaking, blood can flow back in the wrong direction. For some patients, catheter-assisted mitral valve replacement is then an important treatment option. A research team at the Medical University of Vienna has now shown that certain anatomical features of the hear
-
-## 17. One protein's buildup is associated with three neurodegenerative diseases
-- 점수 7 · CUT · MedicalXpress · 2026-12-24
-- https://medicalxpress.com/news/2026-12-protein-buildup-neurodegenerative-diseases.html
-- 주의: 상관관계
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: One of the hallmarks of Alzheimer's disease is the buildup of protein deposits in the brain—tau tangles and amyloid plaques. But another protein also accumulates in the brains of many people with Alzheimer's: TDP-43, which is mainly associated with two other neurodegenerative diseases, amyotrophic l
-
-## 18. Scientists find a surprisingly effective way to reduce irregular heartbeats
-- 점수 7 · CUT · ScienceDaily 전체 · 2026-12-25
-- https://www.sciencedaily.com/releases/2026/12/261219011215.htm
-- DOI: 10.1136/bmj-2026-091648
-- 대상: 295 patients
-- 요약: Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ. Patients who participated in a year-long exercise program spent 45% less time experiencing the abnormal heart rhythm than those receiving standard care al
-  - "To help fill this gap, researchers recruited patients with non-permanent atrial fibrillation (average age 64; 70% men) who had not met recommended physical activity targets during the previous three months."
-  - "These targets include 150 minutes of moderate-intensity physical activity (e.g. brisk walking, riding a bike, dancing) or 75 minutes of vigorous-intensity physical activity (e.g. running, swimming, aerobics)."
-  - "Researchers then randomly assigned patients to receive either a 12-month exercise intervention (supervised exercise sessions and e-health-based exercise training) alongside standard medical care or standard care alone."
-  - "Between March 2022 and October 2024, the researchers enrolled and assigned 295 patients, with 147 joining the exercise group and 148 receiving usual care alone."
-  - "During the year of monitoring, researchers documented 45,759 episodes of atrial fibrillation (19,878 in the exercise group and 25,881 in the usual care group)."
-
-## 19. Ozempic may become less effective every time you stop and restart it
-- 점수 7 · WEIGH · ScienceDaily 전체 · 2026-12-25
-- https://www.sciencedaily.com/releases/2026/12/261218015849.htm
-- DOI: 10.1172/jci.insight.205174
-- 대상: 8 adults
-- 주의: 동물 실험
-- 요약: A new study in mice suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits, potentially by triggering a hidden biological mechanism that protects muscle mass. Even after two months of resumed consistent treatment, mice previously given the drug 
-  - "Taking popular GLP-1 weight-loss medications such as Ozempic and Wegovy inconsistently could make them substantially less effective over time, according to a new preclinical study led by researchers at the Perelman School of Medicine at the University of Pennsylvania."
-  - "More than half of GLP-1 users stop treatment within 24 months, and many eventually resume taking the medication."
-  - ""Since stopping and starting is so common, my colleagues and I thought it was worth investigating whether or not the GLP-1s work as well each time," said Leung."
-  - "Following 62 consecutive days of semaglutide use at the end of the experiment, mice in the intermittent treatment group still weighed 20 percent more than those that had received the medication continuously."
-  - "The new findings suggest that certain GLP-1 medications may behave similarly."
-
-## 20. Potential new treatment strategy for pregnancy-related heart failure
-- 점수 6 · CUT · MedicalXpress · 2026-12-19
-- https://medicalxpress.com/news/2026-12-potential-treatment-strategy-pregnancy-heart.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Pregnancy-related heart failure (peripartum cardiomyopathy, PPCM) affects 1 in every 1,000 to 2,000 women who were previously free of heart disease. In severe cases, there is a risk of cardiogenic shock. Researchers at Hannover Medical School have shown in a study that the established drug levosimen
-
-## 21. Second delay for global climate framework for shipping
-- 점수 6 · CUT · Phys.org · 2026-12-21
-- https://phys.org/news/2026-12-delay-global-climate-framework-shipping.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: The shipping industry is still waiting on a new global climate framework. This is the second postponement, as member states of the International Maritime Organization (IMO) have yet again been unable to agree. At the recent session of the IMO's Marine Environment Protection Committee (MEPC 85) in Lo
-
-## 22. Phase 3 trial shows unrelated donor transplants outperform standard care in children
-- 점수 6 · SCALE · MedicalXpress · 2026-12-21
-- https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Failure-free survival was markedly better for children and young adults with newly diagnosed severe aplastic anemia who received a bone marrow transplant from highly matched unrelated donors than for those who received immunosuppressive therapy, the standard of care for patients without a matched re
-
-## 23. Two natural molecules could rival Ozempic with fewer side effects
-- 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-20
-- https://www.sciencedaily.com/releases/2026/12/261219011213.htm
-- DOI: 10.1016/j.cell.2026.11.004, 10.1038/s41586-025-08683-y
-- 요약: Two naturally occurring peptides discovered by Stanford researchers can suppress appetite and promote weight loss in animals through entirely different pathways from Ozempic, without triggering signs of nausea. The findings could pave the way for more targeted weight-loss drugs with fewer unwanted s
-  - "Researchers at Stanford Medicine and collaborating institutions have identified two naturally occurring peptides that curb hunger and promote weight loss in animals without relying on GLP-1, the hormone mimicked by semaglutide, the active ingredient in Ozempic."
-  - "The first peptide, called BRP , was introduced in a study published in Nature in March 2025."
-  - "The second, known as BRP3, was described in a Cell study published Dec. 1 and appears to target different brain cells than semaglutide."
-  - "She is the senior author of the BRP study, published March 5, 2025, in Nature ."
-  - "The team concentrated on an enzyme called prohormone convertase 1/3, which cuts prohormones at specific amino acid sequences and has been implicated in human obesity."
-
-## 24. Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies
-- 점수 6 · DOSE · ScienceDaily 전체 · 2026-12-20
-- https://www.sciencedaily.com/releases/2026/12/261218015846.htm
-- DOI: 10.1016/j.ekir.2026.106704
-- 주의: 상관관계
-- 요약: A daily beetroot juice supplement may help protect pregnant women with chronic kidney disease and their babies from serious health complications. An early clinical trial found around 70% fewer serious adverse events among women receiving the supplement, with no safety concerns identified.
-  - "Approximately half of those with moderate to severe CKD experience a deterioration in kidney function during pregnancy."
-  - "The study involved 108 pregnant women with stage 2-5 chronic kidney disease recruited from eight hospitals across the UK."
-  - "Before reaching 25 weeks of pregnancy, participants were randomly assigned to receive either standard care or a daily beetroot juice supplement containing dietary nitrate."
-  - "These results are an encouraging first step towards a low-cost, low-risk intervention that could genuinely make a difference for this group of women, who have been underserved by research for far too long." The overall number of serious adverse events was approximately 70% lower among women who received beetroot juice compared with those who received standard care."
-  - "Roughly half of all serious adverse events recorded during the study involved newborn babies."
-
-## 25. Boosting one protein helps the brain clear its own Alzheimer’s plaques
-- 점수 6 · CUT · ScienceDaily 전체 · 2026-12-21
-- https://www.sciencedaily.com/releases/2026/12/261221073127.htm
-- DOI: 10.1016/j.immuni.2026.03.007, 10.1038/s41593-025-02115-w, 10.1126/sciadv.aeg6821
-- 주의: 동물 실험
-- 요약: Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.
-  - "Subsequent discoveries in 2026 have strengthened the case for targeting these often overlooked cells to combat neurodegenerative disease."
-  - "By increasing levels of a protein called Sox9, the team enhanced the cells' natural ability to engulf and remove amyloid plaques, abnormal protein deposits that are a defining feature of Alzheimer's disease."
-  - "The findings, first published in November 2025 in Nature Neuroscience and appearing in the journal's January 2026 issue, point to a potential therapeutic strategy that harnesses the brain's own cellular machinery to protect against cognitive decline."
-  - "To better understand how astrocytes change during aging and Alzheimer's disease, the researchers focused on Sox9, a protein that controls the activity of numerous genes in aging astrocytes."
-  - "Sox9 belongs to a class of proteins called transcription factors, which help determine when specific genes are switched on or off."
-
-## 26. Stanford scientists discover a surprising seafood that may reverse signs of aging
-- 점수 6 · 형식? · ScienceDaily 전체 · 2026-12-23
-- https://www.sciencedaily.com/releases/2026/12/261221061308.htm
-- DOI: 10.1016/j.ebiom.2017.02.012, 10.3389/fmolb.2022.815320, 10.3389/fnut.2026.1906996
-- 대상: 328 people, 66 participants
-- 주의: 동물 실험
-- 요약: Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.
-  - "The possibility of a supplement that could counteract some of the most familiar consequences of growing older gained attention in 2022, when researchers from Xi'an Jiaotong-Liverpool University, Stanford University, Shanghai Jiao Tong University, and the University of Chinese Academy of Sciences published their findings in Frontiers in Molecular Biosciences ."
-  - "The preparation contained plasmalogens rich in omega-3 fatty acids, including DHA and EPA."
-  - "In 2023, scientists at China Agricultural University reported that six weeks of plasmalogen supplementation improved memory in a mouse model of Alzheimer's disease."
-  - "Another study, published in 2024 in the same journal, uncovered a different potential benefit."
-  - "In August 2026, a study published in Frontiers in Nutrition examined the effects of plasmalogens extracted from scallops in 68 Japanese adults aged 40 and older."
-
-## 27. Fossils help explain why cave bear bones piled up in Iberian caves
-- 점수 6 · CUT · Phys.org · 2026-12-23
-- https://phys.org/news/2026-12-fossils-cave-bones-piled-iberian.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Cave bears inhabited much of Europe for hundreds of thousands of years, leaving abundant fossil remains in numerous caves. But why did so many of their skeletons accumulate in certain caves? Did the bears die during hibernation or become accidentally trapped, or were other carnivores responsible for
-
-## 28. How the tiger got its stripes: Putting Turing's theory to the test in a gel
-- 점수 6 · CUT · Phys.org · 2026-12-24
-- https://phys.org/news/2026-12-tiger-stripes-turing-theory-gel.html
-- 주의: 동물 실험
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: When you look at the striped markings of a tiger or a zebrafish, the wings of a butterfly or the ridges and valleys of a fingerprint, it is hard to believe that these patterns organized themselves naturally rather than being designed by a skilled artist. In 1952, British mathematician Alan Turing pr
-
-## 29. Ice Age remains reveal life at La Garma, from butchering animals to keeping house
-- 점수 6 · CUT · Phys.org · 2026-12-24
-- https://phys.org/news/2026-12-ice-age-reveal-life-la.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Over 10,000 years ago, an entrance to the La Garma cave in Cantabria, Spain, collapsed, permanently sealing away the lives and stories of people who may have lived there. Fast-forward to recent times: Animal remains found in the unusually well-preserved dwelling area inside the cave are helping scie
-
-## 30. Experts call for proactive action on aging levees
-- 점수 6 · PRESS · Phys.org · 2026-12-24
-- https://phys.org/news/2026-12-experts-proactive-action-aging-levees.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: The number of people worldwide exposed to major floods is projected to grow from 1.6 billion to 1.9 billion by 2100, while the levees that keep floodwater away from homes, farms and cities are aging as seas rise, rainfall becomes more extreme and storm surges grow stronger. Yet efforts to adapt them
-
-## 31. Antelope skull found by villager 30 years ago suggests two extinct species were actually one
-- 점수 6 · CUT · Phys.org · 2026-12-27
-- https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: In the summer of 1996, local villager Zhang Yongsheng was digging for sand near his home in Dazhai village in northern China to build his house when he came across a chunk of sand. When he broke it open, he discovered the remains of an extinct antelope known for its straight, corkscrew-like horns: S
-
-## 32. Experimental vaccine offers a new approach to preventing drug-resistant bacterial infections
-- 점수 5 · DOSE · Phys.org · 2026-12-19
-- https://phys.org/news/2026-12-experimental-vaccine-approach-drug-resistant.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Dozens of different bacteria, fungi and viruses can cause pneumonia, making therapeutic decisions difficult. Treating an infection caused by a particular bacterium, Klebsiella pneumoniae, is even more challenging for clinicians because the bacterium frequently develops resistance to several antibiot
-
-## 33. Birds may use ants as a natural defense against parasites
-- 점수 5 · CUT · Phys.org · 2026-12-19
-- https://phys.org/news/2026-12-birds-ants-natural-defense-parasites.html
-- 주의: 동물 실험
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: In the wild, the impact of infection with harmful viruses, bacteria and parasites has encouraged the evolution of self-medication and preventive medication in organisms. Anting, the application of ants or ant substitutes to plumage, has been reported in more than 200 bird species worldwide. Several 
-
-## 34. New chemistry strategy opens access to hard-to-make chiral 3D molecules for drug discovery
-- 점수 5 · DOSE · Phys.org · 2026-12-19
-- https://phys.org/news/2026-12-chemistry-strategy-access-hard-chiral.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: A long-standing problem in chemistry is constructing the desired form of certain target molecules. One example is a chiral tertiary alcohol, a structure with an alcohol group attached to a central carbon that also carries three different carbon-based groups. These structures are found in many biolog
-
-## 35. People in cities know less about nature than those in the countryside
-- 점수 5 · PRESS · Phys.org · 2026-12-20
-- https://phys.org/news/2026-12-people-cities-nature-countryside.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: People living in cities have less knowledge of nature than those living in rural areas, according to a new study by researchers at the University of Copenhagen, which for the first time provides a comprehensive picture of the Danish population's relationship with nature. The study also shows that pe
-
-## 36. When an RNA-building enzyme works in reverse, it can skew experiments
-- 점수 5 · CUT · Phys.org · 2026-12-22
-- https://phys.org/news/2026-12-rna-enzyme-reverse-skew.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: RNA plays diverse roles in living organisms, from carrying genetic information to regulating gene expression and catalyzing chemical reactions. The ability to synthesize and modify RNA has become increasingly important in biological research and biotechnology. Among the molecular tools used for this
-
-## 37. 5 science-backed ways for parents to use positive psychology to help raise happy, resilient kids
-- 점수 5 · 형식? · The Conversation / Phys.org · 2026-12-21
-- https://theconversation.com/5-science-backed-ways-for-parents-to-use-positive-psychology-to-help-raise-happy-resilient-kids-295496
+## 39. Scientists returned an orphaned baby elephant to her family. What happened next was extraordinary
+- 점수 3 · 형식? · ScienceDaily 동식물 · 2026-12-23
+- https://www.sciencedaily.com/releases/2026/12/261212075410.htm
 - 주의: DOI 못 찾음
-- 요약: Parenting with positive psychology strategies encourages switching the attention from ‘what is wrong?’ to ‘what is going well?’
-  - "I have practiced and researched positive psychology for over 10 years."
-  - "The animated movie “ Inside Out 2 ” provides one way to explain this to children: Like the characters in the film with their archived memory balls, you can take a good memory and relive it whenever you need a boost of feeling good."
+- 요약: The dramatic rescue and reunion of an orphaned elephant calf reveals the remarkable intelligence, communication skills, and lifelong family bonds of African elephants. Scientists are uncovering the secrets of these complex societies to help protect elephants in a rapidly changing world.
+  - "Still unsettled after a bumpy truck ride, a 4-month-old orphaned elephant calf hesitated when she was brought near a group of elephants."
+  - "Concerned campsite staff had secured her to a tree and contacted a research team led by Colorado State University Professor George Wittemyer, who has spent nearly 30 years studying elephants in the region."
+  - "Powered by solar energy, the collars are designed to detach at the end of the four-and-a-half-year study."
+  - "For more than 20 years, Wittemyer and his colleagues have documented elephant movements both inside and outside the reserve."
+  - ""Landscape integrity and protection is critical for the species' survival given projections about human population growth in Africa over the next 80 years," Wittemyer said."
 
-## 38. Is the UN still fit for purpose, and how do we fix it?
-- 점수 5 · CUT · The Conversation · 2026-12-23
-- https://theconversation.com/is-the-un-still-fit-for-purpose-and-how-do-we-fix-it-297220
+## 40. The next private US Moon mission will study lunar dust and bring a historical archive to the Moon
+- 점수 1 · 형식? · The Conversation · 2026-12-21
+- https://theconversation.com/the-next-private-us-moon-mission-will-study-lunar-dust-and-bring-a-historical-archive-to-the-moon-296634
 - 주의: DOI 못 찾음
-- 요약: The difficulty in finding a new UN chief underscores the problems facing whoever succeeds outgoing secretary-general António Guterres
-  - "Pending approval from UN’s General Assembly, Guyanese diplomat Catherine Pollard will take over for an two-month period from Jan. 1, 2027."
-  - "The difficulty the body has faced in selecting a leader ahead of Guterres’s term ending on Dec. 31, 2026, only underscores these issues."
-
-## 39. Scientists discover a surprising reason why your heart can’t heal itself
-- 점수 5 · CUT · ScienceDaily 건강 · 2026-12-26
-- https://www.sciencedaily.com/releases/2026/12/261214215231.htm
-- DOI: 10.1038/s44161-026-00912-5
-- 요약: Scientists have discovered that the machinery responsible for keeping the heart beating also actively prevents its muscle cells from regenerating. Unlocking this suppressed ability could eventually lead to new ways of repairing damaged hearts.
-  - "Ancient Red Mineral Reveals a Hidden Secret of Neanderthal Survival This Ancient Seaweed Survived 500 Million Years."
-
-## 40. A year ago, protests rocked Iran – despite a turbulent 12 months, Islamic Republic exudes control
-- 점수 4 · WEIGH · The Conversation · 2026-12-21
-- https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067
-- 대상: 313,000 people
-- 주의: DOI 못 찾음
-- 요약: On Dec. 28, 2025, market traders went on strike, sparking a mass movement against the government that was brutally suppressed.
-  - "On Dec. 28, 2025, shopkeepers in Tehran’s Grand Bazaar pulled down their shutters."
-  - "The Iranian rial had fallen to a new low of 1.45 million to the American dollar , and soaring prices and the cost of living pushed small business proprietors into action."
-  - "Indeed, 12 months on from that first protest, the same dollar now costs around 3 million rials – double what it was a year ago."
-  - "The protests of late 2025 to early 2026 spread from the bazaar to university campuses and then to all of Iran’s 31 provinces."
-  - "The government’s official figure is 3,117 dead , of whom it says 2,427 were civilians and members of the security forces, with the remainder described as “ terrorists .” Rights groups and the families of those killed tell a different story, reporting a far higher toll and describe most of the dead as ordinary citizens ."
+- 요약: The lander will have 2 rovers on board, one of which may be able to survive the long, desolate lunar night.
+  - "In 2027, a series of low-cost commercial exploration missions will launch to the Moon."
+  - "This uncrewed mission will fly on a 1,433-pound (650-kilogram) lander named Griffin-1 , developed by the aerospace company Astrobotic, now part of Voyager Technologies."
+  - "Depending upon where the Moon is at the exact launch time, Griffin-1’s journey from launch to landing could be anywhere from 11 to 29 days."
+  - "It includes almost a dozen experimental payloads from a half-dozen countries, several companies and NASA itself."
+  - "At Georgia Tech, where I direct our Space Research Institute , we are eagerly awaiting Griffin-1’s launch."
