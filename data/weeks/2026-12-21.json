@@ -7,7 +7,7 @@
    "url": "https://www.sciencedaily.com/rss/all.xml",
    "ok": true,
    "items": 60,
-   "span_days": 10
+   "span_days": 11
   },
   {
    "feed": "ScienceDaily 별난연구",
@@ -28,14 +28,14 @@
    "url": "https://www.sciencedaily.com/rss/plants_animals.xml",
    "ok": true,
    "items": 60,
-   "span_days": 35
+   "span_days": 34
   },
   {
    "feed": "ScienceDaily 건강",
    "url": "https://www.sciencedaily.com/rss/top/health.xml",
    "ok": true,
    "items": 60,
-   "span_days": 14
+   "span_days": 15
   },
   {
    "feed": "Phys.org",
@@ -212,6 +212,45 @@
     "훅: turns out",
     "생활소재: brain"
    ]
+  },
+  {
+   "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261216074035.htm",
+   "summary": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkably preserved 100-million-year-old fossil, officially named Tomlinsoniella pedicellata.",
+   "date": "2026-12-26",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-27",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261216074035.htm"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 8,
+   "why": [
+    "형식 CUT",
+    "훅: accidental",
+    "생활소재: dinosaur"
+   ],
+   "text": "A remarkably preserved flower that bloomed when dinosaurs roamed Earth has been discovered hidden inside a rock collected more than 130 years ago. The unexpected find offers a rare glimpse into the early evolution of flowering plants and reveals how surprisingly familiar some prehistoric flowers looked. In a study published in the American Journal of Botany , researchers from the United States and United Kingdom describe the extraordinary fossil, which dates to the mid-Cretaceous period (around 100 million years ago). Named Tomlinsoniella pedicellata , the flower is smaller than a grain of rice. It represents an exceptionally early example of a flower belonging to the monocots, one of the major groups of flowering plants alive today. The fossil was hidden within a rock from the Dakota Formation, a geological formation renowned for the ancient plant remains preserved in its sandstone. Between the 1870s and 1890s, Leo Lesquereux, a pioneer in the study of American fossil plants, collected and published descriptions of specimens from the Dakota Formation in Kansas. These samples have since been housed in the Division of Paleobotany at the Smithsonian National Museum of Natural History in Washington, D.C. The discovery occurred entirely by chance. Professor Steven Manchester, a paleobotanist at the Florida Museum of Natural History, had borrowed one of Lesquereux's specimens to investigate a different fossil flower known as Dakotanthus . Manchester examined the rock using micro-CT scanning, an advanced X-ray imaging technique that produces detailed images of successive layers within an object. These images can be combined to create a three-dimensional reconstruction, allowing scientists to investigate structures hidden deep inside solid rock without damaging the specimen. During the examination, Manchester spotted an unexpected flower-shaped structure completely enclosed within the rock. Its arrangement of parts immediately reminded him of a typical monocot flower. Remarkably, the fossil contained no actual flower tissue. When the ancient flower fell into clay-rich sand, sediment accumulated around it and eventually hardened. The organic material subsequently decomposed, leaving behind a tiny cavity that captured the flower's external features in extraordinary detail. Manchester presented the scans during a weekly virtual meeting dedicated to unusual fossil plants with botanist Walter Judd of the University of Minnesota and paleobotanist Bruce Tiffney of the University of California, Santa Barbara. The researchers quickly recognized similarities to monocots, particularly palms, and contacted palm specialists Dr. John Dransfield and Professor William J. Baker at the Royal Botanic Gardens, Kew. Dr. Bruce H. Tiffney, study co-author and Professor Emeritus of Earth Science and of Biology at the University of California, Santa Barbara, says: \"This fossil was a void in the rock, left behind after its organic remains decayed, which faithfully replicated the external shape of the flower in negative. Such \"negative\" fossils have previously been hard to interpret, but the advent of micro-computed tomography has allowed us to image them and then invert the image to create a positive matching the original organ. With this insight, we were able to assess its most likely affinities, establishing the oldest record of the classic monocot flower morphology of five concentric rings of three organs each.\" Monocots make up approximately 20% of all known flowering plants. Their name refers to a defining characteristic: their seeds contain a single embryonic leaf, known as a cotyledon. This diverse group includes many plants that are essential to human life, such as cereal crops, bananas, and yams, as well as ornamental plants like orchids. Genetic evidence suggests that monocots first appeared during the Early Cretaceous. However, relatively few monocot fossils have been discovered in rocks dating to the middle of the Cretaceous or earlier. This limited fossil record has made it difficult for scientists to determine what role these plants played in the early diversification of flowering plants. One of the most recognizable characteristics of monocot flowers is that their components are typically arranged in multiples of three. The newly identified fossil displays precisely this pattern, with three sepals, three petals, six stamens (male parts) arranged in two groups of three, and three carpels (female parts). The carpels, which are the reproductive structures that contain the developing ovules, were shaped like small flasks. They were also apocarpous, a botanical term describing carpels that remain separate rather than being fused together. Despite its remarkable complexity, the entire flower measured no more than 1.5 millimeters tall and just 1.2 millimeters across. Even more striking is how closely the prehistoric specimen resembles flowers growing today. A cross-sectional image of the fossil looks so familiar that it could almost pass for an illustration of a monocot flower in a modern botany textbook. The basic structural pattern seen in the fossil remains widespread in gardens and floral arrangements today. Familiar flowers such as lilies, tulips, and daffodils all share this characteristic monocot arrangement. However, the presence of separate, unfused carpels distinguishes the ancient flower from most living monocots. This unusual feature is found in only a small number of modern evolutionary lineages. After evaluating the possible relationships between the fossil and living plants, the researchers concluded that Tomlinsoniella most closely resembles an extinct palm, probably belonging to the fan palm subfamily. If this interpretation is correct, the discovery represents the oldest known fossil evidence of this group of palms. It could provide valuable insights into the early history of palm evolution, a subject that researchers at the Royal Botanic Gardens, Kew, have investigated for many years. The discovery has even broader implications for understanding the evolution of flowering plants. It provides by far the oldest known evidence of the classic monocot flower arrangement, a structural pattern that may have helped this group become so evolutionarily successful. Monocots now encompass approximately 70,000 living species. Professor William J. Baker, study co-author and Senior Research Leader in Plant Systematics at the Royal Botanic Gardens, Kew, says: \"To find a fossil flower as perfect as this one emerging unexpectedly from this rock is an incredible thrill. This ancient flower seems so familiar and modern to us that we would not be surprised to see this plant alive today. The timing of the origins of flowering plants remains one of biology's unsolved mysteries, a fossil like this brings us a step closer to the answer.\" Modern Technology Unlocks Secrets of Historic Museum Collections Further research will be necessary to establish exactly where T. pedicellata belongs within the evolutionary tree of plants. Nevertheless, the fossil provides an important new clue to how flowering plants developed and diversified during the age of the dinosaurs. The unexpected discovery also demonstrates the enduring scientific importance of museum collections. Specimens gathered generations or even centuries ago can contain previously undetectable evidence that becomes accessible as new imaging and analytical technologies emerge. This potential is highlighted in Kew's State of the World's Plants and Fungi 2026 report, which examines how technological advances are revolutionizing centuries-old methods of studying plants and fungi at a critical moment for the survival of Earth's biodiversity. Materials provided by Royal Botanic Gardens, Kew . Note: Content may be edited for style and length. This Ancient Seaweed Survived 500 Million Years. Climate Change May Be Its Greatest Test The Last Great Cosmic Firework of the Milky Way May Have Left Behind a Stunning Secret",
+   "doi": [
+    "10.1002/ajb2.70286"
+   ],
+   "journal_ref": "Journal Reference : Bruce H. Tiffney, Walter S. Judd, William J. Baker, John Dransfield, Steven R. Manchester. A mid‐Cretaceous monocot flower from the Dakota Sandstone of Kansas and its potential implications for the fossil record of palms . American Journal of Botany , 2026; 113 (11) DOI: 10.1002/ajb2.70286",
+   "facts": [
+    "A remarkably preserved flower that bloomed when dinosaurs roamed Earth has been discovered hidden inside a rock collected more than 130 years ago.",
+    "In a study published in the American Journal of Botany , researchers from the United States and United Kingdom describe the extraordinary fossil, which dates to the mid-Cretaceous period (around 100 million years ago).",
+    "Between the 1870s and 1890s, Leo Lesquereux, a pioneer in the study of American fossil plants, collected and published descriptions of specimens from the Dakota Formation in Kansas.",
+    "With this insight, we were able to assess its most likely affinities, establishing the oldest record of the classic monocot flower morphology of five concentric rings of three organs each.\" Monocots make up approximately 20% of all known flowering plants.",
+    "Despite its remarkable complexity, the entire flower measured no more than 1.5 millimeters tall and just 1.2 millimeters across.",
+    "Monocots now encompass approximately 70,000 living species.",
+    "This potential is highlighted in Kew's State of the World's Plants and Fungi 2026 report, which examines how technological advances are revolutionizing centuries-old methods of studying plants and fungi at a critical moment for the survival of Earth's biodiversity.",
+    "This Ancient Seaweed Survived 500 Million Years."
+   ],
+   "sample": []
   },
   {
    "title": "Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link",
@@ -942,44 +981,6 @@
    ]
   },
   {
-   "title": "Scientists discover a surprisingly human trait in baboons",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261222065115.htm",
-   "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
-   "date": "2026-12-24",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-25",
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261222065115.htm"
-   ],
-   "format": "SCALE",
-   "catch": [
-    "동물 실험"
-   ],
-   "score": 6,
-   "why": [
-    "형식 SCALE",
-    "훅: surpris",
-    "생활소재: monkey"
-   ],
-   "text": "For some monkeys, the satisfaction of learning something new may be a reward in itself. An intriguing experiment has revealed that certain baboons voluntarily choose challenging tasks over easier ones, even when doing so means passing up guaranteed food rewards. The findings, published on December 9, 2026, in the open-access journal PLOS One , come from a study conducted by Noëmon Baudouin of Paris Sciences et Lettres University in France and colleagues. Researchers have long known that many primates are curious about their surroundings and actively seek out new information. However, a more complex form of curiosity, the motivation to learn simply for the pleasure of learning, had previously been documented only in humans. Baudouin and colleagues designed a series of experiments to investigate whether baboons might also be driven by a desire to develop and improve their abilities. The study involved 22 baboons living at the CNRS Primatology Station in France. Using a touchscreen, the monkeys could select from several tasks that offered food rewards for correctly identifying a symbol. The challenges differed in difficulty, with anywhere from zero to three incorrect symbols appearing alongside the correct answer. The baboons participated entirely of their own accord and were free to enter or leave the testing area whenever they wanted. Once each animal had completed 1,500 trials, the researchers used mathematical models to investigate what motivated their choices. As might be expected, the monkeys generally favored the easiest challenge, selecting it approximately two-thirds of the time. However, two baboons, named Mako and Lome, displayed a different pattern. Both showed a preference for more demanding tasks, despite having access to easier alternatives. The behavior of Mako and Lome suggests that some baboons are willing to sacrifice immediate benefits in exchange for a more challenging experience. This is consistent with a form of curiosity in which the opportunity to learn and improve may itself provide satisfaction. The researchers caution, however, that their experiment involved a relatively small group of captive baboons with extensive training. Further studies could investigate whether similar behavior occurs when animals encounter challenges resembling those they might face in the wild. Such experiments could also make it easier to compare learning motivations across different species. Noëmon Baudouin adds: \"Most of our baboons did the sensible thing and picked the task that gave a reward every time. But two of them kept choosing harder tasks, giving up easy food for a challenge they could get better at. That's what we'd expect if some monkeys find learning itself rewarding.\" \"Our study suggests that some baboons enjoy learning for the sake of it, while others don't seem to care, and just try to maximize short-term rewards. Analogies with humans are tempting but premature.\" An important feature of the experiment was that the baboons could decide for themselves whether to participate, allowing researchers to explore their natural preferences without requiring them to complete particular tasks. Nicolas Claidière adds: \"The baboons come to our testing booths whenever they like and leave whenever they want. Nobody forces them to perform experiments, which is exactly what makes their choices meaningful.\" Although the findings offer tantalizing evidence that the desire to learn may not be exclusively human, scientists have yet to establish whether baboons can recognize their own improvements and actively seek opportunities to make further progress. Hugo Mercier adds: \"We can't yet say these baboons are tracking their own progress. Task difficulty is an indirect measure. The next step is to design experiments that measure learning progress directly.\" This research received funding from the Agence Nationale de la Recherche (ANR) through EUR FrontCog grants ANR-17-EURE-0017 and ANR-10-IDEX-0001-02 awarded to PSL University, SCALUP grant ANR-21-CE28-0016-01 awarded to Hugo Mercier, and PACE grant ANR-25-CE28-0318 awarded to Hugo Mercier and Nicolas Claidière. Materials provided by PLOS . Note: Content may be edited for style and length. Quantum Physics Reveals a Shortcut to Breaking Chemical Bonds CERN Physicists Close In on One of the Higgs Boson’s Best-Kept Secrets Scientists Develop “Electric Gauze” That Heals Wounds Nearly Twice As Fast Common Medications Like Benadryl May Increase Your Risk of a Dangerous Heart Condition",
-   "doi": [
-    "10.1371/journal.pone.0362752"
-   ],
-   "journal_ref": "Journal Reference : Noëmon Baudouin, Alexandr Ten, Hugo Mercier, Nicolas Claidière. Do Guinea baboons learn for the sake of it? Evidence consistent with curiosity driven by learning progress in Papio papio . PLOS One , 2026; 21 (12): e0362752 DOI: 10.1371/journal.pone.0362752",
-   "facts": [
-    "The findings, published on December 9, 2026, in the open-access journal PLOS One , come from a study conducted by Noëmon Baudouin of Paris Sciences et Lettres University in France and colleagues.",
-    "The study involved 22 baboons living at the CNRS Primatology Station in France.",
-    "Once each animal had completed 1,500 trials, the researchers used mathematical models to investigate what motivated their choices.",
-    "The next step is to design experiments that measure learning progress directly.\" This research received funding from the Agence Nationale de la Recherche (ANR) through EUR FrontCog grants ANR-17-EURE-0017 and ANR-10-IDEX-0001-02 awarded to PSL University, SCALUP grant ANR-21-CE28-0016-01 awarded to Hugo Mercier, and PACE grant ANR-25-CE28-0318 awarded to Hugo Mercier and Nicolas Claidière.",
-    "Quantum Physics Reveals a Shortcut to Breaking Chemical Bonds CERN Physicists Close In on One of the Higgs Boson’s Best-Kept Secrets Scientists Develop “Electric Gauze” That Heals Wounds Nearly Twice As Fast Common Medications Like Benadryl May Increase Your Risk of a Dangerous Heart Condition"
-   ],
-   "sample": []
-  },
-  {
    "title": "Experts call for proactive action on aging levees",
    "link": "https://phys.org/news/2026-12-experts-proactive-action-aging-levees.html",
    "key": "https://phys.org/news/2026-12-experts-proactive-action-aging-levees.html",
@@ -1002,6 +1003,29 @@
     "형식 PRESS",
     "생활소재: cat, aging"
    ]
+  },
+  {
+   "title": "Antelope skull found by villager 30 years ago suggests two extinct species were actually one",
+   "link": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html",
+   "key": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html",
+   "summary": "In the summer of 1996, local villager Zhang Yongsheng was digging for sand near his home in Dazhai village in northern China to build his house when he came across a chunk of sand. When he broke it open, he discovered the remains of an extinct antelope known for its straight, corkscrew-like horns: Spirocerus kiakhtensis.",
+   "date": "2026-12-27",
+   "source": "Phys.org",
+   "first_seen": "2026-12-27",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 CUT",
+    "훅: actually"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html"
   },
   {
    "title": "Experimental vaccine offers a new approach to preventing drug-resistant bacterial infections",
@@ -1125,30 +1149,6 @@
    ]
   },
   {
-   "title": "Insulin release hinges on direct contact between two cell structures",
-   "link": "https://phys.org/news/2026-12-insulin-hinges-contact-cell.html",
-   "key": "https://phys.org/news/2026-12-insulin-hinges-contact-cell.html",
-   "summary": "After every meal, blood sugar rises, and the body responds with a finely tuned signal: insulin. If this response becomes disrupted, diabetes can develop, which is a disease that affects millions of people worldwide. But how does insulin actually find its way out of the cell? University of Potsdam scientists together with partners from Bonn, Würzburg, Düsseldorf and Tübingen have discovered a previously unknown mechanism in fruit fly and mammalian cells: Two components of cells—peroxisomes and the Golgi apparatus—must come into direct contact for insulin to be released. These findings are published in the journal Science Advances.",
-   "date": "2026-12-22",
-   "source": "Phys.org",
-   "first_seen": "2026-12-22",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-insulin-hinges-contact-cell.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
-   ],
-   "links": [
-    "https://phys.org/news/2026-12-insulin-hinges-contact-cell.html"
-   ],
-   "format": "SCALE",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 SCALE",
-    "훅: actually"
-   ]
-  },
-  {
    "title": "5 science-backed ways for parents to use positive psychology to help raise happy, resilient kids",
    "link": "https://theconversation.com/5-science-backed-ways-for-parents-to-use-positive-psychology-to-help-raise-happy-resilient-kids-295496",
    "key": "https://theconversation.com/5-science-backed-ways-for-parents-to-use-positive-psychology-to-help-raise-happy-resilient-kids-295496",
@@ -1220,6 +1220,37 @@
    ]
   },
   {
+   "title": "Scientists discover a surprising reason why your heart can’t heal itself",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261214215231.htm",
+   "summary": "Scientists have discovered that the machinery responsible for keeping the heart beating also actively prevents its muscle cells from regenerating. Unlocking this suppressed ability could eventually lead to new ways of repairing damaged hearts.",
+   "date": "2026-12-26",
+   "source": "ScienceDaily 건강",
+   "first_seen": "2026-12-27",
+   "sources": [
+    "ScienceDaily 건강"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261214215231.htm"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 CUT",
+    "훅: surpris"
+   ],
+   "text": "The very machinery that keeps the heart beating may also be responsible for its limited ability to heal. Researchers have uncovered a fundamental biological trade-off in which heart muscle cells, known as cardiomyocytes, give up much of their capacity to divide and regenerate in order to sustain the continuous contractions that keep us alive. Published in Nature Cardiovascular Research , the study reveals that the mechanical activity of heart muscle cells actively suppresses their regenerative potential. By identifying a previously unknown relationship between muscle contraction, cellular energy metabolism, and cell division, the researchers offer fresh insight into one of the most persistent challenges in cardiovascular medicine. \"The heart has evolved to prioritize continuous function over regeneration,\" says Dr. Florian Weinberger, group leader of the Cardiac Tissue Engineering and Regenerative Therapies Laboratory at CNIC and senior author of the study. \"Our findings show that cardiomyocytes face a fundamental biological trade-off: the very machinery that enables them to contract and sustain life also prevents them from dividing and replacing damaged tissue.\" While organs such as the skin and liver can readily replace damaged cells, the adult heart has remarkably little capacity to regenerate. Much of this ability disappears soon after birth, coinciding with the increased demands placed on the heart as the body adjusts to life outside the womb. To determine whether the physical demands of beating contribute to this loss of regenerative capacity, the CNIC researchers studied heart muscle cells using several experimental approaches. These included heart cells derived from human stem cells, engineered cardiac tissue, living slices of heart muscle, and animal models. When the researchers temporarily suppressed contractions, they observed striking changes inside the cells. Specialized structures called sarcomeres, which contain the machinery responsible for generating muscle contractions, began to break apart. At the same time, the heart muscle cells resumed the cellular processes necessary for division, significantly increasing their capacity to multiply. Perhaps most remarkably, these changes were reversible. Once contractions resumed, the sarcomeres rebuilt themselves, and the cells returned to a state in which they no longer actively divided. The researchers also discovered that the changes in muscle structure were closely linked to a major shift in how heart muscle cells generate energy. During the temporary suspension of contractions, cardiomyocytes became more reliant on glycolysis, a process that breaks down glucose to provide energy. The cells depended less on the metabolic processes required to support the considerable energy demands of continuous contraction. This change in metabolism appeared to establish conditions favorable for cell division. When the cells resumed contracting, they returned to the metabolic characteristics of mature heart muscle cells, reinforcing their inability to multiply. \"For decades, scientists have tried to understand why the adult heart is so poor at repairing itself,\" says Rajiven Srikantharajah, a student at CNIC funded by a 'la Caixa' Foundation fellowship. \"We provide evidence that contraction is not simply incompatible with cell division but actively suppresses the regenerative potential of heart muscle cells. Understanding this relationship opens exciting opportunities to develop new strategies for cardiac repair,\" explains Rajiven Srikantharajah. The results provide compelling evidence that the act of contraction is itself a major regulator of the heart's ability to regenerate. Rather than representing a permanent biological limitation of the adult heart, the reduced capacity of cardiomyocytes to multiply may be a condition actively maintained by the structural and metabolic requirements of keeping the heart beating. Although the discovery is not yet ready to be translated into treatments for patients, it points to previously unrecognized biological mechanisms that could become targets for therapies aimed at repairing damaged heart tissue following a myocardial infarction, commonly known as a heart attack, or in people with heart failure. By revealing how muscle contraction, energy production, and the regulation of cell division work together, the study establishes a promising new direction for research into harnessing the heart's own regenerative abilities. \"While we are still a long way from regenerative therapies for patients, these findings reveal a new biological principle that could help guide future approaches to heart repair after a heart attack or in heart failure,\" adds Nancy Shehata, a student at the University Medical Center Hamburg and a visiting scientist at CNIC. \"If we can learn how to temporarily unlock the proliferative capacity of cardiomyocytes without compromising heart function, we may eventually be able to stimulate the heart's own regenerative potential,\" conclude the authors. Materials provided by Centro Nacional de Investigaciones Cardiovasculares Carlos III (F.S.P.) . Note: Content may be edited for style and length. Ancient Red Mineral Reveals a Hidden Secret of Neanderthal Survival This Ancient Seaweed Survived 500 Million Years. Climate Change May Be Its Greatest Test",
+   "doi": [
+    "10.1038/s44161-026-00912-5"
+   ],
+   "journal_ref": "Journal Reference : Nancy Shehata, Rajiven Srikantharajah, Greta Dockenfuß, Eleonore Baier, Julius Ridder, Laura Sommerfeld, Gesa Rößler, Joshua J. Benjamin, Christoph Manthey, Tim Stüdemann, Birgit Geertz, Marie Nehring, Anita Covic, Christian Müller, Bente Siebels, Paula Nissen, Anika Witten, Magdalena Zafra Castellano, Yago Rodriguez, Lucia Zamacona Gomez, Imke Janssen, Jorge Rodriguez, Andrea ",
+   "facts": [
+    "Ancient Red Mineral Reveals a Hidden Secret of Neanderthal Survival This Ancient Seaweed Survived 500 Million Years."
+   ],
+   "sample": []
+  },
+  {
    "title": "A year ago, protests rocked Iran – despite a turbulent 12 months, Islamic Republic exudes control",
    "link": "https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067",
    "key": "https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067",
@@ -1227,6 +1258,26 @@
    "date": "2026-12-21",
    "source": "The Conversation",
    "first_seen": "2026-12-22",
+   "text": "On Dec. 28, 2025, shopkeepers in Tehran’s Grand Bazaar pulled down their shutters. The Iranian rial had fallen to a new low of 1.45 million to the American dollar , and soaring prices and the cost of living pushed small business proprietors into action. Their strike was the opening act in what has become one of the most turbulent years in modern Iranian history. Protests soon spread far and wide across the nation, only to be swiftly and forcefully contained. Then, in late February, the U.S. and Israel launched a war in the country and assassinated Supreme Leader Ayatollah Ali Khamenei. Iran’s economy has suffered further decline under the pressure of a devastating war that is yet to be resolved. Indeed, 12 months on from that first protest, the same dollar now costs around 3 million rials – double what it was a year ago. By the very measure that brought people onto the streets last winter, life in Iran has become considerably more challenging. Yet the nationwide demonstrations of a year ago have not returned. As an expert on protest persistence and Iran, I believe that’s largely a result of the consolidation of political domestic power by the country’s security services, particularly by the powerful Islamic Revolutionary Guard Corps . That has allowed a government buffeted by multiple crises to retain extensive control, particularly with a populace more concerned with daily economic hardship than political agitation. The protests of late 2025 to early 2026 spread from the bazaar to university campuses and then to all of Iran’s 31 provinces. What began as a strike over economic grievances developed into a broader movement, with political demands including women’s rights , an end to austerity measures and the desire for stability in the aftermath of years of regional conflict and isolation . The state’s security response, accompanied by a nationwide internet blackout , brought the unrest to an end within weeks – but at significant human cost. Just how significant remains disputed. The government’s official figure is 3,117 dead , of whom it says 2,427 were civilians and members of the security forces, with the remainder described as “ terrorists .” Rights groups and the families of those killed tell a different story, reporting a far higher toll and describe most of the dead as ordinary citizens . Narratives over the crackdown notwithstanding, subsequent foreign and domestic shocks have posed fundamental questions to the sustainability of the Islamic Republic. The war and death of the ayatollah in February saw the succession of Mojtaba Khamenei , his son, as the new supreme leader of Iran. Meanwhile, Iranians have seen the country’s economy suffer deeply. U.S.-imposed sanctions have translated into higher prices and inflation, and a U.S. naval blockade has prevented the vital export of Iranian oil to partners in East Asia. Extensive academic research describes how periods of leadership transition often coincide with a loss of power for the ruling authorities, making them vulnerable. Yet the Islamic Revolution has persisted. It has lasted well beyond the tenure of any single leader, and the latest transition of power has not resulted in the infighting and challenges that many had predicted. While major economic and political grievances clearly remain, the willingness for people to act on them in the streets appears to have fallen sharply. As for why, one reason is due to the effect of war itself. External attack has a long history of drawing Iranians together. Iraq’s invasion in 1980 helped consolidate a revolutionary state that was then less than two years old and helped push Iranians — even critics — to unite under existing leadership. In 2026, the conflict with the U.S. and Israel appears to have produced a similar rally-around-the-flag effect. Crucially, this sentiment is not confined to the government’s traditional supporters. In Persian language media and in conversations inside the country, many who were critical of the authorities last winter now describe the conflict as a defense of Iran itself. The state, meanwhile, has turned that sentiment into organization. The government’s Janfada campaign , meaning “those who sacrifice their lives for Iran,” has registered 33 million people , according to government figures. It’s aim is to promote unity and national preparedness among citizens. In September, the authorities reported that 313,000 people joined a rally in Tehran , where men, women and young people pledged to defend the country and volunteer military training was put on public display. Beyond its borders, Iran has continued to assert itself, including with an effective closure of the Strait of Hormuz that has demonstrated the Islamic Republic’s significant regional leverage. Yet while national unity explains part of the picture of a lack of widespread protests, another reason is that the risks are too high for most people – and with little obvious reward. For many Iranians, national survival now appears to come before domestic grievance, and expressions of discontent have remained small and local rather than national. People have also drawn lessons from last winter. The large-scale protests resolved little, despite predictions from some quarters that the government would fall . At the same time, the government appears to have strategically allowed small expressions of discontent before they snowball into something larger. Analyzing data from the Armed Conflict Location and Event Data project for six countries in the Middle East and North Africa, I found that between January 2016 and April 2026, 90.9% of protests in Iran ended with no recorded state response – even when I included last winter’s unrest. That is a higher rate of nonintervention by authorities than seen at protests in Turkey, Iraq, Egypt and Saudi Arabia, and close to Morocco’s. Small, local and economic protests have generally been tolerated; it is large-scale, nationwide disruptive mobilization that carries real risk. Many Iranians appear to understand that distinction. Their choice is in no doubt shaped less by fear than by calculation: The cost of collective action on a national scale remains high, and its returns uncertain. A year ago, the shutters coming down in Tehran’s Grand Bazaar were read by many as a sign that the Islamic Republic’s days were numbered. The year since has suggested otherwise. The more important question now is how the war ends. If it ends on terms Tehran can present as a victory, the consequences at home could be significant. A state that has withstood mass protest, external attack and a change of supreme leader in a single year would emerge with greater confidence, a mobilized base of supporters and a powerful national narrative. In that scenario, the calculation facing ordinary Iranians would shift further still: Mass protest and collective action could become not only more costly, I believe, but also harder to justify in the eyes of a public that has rallied to the nation’s defense. In other words, it may depend less on sentiment on the streets of Tehran than on the outcome of the war.",
+   "facts": [
+    "On Dec. 28, 2025, shopkeepers in Tehran’s Grand Bazaar pulled down their shutters.",
+    "The Iranian rial had fallen to a new low of 1.45 million to the American dollar , and soaring prices and the cost of living pushed small business proprietors into action.",
+    "Indeed, 12 months on from that first protest, the same dollar now costs around 3 million rials – double what it was a year ago.",
+    "The protests of late 2025 to early 2026 spread from the bazaar to university campuses and then to all of Iran’s 31 provinces.",
+    "The government’s official figure is 3,117 dead , of whom it says 2,427 were civilians and members of the security forces, with the remainder described as “ terrorists .” Rights groups and the families of those killed tell a different story, reporting a far higher toll and describe most of the dead as ordinary citizens .",
+    "Iraq’s invasion in 1980 helped consolidate a revolutionary state that was then less than two years old and helped push Iranians — even critics — to unite under existing leadership.",
+    "In 2026, the conflict with the U.S. and Israel appears to have produced a similar rally-around-the-flag effect.",
+    "The government’s Janfada campaign , meaning “those who sacrifice their lives for Iran,” has registered 33 million people , according to government figures.",
+    "In September, the authorities reported that 313,000 people joined a rally in Tehran , where men, women and young people pledged to defend the country and volunteer military training was put on public display.",
+    "Analyzing data from the Armed Conflict Location and Event Data project for six countries in the Middle East and North Africa, I found that between January 2016 and April 2026, 90.9% of protests in Iran ended with no recorded state response – even when I included last winter’s unrest."
+   ],
+   "doi": [],
+   "sample": [
+    "313,000 people"
+   ],
+   "catch_extra": [
+    "DOI 못 찾음"
+   ],
    "sources": [
     "The Conversation"
    ],
@@ -1240,64 +1291,6 @@
    "score": 4,
    "why": [
     "형식 WEIGH"
-   ],
-   "text": "On Dec. 28, 2025, shopkeepers in Tehran’s Grand Bazaar pulled down their shutters. The Iranian rial had fallen to a new low of 1.45 million to the American dollar , and soaring prices and the cost of living pushed small business proprietors into action. Their strike was the opening act in what has become one of the most turbulent years in modern Iranian history. Protests soon spread far and wide across the nation, only to be swiftly and forcefully contained. Then, in late February, the U.S. and Israel launched a war in the country and assassinated Supreme Leader Ayatollah Ali Khamenei. Iran’s economy has suffered further decline under the pressure of a devastating war that is yet to be resolved. Indeed, 12 months on from that first protest, the same dollar now costs around 3 million rials – double what it was a year ago. By the very measure that brought people onto the streets last winter, life in Iran has become considerably more challenging. Yet the nationwide demonstrations of a year ago have not returned. As an expert on protest persistence and Iran, I believe that’s largely a result of the consolidation of political domestic power by the country’s security services, particularly by the powerful Islamic Revolutionary Guard Corps . That has allowed a government buffeted by multiple crises to retain extensive control, particularly with a populace more concerned with daily economic hardship than political agitation. The protests of late 2025 to early 2026 spread from the bazaar to university campuses and then to all of Iran’s 31 provinces. What began as a strike over economic grievances developed into a broader movement, with political demands including women’s rights , an end to austerity measures and the desire for stability in the aftermath of years of regional conflict and isolation . The state’s security response, accompanied by a nationwide internet blackout , brought the unrest to an end within weeks – but at significant human cost. Just how significant remains disputed. The government’s official figure is 3,117 dead , of whom it says 2,427 were civilians and members of the security forces, with the remainder described as “ terrorists .” Rights groups and the families of those killed tell a different story, reporting a far higher toll and describe most of the dead as ordinary citizens . Narratives over the crackdown notwithstanding, subsequent foreign and domestic shocks have posed fundamental questions to the sustainability of the Islamic Republic. The war and death of the ayatollah in February saw the succession of Mojtaba Khamenei , his son, as the new supreme leader of Iran. Meanwhile, Iranians have seen the country’s economy suffer deeply. U.S.-imposed sanctions have translated into higher prices and inflation, and a U.S. naval blockade has prevented the vital export of Iranian oil to partners in East Asia. Extensive academic research describes how periods of leadership transition often coincide with a loss of power for the ruling authorities, making them vulnerable. Yet the Islamic Revolution has persisted. It has lasted well beyond the tenure of any single leader, and the latest transition of power has not resulted in the infighting and challenges that many had predicted. While major economic and political grievances clearly remain, the willingness for people to act on them in the streets appears to have fallen sharply. As for why, one reason is due to the effect of war itself. External attack has a long history of drawing Iranians together. Iraq’s invasion in 1980 helped consolidate a revolutionary state that was then less than two years old and helped push Iranians — even critics — to unite under existing leadership. In 2026, the conflict with the U.S. and Israel appears to have produced a similar rally-around-the-flag effect. Crucially, this sentiment is not confined to the government’s traditional supporters. In Persian language media and in conversations inside the country, many who were critical of the authorities last winter now describe the conflict as a defense of Iran itself. The state, meanwhile, has turned that sentiment into organization. The government’s Janfada campaign , meaning “those who sacrifice their lives for Iran,” has registered 33 million people , according to government figures. It’s aim is to promote unity and national preparedness among citizens. In September, the authorities reported that 313,000 people joined a rally in Tehran , where men, women and young people pledged to defend the country and volunteer military training was put on public display. Beyond its borders, Iran has continued to assert itself, including with an effective closure of the Strait of Hormuz that has demonstrated the Islamic Republic’s significant regional leverage. Yet while national unity explains part of the picture of a lack of widespread protests, another reason is that the risks are too high for most people – and with little obvious reward. For many Iranians, national survival now appears to come before domestic grievance, and expressions of discontent have remained small and local rather than national. People have also drawn lessons from last winter. The large-scale protests resolved little, despite predictions from some quarters that the government would fall . At the same time, the government appears to have strategically allowed small expressions of discontent before they snowball into something larger. Analyzing data from the Armed Conflict Location and Event Data project for six countries in the Middle East and North Africa, I found that between January 2016 and April 2026, 90.9% of protests in Iran ended with no recorded state response – even when I included last winter’s unrest. That is a higher rate of nonintervention by authorities than seen at protests in Turkey, Iraq, Egypt and Saudi Arabia, and close to Morocco’s. Small, local and economic protests have generally been tolerated; it is large-scale, nationwide disruptive mobilization that carries real risk. Many Iranians appear to understand that distinction. Their choice is in no doubt shaped less by fear than by calculation: The cost of collective action on a national scale remains high, and its returns uncertain. A year ago, the shutters coming down in Tehran’s Grand Bazaar were read by many as a sign that the Islamic Republic’s days were numbered. The year since has suggested otherwise. The more important question now is how the war ends. If it ends on terms Tehran can present as a victory, the consequences at home could be significant. A state that has withstood mass protest, external attack and a change of supreme leader in a single year would emerge with greater confidence, a mobilized base of supporters and a powerful national narrative. In that scenario, the calculation facing ordinary Iranians would shift further still: Mass protest and collective action could become not only more costly, I believe, but also harder to justify in the eyes of a public that has rallied to the nation’s defense. In other words, it may depend less on sentiment on the streets of Tehran than on the outcome of the war.",
-   "doi": [],
-   "facts": [
-    "On Dec. 28, 2025, shopkeepers in Tehran’s Grand Bazaar pulled down their shutters.",
-    "The Iranian rial had fallen to a new low of 1.45 million to the American dollar , and soaring prices and the cost of living pushed small business proprietors into action.",
-    "Indeed, 12 months on from that first protest, the same dollar now costs around 3 million rials – double what it was a year ago.",
-    "The protests of late 2025 to early 2026 spread from the bazaar to university campuses and then to all of Iran’s 31 provinces.",
-    "The government’s official figure is 3,117 dead , of whom it says 2,427 were civilians and members of the security forces, with the remainder described as “ terrorists .” Rights groups and the families of those killed tell a different story, reporting a far higher toll and describe most of the dead as ordinary citizens .",
-    "Iraq’s invasion in 1980 helped consolidate a revolutionary state that was then less than two years old and helped push Iranians — even critics — to unite under existing leadership.",
-    "In 2026, the conflict with the U.S. and Israel appears to have produced a similar rally-around-the-flag effect.",
-    "The government’s Janfada campaign , meaning “those who sacrifice their lives for Iran,” has registered 33 million people , according to government figures.",
-    "In September, the authorities reported that 313,000 people joined a rally in Tehran , where men, women and young people pledged to defend the country and volunteer military training was put on public display.",
-    "Analyzing data from the Armed Conflict Location and Event Data project for six countries in the Middle East and North Africa, I found that between January 2016 and April 2026, 90.9% of protests in Iran ended with no recorded state response – even when I included last winter’s unrest."
-   ],
-   "sample": [
-    "313,000 people"
-   ]
-  },
-  {
-   "title": "Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI-generated tracks",
-   "link": "https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325",
-   "key": "https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325",
-   "summary": "People overwhelmingly say they favor human-made music. But experiments suggest that actually listening to AI-generated songs can soften that preference.",
-   "date": "2026-12-19",
-   "source": "The Conversation",
-   "first_seen": "2026-12-19",
-   "sources": [
-    "The Conversation"
-   ],
-   "links": [
-    "https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325"
-   ],
-   "format": "",
-   "catch": [
-    "DOI 못 찾음"
-   ],
-   "score": 3,
-   "why": [
-    "훅: actually",
-    "생활소재: music"
-   ],
-   "text": "The scale of the artificial intelligence music ban recently implemented by the streaming service Tidal is enormous. The policy took effect on Dec. 9, 2026, and Tidal has said it expects to remove approximately 29 million tracks from its existing catalog and turn away another 80,000 to 85,000 songs each day. The decision comes amid growing resistance to generative AI within the music industry . Yet some AI-generated songs have attracted millions of streams , while the creators behind some AI-generated artists have secured lucrative record deals . As a marketing professor who studies consumer psychology and technology , I find this contradiction particularly intriguing. In research published in September 2026 , my colleague Joshua Poe and I explored why some people who express disdain for AI-generated music nevertheless enjoy listening to it. Our findings suggest that Tidal may be protecting human musicians from an uncomfortable reality: AI-generated music can be surprisingly enjoyable , even to those who would prefer it didn’t exist. Creating a song once required some combination of musical ability, equipment, time and money. Today AI music generators such as Suno can produce a remarkably convincing song within seconds from a simple written prompt. With the barriers to music production all but eliminated, streaming platforms are facing an unprecedented influx of new material. In July 2026, French streaming service Deezer reported that approximately 90,000 fully AI-generated tracks were being uploaded daily , accounting for more than half of new music submissions the prior month. Tidal, meanwhile, reported that 43% of the tracks delivered to its platform over a recent three-month period were entirely AI-generated. Much of this music goes unheard. According to Tidal , 96% of its identified AI-generated tracks hadn’t received a single stream over three months. The finding is consistent with a 2026 study of Spotify , in which researchers found that 93% of AI-generated tracks had fewer than 1,000 plays. They attributed the low engagement, in part, to the sheer volume of AI-generated music being uploaded, often by a small number of prolific creators hoping to land a hit. Deezer has also identified widespread fraudulent streaming activity involving AI-generated songs, whereby artificial streams can divert royalties away from legitimate artists. Still, dismissing all AI-generated music as unwanted digital clutter overlooks some notable successes. For example, in November 2025, the AI-generated country act Breaking Rust topped Billboard’s Country Digital Song Sales chart with its song “Walk My Walk.” By April 2026, another of its songs, “Livin’ on Borrowed Time,” had accumulated more than 23 million Spotify streams. A video featuring an AI-generated version of comedian Theo Von, accompanied by the reggae-inspired AI-generated song “Smooth Off Your Shoulder,” was posted to X on Dec. 5, 2026, where it accrued over 6 million views. And on the very day Tidal’s AI ban took effect, nine of the top 10 songs on iTunes’ Christian and Gospel chart were reportedly AI generated . Yet there’s a difference between a song going viral and people claiming to like listening to AI-generated music. In an initial survey of 194 U.S. adults, my colleague and I found that nearly 88% preferred the idea of listening to human-created music over AI-generated music. Only 3% preferred the latter . But would those preferences hold up once people heard an actual AI-generated song? To find out, we conducted an experiment in which 367 participants listened to the same AI-generated R&B song . But there was a catch: We told half of the respondents that the song was generated by AI and the other half that it was created by humans. Before hearing the song, participants rated how good they expected it to be. Unsurprisingly, those who believed it was created by humans had considerably higher expectations. But after listening to just 60 seconds of the song, participants rated its quality again – and this time, those who knew it was AI-generated rated it quite highly and about as favorably as those who believed it was human-made. A similar pattern emerged across later experiments involving different musical genres, from hip-hop and folk to pop and indie-rock . However, when participants read the lyrics of a song presented as a poem, instead of listening to them set to music, their initial aversion toward AI authorship persisted. Part of the distinction could be due to the fact that music has a remarkable capacity to elicit immediate emotional responses. A catchy melody can get stuck in your head, a powerful chorus can give you goosebumps and a compelling rhythm can make you want to dance. None of these experiences necessarily requires an appreciation of the humans who created the music. In the moment, a bop may simply be a bop, regardless of who – or what – created it. Reading a poem , on the other hand, often involves interpreting its meaning and contemplating the experiences or intentions of its author. Knowing that a machine generated an intimate reflection on heartbreak might fundamentally alter how a reader experiences it . This isn’t to say that listeners don’t care about the stories behind their favorite songs. Instead, the immediate pleasure of listening can temporarily overshadow concerns about where a song came from. Music streaming platforms are taking markedly different approaches to this tension. Earlier this year, Bandcamp prohibited music generated entirely or substantially by AI. Deezer labels fully AI-generated music and excludes it from algorithmic recommendations. Meanwhile, Spotify and Apple Music have pursued greater transparency regarding AI’s involvement in music production without imposing comparable blanket bans. Tidal initially adopted a less restrictive approach, cutting off royalties over the summer in an effort to discourage uploads. This measure didn’t sufficiently slow the influx , but the platform’s subsequent decision to ban AI music altogether may represent something beyond an attempt to manage an unwieldy catalog. For years, Tidal has sought to differentiate itself from its considerably larger competitors through superior sound quality and an artist-first identity. It now has an opportunity to differentiate itself along another dimension: the authenticity of its music. In an industry where competing services offer largely overlapping catalogs, the absence of AI content could itself become a selling point. Tidal’s decision may also help strengthen its relationships with musicians, reassure consumers who are concerned about AI and communicate a broader commitment to the value of human artistry. Of course, enforcing such a policy presents considerable challenges. Musicians have long incorporated new technologies into their creative processes. Plus, there is an important distinction between an artist using AI to assist with production and someone generating an entire song from a written prompt. To that end, Tidal’s new policy still permits AI-assisted music under certain conditions. To identify entirely AI-generated recordings, the company uses audio detection technology, alongside information supplied by music distributors. But even these distinctions can get messy. Tidal acknowledges that a musician who supplies their own recorded vocals to an AI music generator could still have the resulting recording flagged. Overall, as AI becomes increasingly embedded in music production, appreciating musicianship may involve more than appreciating music. The two have historically gone hand in hand, but AI is forcing more and more listeners – and the companies that serve them – to reckon with the distinction.",
-   "doi": [],
-   "facts": [
-    "The policy took effect on Dec. 9, 2026, and Tidal has said it expects to remove approximately 29 million tracks from its existing catalog and turn away another 80,000 to 85,000 songs each day.",
-    "In research published in September 2026 , my colleague Joshua Poe and I explored why some people who express disdain for AI-generated music nevertheless enjoy listening to it.",
-    "In July 2026, French streaming service Deezer reported that approximately 90,000 fully AI-generated tracks were being uploaded daily , accounting for more than half of new music submissions the prior month.",
-    "Tidal, meanwhile, reported that 43% of the tracks delivered to its platform over a recent three-month period were entirely AI-generated.",
-    "According to Tidal , 96% of its identified AI-generated tracks hadn’t received a single stream over three months.",
-    "The finding is consistent with a 2026 study of Spotify , in which researchers found that 93% of AI-generated tracks had fewer than 1,000 plays.",
-    "For example, in November 2025, the AI-generated country act Breaking Rust topped Billboard’s Country Digital Song Sales chart with its song “Walk My Walk.” By April 2026, another of its songs, “Livin’ on Borrowed Time,” had accumulated more than 23 million Spotify streams.",
-    "A video featuring an AI-generated version of comedian Theo Von, accompanied by the reggae-inspired AI-generated song “Smooth Off Your Shoulder,” was posted to X on Dec. 5, 2026, where it accrued over 6 million views.",
-    "And on the very day Tidal’s AI ban took effect, nine of the top 10 songs on iTunes’ Christian and Gospel chart were reportedly AI generated .",
-    "In an initial survey of 194 U.S. adults, my colleague and I found that nearly 88% preferred the idea of listening to human-created music over AI-generated music."
-   ],
-   "sample": [
-    "367 participants"
    ]
   }
  ]
