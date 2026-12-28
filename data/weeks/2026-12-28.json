@@ -1,13 +1,13 @@
 {
  "week": "2026-12-28",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "status": [
   {
    "feed": "ScienceDaily 전체",
    "url": "https://www.sciencedaily.com/rss/all.xml",
    "ok": true,
    "items": 60,
-   "span_days": 12
+   "span_days": 13
   },
   {
    "feed": "ScienceDaily 별난연구",
@@ -21,7 +21,7 @@
    "url": "https://www.sciencedaily.com/rss/mind_brain.xml",
    "ok": true,
    "items": 60,
-   "span_days": 34
+   "span_days": 35
   },
   {
    "feed": "ScienceDaily 동식물",
@@ -42,24 +42,66 @@
    "url": "https://phys.org/rss-feed/",
    "ok": true,
    "items": 30,
-   "span_days": 4
+   "span_days": 1
   },
   {
    "feed": "MedicalXpress",
    "url": "https://medicalxpress.com/rss-feed/",
    "ok": true,
    "items": 30,
-   "span_days": 4
+   "span_days": 5
   },
   {
    "feed": "The Conversation",
    "url": "https://theconversation.com/us/articles.atom",
    "ok": true,
    "items": 50,
-   "span_days": 8
+   "span_days": 13
   }
  ],
  "top": [
+  {
+   "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261220235624.htm",
+   "summary": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted.",
+   "date": "2026-12-28",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-29",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261220235624.htm"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 8,
+   "why": [
+    "형식 CUT",
+    "훅: surpris, secret"
+   ],
+   "text": "Researchers working in Southwest China have uncovered rare fossils from the Denisovans, a mysterious group of extinct human relatives that once inhabited Asia. The remains date back to the late Middle Pleistocene and include the first confirmed Denisovan radius, one of the two long bones that make up the forearm. Denisovans were initially identified through genetic analysis and are thought to have occupied vast areas of Asia. However, their fossil record remains remarkably sparse, particularly when it comes to bones from below the skull. This scarcity has left a major gap in their known geographic distribution in Southwest China and limited scientists' understanding of the physical characteristics that helped Denisovans survive in different environments. Using a new approach to analyzing ancient proteins, researchers identified five Denisovan fossils from Bianfu Cave, a Paleolithic archaeological site in Southwest China's Yunnan Province. The discovery helps fill an important geographical gap in the fossil record, while the forearm bone offers an unprecedented opportunity to examine Denisovan anatomy beyond the skull. Published in Nature , the study was led by Professor Qiaomei Fu of the Institute of Vertebrate Paleontology and Paleoanthropology (IVPP) of the Chinese Academy of Sciences (CAS), working in collaboration with several other institutions. Finding ancient human remains among tens of thousands of fragmented bones presents an enormous challenge. One increasingly important technique for identifying such fossils is ZooMS (Zooarchaeology by Mass Spectrometry), which uses distinctive patterns in preserved proteins to determine the biological origins of bone fragments. The method is relatively simple, fast, inexpensive, and requires very small samples. Despite these advantages, only about 0.1% of the specimens screened at archaeological sites such as Denisova Cave and Baishiya Karst Cave have been identified as hominin remains. With more than 60,000 bone fragments recovered from Bianfu Cave, applying ZooMS to every specimen would have been both expensive and inefficient. To address this problem, the research team developed a combined \"morphological pre-screening + ZooMS identification\" strategy. By first examining the physical characteristics of the bones before analyzing their proteins, the researchers substantially improved the efficiency of the search. Their approach also provides a framework that could be used at other Paleolithic sites containing large quantities of fragmented bones. An initial examination of the bone fragments narrowed the search to 22 specimens that potentially belonged to hominins. Subsequent ZooMS testing confirmed three of them as hominin fossils: two fragments of parietal bones (BFD767 and BFD769), which form part of the upper sides of the skull, and one fragment from the upper end of the radius (BFD771). Two of the newly identified specimens, BFD767 and BFD771, were recovered from an archaeological deposit known as Layer 7, where four hominin teeth had also been found. This layer dates to between approximately 134,000 and 148,000 years ago. The other skull fragment, BFD769, came from the older Layer 9, which dates to between approximately 150,000 and 167,000 years ago. Alongside the three bone fragments, the researchers examined two hominin teeth recovered from Layer 7: a lower fourth premolar (YHB3518) and a lower second molar (YHB3075). The team extracted proteins from several fractions obtained from different tissues within the fossils, including bone, dentine, and enamel. This enabled the researchers to build detailed protein profiles for each of the five specimens. Between six and 16 proteins originating from the ancient individuals themselves were identified in each specimen, providing information on 1,972 to 4,076 amino acid residues. Amino acids are the molecular building blocks of proteins, and differences in their sequences can reveal evolutionary relationships. The researchers also detected abundant protein fragments associated with the Y chromosome version of amelogenin in the enamel of both teeth, establishing that both teeth came from males. To establish which ancient human population the fossils belonged to, the researchers searched the preserved proteins for distinctive variations in their amino acid sequences, known as single amino acid polymorphisms (SAPs). All five specimens contained a Denisovan-specific protein variant known as COL1A2 R996K. Its presence provided strong evidence that the remains belonged to Denisovans. Three additional informative protein variants were detected in the enamel of the two teeth. These included AMBN M273V, which is associated with Denisovans; AMELY 179L, which is shared by modern humans, Neanderthals, and Denisovans; and AMBN 253A, which distinguishes the Bianfu Cave individuals from Middle Pleistocene Homo erectus populations in East Asia. The team then used representative protein sequences from each specimen to construct evolutionary family trees using a statistical method known as Bayesian analysis. The resulting relationships closely matched those established by previous studies of nuclear DNA. Modern humans appeared on a separate but closely related evolutionary branch from the group containing Neanderthals and Denisovans. Each of the five Bianfu Cave specimens was grouped with Denisova 3, a previously identified Denisovan fossil, with a posterior probability of 100 percent under the researchers' evolutionary model. These findings agreed with the results of the individual protein comparisons, further strengthening the identification of all five specimens as Denisovans. The researchers also conducted detailed anatomical examinations of the two Denisovan skull fragments, BFD767 and BFD769, and the partial radius, BFD771. The pattern of skull thickness observed in the Bianfu Cave specimens most closely resembled that of H. heidelbergensis and other archaic members of the genus Homo that inhabited East Asia during the late Middle Pleistocene. The forearm fragment is particularly significant because it represents the only confirmed Denisovan radius identified to date. Its anatomy reveals an intriguing combination of features associated with different human groups. The upper end of the bone is relatively large, and a bony projection where the biceps tendon attaches appears to face inward. Both characteristics resemble those observed in Neanderthals. However, the overall external shape of the bone and the cross-section through the middle of its neck more closely resemble those of modern humans. According to the researchers, this unusual combination of anatomical features makes the fossil exceptionally valuable. It suggests that Denisovans may have experienced distinctive physical demands and developed behavioral adaptations that differed from those of both Neanderthals and modern humans. The discoveries establish Bianfu Cave as the richest known source of Denisovan fossils outside Denisova Cave. They also fill a critical gap in the known distribution of these elusive human relatives across Asia. The fossils were recovered from two archaeological layers dating to Marine Isotope Stage 6, a period of widespread glaciation. During this time, the comparatively warm climate and abundant food resources of the Yunnan-Guizhou Plateau may have created favorable conditions for ancient human populations. These environmental advantages may have helped Denisovans survive in the region over an extended period, offering new clues to how these mysterious human relatives adapted to the changing climates and diverse landscapes of prehistoric Asia. Materials provided by Chinese Academy of Sciences Headquarters . Note: Content may be edited for style and length. Scientists Tested 500 People To Find Out What Makes You a “Mosquito Magnet” Real-Life “Dune” Sandworms Hold 540 Million Years of Evolutionary Secrets Magnetic Atoms Reveal Hidden Loop Currents in Quantum Material Scientists Are Ha",
+   "doi": [
+    "10.1038/s41586-026-10976-9"
+   ],
+   "journal_ref": "Journal Reference : Huiyun Rao, Song Xing, Qijun Ruan, Fan Bai, Yuhao Zhao, Zhongyou Wu, Siyuan Tang, E. Andrew Bennett, Xiaotian Feng, Sungui Lin, Qingfeng Shao, Xiong Yang, Zitao Li, Kai Zhou, Feng Liu, Qiaomei Fu. Ancient proteins identify various Denisovan remains from Southwest China . Nature , 2026; 659 (8141): 705 DOI: 10.1038/s41586-026-10976-9",
+   "facts": [
+    "Despite these advantages, only about 0.1% of the specimens screened at archaeological sites such as Denisova Cave and Baishiya Karst Cave have been identified as hominin remains.",
+    "With more than 60,000 bone fragments recovered from Bianfu Cave, applying ZooMS to every specimen would have been both expensive and inefficient.",
+    "An initial examination of the bone fragments narrowed the search to 22 specimens that potentially belonged to hominins.",
+    "Subsequent ZooMS testing confirmed three of them as hominin fossils: two fragments of parietal bones (BFD767 and BFD769), which form part of the upper sides of the skull, and one fragment from the upper end of the radius (BFD771).",
+    "Two of the newly identified specimens, BFD767 and BFD771, were recovered from an archaeological deposit known as Layer 7, where four hominin teeth had also been found.",
+    "This layer dates to between approximately 134,000 and 148,000 years ago.",
+    "The other skull fragment, BFD769, came from the older Layer 9, which dates to between approximately 150,000 and 167,000 years ago.",
+    "Alongside the three bone fragments, the researchers examined two hominin teeth recovered from Layer 7: a lower fourth premolar (YHB3518) and a lower second molar (YHB3075).",
+    "Between six and 16 proteins originating from the ancient individuals themselves were identified in each specimen, providing information on 1,972 to 4,076 amino acid residues.",
+    "All five specimens contained a Denisovan-specific protein variant known as COL1A2 R996K."
+   ],
+   "sample": [
+    "500 people"
+   ]
+  },
   {
    "title": "Weight-loss drugs trim costs and racial gaps, while surgery lasts longer",
    "link": "https://medicalxpress.com/news/2026-12-weight-loss-drugs-trim-racial.html",
@@ -281,70 +323,27 @@
    ]
   },
   {
-   "title": "Three-state pilot study tracks in-person care after people order abortion pills online",
-   "link": "https://medicalxpress.com/news/2026-12-state-tracks-person-people-abortion.html",
-   "key": "https://medicalxpress.com/news/2026-12-state-tracks-person-people-abortion.html",
-   "summary": "Today, the Guttmacher Institute released findings from a pilot study that is part of a major new research initiative, the Online Medication Abortion Study (OMAS). Published as a research letter in JAMA Network Open, the study provides insights into the in-person care-seeking behavior of 2,508 people in Florida, Indiana and Louisiana who ordered medication abortion pills online in 2023 and 2024.",
-   "date": "2026-12-20",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-20",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-state-tracks-person-people-abortion.html",
-   "catch_extra": [],
+   "title": "Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins",
+   "link": "https://phys.org/news/2026-12-blending-storm-motion-deep-short.html",
+   "key": "https://phys.org/news/2026-12-blending-storm-motion-deep-short.html",
+   "summary": "When intense rain falls on steep mountain terrain, the water reaches the river fast, and a rain forecast that misplaces or mistimes a storm can soon become a wrong flood forecast. South Korea knows this problem well. The 2020 summer monsoon lasted a record 54 days, and severe flooding during the 2023 monsoon season caused 47 deaths.",
+   "date": "2026-12-29",
+   "source": "Phys.org",
+   "first_seen": "2026-12-29",
    "sources": [
-    "MedicalXpress"
+    "Phys.org"
    ],
    "links": [
-    "https://medicalxpress.com/news/2026-12-state-tracks-person-people-abortion.html"
+    "https://phys.org/news/2026-12-blending-storm-motion-deep-short.html"
    ],
-   "format": "DOSE",
+   "format": "PRESS",
    "catch": [],
-   "score": 5,
+   "score": 6,
    "why": [
-    "형식 DOSE"
-   ]
-  },
-  {
-   "title": "Japanese scientists discover a powerful anti-aging compound in aged garlic",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261218015847.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261218015847.htm",
-   "summary": "Scientists have discovered that a natural compound in aged garlic extract activates a surprising biological pathway connecting fat tissue, the brain, and muscles. The compound significantly improved muscle strength and reduced frailty in aging mice, offering a promising new avenue for combating age-related physical decline.",
-   "date": "2026-12-20",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-22",
-   "text": "A natural compound found in a familiar kitchen ingredient could offer a new way to protect muscles against the effects of aging, according to research from Japan. Scientists have discovered that S-1-propenyl-L-cysteine (S1PC), a biologically active compound present in aged garlic extract, promotes communication between fat tissue and the brain. This process ultimately helps improve muscle strength in aging mice, suggesting that the compound could have potential as an intervention against muscle frailty in older adults. Published in Cell Metabolism , the study was conducted by researchers from the Institute for Research on Productive Aging (IRPA) in Tokyo, a nonprofit organization established in 2019 to study aging, and Wakunaga Pharmaceutical, Co., Ltd. in Hiroshima, a global leader in aged garlic extract products. \"During my clinical experience as a physical therapist, I was often frustrated to see older adults lose physical function and vitality simply because they had no specific disease requiring medical treatment. This gap in proactive care has driven my research,\" shares Dr. Kiyoshi Yoshioka, one of the equally contributing first authors of this study. \"We hope our findings will help improve fitness and muscle strength in older individuals by the simple inclusion of a nutraceutical as part of the daily diet.\" As populations around the world grow older, scientists are increasingly focused on finding ways to preserve physical function and reduce the healthcare burden associated with muscle frailty. Medications used to manage conditions associated with aging can be expensive and difficult to sustain over extended periods, while many dietary approaches to healthy aging lack strong scientific evidence. To address this gap, researchers from IRPA and Wakunaga examined naturally occurring compounds in aged garlic extract (AGE) in hopes of developing scientifically supported interventions that could counteract aspects of aging. Their investigation focused on S1PC, which they discovered activates an enzyme called liver kinase B1 (LKB1), an important regulator of cellular metabolism. The compound encourages LKB1 to assemble into a protein complex, triggering a biological pathway involving SIRT1. This, in turn, stimulates the release of extracellular NAMPT (eNAMPT) from adipose (fat) tissue. The enzyme plays a critical role in producing NAD+, an essential molecule that supports energy production, DNA repair, and cellular protection. One of the most intriguing discoveries was that the compound improves muscle function through a pathway that does not directly target muscle tissue. Instead, fat tissue releases tiny biological packages carrying eNAMPT, known as extracellular vesicles (eNAMPT-EVs). These travel through the bloodstream to the hypothalamus, a region of the brain responsible for regulating numerous bodily functions. This process is linked to an increase in signaling through the sympathetic nervous system, which helps enhance muscle function. The discovery exposes a previously unrecognized communication network between fat tissue, the brain, and skeletal muscles, providing fresh insights into how different organs may work together to regulate physical decline during aging. To determine whether these biological changes translate into measurable physical benefits, the researchers administered S1PC to older mice over an extended period. The treatment lowered frailty scores, increased the force generated by skeletal muscles, and restored core body temperature. Encouragingly, a separate investigation involving humans found that S1PC raised circulating levels of eNAMPT, particularly among individuals with sufficient fat tissue. The researchers observed a consistent effect on the release of eNAMPT-containing vesicles across cellular experiments, mice, and humans, suggesting that the underlying biological mechanism may be relevant to human aging. However, whether the compound can directly improve muscle strength and physical function in older adults remains to be established. Highlighting the significance of their findings, Dr. Shin-ichiro Imai, the Chairman of the IRPA, says, \"Our findings present a previously unrecognized and unique function of S1PC in activating LKB1, and in promoting an inter-organ communication that ameliorates muscle frailty. We anticipate that S1PC is likely to have a broader anti-aging effect that warrants detailed investigation.\" S1PC could eventually provide a nutritional supplement strategy for addressing the loss of muscle function that accompanies aging. It might also work alongside other interventions, including compounds designed to increase NAD⁺ levels. Aged garlic extract has been used in traditional medicine for generations. The researchers point to its history of consumption and the reported absence of adverse events as encouraging indicators of S1PC's potential safety, although its long-term effects require further investigation. Sharing his future vision, Dr. Imai explains, \"We have succeeded in expanding the current understanding of how different organs coordinate responses during aging. Further research is needed to determine improvements in muscle function in humans and to evaluate the long-term effects of S1PC. The presence and possible role of LKB1 in the brain also needs evaluation.\" By uncovering how a naturally occurring garlic compound influences communication between organs and affects muscle function, the study provides new avenues for investigating and potentially combating the growing global challenge of physical decline associated with aging. The project was conducted under a sponsored research agreement between IRPA and Wakunaga Pharmaceutical Co., Ltd. Materials provided by Institute for Research on Productive Aging . Note: Content may be edited for style and length. Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return 30-Year Study Challenges What We Know About Ultra-Processed Foods Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life",
-   "facts": [
-    "Scientists have discovered that S-1-propenyl-L-cysteine (S1PC), a biologically active compound present in aged garlic extract, promotes communication between fat tissue and the brain.",
-    "Published in Cell Metabolism , the study was conducted by researchers from the Institute for Research on Productive Aging (IRPA) in Tokyo, a nonprofit organization established in 2019 to study aging, and Wakunaga Pharmaceutical, Co., Ltd. in Hiroshima, a global leader in aged garlic extract products.",
-    "Their investigation focused on S1PC, which they discovered activates an enzyme called liver kinase B1 (LKB1), an important regulator of cellular metabolism.",
-    "The compound encourages LKB1 to assemble into a protein complex, triggering a biological pathway involving SIRT1.",
-    "To determine whether these biological changes translate into measurable physical benefits, the researchers administered S1PC to older mice over an extended period.",
-    "Encouragingly, a separate investigation involving humans found that S1PC raised circulating levels of eNAMPT, particularly among individuals with sufficient fat tissue.",
-    "Shin-ichiro Imai, the Chairman of the IRPA, says, \"Our findings present a previously unrecognized and unique function of S1PC in activating LKB1, and in promoting an inter-organ communication that ameliorates muscle frailty.",
-    "We anticipate that S1PC is likely to have a broader anti-aging effect that warrants detailed investigation.\" S1PC could eventually provide a nutritional supplement strategy for addressing the loss of muscle function that accompanies aging.",
-    "The researchers point to its history of consumption and the reported absence of adverse events as encouraging indicators of S1PC's potential safety, although its long-term effects require further investigation.",
-    "Further research is needed to determine improvements in muscle function in humans and to evaluate the long-term effects of S1PC."
+    "형식 PRESS",
+    "훅: wrong"
    ],
-   "doi": [
-    "10.1016/j.cmet.2026.04.006"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Jun-ichiro Suzuki, Kiyoshi Yoshioka, Masahiro Kurita, Takumi Sugimoto, Takahiro Eguchi, Naoki Ito, Aoi Kodama, Yasutomi Kamei, Masahiro Ohtani, Toshiaki Matsutomo, Shin-ichiro Imai. Garlic-derived metabolite activates LKB1, promotes adipose eNAMPT secretion, and improves age-related muscle function via hypothalamic signaling . Cell Metabolism , 2026; 38 (6): 1218 DOI: 10.1016/j",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261218015847.htm"
-   ],
-   "format": "",
-   "catch": [
-    "동물 실험"
-   ],
-   "score": 5,
-   "why": [
-    "훅: surpris",
-    "생활소재: aging, brain, mice"
-   ]
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-blending-storm-motion-deep-short.html"
   },
   {
    "title": "Scientists discover a better way to make materials glow in the dark",
@@ -381,47 +380,6 @@
    "why": [
     "형식 CUT",
     "훅: secret"
-   ]
-  },
-  {
-   "title": "Why do some people develop an irregular heartbeat 40 years too early?",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261217005702.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261217005702.htm",
-   "summary": "Scientists have uncovered how rare mutations and common variations in our DNA can combine to disrupt the heart’s natural rhythm, potentially triggering atrial fibrillation at a surprisingly young age. The discovery could pave the way for earlier detection and prevention of life-threatening strokes.",
-   "date": "2026-12-20",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-22",
-   "text": "An estimated 10 million Americans live with atrial fibrillation (AFib), according to the National Institutes of Health's National Heart, Lung, and Blood Institute. The condition occurs when the heart's upper and lower chambers lose their coordinated rhythm, making it harder for the heart to pump blood efficiently. Although AFib typically develops later in life as the cardiovascular system experiences decades of strain, some people inherit rare genetic mutations that make them particularly susceptible at a much younger age. Developing the condition early can increase the risk of serious complications, including stroke and even sudden death. \"For many people, their first symptom of AFib is a stroke,\" said Dawood Darbar, the new chair of the Department of Medicine at Penn State College of Medicine, who has devoted his career to understanding what causes this abnormal heart rhythm. \"If we can prevent even one stroke, the impact on that person and their family would be huge.\" Darbar led a study involving multiple institutions, published in Nature Communications , that uncovered how rare mutations can work together with subtle DNA variations carried by millions of people. Their combined effects can suppress the activity of genes responsible for maintaining the heart's electrical rhythm, potentially causing early-onset AFib. In a Q&A, Darbar explained the cellular mechanisms behind a normal heartbeat, how inherited genetic differences can disrupt them, and how these discoveries could eventually help doctors identify vulnerable patients before they suffer a stroke. Every heartbeat starts with an electrical signal produced by specialized cells that serve as the heart's natural pacemaker. The signal spreads through the two upper chambers, called the atria, prompting the heart muscle to contract in a coordinated manner and push blood into the lower chambers, known as the ventricles. The electrical impulse then travels through the ventricles, causing them to contract and pump blood to the lungs and the rest of the body. Atrial fibrillation occurs when this carefully coordinated process becomes disrupted. Rather than responding to a single organized electrical signal, the atria are flooded with multiple abnormal signals at the same time. The upper chambers begin to \"quiver\" instead of contracting effectively. This produces an irregular heartbeat, reduces the efficiency of blood flow, and increases the likelihood of stroke, heart failure, and other cardiovascular complications. Most cases of AFib are associated with conditions such as high blood pressure, diabetes, and heart disease. However, Darbar estimates that roughly 20% of AFib is attributable to genetics. Certain inherited mutations can dramatically increase a person's chances of developing AFib at a young age. The research published in Nature Communications , however, indicates that these rare mutations are only part of the picture. Every person carries hundreds or even thousands of common genetic variations known as single-nucleotide polymorphisms (SNPs), pronounced \"snips.\" Individually, these variations have relatively little influence on AFib risk. When numerous risk variants are present together, however, their combined effects can magnify the impact of a rare mutation associated with the disorder. Researchers describe this phenomenon as \"additive\" risk. Considering both rare mutations and common genetic variations provides a more complete assessment of a person's susceptibility to AFib than examining either type of genetic risk independently. An analysis of the U.K. Biobank, an extensive health and genetic database containing information from more than 500,000 participants, reinforced this finding. People carrying a high burden of common genetic risk variants were approximately twice as likely to develop early-onset AFib. One example involves a gene called LMNA, which helps control how DNA is organized inside cells. Rare mutations in this gene run in some families and have previously been associated with inherited heart disease and atrial fibrillation. The researchers discovered that an LMNA mutation changed how densely certain sections of DNA were packed. These alterations influenced the accessibility of genetic regions and how their activity could be regulated. To investigate this process, the team collected blood samples from people with and without AFib and used them to develop personalized human heart cell models in the laboratory. The experiments revealed that the rare LMNA mutation and common SNPs affected many of the same processes that regulate gene activity. Several common genetic variants were found in DNA regions whose accessibility had already been altered by the LMNA mutation. One particularly important region helps control the movement of sodium ions into heart cells. This movement is fundamental to the production and transmission of the electrical signals responsible for a normal heartbeat. The findings illustrate how different forms of inherited genetic risk can combine. A rare LMNA mutation can make heart cells more vulnerable, while common variations elsewhere in a person's DNA can further increase or modify that vulnerability. This interaction may help explain why certain individuals develop AFib decades earlier than others. It also suggests that accurately predicting a person's risk may require examining their wider genetic makeup rather than focusing exclusively on a single harmful mutation. Because the cellular experiments were performed using laboratory models, the discoveries are not yet ready to inform routine medical care. Nevertheless, they offer a better understanding of how different genetic risk factors can work together to interfere with the heart's electrical activity. Additional research, including studies involving patients, could eventually allow physicians to identify individuals who are particularly susceptible to developing AFib early in life. Genetic testing already plays an important role in assessing people with inherited heart rhythm disorders and their relatives. It can help uncover elevated risks even before symptoms become noticeable. In the future, doctors may be able to make more precise risk assessments by evaluating a rare disease-associated mutation alongside a patient's broader genetic background. This approach might, for instance, reveal which individuals are especially likely to develop AFib in their 30s or 40s. The findings also suggest that LMNA should be considered for inclusion in genetic testing panels used to investigate inherited heart rhythm disorders. Although LMNA has traditionally been linked to cardiomyopathy and heart failure, the research indicates that AFib may be the earliest sign of disease in some individuals carrying variants of this gene, appearing before detectable structural abnormalities develop in the heart. Recognizing these patients sooner could enable more frequent monitoring, earlier medical intervention, and genetic screening of relatives who might also face elevated risks. The ultimate objective is to shift medical care away from responding to serious complications after they occur and toward preventing them altogether. If doctors can recognize people with a particularly high genetic risk, they could potentially use wearable heart monitors to detect atrial fibrillation before it results in a stroke. Such an approach could fundamentally change how physicians manage AFib, allowing them to take preventive action rather than waiting for a dangerous complication to reveal the underlying condition. This work was supported in part by the National Institutes of Health's National Heart Lung and Blood Institute under award numbers R01 HL148444, T32 HL139439 and R01 HL164773; the U.S. Department of Veterans Affairs under Merit Award 2I01BX004268; and the American Heart Association under award numbers 25CDA1447820 and 24PRE1178922. Materials provided by Penn State . Note: Content may be edited for style and length. Hidden Cells",
-   "facts": [
-    "An estimated 10 million Americans live with atrial fibrillation (AFib), according to the National Institutes of Health's National Heart, Lung, and Blood Institute.",
-    "However, Darbar estimates that roughly 20% of AFib is attributable to genetics.",
-    "Biobank, an extensive health and genetic database containing information from more than 500,000 participants, reinforced this finding.",
-    "People carrying a high burden of common genetic risk variants were approximately twice as likely to develop early-onset AFib.",
-    "This approach might, for instance, reveal which individuals are especially likely to develop AFib in their 30s or 40s.",
-    "This work was supported in part by the National Institutes of Health's National Heart Lung and Blood Institute under award numbers R01 HL148444, T32 HL139439 and R01 HL164773; the U.S.",
-    "Department of Veterans Affairs under Merit Award 2I01BX004268; and the American Heart Association under award numbers 25CDA1447820 and 24PRE1178922.",
-    "Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return 30-Year Study Challenges What We Know About Ultra-Processed Foods Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life"
-   ],
-   "doi": [
-    "10.1038/s41467-026-73113-0"
-   ],
-   "sample": [
-    "500,000 participants"
-   ],
-   "journal_ref": "Journal Reference : Asia Owais, Hanna Chen, Hammad Farooq, Prisca K. Thami, Kathryn A. McGurk, George J. Powell, Jaime DeSantiago, Talla Abbas, Arvind Sridhar, Arif Pavel, Gregory Webster, Bradley Merrill, James S. Ware, Fu Siong Ng, Dawood Darbar. Gene-gene interactions between a LMNA variant and common polymorphisms drive early-onset atrial fibrillation . Nature Communications , 2026; 17 (1) DOI",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261217005702.htm"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 CUT",
-    "훅: surpris"
    ]
   },
   {
@@ -665,6 +623,31 @@
    ]
   },
   {
+   "title": "Experimental mRNA therapy for schizophrenia shows promise",
+   "link": "https://medicalxpress.com/news/2026-12-experimental-mrna-therapy-schizophrenia.html",
+   "key": "https://medicalxpress.com/news/2026-12-experimental-mrna-therapy-schizophrenia.html",
+   "summary": "Investigators from the Icahn School of Medicine at Mount Sinai have identified a rare genetic variant causing severe mental illness in a family and used this discovery to develop an experimental messenger RNA (mRNA) lipid nanoparticle drug. In preclinical studies, the drug successfully passed the blood-brain barrier and reversed certain behavioral abnormalities in mice, providing proof of concept for a new genetically informed treatment strategy for schizophrenia. The findings from the study in Biological Psychiatry are an important step toward bridging the gene-to-drug gap.",
+   "date": "2026-12-23",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-23",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-experimental-mrna-therapy-schizophrenia.html"
+   ],
+   "format": "DOSE",
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 5,
+   "why": [
+    "형식 DOSE",
+    "생활소재: brain, mice"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-experimental-mrna-therapy-schizophrenia.html"
+  },
+  {
    "title": "Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach",
    "link": "https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html",
    "key": "https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html",
@@ -889,53 +872,29 @@
    ]
   },
   {
-   "title": "Researchers develop new ways to understand binding in complex proteins",
-   "link": "https://phys.org/news/2026-12-ways-complex-proteins.html",
-   "key": "https://phys.org/news/2026-12-ways-complex-proteins.html",
-   "summary": "Amyloids, long chains of misfolded proteins associated with diseases like Alzheimer's, clump together to form plaques. These plaques can bind sugars, metals and proteins naturally found in the body, creating amyloid coronas. Rice University's Angel Martí recently published a paper in Biophysical Journal describing an important component of this binding process.",
-   "date": "2026-12-20",
+   "title": "New technology enables gut bacteria to record environmental changes in their DNA",
+   "link": "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html",
+   "key": "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html",
+   "summary": "A KAIST-led research team has developed a technology that enables gut bacteria to record their responses to dietary components and changes over time directly in their DNA, allowing researchers to track bacterial responses and evolution over time. In experiments with mice, the researchers successfully reconstructed past events in the gut using fecal samples alone. The technology could open new avenues for research into personalized nutrition and the early signs of disease. The study, led by Professor Sung Sun Yim from the Graduate School of Engineering Biology, in collaboration with Professor Harris H. Wang's team at Columbia University, was published in the journal Nature Chemical Biology on",
+   "date": "2026-12-29",
    "source": "Phys.org",
-   "first_seen": "2026-12-20",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-ways-complex-proteins.html",
-   "catch_extra": [],
+   "first_seen": "2026-12-29",
    "sources": [
     "Phys.org"
    ],
    "links": [
-    "https://phys.org/news/2026-12-ways-complex-proteins.html"
+    "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html"
    ],
    "format": "CUT",
    "catch": [
-    "상관관계"
+    "동물 실험"
    ],
-   "score": 4,
+   "score": 5,
    "why": [
     "형식 CUT",
-    "생활소재: alzheimer"
-   ]
-  },
-  {
-   "title": "Cleaner shipping fuels could be warming the planet more than previously thought",
-   "link": "https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html",
-   "key": "https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html",
-   "summary": "In 2020, the International Maritime Organization (IMO) brought in new rules that cut the sulfur content of ship fuels, reducing sulfur dioxide emissions from shipping by roughly 80%. While this was good news for air quality, it also removed many of the tiny sulfate particles that form from these emissions—and with them, a significant source of cooling that had been partially offsetting the warming influence of greenhouse gas emissions.",
-   "date": "2026-12-20",
-   "source": "Phys.org",
-   "first_seen": "2026-12-20",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
+    "생활소재: diet, mice"
    ],
-   "links": [
-    "https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 4,
-   "why": [
-    "형식 CUT"
-   ]
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html"
   },
   {
    "title": "Fossil hunters uncover Japan's oldest known mammal relative",
@@ -1119,6 +1078,39 @@
    ]
   },
   {
+   "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261220230524.htm",
+   "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
+   "date": "2026-12-26",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-27",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 4,
+   "why": [
+    "형식 CUT"
+   ],
+   "text": "A simple stool sample could offer a new way to detect colorectal cancer almost as effectively as a colonoscopy. Researchers at the University of Geneva (UNIGE) have used machine learning to create an unprecedentedly detailed catalog of human gut bacteria, revealing subtle differences between microbial subgroups that could help identify cancer. Colorectal cancer, which develops in the colon or rectum, is the second leading cause of cancer death worldwide. Although treatment can be highly effective when the disease is caught early, the expense and discomfort associated with colonoscopy can discourage screening and delay diagnosis. By analyzing the bacteria found in stool samples, researchers hope to make cancer screening more affordable, accessible, and less invasive. Their approach could also help detect other forms of cancer and deepen our understanding of how the trillions of microorganisms living in the gut influence human health. The findings were published in Cell Host & Microbe . Colorectal cancer is frequently discovered after it has reached an advanced stage, when fewer treatment options are available. The need for more accessible screening methods has become increasingly urgent as cases continue to rise among young adults for reasons that remain poorly understood. Scientists have long recognized a connection between the gut microbiota, the community of microorganisms inhabiting the digestive tract, and colorectal cancer. However, turning that knowledge into a reliable diagnostic tool has proven difficult. Even bacteria belonging to the same species can behave very differently. Some may contribute to cancer development, while others may have no such effect. To overcome this problem, the Geneva researchers focused on bacterial subspecies. These are distinct groups within a species that can share important biological characteristics while remaining genetically and functionally different from other members of the same species. \"Instead of relying on the analysis of the various species composing the microbiota, which does not capture all meaningful differences, or of bacterial strains, which vary greatly from one individual to another, we focused on an intermediate level of the microbiota, the subspecies,\" explains Mirko Trajkovski, full professor in the Department of Cell Physiology and Metabolism and in the Diabetes Centre at the UNIGE Faculty of Medicine, who led this research. \"The subspecies resolution is specific and can capture the differences in how bacteria function and contribute to diseases including cancer, while remaining general enough to detect these changes among different groups of individuals, populations, or countries.\" Creating a detailed inventory of human gut bacteria required the researchers to process enormous quantities of biological data. To accomplish this, they turned to machine learning, a branch of artificial intelligence that can recognize complex patterns in large datasets. \"As a bioinformatician, the challenge was to come up with an innovative approach for mass data analysis,\" recalls Matija Trickovic, PhD student in the laboratory of Mirko Trajkovski and first author of this study. \"We successfully developed the first comprehensive catalogue of human gut microbiota subspecies, together with a precise and efficient method to use it both for research and in the clinic.\" The researchers then combined their bacterial catalog with existing clinical data to train a computer model capable of identifying signatures of colorectal cancer. Remarkably, the model needed only information about the bacteria present in a patient's stool sample. \"Although we were confident in our strategy, the results were striking,\" enthuses Matija Trickovic. \"Our method detected 90% of cancer cases, a result very close to the 94% detection rate achieved by colonoscopies and better than all current non-invasive detection methods.\" The researchers believe that incorporating additional clinical data could further improve the model's performance, potentially bringing its detection rate in line with that of colonoscopy. Rather than replacing colonoscopies entirely, the method could eventually serve as a routine screening tool. Patients whose results indicate a possible cancer could then undergo a colonoscopy to confirm the diagnosis. This would help identify individuals who are most likely to benefit from the procedure while making initial screening simpler and more accessible. A clinical trial is now being organized in collaboration with the Geneva University Hospitals (HUG). The trial will help establish which stages of colorectal cancer the method can reliably identify, as well as which types of lesions, or abnormal areas of tissue, it can detect. The implications of the research extend well beyond cancer screening. By distinguishing between closely related groups of gut bacteria, scientists can begin to pinpoint the biological processes through which individual microbial groups influence human health and disease. The bacterial catalog could also lay the groundwork for a new generation of diagnostic tools capable of identifying multiple health conditions through a single stool sample. \"The same method could soon be used to develop non-invasive diagnostic tools for a wide range of diseases, all based on a single microbiota analysis,\" concludes Mirko Trajkovski. Materials provided by Université de Genève . Note: Content may be edited for style and length. Scientists Tested 500 People To Find Out What Makes You a “Mosquito Magnet” Real-Life “Dune” Sandworms Hold 540 Million Years of Evolutionary Secrets Magnetic Atoms Reveal Hidden Loop Currents in Quantum Material Scientists Are Harnessing the Quantum Fluctuations of Empty Space",
+   "doi": [
+    "10.1016/j.chom.2025.07.015"
+   ],
+   "journal_ref": "Journal Reference : Matija Tričković, Silas Kieser, Evgeny M. Zdobnov, Mirko Trajkovski. Subspecies of the human gut microbiota carry implicit information for in-depth microbiome research . Cell Host , 2025; 33 (8): 1446 DOI: 10.1016/j.chom.2025.07.015",
+   "facts": [
+    "\"Our method detected 90% of cancer cases, a result very close to the 94% detection rate achieved by colonoscopies and better than all current non-invasive detection methods.\" The researchers believe that incorporating additional clinical data could further improve the model's performance, potentially bringing its detection rate in line with that of colonoscopy.",
+    "Scientists Tested 500 People To Find Out What Makes You a “Mosquito Magnet” Real-Life “Dune” Sandworms Hold 540 Million Years of Evolutionary Secrets Magnetic Atoms Reveal Hidden Loop Currents in Quantum Material Scientists Are Harnessing the Quantum Fluctuations of Empty Space"
+   ],
+   "sample": [
+    "500 people"
+   ]
+  },
+  {
    "title": "Scientists develop $60 blood test that detects lung cancer with remarkable accuracy",
    "link": "https://www.sciencedaily.com/releases/2026/12/261213035452.htm",
    "key": "https://sciencedaily.com/releases/2026/12/261213035452.htm",
@@ -1155,6 +1147,47 @@
    "score": 4,
    "why": [
     "형식 CUT"
+   ]
+  },
+  {
+   "title": "Is it possible to slow or reverse aging? When it comes to your heart, the answer is yes",
+   "link": "https://theconversation.com/is-it-possible-to-slow-or-reverse-aging-when-it-comes-to-your-heart-the-answer-is-yes-296117",
+   "key": "https://theconversation.com/is-it-possible-to-slow-or-reverse-aging-when-it-comes-to-your-heart-the-answer-is-yes-296117",
+   "summary": "There is no magic pill for longevity. But there are many ways you can increase not only how long you live but how many years you have in good health.",
+   "date": "2026-12-29",
+   "source": "The Conversation",
+   "first_seen": "2026-12-29",
+   "sources": [
+    "The Conversation"
+   ],
+   "links": [
+    "https://theconversation.com/is-it-possible-to-slow-or-reverse-aging-when-it-comes-to-your-heart-the-answer-is-yes-296117"
+   ],
+   "format": "CUT",
+   "catch": [
+    "DOI 못 찾음"
+   ],
+   "score": 4,
+   "why": [
+    "형식 CUT",
+    "생활소재: aging"
+   ],
+   "text": "Why do some people age faster than others? Is it possible to slow down or even reverse some aspects of aging? What does healthy aging even mean? These are some of the fundamental questions that geroscientists like me seek to answer. We investigate the genetic, molecular and cellular mechanisms behind biological aging to understand why our bodies change over time and why disease risk increases with age. While modern medical treatments have made it possible to live far longer than previous decades, the length of time people live in good health – called their healthspan – has lagged behind. In 2023, the mean gap between healthspan and lifespan was 10 years globally and around 12 years in the U.S. Based on the World Health Organization’s estimate that global life expectancy was 73 years in 2023 , about 14% of a person’s life was spent in poor health. Ultimately, what researchers have learned is that the question of longevity is less about whether people can extend their lifespans – that is, the length of time they live – but their healthspans. And scientists have found ways people can reverse some aspects of aging and extend their healthspan. Cardiologist Edward Lakatta defines aging as “ progressive, time-dependent failure of molecular mechanisms that create disorder within a system of DNA and its environment.” In other words, as you grow older, you are more likely to develop diseases that affect your ability to perform your daily activities, function in society and maintain independence. From birth to adolescence, your organ systems undergo rapid and substantial developmental changes . These processes of cellular growth, adaptation, damage and repair are tightly regulated to support normal function. This period of aging reflects the most abrupt and dramatic physiological transition in a human lifespan. During the “middle” stages of life, the body undergoes a period of apparent stability during which its compensatory mechanisms are constantly and effectively operating to preserve normal function. This period is generally noted as a time when most people are generally free from chronic disease. Over time, however, these compensatory mechanisms begin to fade. By old age, cellular damage accumulates and repair processes fail . These systemic failures result in chronic disease and frailty. Diseases that affect the blood vessels of the heart and brain are among the leading causes of death and disability in aging populations. In summary, aging is caused by a loss of the body’s resilience against external stressors, such as environmental exposures, psychosocial pressures and lifestyle factors that lead to cellular damage. But what if you don’t have those common chronic diseases and your body is still functioning well? What does aging mean for you? To understand the relationship between aging and the development of disease, researchers need to understand what “healthy” or “normal” aging looks like. People age at different rates . Some remain healthy and free of chronic disease until the very end of life, whereas others develop age-associated diseases such as hypertension, coronary artery disease and diabetes early in life. As such, chronological age – the number of years you’ve been alive since birth – poorly predicts how well you’ll age. Instead, scientists have looked to establish biological age as an indicator of health. A person whose biological age is older than their chronological age is experiencing accelerated aging, whereas a person whose biological age is below their chronological age is experiencing delayed aging. Consider the cardiovascular system. In the absence of disease, the heart and blood vessels naturally undergo structural and functional changes over one’s lifespan. Over time, the repetitive stress that the arteries experience from pumping blood causes the protein that gives them their elasticity to fragment. This drives changes to the cells lining the arteries, causing them to become stiffer . Importantly, arterial stiffness is one of the earliest markers of aging . People with higher arterial stiffness than expected for their chronological age are understood to be experiencing early – or accelerated – arterial aging. Accelerated arterial aging can lead to a downward health spiral and is linked to heart and kidney failure, cognitive decline and end-stage organ damage. Another cardiovascular change seen in aging is an increase in the size of certain parts of the heart, as well as the thickening and stiffening of other parts of the heart. In addition, the heart cells that help the heart pump and control heart rate decrease in number ; the remaining heart cells also increase in size to compensate. These structural changes limit the ability of the heart to function efficiently under stress and during exercise. Research has also shown that organs age at different rates, even within the same person. A study estimating the age of 11 major organs in over 5,600 adults found that nearly 20% had strongly accelerated aging in one organ, while nearly 2% had accelerated aging in multiple organs. Accelerated organ aging was linked to a 20% to 50% higher risk of death . Those with accelerated heart aging had a 250% increased risk of heart failure, and those with accelerated brain and arterial aging were more likely to develop Alzheimer’s disease. Research on aging, including studies on centenarians, has provided insights into the relationship between lifespan and healthspan. Scientists once thought that lifestyle and environmental factors – such as exercise, nutrition, sleep, social connection and stress management – accounted for about 80% of a person’s lifespan, with 20% due to genetics. However, a 2026 study suggests that genetics accounts for over 50% of lifespan . Importantly, that still means 50% can be modified through lifestyle and environmental factors that also improve your healthspan. For example, sleeping well each night can add up to five years to the average lifespan. While animal studies have suggested that calorie restriction may increase longevity , the effects of reducing caloric intake on healthspan and lifespan in people remain unclear . People living in some regions of the world known as Blue Zones are thought to live longer and healthier than anywhere else due to their lifestyle. These habits include cultivating a sense of purpose and belonging, reducing stress, eating only up to 80% full , following a plant-based diet and incorporating movement into daily life. Regular exercise is the most powerful anti-aging drug , affecting all organ systems of the body. Taking 10,000 steps a day – around 4 to 5 miles – lowers the risk of an early death by 36% compared with being sedentary. Although physical activity cannot affect the genetic component of lifespan, it can partly extend the number of years you live. More importantly, exercise can enhance your ability to reach later stages of your natural lifespan in better health. Cardiorespiratory fitness is the strongest predictor of future life expectancy in people with and without cardiovascular disease. Regular aerobic exercise can slow, prevent and even partially reverse age-related stiffening of the arteries , as well as improve heart function . Lifelong endurance training can prevent age-associated changes to the heart and maintain cardiac functioning among older adults at levels similar to that of younger healthy individuals. People see the greatest benefits when they start and sustain regular exercise earlier in life. To end, I ask: Is aging a disease? Or, more precisely, is cardiovascular aging a disease, given that cardiovascular disease is the leading cause of disability and mortality globally and in the U.S. ? This question has been heavily studied in the field . From my perspective, because the underlying cellular and molecular damage driving aging is similar to that of eventually fatal cardiovascular diseases – and since most age-related changes to the cardiovascular system can be ",
+   "doi": [],
+   "facts": [
+    "In 2023, the mean gap between healthspan and lifespan was 10 years globally and around 12 years in the U.S.",
+    "Based on the World Health Organization’s estimate that global life expectancy was 73 years in 2023 , about 14% of a person’s life was spent in poor health.",
+    "A study estimating the age of 11 major organs in over 5,600 adults found that nearly 20% had strongly accelerated aging in one organ, while nearly 2% had accelerated aging in multiple organs.",
+    "Accelerated organ aging was linked to a 20% to 50% higher risk of death .",
+    "Those with accelerated heart aging had a 250% increased risk of heart failure, and those with accelerated brain and arterial aging were more likely to develop Alzheimer’s disease.",
+    "Scientists once thought that lifestyle and environmental factors – such as exercise, nutrition, sleep, social connection and stress management – accounted for about 80% of a person’s lifespan, with 20% due to genetics.",
+    "However, a 2026 study suggests that genetics accounts for over 50% of lifespan .",
+    "Importantly, that still means 50% can be modified through lifestyle and environmental factors that also improve your healthspan.",
+    "These habits include cultivating a sense of purpose and belonging, reducing stress, eating only up to 80% full , following a plant-based diet and incorporating movement into daily life.",
+    "Taking 10,000 steps a day – around 4 to 5 miles – lowers the risk of an early death by 36% compared with being sedentary."
+   ],
+   "sample": [
+    "5,600 adults"
    ]
   },
   {
@@ -1235,45 +1268,6 @@
     "훅: secret",
     "생활소재: baby"
    ]
-  },
-  {
-   "title": "The next private US Moon mission will study lunar dust and bring a historical archive to the Moon",
-   "link": "https://theconversation.com/the-next-private-us-moon-mission-will-study-lunar-dust-and-bring-a-historical-archive-to-the-moon-296634",
-   "key": "https://theconversation.com/the-next-private-us-moon-mission-will-study-lunar-dust-and-bring-a-historical-archive-to-the-moon-296634",
-   "summary": "The lander will have 2 rovers on board, one of which may be able to survive the long, desolate lunar night.",
-   "date": "2026-12-21",
-   "source": "The Conversation",
-   "first_seen": "2026-12-22",
-   "text": "In 2027, a series of low-cost commercial exploration missions will launch to the Moon. The first, planned for no earlier than January, will deliver a load of science experiments, two rovers and a portable historical archive. This uncrewed mission will fly on a 1,433-pound (650-kilogram) lander named Griffin-1 , developed by the aerospace company Astrobotic, now part of Voyager Technologies. Depending upon where the Moon is at the exact launch time, Griffin-1’s journey from launch to landing could be anywhere from 11 to 29 days. When it arrives at Mons Mouton , a high, flat-topped mountain near the Nobile Crater at the lunar south pole , the mission will deliver the largest commercial payload ever sent to the lunar surface. It includes almost a dozen experimental payloads from a half-dozen countries, several companies and NASA itself. At Georgia Tech, where I direct our Space Research Institute , we are eagerly awaiting Griffin-1’s launch. If successful, the mission will lay important groundwork for NASA’s crewed return to the Moon. The mission is part of the NASA-funded Commercial Lunar Payload Services , or CLPS, program, that will attempt to land on the Moon dozens of times over the coming years. NASA is using several commercial companies to facilitate these missions. The findings from the Griffin-1 mission’s observations could lay the foundation for long-term infrastructure, including lunar power plants that can support growth of a habitable Moon base . But first Griffin-1 must land safely on the lunar surface, something that has proved extremely challenging for several CLPS missions thus far. Only one CLPS mission has fully succeeded out of four landing attempts to date. To land successfully on the Moon, where there is no GPS, Griffin-1 brings together several advanced technologies. One is terrain relative navigation , which compares real-time imagery of the ground against a catalog of lunar features to help determine the lander’s location. This technology is coupled to multiple remote sensing systems, which map the surface and help pinpoint a safe landing zone. These components must function together seamlessly to guide the spacecraft safely to the surface. Should it be successful, Griffin-1 would serve as a cornerstone mission for NASA’s future Moon base . Two of the payloads Griffin-1 will transport are the golf-cart-size FLIP rover , developed by Astrolab, and Voyager’s shoebox-size CubeRover . Both of these rovers will traverse the lunar terrain around Griffin-1 within Nobile Crater. One of the key findings of the Apollo manned missions is that the dust from the lunar regolith is a terrible problem for landers and astronauts. Lunar regolith , or Moon “dirt” – though it doesn’t contain organic matter like Earth’s dirt – consists primarily of microscopic glasslike shards of rock that can cut spacesuits and electrical cables. It is electrostatically charged and immediately coats everything, aggravating a person’s eyes, nose and throat in the process. Griffin-1 will look into the many problems with lunar regolith through several experiments. First, upon touchdown, a multicamera system will capture how Griffin-1’s rocket exhaust plume kicks up lunar regolith during descent. Then, as everything settles down, a lunar dust experiment will measure lunar dust accumulation and its effects on thermal radiators. Another experiment mounted to FLIP is designed to analyze lunar regolith’s chemical composition and estimate its concentrations of helium-3. These results could help scientists understand how abundant this material, which has potential applications for fusion energy , is within the lunar regolith. Griffin-1 is timed to land just after “dawn” of the two-week-long lunar day. It will then operate on the lunar surface while the Sun is above the horizon. But the lunar night is similarly 14 days long and brutally cold. Despite several layers of insulation that cover the majority of the spacecraft to insulate its components against the harsh lunar environment, Griffin-1 is not expected to survive the night’s temperatures, which reach negative 328 degrees Fahrenheit (negative 200 degrees Celsius). The FLIP rover, however, just might. It is specifically designed to find a safe hibernation spot for the night and return to operations when the Sun rises again two weeks later. Even if the rovers and lander never “wake up” and phone home again, other experiments on Griffin-1 will continue to represent humankind for eternity. For instance, the Galactic Library to Preserve Humanity is a nickel-based, nano-engraved archival vault storing literature, art and historical records. It is built to survive for millions of years on the Moon. In addition, the Lunar Codex will persist . It consists of digital and analog time capsules curating contemporary art, music, poetry and literature from creators across the globe, split between Griffin-1 and FLIP. As NASA prepares for a future Moon base, this mission will be followed by additional CLPS missions, with a half-dozen landers expected in 2027 alone.",
-   "facts": [
-    "In 2027, a series of low-cost commercial exploration missions will launch to the Moon.",
-    "This uncrewed mission will fly on a 1,433-pound (650-kilogram) lander named Griffin-1 , developed by the aerospace company Astrobotic, now part of Voyager Technologies.",
-    "Depending upon where the Moon is at the exact launch time, Griffin-1’s journey from launch to landing could be anywhere from 11 to 29 days.",
-    "It includes almost a dozen experimental payloads from a half-dozen countries, several companies and NASA itself.",
-    "At Georgia Tech, where I direct our Space Research Institute , we are eagerly awaiting Griffin-1’s launch.",
-    "The mission is part of the NASA-funded Commercial Lunar Payload Services , or CLPS, program, that will attempt to land on the Moon dozens of times over the coming years.",
-    "The findings from the Griffin-1 mission’s observations could lay the foundation for long-term infrastructure, including lunar power plants that can support growth of a habitable Moon base .",
-    "But first Griffin-1 must land safely on the lunar surface, something that has proved extremely challenging for several CLPS missions thus far.",
-    "To land successfully on the Moon, where there is no GPS, Griffin-1 brings together several advanced technologies.",
-    "Should it be successful, Griffin-1 would serve as a cornerstone mission for NASA’s future Moon base ."
-   ],
-   "doi": [],
-   "sample": [],
-   "catch_extra": [
-    "DOI 못 찾음"
-   ],
-   "sources": [
-    "The Conversation"
-   ],
-   "links": [
-    "https://theconversation.com/the-next-private-us-moon-mission-will-study-lunar-dust-and-bring-a-historical-archive-to-the-moon-296634"
-   ],
-   "format": "",
-   "catch": [
-    "DOI 못 찾음"
-   ],
-   "score": 1,
-   "why": []
   }
  ]
 }

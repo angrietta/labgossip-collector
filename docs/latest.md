@@ -1,53 +1,65 @@
 # LAB GOSSIP 후보 2026-12-28
 
-최근 8일 누적 507건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 526건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
-## 1. Weight-loss drugs trim costs and racial gaps, while surgery lasts longer
+## 1. Rare 140,000-year-old bone reveals new secrets of a mysterious human relative
+- 점수 8 · CUT · ScienceDaily 전체 · 2026-12-28
+- https://www.sciencedaily.com/releases/2026/12/261220235624.htm
+- DOI: 10.1038/s41586-026-10976-9
+- 대상: 500 people
+- 요약: Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted.
+  - "Despite these advantages, only about 0.1% of the specimens screened at archaeological sites such as Denisova Cave and Baishiya Karst Cave have been identified as hominin remains."
+  - "With more than 60,000 bone fragments recovered from Bianfu Cave, applying ZooMS to every specimen would have been both expensive and inefficient."
+  - "An initial examination of the bone fragments narrowed the search to 22 specimens that potentially belonged to hominins."
+  - "Subsequent ZooMS testing confirmed three of them as hominin fossils: two fragments of parietal bones (BFD767 and BFD769), which form part of the upper sides of the skull, and one fragment from the upper end of the radius (BFD771)."
+  - "Two of the newly identified specimens, BFD767 and BFD771, were recovered from an archaeological deposit known as Layer 7, where four hominin teeth had also been found."
+
+## 2. Weight-loss drugs trim costs and racial gaps, while surgery lasts longer
 - 점수 6 · DOSE · MedicalXpress · 2026-12-22
 - https://medicalxpress.com/news/2026-12-weight-loss-drugs-trim-racial.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: For older adults with obesity, weight-loss surgery appears to pack more value and add more healthy years of life than GLP-1 drugs, but the medication holds the advantage when it comes to narrowing racial gaps in health outcomes, a University of Michigan–led study finds.
 
-## 2. Women are more resilient to age-related brain changes, study suggests
+## 3. Women are more resilient to age-related brain changes, study suggests
 - 점수 6 · WEIGH · MedicalXpress · 2026-12-22
 - https://medicalxpress.com/news/2026-12-women-resilient-age-brain.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Women are twice as likely to develop Alzheimer's disease compared to men, but emerging evidence suggests that women are less impacted by early pathological changes in the brain, potentially delaying diagnosis and care. Findings from researchers at the University of Pittsburgh, published in Alzheimer
 
-## 3. Scientists find the molecular switch behind a natural defense against Alzheimer's disease
+## 4. Scientists find the molecular switch behind a natural defense against Alzheimer's disease
 - 점수 6 · WEIGH · MedicalXpress · 2026-12-23
 - https://medicalxpress.com/news/2026-12-scientists-molecular-natural-defense-alzheimer.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Scientists at the Buck Institute for Research on Aging have identified a molecular mechanism that may explain why people who carry two copies of the APOE2 gene variant are so strikingly resistant to Alzheimer's disease. Publishing in Nature Communications, the team reports that APOE2, which is assoc
 
-## 4. African alcohol sachet bans failed to sustain reductions in availability
+## 5. African alcohol sachet bans failed to sustain reductions in availability
 - 점수 6 · DOSE · MedicalXpress · 2026-12-24
 - https://medicalxpress.com/news/2026-12-african-alcohol-sachet-sustain-reductions.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Alcohol sachet bans in Malawi and Uganda failed to limit the availability of cheap alcohol in the long term, a new study led by the University of Stirling's Institute for Social Marketing and Health has found.
 
-## 5. Beyond diet and exercise: Why social connections matter for heart health
+## 6. Beyond diet and exercise: Why social connections matter for heart health
 - 점수 6 · SCALE · MedicalXpress · 2026-12-24
 - https://medicalxpress.com/news/2026-12-diet-social-heart-health.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Eating a nutritious diet, being physically active, and having controlled blood pressure and healthy cholesterol levels are associated with heart health. Social connections deserve attention alongside those familiar measures of cardiovascular health, says Francisco Lopez-Jimenez, M.D., a cardiologist
 
-## 6. Brain cell map points to obesity drugs with fewer nausea-related side effects
+## 7. Brain cell map points to obesity drugs with fewer nausea-related side effects
 - 점수 6 · WEIGH · MedicalXpress · 2026-12-25
 - https://medicalxpress.com/news/2026-12-brain-cell-obesity-drugs-nausea.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A new atlas of cell populations in the human hindbrain, a region critical for regulating appetite and food intake, identifies the neurons that carry the receptors targeted by modern obesity drugs. The findings, published recently in Molecular Metabolism, suggest opportunities for developing obesity 
 
-## 7. Q&A: What happens when you stop drinking for Dry January?
+## 8. Q&A: What happens when you stop drinking for Dry January?
 - 점수 6 · DOSE · MedicalXpress · 2026-12-24
 - https://medicalxpress.com/news/2026-12-qa-dry-january.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: New research published in Alcohol and Alcoholism has found that one month without alcohol is connected to better sleep, mood and health. Researchers at Brown University analyzed 16 studies involving more than 150,000 people and found that most participants in Dry January continued to drink less afte
 
-## 8. 16,000 whales have found an unexpected feeding paradise in the Arctic
+## 9. 16,000 whales have found an unexpected feeding paradise in the Arctic
 - 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-26
 - https://www.sciencedaily.com/releases/2026/12/261215225731.htm
 - DOI: 10.3389/fmars.2026.1839547
@@ -60,23 +72,11 @@
   - "In August 2015 and again in 2024, researchers carried out the first systematic aerial surveys of baleen whales in waters extending up to 50 kilometers from the East Greenland coast."
   - "They supplemented these findings with additional aerial observations from the summer of 2022, accounts from Inuit hunters collected between 2023 and 2025, and records from vessels participating in North Atlantic Sighting Surveys dating back to 1987."
 
-## 9. Three-state pilot study tracks in-person care after people order abortion pills online
-- 점수 5 · DOSE · MedicalXpress · 2026-12-20
-- https://medicalxpress.com/news/2026-12-state-tracks-person-people-abortion.html
+## 10. Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins
+- 점수 6 · PRESS · Phys.org · 2026-12-29
+- https://phys.org/news/2026-12-blending-storm-motion-deep-short.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Today, the Guttmacher Institute released findings from a pilot study that is part of a major new research initiative, the Online Medication Abortion Study (OMAS). Published as a research letter in JAMA Network Open, the study provides insights into the in-person care-seeking behavior of 2,508 people
-
-## 10. Japanese scientists discover a powerful anti-aging compound in aged garlic
-- 점수 5 · 형식? · ScienceDaily 전체 · 2026-12-20
-- https://www.sciencedaily.com/releases/2026/12/261218015847.htm
-- DOI: 10.1016/j.cmet.2026.04.006
-- 주의: 동물 실험
-- 요약: Scientists have discovered that a natural compound in aged garlic extract activates a surprising biological pathway connecting fat tissue, the brain, and muscles. The compound significantly improved muscle strength and reduced frailty in aging mice, offering a promising new avenue for combating age-
-  - "Scientists have discovered that S-1-propenyl-L-cysteine (S1PC), a biologically active compound present in aged garlic extract, promotes communication between fat tissue and the brain."
-  - "Published in Cell Metabolism , the study was conducted by researchers from the Institute for Research on Productive Aging (IRPA) in Tokyo, a nonprofit organization established in 2019 to study aging, and Wakunaga Pharmaceutical, Co., Ltd. in Hiroshima, a global leader in aged garlic extract products."
-  - "Their investigation focused on S1PC, which they discovered activates an enzyme called liver kinase B1 (LKB1), an important regulator of cellular metabolism."
-  - "The compound encourages LKB1 to assemble into a protein complex, triggering a biological pathway involving SIRT1."
-  - "To determine whether these biological changes translate into measurable physical benefits, the researchers administered S1PC to older mice over an extended period."
+- 요약: When intense rain falls on steep mountain terrain, the water reaches the river fast, and a rain forecast that misplaces or mistimes a storm can soon become a wrong flood forecast. South Korea knows this problem well. The 2020 summer monsoon lasted a record 54 days, and severe flooding during the 202
 
 ## 11. Scientists discover a better way to make materials glow in the dark
 - 점수 5 · CUT · ScienceDaily 전체 · 2026-12-21
@@ -89,78 +89,73 @@
   - "They examined the light emitted by these materials using advanced 'slow spectroscopy' techniques developed by the research unit in 2025."
   - "Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return 30-Year Study Challenges What We Know About Ultra-Processed Foods Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life"
 
-## 12. Why do some people develop an irregular heartbeat 40 years too early?
-- 점수 5 · CUT · ScienceDaily 전체 · 2026-12-20
-- https://www.sciencedaily.com/releases/2026/12/261217005702.htm
-- DOI: 10.1038/s41467-026-73113-0
-- 대상: 500,000 participants
-- 요약: Scientists have uncovered how rare mutations and common variations in our DNA can combine to disrupt the heart’s natural rhythm, potentially triggering atrial fibrillation at a surprisingly young age. The discovery could pave the way for earlier detection and prevention of life-threatening strokes.
-  - "An estimated 10 million Americans live with atrial fibrillation (AFib), according to the National Institutes of Health's National Heart, Lung, and Blood Institute."
-  - "However, Darbar estimates that roughly 20% of AFib is attributable to genetics."
-  - "Biobank, an extensive health and genetic database containing information from more than 500,000 participants, reinforced this finding."
-  - "People carrying a high burden of common genetic risk variants were approximately twice as likely to develop early-onset AFib."
-  - "This approach might, for instance, reveal which individuals are especially likely to develop AFib in their 30s or 40s."
-
-## 13. A protein in nerve cells bends the rules of bundling
+## 12. A protein in nerve cells bends the rules of bundling
 - 점수 5 · CUT · Phys.org · 2026-12-22
 - https://phys.org/news/2026-12-protein-nerve-cells-bundling.html
 - 이미 본 소재: 2026-12-21 보드에 있었음
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: You know the old trick—a single twig breaks, but a bundle of twigs is strong. It turns out that our nerve cells use a similar idea, with a clever twist. In a paper published on Nov. 11 in Biomacromolecules, researchers from Japan found that a protein called TRIM46 can both bundle microtubules—tiny f
 
-## 14. Lung cancer may trigger immune attack on hormone-producing brain cells during treatment
+## 13. Lung cancer may trigger immune attack on hormone-producing brain cells during treatment
 - 점수 5 · CUT · MedicalXpress · 2026-12-22
 - https://medicalxpress.com/news/2026-12-lung-cancer-trigger-immune-hormone.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Cancer immunotherapy can rarely trigger arginine vasopressin deficiency, a condition that causes excessive urination and thirst. Researchers report a patient with lung adenocarcinoma who developed this condition during anti-PD-L1 treatment. The tumor showed abnormal expression of rabphilin-3A (RPH3A
 
-## 15. An alternative treatment for drug-resistant E. coli could help keep a key antibiotic in reserve
+## 14. An alternative treatment for drug-resistant E. coli could help keep a key antibiotic in reserve
 - 점수 5 · DOSE · MedicalXpress · 2026-12-22
 - https://medicalxpress.com/news/2026-12-alternative-treatment-drug-resistant-coli.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Doctors often rely on a class of heavy-duty antibiotics called carbapenems (like meropenem) to treat bloodstream infections caused by E. coli bacteria that are resistant to standard antibiotics. However, overusing carbapenems can encourage bacteria to become resistant to these drugs, making the infe
 
-## 16. Canada eases access to tax relief for people with celiac disease
+## 15. Canada eases access to tax relief for people with celiac disease
 - 점수 5 · SCALE · MedicalXpress · 2026-12-22
 - https://medicalxpress.com/news/2026-12-canada-eases-access-tax-relief.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: For people with celiac disease, a gluten-free diet isn't a lifestyle choice—it's a treatment plan. But the foods that celiac patients depend on typically cost considerably more than their gluten-containing counterparts, putting treatment out of reach for many.
 
-## 17. NASA's new sun-watching quartet just nailed a solar storm arrival time to within 30 minutes
+## 16. NASA's new sun-watching quartet just nailed a solar storm arrival time to within 30 minutes
 - 점수 5 · PRESS · Phys.org · 2026-12-22
 - https://phys.org/news/2026-12-nasa-sun-quartet-solar-storm.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Solar storms are potentially among the most hazardous things to come at us from space, but we've long had trouble tracking them. For decades, space forecasters have been unable to predict exactly when a severe solar storm will hit Earth, largely because they only had the equivalent of a relatively b
 
-## 18. Making space for child‑led play is a gift both parents and children can enjoy
+## 17. Making space for child‑led play is a gift both parents and children can enjoy
 - 점수 5 · SCALE · Phys.org · 2026-12-22
 - https://phys.org/news/2026-12-space-childled-play-gift-parents.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: For many families, the holiday season brings excitement, favorite foods, traditions and special time together. Yet alongside the joy and celebration, the festive period can add significant stress and pressure for parents.
 
-## 19. Widespread misclassification of childhood obesity in Africa may mask millions in medical costs
+## 18. Widespread misclassification of childhood obesity in Africa may mask millions in medical costs
 - 점수 5 · WEIGH · MedicalXpress · 2026-12-22
 - https://medicalxpress.com/news/2026-12-widespread-misclassification-childhood-obesity-africa.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The current obesity monitoring standard—body mass index, or BMI as it is more commonly known—misclassifies 70% of urban schoolchildren living with obesity in certain low- and middle-income African countries, likely costing millions of dollars and thousands of healthy life years annually, finds a dat
 
-## 20. Reverse shocks may explain soft X-rays from a supernova
+## 19. Reverse shocks may explain soft X-rays from a supernova
 - 점수 5 · WEIGH · Phys.org · 2026-12-23
 - https://phys.org/news/2026-12-reverse-soft-rays-supernova.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The early emission from a supernova shock breakout offers a unique window into the final stages of a massive star's evolution. A research team led by Professor Li Zhuo from the Department of Astronomy at Peking University's School of Physics and the Kavli Institute for Astronomy and Astrophysics has
 
-## 21. Solving the mystery of slow beta decays: The curious case of potassium-54
+## 20. Solving the mystery of slow beta decays: The curious case of potassium-54
 - 점수 5 · PRESS · Phys.org · 2026-12-23
 - https://phys.org/news/2026-12-mystery-beta-decays-curious-case.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The nuclear decays that help forge gold and platinum run slower than theory predicts, and the reason has long been debated. Now UT physicists and colleagues have used new theory calculations and powerful tools at Michigan State University's Facility for Rare Isotope Beams (FRIB) to help explain that
 
-## 22. Dinosaur tail preserves tooth marks from a Pyrenees predator's meal
+## 21. Dinosaur tail preserves tooth marks from a Pyrenees predator's meal
 - 점수 5 · CUT · Phys.org · 2026-12-23
 - https://phys.org/news/2026-12-dinosaur-tail-tooth-pyrenees-predator.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A research team led by the Institut Català de Paleontologia Miquel Crusafont (ICP-CERCA) has described one of the most unusual dinosaur fossils discovered in the Pyrenees. It is a semiarticulated fragment of the tail of a herbivorous dinosaur from the hadrosaur group, whose members are popularly kno
+
+## 22. Experimental mRNA therapy for schizophrenia shows promise
+- 점수 5 · DOSE · MedicalXpress · 2026-12-23
+- https://medicalxpress.com/news/2026-12-experimental-mrna-therapy-schizophrenia.html
+- 주의: 동물 실험
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Investigators from the Icahn School of Medicine at Mount Sinai have identified a rare genetic variant causing severe mental illness in a family and used this discovery to develop an experimental messenger RNA (mRNA) lipid nanoparticle drug. In preclinical studies, the drug successfully passed the bl
 
 ## 23. Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach
 - 점수 5 · CUT · Phys.org · 2026-12-23
@@ -224,27 +219,21 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Honeybees are social, highly organized insects that work together to complete shared tasks. Like other social animals, they need to rapidly adapt to unexpected changes to ensure that the collective needs of their colony are met.
 
-## 30. Researchers develop new ways to understand binding in complex proteins
-- 점수 4 · CUT · Phys.org · 2026-12-20
-- https://phys.org/news/2026-12-ways-complex-proteins.html
-- 주의: 상관관계
+## 30. New technology enables gut bacteria to record environmental changes in their DNA
+- 점수 5 · CUT · Phys.org · 2026-12-29
+- https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html
+- 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Amyloids, long chains of misfolded proteins associated with diseases like Alzheimer's, clump together to form plaques. These plaques can bind sugars, metals and proteins naturally found in the body, creating amyloid coronas. Rice University's Angel Martí recently published a paper in Biophysical Jou
+- 요약: A KAIST-led research team has developed a technology that enables gut bacteria to record their responses to dietary components and changes over time directly in their DNA, allowing researchers to track bacterial responses and evolution over time. In experiments with mice, the researchers successfull
 
-## 31. Cleaner shipping fuels could be warming the planet more than previously thought
-- 점수 4 · CUT · Phys.org · 2026-12-20
-- https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: In 2020, the International Maritime Organization (IMO) brought in new rules that cut the sulfur content of ship fuels, reducing sulfur dioxide emissions from shipping by roughly 80%. While this was good news for air quality, it also removed many of the tiny sulfate particles that form from these emi
-
-## 32. Fossil hunters uncover Japan's oldest known mammal relative
+## 31. Fossil hunters uncover Japan's oldest known mammal relative
 - 점수 4 · CUT · Phys.org · 2026-12-21
 - https://phys.org/news/2026-12-fossil-hunters-uncover-japan-oldest.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Late Triassic Japan has yielded plenty of fossil plants, insects and even fish, but what exactly walked on land is less clear. Now, paleontologists working in Japan may have just discovered the country's first dicynodont, a plant-eating relative of early mammals.
 
-## 33. Scientists found the missing nutrients bees need, boosting colonies up to 15-fold
+## 32. Scientists found the missing nutrients bees need, boosting colonies up to 15-fold
 - 점수 4 · SCALE · ScienceDaily 전체 · 2026-12-21
 - https://www.sciencedaily.com/releases/2026/12/261220203223.htm
 - DOI: 10.1016/j.isci.2026.115264, 10.1038/s41586-025-09431-y, 10.1098/rspb.2024.3078
@@ -256,7 +245,7 @@
   - "The researchers identified six compounds that together accounted for most of the sterols present in honeybee tissues: 24-methylenecholesterol, campesterol, isofucosterol, β-sitosterol, cholesterol, and desmosterol."
   - "A separate study published in April 2025 in Proceedings of the Royal Society B found that removing this compound from an otherwise nutritionally complete diet substantially reduced brood production and impaired nerve and muscle function in adult honeybees."
 
-## 34. These 3 common sleep habits may be quietly aging your brain
+## 33. These 3 common sleep habits may be quietly aging your brain
 - 점수 4 · 형식? · ScienceDaily 전체 · 2026-12-21
 - https://www.sciencedaily.com/releases/2026/12/261220024145.htm
 - DOI: 10.1002/alz.71457
@@ -266,7 +255,7 @@
   - "Between 2006 and 2010, participants answered questions about five aspects of their sleep: how long they slept, how often they napped during the day, difficulty sleeping, unintentional daytime dozing, and snoring."
   - "Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return 30-Year Study Challenges What We Know About Ultra-Processed Foods Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life"
 
-## 35. Losing muscle as you age could signal a 42% higher risk of dementia
+## 34. Losing muscle as you age could signal a 42% higher risk of dementia
 - 점수 4 · WEIGH · ScienceDaily 전체 · 2026-12-21
 - https://www.sciencedaily.com/releases/2026/12/261215075926.htm
 - DOI: 10.1080/09637486.2026.2722926
@@ -278,7 +267,7 @@
   - ""Dementia is a $2.8 trillion global challenge, and the findings from the World Health Organization and the Lancet Commission on the 14 lifestyle risk factors are powerful reminders of the importance of early detection and good eating, exercise, weight, hearing, vision and brain training," Professor Harding said."
   - "DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story Scientists Discover New Snake Species Hiding in Plain Sight for Nearly 60 Years"
 
-## 36. Are we starting statins too late? A study of nearly 20,000 young adults offers clues
+## 35. Are we starting statins too late? A study of nearly 20,000 young adults offers clues
 - 점수 4 · CUT · ScienceDaily 전체 · 2026-12-24
 - https://www.sciencedaily.com/releases/2026/12/261223070714.htm
 - DOI: 10.7326/ANNALS-26-00190, 10.7326/ANNALS-26-04660
@@ -288,6 +277,15 @@
   - "A study of nearly 20,000 young adults at high risk of cardiovascular disease found that those who consistently took statins were less likely to experience major cardiovascular events than those who did not take the medication."
   - "Researchers from The University of Hong Kong and their colleagues examined electronic health records from Hong Kong covering 19,900 individual adults between the ages of 18 and 39 who were at high risk of cardiovascular disease (contributing 351,994 eligible person-trials between January 2008 and December 2021, with follow-up through December 2022)."
   - "Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return 30-Year Study Challenges What We Know About Ultra-Processed Foods Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life"
+
+## 36. No colonoscopy needed? New stool test detects 90% of colorectal cancer cases
+- 점수 4 · CUT · ScienceDaily 전체 · 2026-12-26
+- https://www.sciencedaily.com/releases/2026/12/261220230524.htm
+- DOI: 10.1016/j.chom.2025.07.015
+- 대상: 500 people
+- 요약: Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.
+  - ""Our method detected 90% of cancer cases, a result very close to the 94% detection rate achieved by colonoscopies and better than all current non-invasive detection methods." The researchers believe that incorporating additional clinical data could further improve the model's performance, potentially bringing its detection rate in line with that of colonoscopy."
+  - "Scientists Tested 500 People To Find Out What Makes You a “Mosquito Magnet” Real-Life “Dune” Sandworms Hold 540 Million Years of Evolutionary Secrets Magnetic Atoms Reveal Hidden Loop Currents in Quantum Material Scientists Are Harnessing the Quantum Fluctuations of Empty Space"
 
 ## 37. Scientists develop $60 blood test that detects lung cancer with remarkable accuracy
 - 점수 4 · CUT · ScienceDaily 건강 · 2026-12-26
@@ -301,7 +299,19 @@
   - "The test currently takes two to three days to complete and costs approximately $60 per sample."
   - "Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return 30-Year Study Challenges What We Know About Ultra-Processed Foods Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life"
 
-## 38. Scientists discover a hidden weakness in one of the deadliest forms of breast cancer
+## 38. Is it possible to slow or reverse aging? When it comes to your heart, the answer is yes
+- 점수 4 · CUT · The Conversation · 2026-12-29
+- https://theconversation.com/is-it-possible-to-slow-or-reverse-aging-when-it-comes-to-your-heart-the-answer-is-yes-296117
+- 대상: 5,600 adults
+- 주의: DOI 못 찾음
+- 요약: There is no magic pill for longevity. But there are many ways you can increase not only how long you live but how many years you have in good health.
+  - "In 2023, the mean gap between healthspan and lifespan was 10 years globally and around 12 years in the U.S."
+  - "Based on the World Health Organization’s estimate that global life expectancy was 73 years in 2023 , about 14% of a person’s life was spent in poor health."
+  - "A study estimating the age of 11 major organs in over 5,600 adults found that nearly 20% had strongly accelerated aging in one organ, while nearly 2% had accelerated aging in multiple organs."
+  - "Accelerated organ aging was linked to a 20% to 50% higher risk of death ."
+  - "Those with accelerated heart aging had a 250% increased risk of heart failure, and those with accelerated brain and arterial aging were more likely to develop Alzheimer’s disease."
+
+## 39. Scientists discover a hidden weakness in one of the deadliest forms of breast cancer
 - 점수 3 · CUT · ScienceDaily 건강 · 2026-12-22
 - https://www.sciencedaily.com/releases/2026/12/261212075355.htm
 - DOI: 10.1038/s44321-026-00496-4
@@ -312,7 +322,7 @@
   - "The researchers also discovered that palbociclib, a CDK4/6 inhibitor already used to treat advanced hormone receptor-positive breast cancer, significantly suppressed metastatic tumor growth in models with reduced miR-342 levels."
   - "These findings suggest that testing tumors for miR-342 could help doctors determine which women with triple-negative breast cancer are most likely to respond to CDK4/6 inhibitors."
 
-## 39. Scientists returned an orphaned baby elephant to her family. What happened next was extraordinary
+## 40. Scientists returned an orphaned baby elephant to her family. What happened next was extraordinary
 - 점수 3 · 형식? · ScienceDaily 동식물 · 2026-12-23
 - https://www.sciencedaily.com/releases/2026/12/261212075410.htm
 - 주의: DOI 못 찾음
@@ -322,14 +332,3 @@
   - "Powered by solar energy, the collars are designed to detach at the end of the four-and-a-half-year study."
   - "For more than 20 years, Wittemyer and his colleagues have documented elephant movements both inside and outside the reserve."
   - ""Landscape integrity and protection is critical for the species' survival given projections about human population growth in Africa over the next 80 years," Wittemyer said."
-
-## 40. The next private US Moon mission will study lunar dust and bring a historical archive to the Moon
-- 점수 1 · 형식? · The Conversation · 2026-12-21
-- https://theconversation.com/the-next-private-us-moon-mission-will-study-lunar-dust-and-bring-a-historical-archive-to-the-moon-296634
-- 주의: DOI 못 찾음
-- 요약: The lander will have 2 rovers on board, one of which may be able to survive the long, desolate lunar night.
-  - "In 2027, a series of low-cost commercial exploration missions will launch to the Moon."
-  - "This uncrewed mission will fly on a 1,433-pound (650-kilogram) lander named Griffin-1 , developed by the aerospace company Astrobotic, now part of Voyager Technologies."
-  - "Depending upon where the Moon is at the exact launch time, Griffin-1’s journey from launch to landing could be anywhere from 11 to 29 days."
-  - "It includes almost a dozen experimental payloads from a half-dozen countries, several companies and NASA itself."
-  - "At Georgia Tech, where I direct our Space Research Institute , we are eagerly awaiting Griffin-1’s launch."
