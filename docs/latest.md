@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-12-28
 
-최근 8일 누적 562건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 484건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. Rare 140,000-year-old bone reveals new secrets of a mysterious human relative
 - 점수 8 · CUT · ScienceDaily 전체 · 2026-12-28
@@ -25,17 +25,22 @@
   - "Most of the fossils examined in the study were recovered during the 1991, 1993, 1995, and 1998 joint expeditions of the American Museum of Natural History and the Mongolian Academy of Sciences."
   - "A 115-Year Study Reveals a Surprising Answer Scientists Develop a Surprisingly Simple Approach That Could Treat Type 1 Diabetes Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure Scientists Just Found a Clever New Way To Make Things Glow in the Dark"
 
-## 3. Weight-loss drugs trim costs and racial gaps, while surgery lasts longer
-- 점수 6 · DOSE · MedicalXpress · 2026-12-22
-- https://medicalxpress.com/news/2026-12-weight-loss-drugs-trim-racial.html
+## 3. How fights over mates may have given walruses their tusks
+- 점수 8 · CUT · Phys.org · 2026-12-31
+- https://phys.org/news/2026-12-walruses-tusks.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: For older adults with obesity, weight-loss surgery appears to pack more value and add more healthy years of life than GLP-1 drugs, but the medication holds the advantage when it comes to narrowing racial gaps in health outcomes, a University of Michigan–led study finds.
+- 요약: One clue to how walruses got their tusks comes from a walrus that didn't have any. Neotherium mirum, known from fossils more than 15 million years old at California's Sharktooth Hill Bonebed, already had an unusual way of growing its canine teeth. It could keep adding dental material to the roots lo
 
-## 4. Women are more resilient to age-related brain changes, study suggests
-- 점수 6 · WEIGH · MedicalXpress · 2026-12-22
-- https://medicalxpress.com/news/2026-12-women-resilient-age-brain.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Women are twice as likely to develop Alzheimer's disease compared to men, but emerging evidence suggests that women are less impacted by early pathological changes in the brain, potentially delaying diagnosis and care. Findings from researchers at the University of Pittsburgh, published in Alzheimer
+## 4. I’m a weight loss doctor, and here are 5 myths I wish my patients would ignore – and 1 thing I always recommend
+- 점수 7 · SCALE · The Conversation · 2026-12-30
+- https://theconversation.com/im-a-weight-loss-doctor-and-here-are-5-myths-i-wish-my-patients-would-ignore-and-1-thing-i-always-recommend-298449
+- 주의: DOI 못 찾음
+- 요약: You don’t have to give up your favorite foods – but you do have to develop your own ways of eating mindfully.
+  - "As an obesity medicine physician for more than 20 years, I have heard just about every weight loss recommendation imaginable."
+  - "With the growing popularity of GLP-1 medications , weight loss trends and opinions seem more prevalent than ever."
+  - "Portion sizes have increased dramatically , even since I started practicing medicine in 2003."
+  - "In other words, if you order a 6-inch sub sandwich and finish the entire sandwich, you’re likely to experience as much or greater satisfaction than someone who orders a 12-inch sandwich and eats only half – even though the actual amount of food is the same."
+  - "I frequently recommend that when eating out, people ask restaurant staff to box up half their entrée before bringing it to the table."
 
 ## 5. Scientists find the molecular switch behind a natural defense against Alzheimer's disease
 - 점수 6 · WEIGH · MedicalXpress · 2026-12-23
@@ -114,92 +119,68 @@
   - "At the same time, it increased levels of endothelin-1, a protein that causes blood vessels to narrow."
   - "A 115-Year Study Reveals a Surprising Answer Scientists Develop a Surprisingly Simple Approach That Could Treat Type 1 Diabetes Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure Scientists Just Found a Clever New Way To Make Things Glow in the Dark"
 
-## 14. A protein in nerve cells bends the rules of bundling
-- 점수 5 · CUT · Phys.org · 2026-12-22
-- https://phys.org/news/2026-12-protein-nerve-cells-bundling.html
-- 이미 본 소재: 2026-12-21 보드에 있었음
+## 14. The secret to exercise’s brain-protecting power may be hiding in your blood
+- 점수 6 · 형식? · ScienceDaily 전체 · 2026-12-31
+- https://www.sciencedaily.com/releases/2026/12/261219225148.htm
+- DOI: 10.1038/s43587-026-01261-5
+- 대상: 14 adults
+- 주의: 동물 실험
+- 요약: Scientists have discovered that exercise enriches tiny circulating particles with a muscle-produced protein that helps protect memory. These particles improved memory in aging mice and prevented Alzheimer’s-related memory deficits in animal models, revealing a promising new pathway for protecting br
+  - "New research published on December 4th in Nature Aging identifies extracellular vesicles, tiny structures released by cells, as essential players in the process through which physical activity benefits memory."
+  - "To better understand irisin's contribution, the team conducted additional experiments using genetically modified mice unable to produce FNDC5, the molecule from which irisin is derived."
+  - "Researchers also examined cerebrospinal fluid samples from 11 cynomolgus monkeys and detected irisin packaged inside extracellular vesicles."
+  - "As part of the study, researchers conducted a clinical trial with 14 young adults who participated in six weeks of high-intensity interval training (HIIT)."
+
+## 15. A nearly century-old museum skin confirms Kenya's legendary spotted marozi was a lion
+- 점수 6 · 형식? · Phys.org · 2026-12-30
+- https://phys.org/news/2026-12-century-museum-skin-kenya-legendary.html
 - 원문 페이지를 못 받음 (요약만 있음)
-- 요약: You know the old trick—a single twig breaks, but a bundle of twigs is strong. It turns out that our nerve cells use a similar idea, with a clever twist. In a paper published on Nov. 11 in Biomacromolecules, researchers from Japan found that a protein called TRIM46 can both bundle microtubules—tiny f
+- 요약: The marozi, a mythical creature from East Africa with a tawny hide and short mane like a lion's and dense spots on its legs and flanks like a leopard's, has been a scientific puzzle ever since it was first spotted in the early 1900s. Even after a specimen was obtained in 1931, this big cat left rese
 
-## 15. Lung cancer may trigger immune attack on hormone-producing brain cells during treatment
-- 점수 5 · CUT · MedicalXpress · 2026-12-22
-- https://medicalxpress.com/news/2026-12-lung-cancer-trigger-immune-hormone.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Cancer immunotherapy can rarely trigger arginine vasopressin deficiency, a condition that causes excessive urination and thirst. Researchers report a patient with lung adenocarcinoma who developed this condition during anti-PD-L1 treatment. The tumor showed abnormal expression of rabphilin-3A (RPH3A
-
-## 16. An alternative treatment for drug-resistant E. coli could help keep a key antibiotic in reserve
-- 점수 5 · DOSE · MedicalXpress · 2026-12-22
-- https://medicalxpress.com/news/2026-12-alternative-treatment-drug-resistant-coli.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Doctors often rely on a class of heavy-duty antibiotics called carbapenems (like meropenem) to treat bloodstream infections caused by E. coli bacteria that are resistant to standard antibiotics. However, overusing carbapenems can encourage bacteria to become resistant to these drugs, making the infe
-
-## 17. Canada eases access to tax relief for people with celiac disease
-- 점수 5 · SCALE · MedicalXpress · 2026-12-22
-- https://medicalxpress.com/news/2026-12-canada-eases-access-tax-relief.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: For people with celiac disease, a gluten-free diet isn't a lifestyle choice—it's a treatment plan. But the foods that celiac patients depend on typically cost considerably more than their gluten-containing counterparts, putting treatment out of reach for many.
-
-## 18. NASA's new sun-watching quartet just nailed a solar storm arrival time to within 30 minutes
-- 점수 5 · PRESS · Phys.org · 2026-12-22
-- https://phys.org/news/2026-12-nasa-sun-quartet-solar-storm.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: Solar storms are potentially among the most hazardous things to come at us from space, but we've long had trouble tracking them. For decades, space forecasters have been unable to predict exactly when a severe solar storm will hit Earth, largely because they only had the equivalent of a relatively b
-
-## 19. Making space for child‑led play is a gift both parents and children can enjoy
-- 점수 5 · SCALE · Phys.org · 2026-12-22
-- https://phys.org/news/2026-12-space-childled-play-gift-parents.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: For many families, the holiday season brings excitement, favorite foods, traditions and special time together. Yet alongside the joy and celebration, the festive period can add significant stress and pressure for parents.
-
-## 20. Widespread misclassification of childhood obesity in Africa may mask millions in medical costs
-- 점수 5 · WEIGH · MedicalXpress · 2026-12-22
-- https://medicalxpress.com/news/2026-12-widespread-misclassification-childhood-obesity-africa.html
-- 원문 페이지를 못 받음 (요약만 있음)
-- 요약: The current obesity monitoring standard—body mass index, or BMI as it is more commonly known—misclassifies 70% of urban schoolchildren living with obesity in certain low- and middle-income African countries, likely costing millions of dollars and thousands of healthy life years annually, finds a dat
-
-## 21. Scientists discover a hidden weakness in one of the deadliest forms of breast cancer
-- 점수 5 · CUT · ScienceDaily 건강 / ScienceDaily 전체 · 2026-12-22
-- https://www.sciencedaily.com/releases/2026/12/261212075355.htm
-- DOI: 10.1038/s44321-026-00496-4
-- 요약: Researchers have uncovered a hidden vulnerability in triple-negative breast cancer that could help prevent dormant cancer cells from developing into deadly secondary tumors. Remarkably, a drug already used to treat other forms of breast cancer showed promising results against this vulnerability in l
-  - "Researchers at Adelaide University and the Olivia Newton-John Cancer Research Institute discovered a molecular mechanism that fuels the progression of triple-negative breast cancer (TNBC)."
-  - "The study, published in EMBO Molecular Medicine, revealed that patients with reduced levels of a naturally occurring molecule called miR-342, combined with increased activity in a cancer-promoting pathway known as E2F, faced a greater likelihood of developing metastatic disease."
-  - "In preclinical models, restoring miR-342 levels substantially limited the spread of breast cancer to distant organs, including the lungs and bones."
-  - "The researchers also discovered that palbociclib, a CDK4/6 inhibitor already used to treat advanced hormone receptor-positive breast cancer, significantly suppressed metastatic tumor growth in models with reduced miR-342 levels."
-  - "These findings suggest that testing tumors for miR-342 could help doctors determine which women with triple-negative breast cancer are most likely to respond to CDK4/6 inhibitors."
-
-## 22. Reverse shocks may explain soft X-rays from a supernova
+## 16. Reverse shocks may explain soft X-rays from a supernova
 - 점수 5 · WEIGH · Phys.org · 2026-12-23
 - https://phys.org/news/2026-12-reverse-soft-rays-supernova.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The early emission from a supernova shock breakout offers a unique window into the final stages of a massive star's evolution. A research team led by Professor Li Zhuo from the Department of Astronomy at Peking University's School of Physics and the Kavli Institute for Astronomy and Astrophysics has
 
-## 23. Solving the mystery of slow beta decays: The curious case of potassium-54
+## 17. Solving the mystery of slow beta decays: The curious case of potassium-54
 - 점수 5 · PRESS · Phys.org · 2026-12-23
 - https://phys.org/news/2026-12-mystery-beta-decays-curious-case.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The nuclear decays that help forge gold and platinum run slower than theory predicts, and the reason has long been debated. Now UT physicists and colleagues have used new theory calculations and powerful tools at Michigan State University's Facility for Rare Isotope Beams (FRIB) to help explain that
 
-## 24. Dinosaur tail preserves tooth marks from a Pyrenees predator's meal
+## 18. Dinosaur tail preserves tooth marks from a Pyrenees predator's meal
 - 점수 5 · CUT · Phys.org · 2026-12-23
 - https://phys.org/news/2026-12-dinosaur-tail-tooth-pyrenees-predator.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A research team led by the Institut Català de Paleontologia Miquel Crusafont (ICP-CERCA) has described one of the most unusual dinosaur fossils discovered in the Pyrenees. It is a semiarticulated fragment of the tail of a herbivorous dinosaur from the hadrosaur group, whose members are popularly kno
 
-## 25. Experimental mRNA therapy for schizophrenia shows promise
+## 19. Experimental mRNA therapy for schizophrenia shows promise
 - 점수 5 · DOSE · MedicalXpress · 2026-12-23
 - https://medicalxpress.com/news/2026-12-experimental-mrna-therapy-schizophrenia.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Investigators from the Icahn School of Medicine at Mount Sinai have identified a rare genetic variant causing severe mental illness in a family and used this discovery to develop an experimental messenger RNA (mRNA) lipid nanoparticle drug. In preclinical studies, the drug successfully passed the bl
 
-## 26. Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach
+## 20. Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach
 - 점수 5 · CUT · Phys.org · 2026-12-23
 - https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Scientists have recently developed a strategy to build functional nanoparticles directly inside tumor cell mitochondria, triggering pyroptosis and activating long-lasting antitumor immunity. The research, carried out by Professor Han Wei's team from the Hefei Institutes of Physical Science of the Ch
 
-## 27. Eating less sugar early in life may protect your mental health for decades
+## 21. 'Tis the season for sharp rise in drinking and hangover symptoms, study finds
+- 점수 5 · DOSE · MedicalXpress · 2026-12-23
+- https://medicalxpress.com/news/2026-12-tis-season-sharp-hangover-symptoms.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: During the Christmas and New Year period, alcohol consumption increases significantly, with people typically drinking the equivalent of an extra 125ml (4.2 fluid ounces) glass of wine per day and experiencing worse hangovers than at other times of the year, according to a study of more than 14,000 a
+
+## 22. Targeted treatment of 'unsuitable' donor livers: Active substance improves organ function prior to transplantation
+- 점수 5 · CUT · MedicalXpress · 2026-12-23
+- https://medicalxpress.com/news/2026-12-treatment-unsuitable-donor-livers-substance.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: The demand for donor organs is high; around 1 in 5 patients dies while waiting for a liver transplant. The results of a study by a research team at MedUni Vienna now open up new prospects: Donor livers that are initially classified as unsuitable for transplantation following an examination outside t
+
+## 23. Eating less sugar early in life may protect your mental health for decades
 - 점수 5 · SCALE · ScienceDaily 전체 · 2026-12-23
 - https://www.sciencedaily.com/releases/2026/12/261218221256.htm
 - DOI: 10.1002/gps3.70038
@@ -209,6 +190,30 @@
   - "The team examined data from 66,223 UK Biobank participants born around the time rationing ended."
   - "Overall, people exposed to sugar rationing had a 17% lower risk of anxiety and a 14% lower risk of depression than those who experienced no rationing."
   - "This group had approximately 24% and 21% lower relative risks of anxiety and depression, respectively."
+
+## 24. Secreted protein biomarkers enable early, noninvasive monitoring of dopaminergic differentiation
+- 점수 5 · SCALE · MedicalXpress · 2026-12-24
+- https://medicalxpress.com/news/2026-12-secreted-protein-biomarkers-enable-early.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Parkinson's disease is caused by the progressive loss of dopaminergic neurons in the midbrain substantia nigra, leading to motor symptoms such as tremors and slowed movement. While recent clinical trials using midbrain dopaminergic (mDA) progenitor cells derived from human embryonic stem cells (hESC
+
+## 25. Pancreatic cancer could be easier to treat with drugs that block cellular recycling
+- 점수 5 · DOSE · MedicalXpress · 2026-12-24
+- https://medicalxpress.com/news/2026-12-pancreatic-cancer-easier-drugs-block.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Pancreatic cancer is difficult to catch early, hard to treat and accounts for 8% of all cancer deaths in the United States, according to the American Cancer Society. While innovations like immunotherapy have significantly improved patient outcomes for many cancer types, pancreatic cancer is not one 
+
+## 26. Gut enzyme leakage may help explain how aging affects organs
+- 점수 5 · CUT · MedicalXpress · 2026-12-23
+- https://medicalxpress.com/news/2026-12-gut-enzyme-leakage-aging-affects.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Even the most hardworking organs in our body can get tardy or become weak due to the biochemical changes brought about by aging. The gut works relentlessly, receiving food and digestive enzymes released by nearby organs in close contact, which set off the process of breaking down what we eat. Aging,
+
+## 27. Global gap in healthy aging widens to 35 years, new study finds
+- 점수 5 · WEIGH · MedicalXpress · 2026-12-23
+- https://medicalxpress.com/news/2026-12-global-gap-healthy-aging-widens.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: People around the world are experiencing vastly different levels of health as they age, with inequalities between countries widening despite decades of improvements in age-related health, according to a new Global Burden of Disease (GBD) 2023 study.
 
 ## 28. Eating more fiber helps lower blood pressure, and we may finally know why
 - 점수 5 · CUT · ScienceDaily 전체 · 2026-12-24
@@ -268,7 +273,13 @@
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: School breaks mean lots of time away from usual routines. As the days stretch on, parents may hear a familiar phrase: "I'm booorrrred!" Parents may feel pressure to find something entertaining for their children to do. It can be tempting to suggest an activity, organize an outing or hand over a scre
 
-## 35. Are we starting statins too late? A study of nearly 20,000 young adults offers clues
+## 35. Don't give up—New Year's resolutions are more successful than you might think
+- 점수 5 · 형식? · Phys.org · 2026-12-30
+- https://phys.org/news/2026-12-dont-year-resolutions-successful.html
+- 원문 페이지를 못 받음 (요약만 있음)
+- 요약: Want to start exercising, save money or spend less time scrolling on your phone? A new research study led by Stockholm University shows that the secret to keeping a New Year's resolution is not to try harder, but to take a long-term approach. The study is published in PLOS One and follows up on the 
+
+## 36. Are we starting statins too late? A study of nearly 20,000 young adults offers clues
 - 점수 4 · CUT · ScienceDaily 전체 · 2026-12-24
 - https://www.sciencedaily.com/releases/2026/12/261223070714.htm
 - DOI: 10.7326/ANNALS-26-00190, 10.7326/ANNALS-26-04660
@@ -279,7 +290,7 @@
   - "Researchers from The University of Hong Kong and their colleagues examined electronic health records from Hong Kong covering 19,900 individual adults between the ages of 18 and 39 who were at high risk of cardiovascular disease (contributing 351,994 eligible person-trials between January 2008 and December 2021, with follow-up through December 2022)."
   - "Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return 30-Year Study Challenges What We Know About Ultra-Processed Foods Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life"
 
-## 36. No colonoscopy needed? New stool test detects 90% of colorectal cancer cases
+## 37. No colonoscopy needed? New stool test detects 90% of colorectal cancer cases
 - 점수 4 · CUT · ScienceDaily 전체 · 2026-12-26
 - https://www.sciencedaily.com/releases/2026/12/261220230524.htm
 - DOI: 10.1016/j.chom.2025.07.015
@@ -288,7 +299,7 @@
   - ""Our method detected 90% of cancer cases, a result very close to the 94% detection rate achieved by colonoscopies and better than all current non-invasive detection methods." The researchers believe that incorporating additional clinical data could further improve the model's performance, potentially bringing its detection rate in line with that of colonoscopy."
   - "Scientists Tested 500 People To Find Out What Makes You a “Mosquito Magnet” Real-Life “Dune” Sandworms Hold 540 Million Years of Evolutionary Secrets Magnetic Atoms Reveal Hidden Loop Currents in Quantum Material Scientists Are Harnessing the Quantum Fluctuations of Empty Space"
 
-## 37. Scientists accidentally discover a 100-million-year-old flower hidden inside a rock
+## 38. Scientists accidentally discover a 100-million-year-old flower hidden inside a rock
 - 점수 4 · CUT · ScienceDaily 전체 · 2026-12-26
 - https://www.sciencedaily.com/releases/2026/12/261216074035.htm
 - DOI: 10.1002/ajb2.70286
@@ -300,7 +311,7 @@
   - "With this insight, we were able to assess its most likely affinities, establishing the oldest record of the classic monocot flower morphology of five concentric rings of three organs each." Monocots make up approximately 20% of all known flowering plants."
   - "Despite its remarkable complexity, the entire flower measured no more than 1.5 millimeters tall and just 1.2 millimeters across."
 
-## 38. Scientists develop $60 blood test that detects lung cancer with remarkable accuracy
+## 39. Scientists develop $60 blood test that detects lung cancer with remarkable accuracy
 - 점수 4 · CUT · ScienceDaily 건강 · 2026-12-26
 - https://www.sciencedaily.com/releases/2026/12/261213035452.htm
 - DOI: 10.1038/s41698-026-01547-2
@@ -311,15 +322,6 @@
   - "After training their analytical model, the researchers identified a characteristic signature spanning 170 regions of the genome."
   - "The test currently takes two to three days to complete and costs approximately $60 per sample."
   - "Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return 30-Year Study Challenges What We Know About Ultra-Processed Foods Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life"
-
-## 39. Autism’s many genetic causes may share a surprising biological connection
-- 점수 4 · 형식? · ScienceDaily 전체 · 2026-12-27
-- https://www.sciencedaily.com/releases/2026/12/261220024143.htm
-- DOI: 10.1038/s41586-026-10679-1
-- 주의: 동물 실험
-- 요약: Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary developmental delays, potentially revealing new opportunities for early intervention.
-  - "Schwarz analyzed more than 250 samples from male and female mice at different stages of development, examining the effects of mutations in genes associated with a high risk of ASD across two brain regions."
-  - "A 115-Year Study Reveals a Surprising Answer Scientists Develop a Surprisingly Simple Approach That Could Treat Type 1 Diabetes Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure Scientists Just Found a Clever New Way To Make Things Glow in the Dark"
 
 ## 40. Fitness trackers substitute scores for health goals – stressing users and undermining their judgment
 - 점수 4 · 형식? · The Conversation / MedicalXpress · 2026-12-29
