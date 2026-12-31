@@ -1,20 +1,20 @@
 {
  "week": "2026-12-28",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "status": [
   {
    "feed": "ScienceDaily 전체",
    "url": "https://www.sciencedaily.com/rss/all.xml",
    "ok": true,
    "items": 60,
-   "span_days": 14
+   "span_days": 12
   },
   {
    "feed": "ScienceDaily 별난연구",
    "url": "https://www.sciencedaily.com/rss/strange_offbeat.xml",
    "ok": true,
    "items": 60,
-   "span_days": 42
+   "span_days": 43
   },
   {
    "feed": "ScienceDaily 뇌·마음",
@@ -28,28 +28,28 @@
    "url": "https://www.sciencedaily.com/rss/plants_animals.xml",
    "ok": true,
    "items": 60,
-   "span_days": 35
+   "span_days": 32
   },
   {
    "feed": "ScienceDaily 건강",
    "url": "https://www.sciencedaily.com/rss/top/health.xml",
    "ok": true,
    "items": 60,
-   "span_days": 17
+   "span_days": 18
   },
   {
    "feed": "Phys.org",
    "url": "https://phys.org/rss-feed/",
    "ok": true,
    "items": 30,
-   "span_days": 1
+   "span_days": 2
   },
   {
    "feed": "MedicalXpress",
    "url": "https://medicalxpress.com/rss-feed/",
    "ok": true,
    "items": 30,
-   "span_days": 2
+   "span_days": 3
   },
   {
    "feed": "The Conversation",
@@ -203,32 +203,6 @@
     "형식 SCALE",
     "훅: myth",
     "생활소재: weight loss"
-   ]
-  },
-  {
-   "title": "Scientists find the molecular switch behind a natural defense against Alzheimer's disease",
-   "link": "https://medicalxpress.com/news/2026-12-scientists-molecular-natural-defense-alzheimer.html",
-   "key": "https://medicalxpress.com/news/2026-12-scientists-molecular-natural-defense-alzheimer.html",
-   "summary": "Scientists at the Buck Institute for Research on Aging have identified a molecular mechanism that may explain why people who carry two copies of the APOE2 gene variant are so strikingly resistant to Alzheimer's disease. Publishing in Nature Communications, the team reports that APOE2, which is associated with exceptional longevity, raises levels of a protein-building translation factor called EIF4A1, which rebalances the way neurons manufacture proteins, reining in excess synapses and dialing down pathways tied to Alzheimer's pathology.",
-   "date": "2026-12-23",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-23",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-scientists-molecular-natural-defense-alzheim",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-scientists-molecular-natural-defense-alzheimer.html"
-   ],
-   "format": "WEIGH",
-   "catch": [
-    "상관관계"
-   ],
-   "score": 6,
-   "why": [
-    "형식 WEIGH",
-    "생활소재: aging, alzheimer"
    ]
   },
   {
@@ -555,209 +529,60 @@
    ]
   },
   {
-   "title": "Reverse shocks may explain soft X-rays from a supernova",
-   "link": "https://phys.org/news/2026-12-reverse-soft-rays-supernova.html",
-   "key": "https://phys.org/news/2026-12-reverse-soft-rays-supernova.html",
-   "summary": "The early emission from a supernova shock breakout offers a unique window into the final stages of a massive star's evolution. A research team led by Professor Li Zhuo from the Department of Astronomy at Peking University's School of Physics and the Kavli Institute for Astronomy and Astrophysics has identified reverse shocks as a potential source of thermal X-ray emission during supernova shock breakout.",
-   "date": "2026-12-23",
+   "title": "Scientists solve a 40-year mystery behind the molecular machine that keeps deadly parasites alive",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212075354.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261212075354.htm",
+   "summary": "Scientists have uncovered the inner workings of a gigantic molecular machine that dangerous parasites depend on to survive, solving a nearly 40-year-old mystery. Its unique features could allow researchers to develop drugs that selectively disable parasites without harming human cells.",
+   "date": "2026-12-31",
+   "source": "ScienceDaily 동식물",
+   "first_seen": "2027-01-01",
+   "sources": [
+    "ScienceDaily 동식물"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261212075354.htm"
+   ],
+   "format": "DOSE",
+   "catch": [],
+   "score": 6,
+   "why": [
+    "형식 DOSE",
+    "훅: mystery"
+   ],
+   "text": "Scientists have uncovered the inner workings of a giant molecular machine that some of the world's most dangerous parasites depend on to survive, solving a biological mystery that has persisted for nearly 40 years. A collaboration between the University of Liège and Rockefeller University has revealed the three-dimensional structure of this machinery at near-atomic resolution, showing how it operates and identifying distinctive features that could be exploited to develop new treatments. The machinery is essential to a group of parasites known as trypanosomatids, which cause serious diseases in humans, animals, and plants. Among the human illnesses they cause are leishmaniasis, sleeping sickness, and Chagas disease, which collectively affect several million people worldwide. Existing treatments have significant limitations, including insufficient effectiveness, toxicity, and the emergence of drug resistance. The impact of these parasites extends well beyond human health. Some trypanosomatids infect livestock, resulting in substantial economic losses, while others attack agricultural crops and considerably reduce yields. An Unusual Molecular Mechanism Essential for Parasite Survival One of the most distinctive features of these parasites is the way they process genetic information. In human cells, genetic instructions are initially copied into RNA, which must undergo several modifications before it can direct the production of proteins. One of these steps, called RNA splicing, involves removing sections of the RNA known as introns. \"Trypanosomatids use a very specific form of this process, known as Spliced Leader (SL) RNA trans-splicing,\" explains Arnaud Vanden Broeck, a biologist who leads the Laboratory of RNA Structural Biology and Biochemistry at the University of Liège. \"In these organisms, conventional intron splicing is extremely rare. Instead, virtually all of their messenger RNAs receive the same short RNA sequence, known as the SL RNA, at their 5' end. This step is essential for the maturation of their RNAs and therefore for the functioning of their cells.\" This unusual process presents an attractive opportunity for drug development for two important reasons. The parasites cannot survive without it, and humans do not use this particular form of RNA processing. A treatment capable of interfering with the mechanism could potentially disable the parasites while allowing human cells to function normally. A complex molecular assembly called the trans-spliceosome carries out this essential task. Despite its discovery nearly four decades ago, scientists have struggled to understand how its individual components interact to perform this vital biological reaction. \"We didn't know precisely how its various components were organized or how they worked together to carry out this reaction,\" the researcher continues. \"To obtain high-resolution snapshots of this machine in action, we used cryogenic electron microscopy (cryo-EM), a technique that involves freezing molecules very rapidly and then reconstructing their three-dimensional structure from hundreds of thousands of images.\" The approach allowed researchers to visualize the molecular machinery at two consecutive stages of its operation. One structure captures the attachment of the SL RNA sequence to the messenger RNA, while the other shows the machine immediately after the reaction has finished. The resulting images provide an exceptionally detailed view of how the central components are arranged, how different RNA molecules are positioned throughout the reaction, and how several proteins found exclusively in trypanosomatids contribute to the process. These proteins are absent in humans. \"Despite some similarities with the splicing machinery found in our own cells, the trans-spliceosome has numerous distinctive adaptations.\" The discovery illustrates how evolution has extensively modified an ancient molecular machine, allowing it to take on a different biological function. It also provides valuable insights into the evolutionary history of RNA-processing machinery in eukaryotic organisms. Determining the structure of the trans-spliceosome at near-atomic resolution marks the achievement of a scientific objective that researchers have pursued for decades. Beyond resolving fundamental questions about parasite biology, the findings provide a structural foundation for developing drugs that selectively interfere with this essential machinery. \"Beyond advancing our fundamental understanding of the evolution of life, our study provides a concrete basis for designing molecules capable of specifically disrupting this machinery in parasites, whilst sparing human cells,\" concludes Arnaud Vanden Broeck. The breakthrough offers a promising direction for developing more targeted treatments against parasitic diseases that remain difficult to combat. Materials provided by University of Liège . Note: Content may be edited for style and length. A 30-Year-Old Idea Could Bring Practical Quantum Computers Much Closer Promising Parkinson’s Supplement Fails in Major Clinical Trial",
+   "doi": [
+    "10.1038/s41467-026-77480-6"
+   ],
+   "journal_ref": "Journal Reference : Théo Nadenoen, Franco Agustín Biglione, Marylène Vandevenne, Arnaud Vanden Broeck. Structural basis of step II spliced leader RNA trans-splicing in trypanosomatid parasites . Nature Communications , 2026; 17 (1) DOI: 10.1038/s41467-026-77480-6",
+   "facts": [
+    "Scientists have uncovered the inner workings of a giant molecular machine that some of the world's most dangerous parasites depend on to survive, solving a biological mystery that has persisted for nearly 40 years.",
+    "Instead, virtually all of their messenger RNAs receive the same short RNA sequence, known as the SL RNA, at their 5' end.",
+    "A 30-Year-Old Idea Could Bring Practical Quantum Computers Much Closer Promising Parkinson’s Supplement Fails in Major Clinical Trial"
+   ],
+   "sample": []
+  },
+  {
+   "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+   "link": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+   "key": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+   "summary": "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that although most of the galaxy's mass is concentrated toward its center, nearly half of its ongoing star formation occurs in an extended outer ring. The paper was posted to the arXiv preprint server on Dec. 18.",
+   "date": "2026-12-31",
    "source": "Phys.org",
-   "first_seen": "2026-12-23",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-reverse-soft-rays-supernova.html",
-   "catch_extra": [],
+   "first_seen": "2027-01-01",
    "sources": [
     "Phys.org"
    ],
    "links": [
-    "https://phys.org/news/2026-12-reverse-soft-rays-supernova.html"
+    "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html"
    ],
    "format": "WEIGH",
    "catch": [],
-   "score": 5,
+   "score": 6,
    "why": [
     "형식 WEIGH",
-    "훅: shock"
-   ]
-  },
-  {
-   "title": "Solving the mystery of slow beta decays: The curious case of potassium-54",
-   "link": "https://phys.org/news/2026-12-mystery-beta-decays-curious-case.html",
-   "key": "https://phys.org/news/2026-12-mystery-beta-decays-curious-case.html",
-   "summary": "The nuclear decays that help forge gold and platinum run slower than theory predicts, and the reason has long been debated. Now UT physicists and colleagues have used new theory calculations and powerful tools at Michigan State University's Facility for Rare Isotope Beams (FRIB) to help explain that slowdown. The results, published in Nature Communications, provide a blueprint to understand the origin of heavy elements and the limits of nuclear stability.",
-   "date": "2026-12-23",
-   "source": "Phys.org",
-   "first_seen": "2026-12-23",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-mystery-beta-decays-curious-case.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
+    "훅: unexpected"
    ],
-   "links": [
-    "https://phys.org/news/2026-12-mystery-beta-decays-curious-case.html"
-   ],
-   "format": "PRESS",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 PRESS",
-    "훅: mystery"
-   ]
-  },
-  {
-   "title": "Dinosaur tail preserves tooth marks from a Pyrenees predator's meal",
-   "link": "https://phys.org/news/2026-12-dinosaur-tail-tooth-pyrenees-predator.html",
-   "key": "https://phys.org/news/2026-12-dinosaur-tail-tooth-pyrenees-predator.html",
-   "summary": "A research team led by the Institut Català de Paleontologia Miquel Crusafont (ICP-CERCA) has described one of the most unusual dinosaur fossils discovered in the Pyrenees. It is a semiarticulated fragment of the tail of a herbivorous dinosaur from the hadrosaur group, whose members are popularly known as \"duck-billed\" dinosaurs. The study, published in Scientific Reports, shows that the carcass was consumed by a predator shortly after the animal's death.",
-   "date": "2026-12-23",
-   "source": "Phys.org",
-   "first_seen": "2026-12-23",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-dinosaur-tail-tooth-pyrenees-predator.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
-   ],
-   "links": [
-    "https://phys.org/news/2026-12-dinosaur-tail-tooth-pyrenees-predator.html"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 CUT",
-    "생활소재: cat, dinosaur"
-   ]
-  },
-  {
-   "title": "Experimental mRNA therapy for schizophrenia shows promise",
-   "link": "https://medicalxpress.com/news/2026-12-experimental-mrna-therapy-schizophrenia.html",
-   "key": "https://medicalxpress.com/news/2026-12-experimental-mrna-therapy-schizophrenia.html",
-   "summary": "Investigators from the Icahn School of Medicine at Mount Sinai have identified a rare genetic variant causing severe mental illness in a family and used this discovery to develop an experimental messenger RNA (mRNA) lipid nanoparticle drug. In preclinical studies, the drug successfully passed the blood-brain barrier and reversed certain behavioral abnormalities in mice, providing proof of concept for a new genetically informed treatment strategy for schizophrenia. The findings from the study in Biological Psychiatry are an important step toward bridging the gene-to-drug gap.",
-   "date": "2026-12-23",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-23",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-experimental-mrna-therapy-schizophrenia.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-experimental-mrna-therapy-schizophrenia.html"
-   ],
-   "format": "DOSE",
-   "catch": [
-    "동물 실험"
-   ],
-   "score": 5,
-   "why": [
-    "형식 DOSE",
-    "생활소재: brain, mice"
-   ]
-  },
-  {
-   "title": "Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach",
-   "link": "https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html",
-   "key": "https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html",
-   "summary": "Scientists have recently developed a strategy to build functional nanoparticles directly inside tumor cell mitochondria, triggering pyroptosis and activating long-lasting antitumor immunity. The research, carried out by Professor Han Wei's team from the Hefei Institutes of Physical Science of the Chinese Academy of Sciences, in collaboration with Professor Yuan Yue from the University of Science and Technology of China, was published in Nature Nanotechnology on Dec. 2.",
-   "date": "2026-12-23",
-   "source": "Phys.org",
-   "first_seen": "2026-12-23",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
-   ],
-   "links": [
-    "https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 CUT"
-   ]
-  },
-  {
-   "title": "'Tis the season for sharp rise in drinking and hangover symptoms, study finds",
-   "link": "https://medicalxpress.com/news/2026-12-tis-season-sharp-hangover-symptoms.html",
-   "key": "https://medicalxpress.com/news/2026-12-tis-season-sharp-hangover-symptoms.html",
-   "summary": "During the Christmas and New Year period, alcohol consumption increases significantly, with people typically drinking the equivalent of an extra 125ml (4.2 fluid ounces) glass of wine per day and experiencing worse hangovers than at other times of the year, according to a study of more than 14,000 adults. The findings suggest the festive season could be an effective time to promote healthier drinking habits through public health messaging.",
-   "date": "2026-12-23",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-23",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-tis-season-sharp-hangover-symptoms.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-tis-season-sharp-hangover-symptoms.html"
-   ],
-   "format": "DOSE",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 DOSE",
-    "생활소재: alcohol"
-   ]
-  },
-  {
-   "title": "Targeted treatment of 'unsuitable' donor livers: Active substance improves organ function prior to transplantation",
-   "link": "https://medicalxpress.com/news/2026-12-treatment-unsuitable-donor-livers-substance.html",
-   "key": "https://medicalxpress.com/news/2026-12-treatment-unsuitable-donor-livers-substance.html",
-   "summary": "The demand for donor organs is high; around 1 in 5 patients dies while waiting for a liver transplant. The results of a study by a research team at MedUni Vienna now open up new prospects: Donor livers that are initially classified as unsuitable for transplantation following an examination outside the body could have their function improved through targeted treatment with the active substance norucholic acid. The research is published in the journal eBioMedicine.",
-   "date": "2026-12-23",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-23",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-treatment-unsuitable-donor-livers-substance.",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-treatment-unsuitable-donor-livers-substance.html"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 CUT"
-   ]
-  },
-  {
-   "title": "Eating less sugar early in life may protect your mental health for decades",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261218221256.htm",
-   "summary": "A historical experiment involving British sugar rationing suggests that limiting sugar during pregnancy and early childhood may offer lasting protection against anxiety and depression. People exposed to sugar restrictions throughout their first 1,000 days had substantially lower risks of both conditions and received their first recorded diagnoses years later.",
-   "date": "2026-12-23",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-24",
-   "text": "The amount of sugar people are exposed to before birth and during early childhood may influence their mental health decades later. Research published in General Psychiatry found that individuals who experienced sugar rationing during the first 1,000 days after conception were less likely to develop anxiety and depression later in life. The study took advantage of a historic change in British food policy to explore the potential long-term relationship between early nutrition and mental health. In September 1953, the United Kingdom ended sugar rationing, leading to a sharp increase in sugar consumption while the availability of other foods remained relatively unchanged. This shift provided researchers with a natural experiment to investigate the potential health effects of early sugar exposure. The team examined data from 66,223 UK Biobank participants born around the time rationing ended. They compared individuals who experienced different lengths of sugar restriction, from those exposed only during pregnancy to those exposed from conception until approximately two years of age. Rather than relying on individual dietary records, the researchers estimated exposure based on participants' birth dates and the timing of the policy change. Overall, people exposed to sugar rationing had a 17% lower risk of anxiety and a 14% lower risk of depression than those who experienced no rationing. The differences were even more pronounced among individuals who experienced sugar restrictions from conception through age two. This group had approximately 24% and 21% lower relative risks of anxiety and depression, respectively. In general, longer exposure to rationing during early development was associated with greater reductions in risk. The researchers also investigated whether early sugar exposure was related to the timing of mental health diagnoses. Among participants exposed to rationing throughout their first 1,000 days, anxiety was first diagnosed about two years later and depression about four years later than among those who had not experienced sugar restrictions during this period. The authors identified several potential biological explanations for these findings. Nutrition during critical stages of development may influence how the body regulates stress, controls inflammation, and supports brain development. Although previous research has suggested these mechanisms, they were not directly investigated in the UK Biobank study. The results highlight the need to better understand how nutrition during pregnancy and infancy may influence mental health throughout life. The findings do not establish that consuming less sugar directly reduces the risk of anxiety or depression. The researchers used historical rationing policies to estimate sugar exposure rather than measuring how much sugar each participant consumed during childhood. Other factors that were not measured, including additional aspects of maternal nutrition, could also have contributed to the observed differences. By connecting a decades-old change in food policy with health records collected later in life, the study provides further evidence that nutrition during early development may influence both the likelihood and timing of common mental health conditions. Future studies that directly assess individual dietary habits and investigate more diverse populations could help clarify this relationship and determine its broader implications for public health. Materials provided by Shanghai Jiao Tong University Journal Center . Note: Content may be edited for style and length. Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return 30-Year Study Challenges What We Know About Ultra-Processed Foods Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life",
-   "facts": [
-    "Research published in General Psychiatry found that individuals who experienced sugar rationing during the first 1,000 days after conception were less likely to develop anxiety and depression later in life.",
-    "In September 1953, the United Kingdom ended sugar rationing, leading to a sharp increase in sugar consumption while the availability of other foods remained relatively unchanged.",
-    "The team examined data from 66,223 UK Biobank participants born around the time rationing ended.",
-    "Overall, people exposed to sugar rationing had a 17% lower risk of anxiety and a 14% lower risk of depression than those who experienced no rationing.",
-    "This group had approximately 24% and 21% lower relative risks of anxiety and depression, respectively.",
-    "Among participants exposed to rationing throughout their first 1,000 days, anxiety was first diagnosed about two years later and depression about four years later than among those who had not experienced sugar restrictions during this period.",
-    "Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return 30-Year Study Challenges What We Know About Ultra-Processed Foods Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life"
-   ],
-   "doi": [
-    "10.1002/gps3.70038"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Xiuping Dou, Yang Su, Yao Huang, Man He, Bingying Zhang, Xuejin Li, Hualiang Lin, Yin Yang. Sugar restriction during the first 1000 days after conception and its association with decreased risk of anxiety and depression . General Psychiatry , 2026; 39 (4) DOI: 10.1002/gps3.70038",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261218221256.htm"
-   ],
-   "format": "SCALE",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 SCALE"
-   ]
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html"
   },
   {
    "title": "Secreted protein biomarkers enable early, noninvasive monitoring of dopaminergic differentiation",
@@ -808,52 +633,73 @@
    ]
   },
   {
-   "title": "Gut enzyme leakage may help explain how aging affects organs",
-   "link": "https://medicalxpress.com/news/2026-12-gut-enzyme-leakage-aging-affects.html",
-   "key": "https://medicalxpress.com/news/2026-12-gut-enzyme-leakage-aging-affects.html",
-   "summary": "Even the most hardworking organs in our body can get tardy or become weak due to the biochemical changes brought about by aging. The gut works relentlessly, receiving food and digestive enzymes released by nearby organs in close contact, which set off the process of breaking down what we eat. Aging, however, can disrupt this system. In older animals, pancreatic digestive enzymes appear to leak continuously from the gastrointestinal tract into the bloodstream.",
-   "date": "2026-12-23",
+   "title": "Smoking doesn't just cause lung cancer—it shapes which mutations help tumors grow",
+   "link": "https://medicalxpress.com/news/2026-12-doesnt-lung-cancer-mutations-tumors.html",
+   "key": "https://medicalxpress.com/news/2026-12-doesnt-lung-cancer-mutations-tumors.html",
+   "summary": "Researchers recognize smoking as a major cause of lung cancer. Now, a new Yale Cancer Center study has found that inhaling tobacco smoke also changes the environment inside the lungs, which in turn impacts the way cancer develops. The findings were published Dec. 17 in PLOS Genetics.",
+   "date": "2026-12-24",
    "source": "MedicalXpress",
    "first_seen": "2026-12-24",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-gut-enzyme-leakage-aging-affects.html",
-   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
    "links": [
-    "https://medicalxpress.com/news/2026-12-gut-enzyme-leakage-aging-affects.html"
+    "https://medicalxpress.com/news/2026-12-doesnt-lung-cancer-mutations-tumors.html"
    ],
    "format": "CUT",
    "catch": [],
    "score": 5,
    "why": [
-    "형식 CUT",
-    "생활소재: aging"
-   ]
+    "형식 CUT"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-doesnt-lung-cancer-mutations-tumors.html"
   },
   {
-   "title": "Global gap in healthy aging widens to 35 years, new study finds",
-   "link": "https://medicalxpress.com/news/2026-12-global-gap-healthy-aging-widens.html",
-   "key": "https://medicalxpress.com/news/2026-12-global-gap-healthy-aging-widens.html",
-   "summary": "People around the world are experiencing vastly different levels of health as they age, with inequalities between countries widening despite decades of improvements in age-related health, according to a new Global Burden of Disease (GBD) 2023 study.",
-   "date": "2026-12-23",
+   "title": "GLP-1 use linked to lower cardiovascular risk among adults with liver disease",
+   "link": "https://medicalxpress.com/news/2026-12-glp-linked-cardiovascular-adults-liver.html",
+   "key": "https://medicalxpress.com/news/2026-12-glp-linked-cardiovascular-adults-liver.html",
+   "summary": "GLP-1 drugs may reduce the risk of heart attacks and other cardiovascular events in adults living with steatotic liver disease, commonly known as fatty liver disease, according to a new study by researchers in the Penn State College of Medicine. The condition is estimated to affect more than 1 in 3 adults in the United States.",
+   "date": "2026-12-24",
    "source": "MedicalXpress",
    "first_seen": "2026-12-24",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-global-gap-healthy-aging-widens.html",
-   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
    "links": [
-    "https://medicalxpress.com/news/2026-12-global-gap-healthy-aging-widens.html"
+    "https://medicalxpress.com/news/2026-12-glp-linked-cardiovascular-adults-liver.html"
    ],
-   "format": "WEIGH",
+   "format": "CUT",
+   "catch": [
+    "상관관계"
+   ],
+   "score": 5,
+   "why": [
+    "형식 CUT"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-glp-linked-cardiovascular-adults-liver.html"
+  },
+  {
+   "title": "National trial finds free mobile app improves teen recovery after spine surgery",
+   "link": "https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html",
+   "key": "https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html",
+   "summary": "Nearly half a million children and adolescents undergo major inpatient surgery each year, and for some, pain lingers long after they heal. A new study published in PAIN found that teens who used a mobile app, SurgeryPal, after spinal fusion surgery for scoliosis had greater, lasting improvement in how much pain interfered with their daily lives.",
+   "date": "2026-12-24",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-24",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html"
+   ],
+   "format": "SCALE",
    "catch": [],
    "score": 5,
    "why": [
-    "형식 WEIGH",
-    "생활소재: aging"
-   ]
+    "형식 SCALE",
+    "생활소재: children, teen"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html"
   },
   {
    "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
@@ -953,6 +799,31 @@
    ]
   },
   {
+   "title": "Using fruit flies to explore how enzymes may regulate sleep",
+   "link": "https://medicalxpress.com/news/2026-12-fruit-flies-explore-enzymes.html",
+   "key": "https://medicalxpress.com/news/2026-12-fruit-flies-explore-enzymes.html",
+   "summary": "Sleep is a fundamental biological process that helps maintain normal brain function and overall health. Although its regulation involves complex interactions between the brain, hormones and other physiological systems, growing evidence suggests that cellular metabolism also plays an important role. Metabolic processes provide cells with the energy and molecular resources they need to function, and thus they also influence the neural circuits responsible for sleep and wakefulness.",
+   "date": "2026-12-25",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-25",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-fruit-flies-explore-enzymes.html"
+   ],
+   "format": "DOSE",
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 5,
+   "why": [
+    "형식 DOSE",
+    "생활소재: sleep, brain"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-fruit-flies-explore-enzymes.html"
+  },
+  {
    "title": "A common dietary fat may be fueling chronic itching",
    "link": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm",
    "key": "https://sciencedaily.com/releases/2026/12/261214215235.htm",
@@ -1018,6 +889,54 @@
     "형식 CUT",
     "훅: unexpected"
    ]
+  },
+  {
+   "title": "How long parents sleep predicts how long their children later sleep, study finds",
+   "link": "https://medicalxpress.com/news/2026-12-parents-children.html",
+   "key": "https://medicalxpress.com/news/2026-12-parents-children.html",
+   "summary": "Sleep problems, anxiety and depression often emerge together, in some cases affecting more than one member of the same family. Understanding how sleep and mental health symptoms are connected and why related people sometimes share these difficulties may help to develop better initiatives for supporting entire families.",
+   "date": "2026-12-26",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-27",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-parents-children.html"
+   ],
+   "format": "PRESS",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 PRESS",
+    "생활소재: sleep, children"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-parents-children.html"
+  },
+  {
+   "title": "Leisure-time exercise linked to lower risk of depression, anxiety and PTSD",
+   "link": "https://medicalxpress.com/news/2026-12-leisure-linked-depression-anxiety-ptsd.html",
+   "key": "https://medicalxpress.com/news/2026-12-leisure-linked-depression-anxiety-ptsd.html",
+   "summary": "The various health benefits of physical activity are widely known and well-documented. In addition to helping with weight management and improving the function of the heart, lungs, muscles and bones, exercise can improve people's mood and contribute to their mental health.",
+   "date": "2026-12-27",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-28",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-leisure-linked-depression-anxiety-ptsd.html"
+   ],
+   "format": "CUT",
+   "catch": [
+    "상관관계"
+   ],
+   "score": 5,
+   "why": [
+    "형식 CUT",
+    "생활소재: exercise"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-leisure-linked-depression-anxiety-ptsd.html"
   },
   {
    "title": "New technology enables gut bacteria to record environmental changes in their DNA",
@@ -1094,6 +1013,151 @@
    ]
   },
   {
+   "title": "What day is it? The science of losing track of time between Christmas and New Year's",
+   "link": "https://phys.org/news/2026-12-day-science-track-christmas-year.html",
+   "key": "https://phys.org/news/2026-12-day-science-track-christmas-year.html",
+   "summary": "There's a peculiar period between Christmas and New Year's, often dubbed \"Twixmas,\" when the normal rhythm of life has been all but lost. Instead of waking up before the sun has even risen to get ready for work, you may find yourself eating leftover cheese in your pajamas at 11 a.m.—wondering what day it is and having absolutely no idea when you last put the trash cans out.",
+   "date": "2026-12-30",
+   "source": "Phys.org",
+   "first_seen": "2026-12-30",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-day-science-track-christmas-year.html"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 SCALE",
+    "생활소재: cheese"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-day-science-track-christmas-year.html"
+  },
+  {
+   "title": "The history of eating humble pie: Nothing got thrown away after a medieval Christmas feast",
+   "link": "https://phys.org/news/2026-12-history-humble-pie-thrown-medieval.html",
+   "key": "https://phys.org/news/2026-12-history-humble-pie-thrown-medieval.html",
+   "summary": "In the U.K., the equivalent of 7.5 million mince pies, 17.2 million Brussels sprouts and 11.3 million roasted potatoes is thrown away over the Christmas period each year. Wasted food amounts to some 4.2 million Christmas dinners.",
+   "date": "2026-12-29",
+   "source": "Phys.org",
+   "first_seen": "2026-12-30",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-history-humble-pie-thrown-medieval.html"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 SCALE"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-history-humble-pie-thrown-medieval.html"
+  },
+  {
+   "title": "Stressed adults are turning to toys—here's the type of play that actually helps, according to research",
+   "link": "https://phys.org/news/2026-12-stressed-adults-toys-play.html",
+   "key": "https://phys.org/news/2026-12-stressed-adults-toys-play.html",
+   "summary": "As the news feels more relentless—from conflict to a warming climate—many adults are reaching for something unexpected: toys.",
+   "date": "2026-12-29",
+   "source": "Phys.org",
+   "first_seen": "2026-12-30",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-stressed-adults-toys-play.html"
+   ],
+   "format": "",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "훅: unexpected, actually",
+    "생활소재: stress"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-stressed-adults-toys-play.html"
+  },
+  {
+   "title": "A tiny chip reveals a hidden weakness in a rare kidney cancer",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261230080903.htm",
+   "summary": "Tiny tumor-on-a-chip models have revealed that two genetically similar cancers use surprisingly different strategies to secure their blood supply. The discovery exposes a hidden dependency in a rare kidney cancer that could point to new treatment opportunities.",
+   "date": "2026-12-31",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2027-01-01",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261230080903.htm"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 CUT",
+    "훅: surpris"
+   ],
+   "text": "Two rare cancers that share striking genetic similarities have surprisingly different ways of building the blood supply they need to grow. By recreating key features of both cancers on tiny chips, researchers at Kyoto University discovered that one relies heavily on help from neighboring cells, while the other can stimulate blood vessel growth without them. The discovery offers fresh insight into how tumors secure the resources they need to thrive and could help researchers develop and test new cancer treatments. Growing tumors depend on a steady supply of oxygen and nutrients delivered through blood vessels. A biological process known as angiogenesis , in which new blood vessels sprout from existing ones, can fuel further tumor growth. The extent of this process varies considerably among cancers, but it is particularly important in tumors that develop extensive networks of blood vessels. Two cancers known for their dense networks of blood vessels are TFE3-rearranged renal cell carcinoma , or TFE3-RCC , a rare form of kidney cancer, and alveolar soft part sarcoma , or ASPS , an exceptionally rare cancer that begins in soft tissues. These cancers have similar tumor structures and patterns of gene activity. Until now, however, researchers did not know whether they used the same biological mechanisms to stimulate blood vessel formation. Their rarity has made that question particularly difficult to answer because relatively few patient tissue samples are available for research. To overcome this obstacle, the Kyoto University team developed a miniature model of TFE3-RCC on a chip. The researchers could then compare it with an ASPS model they had previously created that successfully mimics the formation of blood vessels around tumors. To build the kidney cancer model, the researchers placed tumor cells from mice alongside two types of human cells in a miniature device containing tiny fluid channels. The human cells included endothelial cells , which line the inside of blood vessels, and pericytes , which surround and support them. After nine days of growing the three cell types together, the researchers found that the new model successfully reproduced the blood vessel formation associated with TFE3-RCC, much like their earlier ASPS model. It also captured important interactions between tumor cells and blood vessels. When the team compared the two models, an unexpected difference emerged. \"We observed that, despite their genetic similarities, TFE3-RCC required pericytes for robust angiogenesis whereas ASPS could induce angiogenesis independently,\" says first author Atsuya Kitada. To understand why the kidney cancer depended so heavily on pericytes, the researchers examined publicly available data comparing gene activity in TFE3-RCC and healthy kidney tissue. They also measured the levels of proteins involved in the formation of blood vessels. The analysis revealed that a gene called TGFB2 was more active in the kidney cancer than in normal kidney tissue. The researchers also found that the presence of pericytes lowered the concentration of the TGFβ2 protein in the liquid surrounding the cells in the laboratory model. A further experiment helped explain why that mattered. When the researchers used neutralizing antibodies to block the activity of TGFβ, more blood vessels formed. Together, the results show that TGFβ acts as a natural brake on blood vessel formation in the TFE3-RCC model. Pericytes appear to help release that brake by reducing the levels of substances in the tumor's immediate surroundings that would otherwise inhibit the growth of new blood vessels. The new kidney cancer model gives scientists a way to investigate how blood vessels develop in rare cancers, even when patient samples are difficult to obtain. Its first comparison with the ASPS model has already revealed important differences in how the two cancers stimulate blood vessel growth. The technology could also help researchers develop and evaluate potential treatments for a range of other cancers. \"Our model successfully reproduces the highly vascularized microenvironment of TFE3-RCC using only three cell types,\" says first author Atsuya Kitada. \"By reconstructing complex biological tissues in a simplified manner, we are able to identify key factors involved in tumor growth and angiogenesis.\" Materials provided by Kyoto University . Note: Content may be edited for style and length. A 30-Year-Old Idea Could Bring Practical Quantum Computers Much Closer Promising Parkinson’s Supplement Fails in Major Clinical Trial",
+   "doi": [
+    "10.1002/advs.78944"
+   ],
+   "journal_ref": "Journal Reference : Atsuya Kitada, Miwa Tanaka, Masaya Baba, Satomi Matsumoto, Kazuya Fujimoto, Takuro Nakamura, Ryuji Yokokawa. Reconstitution of Vascularized TFE3‐Rearranged Renal Cell Carcinoma‐on‐a‐Chip via Pericyte Integration and TGFβ Neutralization . Advanced Science , 2026; DOI: 10.1002/advs.78944",
+   "facts": [
+    "Two cancers known for their dense networks of blood vessels are TFE3-rearranged renal cell carcinoma , or TFE3-RCC , a rare form of kidney cancer, and alveolar soft part sarcoma , or ASPS , an exceptionally rare cancer that begins in soft tissues.",
+    "To overcome this obstacle, the Kyoto University team developed a miniature model of TFE3-RCC on a chip.",
+    "After nine days of growing the three cell types together, the researchers found that the new model successfully reproduced the blood vessel formation associated with TFE3-RCC, much like their earlier ASPS model.",
+    "\"We observed that, despite their genetic similarities, TFE3-RCC required pericytes for robust angiogenesis whereas ASPS could induce angiogenesis independently,\" says first author Atsuya Kitada.",
+    "To understand why the kidney cancer depended so heavily on pericytes, the researchers examined publicly available data comparing gene activity in TFE3-RCC and healthy kidney tissue.",
+    "The analysis revealed that a gene called TGFB2 was more active in the kidney cancer than in normal kidney tissue.",
+    "The researchers also found that the presence of pericytes lowered the concentration of the TGFβ2 protein in the liquid surrounding the cells in the laboratory model.",
+    "Together, the results show that TGFβ acts as a natural brake on blood vessel formation in the TFE3-RCC model.",
+    "\"Our model successfully reproduces the highly vascularized microenvironment of TFE3-RCC using only three cell types,\" says first author Atsuya Kitada.",
+    "A 30-Year-Old Idea Could Bring Practical Quantum Computers Much Closer Promising Parkinson’s Supplement Fails in Major Clinical Trial"
+   ],
+   "sample": []
+  },
+  {
+   "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261222065132.htm",
+   "summary": "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the last survivors of this ancient lineage.",
+   "date": "2026-12-31",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2027-01-01",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261222065132.htm"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 CUT",
+    "훅: bizarre"
+   ],
+   "text": "The sight of a saltwater crocodile basking on a mudbank is one of the most iconic and intimidating images of northern Australia. Yet the crocodiles that inhabit the region today are just the survivors of a much richer and stranger lost world. Until recently, Australasia was home not just to the familiar crocodiles found in tropical waterways, but also to a unique cast of crocs unlike any living species. Our recent review of evidence from the past 129,000 years reveals a dramatic story of extinctions, human encounters, and survival against the odds. Modern crocodiles are members of the genus Crocodyls , but an entirely different group of crocodylians known as mekosuchines once dominated the region. For more than 50 million years, mekosuchines were the apex predators of Australasia. Some even survived to meet humans. These remarkable animals came in an astonishing variety of shapes and sizes, inhabiting many different environments. Some were giant semi-aquatic ambush predators, much like the saltwater crocodiles that still patrol northern rivers today. Others were much smaller “dwarf” species that inhabited islands such as New Caledonia. Most terrifyingly, some species possessed blade-like serrated teeth and probably hunted their prey on land. We pieced together a record of crocodylians over the past 129,000 years from scattered and highly fragmentary remains recovered from more than 20 archaeological and palaeontological sites. Most are located in Australia, though some are found in New Guinea, and a handful more across the southwest Pacific. At archaeological sites on the Australian mainland, as well as in the Torres Strait and New Guinea, researchers have uncovered the broken bones and teeth of modern crocodile species, showing that these formidable reptiles have shared landscapes with people for thousands of years. Ancient rock art, some dating back around 20,000 years, reveals that Indigenous Australians were closely observing and depicting these animals for millennia. The distribution of archaeological remains and rock art closely mirrors the modern ranges of crocodiles today. This points to a long and relatively stable coexistence between humans and these powerful predators. Archaeological evidence shows that humans did occasionally eat crocodiles, and sometimes even crafted pendants from their teeth. Yet such discoveries are quite rare. When ancient archaeological sites do yield crocodile bones, there are usually only a handful of them. The evidence suggests crocodiles were hunted only rarely. This is not surprising. Adult saltwater crocodiles are enormous, immensely powerful, and highly lethal to humans. For ancient communities, engaging with these apex predators would have been a hazardous undertaking, and something mostly avoided. But modern crocodiles weren’t alone in these ancient landscapes. Fossils show they shared them with the mekosuchines. On mainland Australia, mekosuchines are currently only known from fossils. Most remains date from more than 40,000 years ago. We currently have no evidence of these extinct crocs from archaeological sites or in ancient rock art. We don’t know if humans and mekosuchines ever directly interacted in Australia. Their disappearance occurred around the same time as the extinction of other Australian megafauna , potentially after a long period of coexistence with humans. The exact cause of their demise in Australia remains a mystery. However, the story is different on the islands of New Caledonia, Vanuatu and Fiji. There, some mekosuchine species managed to survive into much more recent times. And humans almost certainly encountered them directly. The extinct crocs of New Caledonia and Vanuatu were small, reaching less than two meters in length as adults. They also likely lived more on land than today’s semi-aquatic crocodiles. Their small statures and terrestrial lives would have made them far more accessible for human hunters. Tragically, the known record of these island mekosuchines ends within a few centuries of human settlement. In several cases, their remains were found in association with human artifacts and middens. In one example from Vanuatu, a mekosuchine limb bone appears to bear the gnaw marks of a rat, an invasive species introduced to the island by humans. While definitive proof is elusive, it seems likely that direct or indirect human involvement may be the reason for the disappearance of these “dwarf” island crocodylians. We are now living through the Anthropocene, an age when humans are profoundly influencing the planet and extinctions are accelerating, as is particularly evident in Australia. The prehistoric past is not just a record of vanished worlds, but a warning for the future. Understanding how apex predators like crocodiles responded to past climatic changes, environmental upheaval, and human impacts provides important clues for their conservation in the future. To truly unravel these questions will take the combined work of palontologists, archaeologists, ecologists and conservationists. Just as crucial will be deep engagement with Indigenous knowledge and land managers, whose long histories of observing and living alongside these animals offer clues for protecting the world’s remaining crocodiles, and the threatened ecosystems they inhabit. Materials provided by The Conversation . Original written by Jorgo Ristevski, Julien Louys, and Nicole Boivin. Note: Content may be edited for style and length. A 30-Year-Old Idea Could Bring Practical Quantum Computers Much Closer Promising Parkinson’s Supplement Fails in Major Clinical Trial",
+   "doi": [
+    "10.1093/zoolinnean/zlag065"
+   ],
+   "journal_ref": "Journal Reference : Jorgo Ristevski, Julien Louys, Sue O’Connor, Adam M Yates, Molly Husdell, Gilbert J Price, Sean Ulm, Ian J McNiven, Steven W Salisbury, Nicole Boivin. The late Quaternary crocodylian record from Australasia . Zoological Journal of the Linnean Society , 2026; 207 (1) DOI: 10.1093/zoolinnean/zlag065",
+   "facts": [
+    "Our recent review of evidence from the past 129,000 years reveals a dramatic story of extinctions, human encounters, and survival against the odds.",
+    "For more than 50 million years, mekosuchines were the apex predators of Australasia.",
+    "We pieced together a record of crocodylians over the past 129,000 years from scattered and highly fragmentary remains recovered from more than 20 archaeological and palaeontological sites.",
+    "Ancient rock art, some dating back around 20,000 years, reveals that Indigenous Australians were closely observing and depicting these animals for millennia.",
+    "Most remains date from more than 40,000 years ago.",
+    "There, some mekosuchine species managed to survive into much more recent times.",
+    "A 30-Year-Old Idea Could Bring Practical Quantum Computers Much Closer Promising Parkinson’s Supplement Fails in Major Clinical Trial"
+   ],
+   "sample": []
+  },
+  {
    "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
    "link": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
    "key": "https://sciencedaily.com/releases/2026/12/261223070714.htm",
@@ -1165,48 +1229,6 @@
    ]
   },
   {
-   "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261216074035.htm",
-   "summary": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkably preserved 100-million-year-old fossil, officially named Tomlinsoniella pedicellata.",
-   "date": "2026-12-26",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-27",
-   "text": "A remarkably preserved flower that bloomed when dinosaurs roamed Earth has been discovered hidden inside a rock collected more than 130 years ago. The unexpected find offers a rare glimpse into the early evolution of flowering plants and reveals how surprisingly familiar some prehistoric flowers looked. In a study published in the American Journal of Botany , researchers from the United States and United Kingdom describe the extraordinary fossil, which dates to the mid-Cretaceous period (around 100 million years ago). Named Tomlinsoniella pedicellata , the flower is smaller than a grain of rice. It represents an exceptionally early example of a flower belonging to the monocots, one of the major groups of flowering plants alive today. The fossil was hidden within a rock from the Dakota Formation, a geological formation renowned for the ancient plant remains preserved in its sandstone. Between the 1870s and 1890s, Leo Lesquereux, a pioneer in the study of American fossil plants, collected and published descriptions of specimens from the Dakota Formation in Kansas. These samples have since been housed in the Division of Paleobotany at the Smithsonian National Museum of Natural History in Washington, D.C. The discovery occurred entirely by chance. Professor Steven Manchester, a paleobotanist at the Florida Museum of Natural History, had borrowed one of Lesquereux's specimens to investigate a different fossil flower known as Dakotanthus . Manchester examined the rock using micro-CT scanning, an advanced X-ray imaging technique that produces detailed images of successive layers within an object. These images can be combined to create a three-dimensional reconstruction, allowing scientists to investigate structures hidden deep inside solid rock without damaging the specimen. During the examination, Manchester spotted an unexpected flower-shaped structure completely enclosed within the rock. Its arrangement of parts immediately reminded him of a typical monocot flower. Remarkably, the fossil contained no actual flower tissue. When the ancient flower fell into clay-rich sand, sediment accumulated around it and eventually hardened. The organic material subsequently decomposed, leaving behind a tiny cavity that captured the flower's external features in extraordinary detail. Manchester presented the scans during a weekly virtual meeting dedicated to unusual fossil plants with botanist Walter Judd of the University of Minnesota and paleobotanist Bruce Tiffney of the University of California, Santa Barbara. The researchers quickly recognized similarities to monocots, particularly palms, and contacted palm specialists Dr. John Dransfield and Professor William J. Baker at the Royal Botanic Gardens, Kew. Dr. Bruce H. Tiffney, study co-author and Professor Emeritus of Earth Science and of Biology at the University of California, Santa Barbara, says: \"This fossil was a void in the rock, left behind after its organic remains decayed, which faithfully replicated the external shape of the flower in negative. Such \"negative\" fossils have previously been hard to interpret, but the advent of micro-computed tomography has allowed us to image them and then invert the image to create a positive matching the original organ. With this insight, we were able to assess its most likely affinities, establishing the oldest record of the classic monocot flower morphology of five concentric rings of three organs each.\" Monocots make up approximately 20% of all known flowering plants. Their name refers to a defining characteristic: their seeds contain a single embryonic leaf, known as a cotyledon. This diverse group includes many plants that are essential to human life, such as cereal crops, bananas, and yams, as well as ornamental plants like orchids. Genetic evidence suggests that monocots first appeared during the Early Cretaceous. However, relatively few monocot fossils have been discovered in rocks dating to the middle of the Cretaceous or earlier. This limited fossil record has made it difficult for scientists to determine what role these plants played in the early diversification of flowering plants. One of the most recognizable characteristics of monocot flowers is that their components are typically arranged in multiples of three. The newly identified fossil displays precisely this pattern, with three sepals, three petals, six stamens (male parts) arranged in two groups of three, and three carpels (female parts). The carpels, which are the reproductive structures that contain the developing ovules, were shaped like small flasks. They were also apocarpous, a botanical term describing carpels that remain separate rather than being fused together. Despite its remarkable complexity, the entire flower measured no more than 1.5 millimeters tall and just 1.2 millimeters across. Even more striking is how closely the prehistoric specimen resembles flowers growing today. A cross-sectional image of the fossil looks so familiar that it could almost pass for an illustration of a monocot flower in a modern botany textbook. The basic structural pattern seen in the fossil remains widespread in gardens and floral arrangements today. Familiar flowers such as lilies, tulips, and daffodils all share this characteristic monocot arrangement. However, the presence of separate, unfused carpels distinguishes the ancient flower from most living monocots. This unusual feature is found in only a small number of modern evolutionary lineages. After evaluating the possible relationships between the fossil and living plants, the researchers concluded that Tomlinsoniella most closely resembles an extinct palm, probably belonging to the fan palm subfamily. If this interpretation is correct, the discovery represents the oldest known fossil evidence of this group of palms. It could provide valuable insights into the early history of palm evolution, a subject that researchers at the Royal Botanic Gardens, Kew, have investigated for many years. The discovery has even broader implications for understanding the evolution of flowering plants. It provides by far the oldest known evidence of the classic monocot flower arrangement, a structural pattern that may have helped this group become so evolutionarily successful. Monocots now encompass approximately 70,000 living species. Professor William J. Baker, study co-author and Senior Research Leader in Plant Systematics at the Royal Botanic Gardens, Kew, says: \"To find a fossil flower as perfect as this one emerging unexpectedly from this rock is an incredible thrill. This ancient flower seems so familiar and modern to us that we would not be surprised to see this plant alive today. The timing of the origins of flowering plants remains one of biology's unsolved mysteries, a fossil like this brings us a step closer to the answer.\" Modern Technology Unlocks Secrets of Historic Museum Collections Further research will be necessary to establish exactly where T. pedicellata belongs within the evolutionary tree of plants. Nevertheless, the fossil provides an important new clue to how flowering plants developed and diversified during the age of the dinosaurs. The unexpected discovery also demonstrates the enduring scientific importance of museum collections. Specimens gathered generations or even centuries ago can contain previously undetectable evidence that becomes accessible as new imaging and analytical technologies emerge. This potential is highlighted in Kew's State of the World's Plants and Fungi 2026 report, which examines how technological advances are revolutionizing centuries-old methods of studying plants and fungi at a critical moment for the survival of Earth's biodiversity. Materials provided by Royal Botanic Gardens, Kew . Note: Content may be edited for style and length. This Ancient Seaweed Survived 500 Million Years. Climate Change May Be Its Greatest Test The Last Great Cosmic Firework of the Milky Way May Have Left Behind a Stunning Secret",
-   "facts": [
-    "A remarkably preserved flower that bloomed when dinosaurs roamed Earth has been discovered hidden inside a rock collected more than 130 years ago.",
-    "In a study published in the American Journal of Botany , researchers from the United States and United Kingdom describe the extraordinary fossil, which dates to the mid-Cretaceous period (around 100 million years ago).",
-    "Between the 1870s and 1890s, Leo Lesquereux, a pioneer in the study of American fossil plants, collected and published descriptions of specimens from the Dakota Formation in Kansas.",
-    "With this insight, we were able to assess its most likely affinities, establishing the oldest record of the classic monocot flower morphology of five concentric rings of three organs each.\" Monocots make up approximately 20% of all known flowering plants.",
-    "Despite its remarkable complexity, the entire flower measured no more than 1.5 millimeters tall and just 1.2 millimeters across.",
-    "Monocots now encompass approximately 70,000 living species.",
-    "This potential is highlighted in Kew's State of the World's Plants and Fungi 2026 report, which examines how technological advances are revolutionizing centuries-old methods of studying plants and fungi at a critical moment for the survival of Earth's biodiversity.",
-    "This Ancient Seaweed Survived 500 Million Years."
-   ],
-   "doi": [
-    "10.1002/ajb2.70286"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Bruce H. Tiffney, Walter S. Judd, William J. Baker, John Dransfield, Steven R. Manchester. A mid‐Cretaceous monocot flower from the Dakota Sandstone of Kansas and its potential implications for the fossil record of palms . American Journal of Botany , 2026; 113 (11) DOI: 10.1002/ajb2.70286",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261216074035.htm"
-   ],
-   "format": "CUT",
-   "seen": "2026-12-21",
-   "catch": [],
-   "score": 4,
-   "why": [
-    "형식 CUT",
-    "훅: accidental",
-    "생활소재: dinosaur",
-    "이미 본 소재(2026-12-21)"
-   ]
-  },
-  {
    "title": "Scientists develop $60 blood test that detects lung cancer with remarkable accuracy",
    "link": "https://www.sciencedaily.com/releases/2026/12/261213035452.htm",
    "key": "https://sciencedaily.com/releases/2026/12/261213035452.htm",
@@ -1243,52 +1265,6 @@
    "score": 4,
    "why": [
     "형식 CUT"
-   ]
-  },
-  {
-   "title": "Fitness trackers substitute scores for health goals – stressing users and undermining their judgment",
-   "link": "https://theconversation.com/fitness-trackers-substitute-scores-for-health-goals-stressing-users-and-undermining-their-judgment-297602",
-   "key": "https://theconversation.com/fitness-trackers-substitute-scores-for-health-goals-stressing-users-and-undermining-their-judgment-297602",
-   "summary": "It is 11:48 on a Tuesday night, and you're walking laps around your kitchen. You are not restless. But your watch says 9,997 steps, and the daily goal is 10,000. Three more steps and the screen will burst into a small celebration. If you stop now, today goes down as a miss.",
-   "date": "2026-12-29",
-   "source": "The Conversation",
-   "first_seen": "2026-12-29",
-   "text": "It is 11:48 on a Tuesday night, and you’re walking laps around your kitchen. You are not restless. But your watch says 9,997 steps, and the daily goal is 10,000. Three more steps and the screen will burst into a small celebration. If you stop now, today goes down as a miss. Those three steps do virtually nothing for your heart, but they do a great deal for the number on your device. As a researcher who studies everyday surveillance , I think a lot about that gap between your actual health and the measurable metrics a wearable can track. These devices are sold as self-care. What they teach users is score-care. In my forthcoming book, “ Share My Location: Intimacy in the Age of Surveillance ,” I explore how people mistake these trackable stats for true measures of health, learning to trust the score over their own sense of how they feel. An estimated 107 million American adults used a wearable in 2024, up 58% since 2019, according to an analysis of federal health survey data. Each brand has its own vocabulary and way to mark a goal as achieved. Apple Watch owners “ close their rings ”: three colored circles for moving, exercising and standing. Fitbit sets a default goal of 10,000 steps per day, and the device celebrates with a simple animation when you reach it. Then come the verdicts: A sleep score grades last night’s rest with a single number. A fitness age compares your physical fitness with your actual age, based mainly on an estimate of how well your body uses oxygen during exercise. How’s your daily recovery ? What’s your resilience score for the day? Each of these turns a vague wish, such as being healthier or resting better, into a precise number. But precise is not the same as exact. A watch cannot see your sleep stages or your metabolism; it estimates them from movement and heart rate data. A 2024 review estimated that only about 11% of consumer wearables had ever been tested for accuracy on even one measure. When Belgian researchers checked six wristbands against a sleep lab’s observations in 2025, all of them caught more than 90% of sleep, but they recognized lying awake only between 29% and 52% of the time. Wear two devices to bed and you may wake up with records of two different nights. Still, for many people, the nudge works. A 2022 research review found that trackers helped users walk up to 40 minutes more each day than they otherwise would, roughly 1,800 extra steps. For someone who has not exercised in years, a buzzing wrist and a ring to close can be the push that gets them out the door. Consider the step goal: The number 10,000 did not come from a medical laboratory but began as a marketing slogan for a 1965 Japanese pedometer . When Harvard researchers followed nearly 17,000 older women, real benefits actually began at about 4,400 steps a day and leveled off around 7,500. For the body, the gain from walking is a gentle slope. For the device, it is a cliff, with a finish line your health cannot feel. Psychologists call the strain this kind of technology creates technostress, a term Craig Brod coined in his 1984 book of that name . An arbitrary threshold turns a walk into a pass/fail test. A device’s notifications add a double bind, because the same buzz that urges you to move also alerts you that you’re falling short. Once the line is drawn, the question changes. You may no longer ask, “Am I healthier?” but “Did I hit my number?” The trade-off has been measured. In a series of experiments, a consumer researcher found that tracking an activity such as walking made people do more of it but enjoy it less – and over time they did less of it. A 2026 interview study of long-term tracker users found it was hard for them “to separate what behaviour was for themselves, and what was to please the device .” The businesses behind these devices run on engagement. They bank on people opening the app every day. Streaks reward continuous use, and scores are designed so there is always room to do a little better. A number you could max out and forget would be bad for business. Sometimes the healthiest choice is a rest day, with no workout to log and no ring to close, or a weekend with the device in a drawer. Your body may welcome that, but the company behind the app has little reason to say so. My Swedish grandfather would step outside, declare it a lovely morning, then check the thermometer and change his mind if the reading disappointed him. Many people now do the same with sleep – wake up feeling fine, open the app, and only then decide whether they slept well. Sleep researchers have a name for this: orthosomnia , from the Greek for “correct sleep,” an unhealthy preoccupation with perfecting sleep data. A 2023 study of Oura Ring users found that the tracker became a source of stress due to scores that clashed with how people felt, compulsive checking on waking, and devices that disagreed with one another. Some users, having invited surveillance into their bedrooms, find themselves unable to sleep for worrying about the data they will produce . The number can also reorder the rest of life. Picture a Friday dinner with old friends. The plates are cleared, someone opens another bottle of wine, and a story is just getting going. At 9:30 p.m., you glance at your wrist and start doing sums: If you’re asleep by 11 p.m., tomorrow’s score will likely be good. You’re not tired, but you nevertheless make your excuses and reach for your coat. Leaving early is not a bad choice; on plenty of nights it is the right one. This time, though, the score made the decision for you. In the morning, if your sleep score is good, you feel pleased with yourself. The cost does not show up, though, because the app has no column for laughter, or for the end of the story you did not stay to hear. This is surveillance of an unusual kind, because you invite it in, making you both the watcher and the watched. The device places itself between you and your body. It may tell you that you slept poorly when you feel rested, that you did not work hard enough when you are exhausted. Sometimes your wearable is right – but little by little you may learn to trust its verdict over your own felt experience. The real cost is not a bad night or a missed goal. It is that you could slowly forget how to tell for yourself. None of this means you should throw your tracker away. A number can be a useful nudge, and data can reveal patterns worth noticing. The point is to keep the device in its place as a tool that serves your goal, not a boss that replaces it. As January brings new resolutions, you may want to calibrate how you think about your fitness tracker. Am I healthier, or did I just hit my number? If the app disappeared tomorrow, would I still know how I feel? Go back to that Friday dinner. Leaving at 9:30 p.m. might be exactly what your body needs, and staying past midnight might be exactly what your mental health and relationships need. The tracker cannot tell the difference, and it was never built to. What is worth noticing is who is making the call. Tomorrow the app will tell you how you slept. Only you will know whether it was a lovely evening.",
-   "facts": [
-    "It is 11:48 on a Tuesday night, and you’re walking laps around your kitchen.",
-    "But your watch says 9,997 steps, and the daily goal is 10,000.",
-    "An estimated 107 million American adults used a wearable in 2024, up 58% since 2019, according to an analysis of federal health survey data.",
-    "Fitbit sets a default goal of 10,000 steps per day, and the device celebrates with a simple animation when you reach it.",
-    "A 2024 review estimated that only about 11% of consumer wearables had ever been tested for accuracy on even one measure.",
-    "When Belgian researchers checked six wristbands against a sleep lab’s observations in 2025, all of them caught more than 90% of sleep, but they recognized lying awake only between 29% and 52% of the time.",
-    "A 2022 research review found that trackers helped users walk up to 40 minutes more each day than they otherwise would, roughly 1,800 extra steps.",
-    "Consider the step goal: The number 10,000 did not come from a medical laboratory but began as a marketing slogan for a 1965 Japanese pedometer .",
-    "When Harvard researchers followed nearly 17,000 older women, real benefits actually began at about 4,400 steps a day and leveled off around 7,500.",
-    "Psychologists call the strain this kind of technology creates technostress, a term Craig Brod coined in his 1984 book of that name ."
-   ],
-   "doi": [],
-   "sample": [
-    "17,000 women"
-   ],
-   "catch_extra": [
-    "DOI 못 찾음"
-   ],
-   "sources": [
-    "The Conversation",
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://theconversation.com/fitness-trackers-substitute-scores-for-health-goals-stressing-users-and-undermining-their-judgment-297602",
-    "https://medicalxpress.com/news/2026-12-trackers-substitute-scores-health-goals.html"
-   ],
-   "format": "",
-   "catch": [
-    "DOI 못 찾음"
-   ],
-   "score": 4,
-   "why": [
-    "생활소재: stress",
-    "2곳 보도"
    ]
   }
  ]
