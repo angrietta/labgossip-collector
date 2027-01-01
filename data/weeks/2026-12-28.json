@@ -1,13 +1,13 @@
 {
  "week": "2026-12-28",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "status": [
   {
    "feed": "ScienceDaily 전체",
    "url": "https://www.sciencedaily.com/rss/all.xml",
    "ok": true,
    "items": 60,
-   "span_days": 12
+   "span_days": 13
   },
   {
    "feed": "ScienceDaily 별난연구",
@@ -21,28 +21,28 @@
    "url": "https://www.sciencedaily.com/rss/mind_brain.xml",
    "ok": true,
    "items": 60,
-   "span_days": 36
+   "span_days": 37
   },
   {
    "feed": "ScienceDaily 동식물",
    "url": "https://www.sciencedaily.com/rss/plants_animals.xml",
    "ok": true,
    "items": 60,
-   "span_days": 32
+   "span_days": 33
   },
   {
    "feed": "ScienceDaily 건강",
    "url": "https://www.sciencedaily.com/rss/top/health.xml",
    "ok": true,
    "items": 60,
-   "span_days": 18
+   "span_days": 19
   },
   {
    "feed": "Phys.org",
    "url": "https://phys.org/rss-feed/",
    "ok": true,
    "items": 30,
-   "span_days": 2
+   "span_days": 3
   },
   {
    "feed": "MedicalXpress",
@@ -166,6 +166,47 @@
    ]
   },
   {
+   "title": "Why the world’s best coffee could taste worse in the future",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261215075917.htm",
+   "summary": "Climate change could make coffee less flavorful, with rising nighttime temperatures and drought stress threatening the quality and market value of specialty beans. However, certain Ethiopian coffee varieties appear surprisingly resilient, offering hope for growers and coffee lovers alike.",
+   "date": "2027-01-01",
+   "source": "ScienceDaily 동식물",
+   "first_seen": "2027-01-02",
+   "sources": [
+    "ScienceDaily 동식물"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261215075917.htm"
+   ],
+   "format": "SCALE",
+   "catch": [],
+   "score": 8,
+   "why": [
+    "형식 SCALE",
+    "훅: surpris",
+    "생활소재: coffee, love, stress"
+   ],
+   "text": "Climate change could soon affect one of the most familiar pleasures of everyday life: the taste of a morning cup of coffee. Climate scientists generally agree that keeping human-caused global warming within 1.5°C is no longer feasible, at least in the short term. As temperatures rise, the consequences could reach into unexpected areas of daily life, including the quality of coffee, according to research published in Frontiers in Plant Science . \"Here we projected coffee quality over the next 30 years under a 'low-end' (warming by 2°C) and 'high-end' (by 4°C) climate scenario for the Antigua region of Guatemala. We showed that quality declined under both,\" said first author Dr. Emily Pappo, a postdoctoral fellow at the Smithsonian's National Zoo and Conservation Biology Institute, who conducted the research while at the University of Florida in Gainesville. \"Specialty coffee prices depend on sensory quality, so our models predict average prices would fall by more than 15% under the high-end scenario.\" Unlike many agricultural products, coffee derives much of its market value from its sensory qualities, including its flavor and aroma, rather than simply how much farmers produce. Pappo and her colleagues chose coffee to explore how climate change could affect crops whose economic value depends heavily on quality. Throughout the coffee supply chain, certified specialists known as 'Q arabica graders' evaluate these characteristics. Pappo is herself a certified grader and previously worked as a coffee roaster and green coffee buyer before pursuing a career in research. The researchers examined coffee quality records collected between 2015 and 2021 from 17 farms near Antigua in Guatemala's central mountains. Coffee production supports approximately 125,000 farmers across more than 3,000 farms in the region. Its rich volcanic soils and favorable local climate create ideal growing conditions, allowing Antigua coffee to command prices that are, on average, 88% higher than those in other parts of Guatemala. The participating farms cultivated three categories of coffee varieties: 'Bourbon-Typica', 'Ethiopian landrace', and 'introgressed'. The latter refers to varieties with some genetic ancestry from arabica coffee plants crossed with another coffee species, C. canephora . To ensure consistent results, coffee cherries from the farms underwent identical processing at a single mill. A team of Q arabica graders then assessed the sensory characteristics of the coffee using a 100-point scoring system. The researchers estimated the market value associated with each score using the 'Specialty Coffee Transaction Guide', a database containing historical coffee prices from Mexico and Central America. Because historical daily weather measurements were unavailable for the individual farms, the team reconstructed monthly climate conditions from 2015 through 2021 using the TerraClimate global climate dataset. The estimates accounted for each farm's elevation, latitude, and longitude and included temperature extremes, precipitation, water loss through evaporation and plant transpiration, and the severity of summer droughts. The researchers then built a statistical model to determine how annual changes in weather conditions corresponded with changes in coffee quality at each farm. Importantly, the model accounted for the different stages of coffee plant development throughout the year. In Antigua, coffee plants form flower buds between April and May, undergo pollination from May to June, and develop berries from June through November. Harvesting takes place from November through April. \"Our analyses showed that coffee quality was most sensitive to rising nighttime temperatures and drought stress. But timing of stress events was also critical, as the same conditions could help or hurt quality depending on the stage of fruit development. That means climate change could threaten coffee quality not only by making growing regions hotter or drier, but by shifting when stress hits,\" said Pappo. The historical records already revealed a decline in coffee quality across the participating farms. Between 2015 and 2021, the average sensory score fell from 85.1 to 84.2. Based on historical market data, this relatively small change in quality corresponded to a 13.6% reduction in estimated coffee prices, from $2.50 to $2.16 per pound. To investigate what might happen in the coming decades, the team applied its model to each farm and category of coffee variety under two future climate scenarios. One assumed global temperatures would reach 2°C above preindustrial levels, while the other assumed warming of 4°C. The model projected average coffee quality scores of 85.0 and 83.6 under the +2°C and +4°C scenarios, respectively. The associated estimated market price fell to $2.40 per pound (−3.6%) under the +2°C scenario and $2.10 per pound (−15.6%) under the +4°C scenario. \"Under both high-end and low-end forecasted climate change scenarios, coffee is likely to experience a significant decrease in quality and associated quality-based price premiums,\" concluded the authors. The researchers cautioned that studies examining the agricultural consequences of climate change may underestimate the financial risks facing coffee producers if they concentrate solely on crop yields. Even when farmers maintain production levels, a decline in flavor and other desirable sensory characteristics could significantly reduce the value of their harvests. However, specialty coffee growers may have several ways to protect their incomes and preserve the quality of their beans as growing conditions change. \"They have two main levers: protecting cup quality through harvest and post-harvest processing, or capturing economic value beyond the sensory quality alone, for example through direct relationships with buyers, origin designations, and certifications. In our study, Ethiopian landrace cultivars like Gesha kept their high quality, so cultivar choice could also be an important buffer,\" Pappo recommended. Materials provided by Frontiers . Note: Content may be edited for style and length. Scientists Trick Cancer Cells Into Eating Their Own Survival Protein Regained Weight May Be Biologically Different, Scientists Discover New Research Reveals the Hidden Reason Why All Living Things Produce Heat A Star Racing at 14% the Speed of Light May Explain Mysterious Cosmic Eruptions",
+   "doi": [
+    "10.3389/fpls.2026.1994800"
+   ],
+   "journal_ref": "Journal Reference : Emily Pappo, Melania Walleska Herrera Moreira, Luis Pedro Zelaya Zamora, S. Luke Flory, Chris H. Wilson. Climate change may reduce coffee quality and economic value . Frontiers in Plant Science , 2026; 17 DOI: 10.3389/fpls.2026.1994800",
+   "facts": [
+    "Climate scientists generally agree that keeping human-caused global warming within 1.5°C is no longer feasible, at least in the short term.",
+    "\"Here we projected coffee quality over the next 30 years under a 'low-end' (warming by 2°C) and 'high-end' (by 4°C) climate scenario for the Antigua region of Guatemala.",
+    "\"Specialty coffee prices depend on sensory quality, so our models predict average prices would fall by more than 15% under the high-end scenario.\" Unlike many agricultural products, coffee derives much of its market value from its sensory qualities, including its flavor and aroma, rather than simply how much farmers produce.",
+    "The researchers examined coffee quality records collected between 2015 and 2021 from 17 farms near Antigua in Guatemala's central mountains.",
+    "Coffee production supports approximately 125,000 farmers across more than 3,000 farms in the region.",
+    "Its rich volcanic soils and favorable local climate create ideal growing conditions, allowing Antigua coffee to command prices that are, on average, 88% higher than those in other parts of Guatemala.",
+    "A team of Q arabica graders then assessed the sensory characteristics of the coffee using a 100-point scoring system.",
+    "Because historical daily weather measurements were unavailable for the individual farms, the team reconstructed monthly climate conditions from 2015 through 2021 using the TerraClimate global climate dataset.",
+    "Between 2015 and 2021, the average sensory score fell from 85.1 to 84.2.",
+    "Based on historical market data, this relatively small change in quality corresponded to a 13.6% reduction in estimated coffee prices, from $2.50 to $2.16 per pound."
+   ],
+   "sample": []
+  },
+  {
    "title": "I’m a weight loss doctor, and here are 5 myths I wish my patients would ignore – and 1 thing I always recommend",
    "link": "https://theconversation.com/im-a-weight-loss-doctor-and-here-are-5-myths-i-wish-my-patients-would-ignore-and-1-thing-i-always-recommend-298449",
    "key": "https://theconversation.com/im-a-weight-loss-doctor-and-here-are-5-myths-i-wish-my-patients-would-ignore-and-1-thing-i-always-recommend-298449",
@@ -206,57 +247,6 @@
    ]
   },
   {
-   "title": "African alcohol sachet bans failed to sustain reductions in availability",
-   "link": "https://medicalxpress.com/news/2026-12-african-alcohol-sachet-sustain-reductions.html",
-   "key": "https://medicalxpress.com/news/2026-12-african-alcohol-sachet-sustain-reductions.html",
-   "summary": "Alcohol sachet bans in Malawi and Uganda failed to limit the availability of cheap alcohol in the long term, a new study led by the University of Stirling's Institute for Social Marketing and Health has found.",
-   "date": "2026-12-24",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-24",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-african-alcohol-sachet-sustain-reductions.ht",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-african-alcohol-sachet-sustain-reductions.html"
-   ],
-   "format": "DOSE",
-   "catch": [],
-   "score": 6,
-   "why": [
-    "형식 DOSE",
-    "훅: failed to",
-    "생활소재: alcohol"
-   ]
-  },
-  {
-   "title": "Beyond diet and exercise: Why social connections matter for heart health",
-   "link": "https://medicalxpress.com/news/2026-12-diet-social-heart-health.html",
-   "key": "https://medicalxpress.com/news/2026-12-diet-social-heart-health.html",
-   "summary": "Eating a nutritious diet, being physically active, and having controlled blood pressure and healthy cholesterol levels are associated with heart health. Social connections deserve attention alongside those familiar measures of cardiovascular health, says Francisco Lopez-Jimenez, M.D., a cardiologist and the founder and immediate past chair of the Division of Preventive Cardiology at Mayo Clinic in Rochester, Minnesota.",
-   "date": "2026-12-24",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-24",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-diet-social-heart-health.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-diet-social-heart-health.html"
-   ],
-   "format": "SCALE",
-   "catch": [
-    "상관관계"
-   ],
-   "score": 6,
-   "why": [
-    "형식 SCALE",
-    "생활소재: diet, exercise"
-   ]
-  },
-  {
    "title": "Brain cell map points to obesity drugs with fewer nausea-related side effects",
    "link": "https://medicalxpress.com/news/2026-12-brain-cell-obesity-drugs-nausea.html",
    "key": "https://medicalxpress.com/news/2026-12-brain-cell-obesity-drugs-nausea.html",
@@ -278,32 +268,6 @@
    "why": [
     "형식 WEIGH",
     "생활소재: brain"
-   ]
-  },
-  {
-   "title": "Q&A: What happens when you stop drinking for Dry January?",
-   "link": "https://medicalxpress.com/news/2026-12-qa-dry-january.html",
-   "key": "https://medicalxpress.com/news/2026-12-qa-dry-january.html",
-   "summary": "New research published in Alcohol and Alcoholism has found that one month without alcohol is connected to better sleep, mood and health. Researchers at Brown University analyzed 16 studies involving more than 150,000 people and found that most participants in Dry January continued to drink less after the month ended.",
-   "date": "2026-12-24",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-25",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-qa-dry-january.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-qa-dry-january.html"
-   ],
-   "format": "DOSE",
-   "catch": [
-    "상관관계"
-   ],
-   "score": 6,
-   "why": [
-    "형식 DOSE",
-    "생활소재: sleep, alcohol"
    ]
   },
   {
@@ -587,223 +551,6 @@
    ]
   },
   {
-   "title": "Secreted protein biomarkers enable early, noninvasive monitoring of dopaminergic differentiation",
-   "link": "https://medicalxpress.com/news/2026-12-secreted-protein-biomarkers-enable-early.html",
-   "key": "https://medicalxpress.com/news/2026-12-secreted-protein-biomarkers-enable-early.html",
-   "summary": "Parkinson's disease is caused by the progressive loss of dopaminergic neurons in the midbrain substantia nigra, leading to motor symptoms such as tremors and slowed movement. While recent clinical trials using midbrain dopaminergic (mDA) progenitor cells derived from human embryonic stem cells (hESCs) and induced pluripotent stem cells (iPSCs) have shown encouraging cell survival and safety profiles, differentiation efficiency varies considerably across cell lines and experimental batches.",
-   "date": "2026-12-24",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-24",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-secreted-protein-biomarkers-enable-early.htm",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-secreted-protein-biomarkers-enable-early.html"
-   ],
-   "format": "SCALE",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 SCALE",
-    "훅: secret"
-   ]
-  },
-  {
-   "title": "Pancreatic cancer could be easier to treat with drugs that block cellular recycling",
-   "link": "https://medicalxpress.com/news/2026-12-pancreatic-cancer-easier-drugs-block.html",
-   "key": "https://medicalxpress.com/news/2026-12-pancreatic-cancer-easier-drugs-block.html",
-   "summary": "Pancreatic cancer is difficult to catch early, hard to treat and accounts for 8% of all cancer deaths in the United States, according to the American Cancer Society. While innovations like immunotherapy have significantly improved patient outcomes for many cancer types, pancreatic cancer is not one of them.",
-   "date": "2026-12-24",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-24",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-pancreatic-cancer-easier-drugs-block.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-pancreatic-cancer-easier-drugs-block.html"
-   ],
-   "format": "DOSE",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 DOSE",
-    "생활소재: cat"
-   ]
-  },
-  {
-   "title": "Smoking doesn't just cause lung cancer—it shapes which mutations help tumors grow",
-   "link": "https://medicalxpress.com/news/2026-12-doesnt-lung-cancer-mutations-tumors.html",
-   "key": "https://medicalxpress.com/news/2026-12-doesnt-lung-cancer-mutations-tumors.html",
-   "summary": "Researchers recognize smoking as a major cause of lung cancer. Now, a new Yale Cancer Center study has found that inhaling tobacco smoke also changes the environment inside the lungs, which in turn impacts the way cancer develops. The findings were published Dec. 17 in PLOS Genetics.",
-   "date": "2026-12-24",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-24",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-doesnt-lung-cancer-mutations-tumors.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-doesnt-lung-cancer-mutations-tumors.html"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 CUT"
-   ]
-  },
-  {
-   "title": "GLP-1 use linked to lower cardiovascular risk among adults with liver disease",
-   "link": "https://medicalxpress.com/news/2026-12-glp-linked-cardiovascular-adults-liver.html",
-   "key": "https://medicalxpress.com/news/2026-12-glp-linked-cardiovascular-adults-liver.html",
-   "summary": "GLP-1 drugs may reduce the risk of heart attacks and other cardiovascular events in adults living with steatotic liver disease, commonly known as fatty liver disease, according to a new study by researchers in the Penn State College of Medicine. The condition is estimated to affect more than 1 in 3 adults in the United States.",
-   "date": "2026-12-24",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-24",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-glp-linked-cardiovascular-adults-liver.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-glp-linked-cardiovascular-adults-liver.html"
-   ],
-   "format": "CUT",
-   "catch": [
-    "상관관계"
-   ],
-   "score": 5,
-   "why": [
-    "형식 CUT"
-   ]
-  },
-  {
-   "title": "National trial finds free mobile app improves teen recovery after spine surgery",
-   "link": "https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html",
-   "key": "https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html",
-   "summary": "Nearly half a million children and adolescents undergo major inpatient surgery each year, and for some, pain lingers long after they heal. A new study published in PAIN found that teens who used a mobile app, SurgeryPal, after spinal fusion surgery for scoliosis had greater, lasting improvement in how much pain interfered with their daily lives.",
-   "date": "2026-12-24",
-   "source": "MedicalXpress",
-   "first_seen": "2026-12-24",
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html",
-   "catch_extra": [],
-   "sources": [
-    "MedicalXpress"
-   ],
-   "links": [
-    "https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html"
-   ],
-   "format": "SCALE",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 SCALE",
-    "생활소재: children, teen"
-   ]
-  },
-  {
-   "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261220024136.htm",
-   "summary": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and treat hypertension.",
-   "date": "2026-12-24",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-25",
-   "text": "Researchers at Monash University have uncovered an unexpected way that dietary fiber helps regulate blood pressure. Killer T cells, immune cells primarily known for defending the body against infections, can sense changes in gut acidity that occur when bacteria digest fiber. These cells use that information to suppress inflammation that contributes to high blood pressure. High blood pressure affects one in three Australian adults and is a leading risk factor for death worldwide. Although eating more fiber is known to help reduce the risk of hypertension, scientists are still uncovering the biological mechanisms responsible for its protective effects. The new study, published in Nature Cardiovascular Research , reveals that acidity in the large intestine plays an important role in communication between gut bacteria and the immune system. The research was led by Professor Francine Marques from Monash University and the Victorian Heart Institute. \"We tend to think of acidity in the gut as a by-product of digestion. What we've found is that the body is listening to it,\" Professor Marques said. As gut bacteria break down dietary fiber, they create a more acidic environment in the large intestine. The researchers discovered that killer T cells, which are normally responsible for targeting viruses and cancer cells, possess a specialized sensor that detects this acidity and regulates how much inflammation they generate. \"Inflammation is a primary concern for high blood pressure,\" Professor Marques said. \"What surprised us is that these immune cells are taking their cue from the gut. They can tell how acidic the large intestine is, and they act on it.\" In preclinical experiments, just one week of eating a high-fiber diet produced a measurable increase in acidity within the large intestine. However, experimental models lacking the receptor responsible for detecting acidity developed high blood pressure even in the absence of another trigger. They also experienced enlargement and scarring of both the heart and kidneys. In addition, the protective effects of a high-fiber diet were substantially reduced. To determine whether the immune cells were directly responsible for these changes, scientists transferred killer T cells lacking the receptor into preclinical models that had no immune cells of their own. Blood pressure subsequently increased, demonstrating that these altered immune cells could actively drive hypertension rather than simply react to it. \"What struck us was how much went wrong without this single sensor,\" Professor Marques said. Although the experimental findings were obtained in preclinical models, human genetic evidence supports the potential relevance of the discovery to future clinical trials. Large-scale genetic analyses revealed associations between the acidity-sensing receptor, known as GPR65, and several cardiovascular conditions, including hypertension, heart enlargement, and heart failure. The receptor has also been linked to immune-related conditions such as inflammatory bowel disease and asthma . The discovery expands on the team's previous investigations into how dietary fiber supports cardiovascular health. Earlier research identified substances produced by gut bacteria that serve as chemical messengers. The latest findings reveal a distinct communication mechanism in which acidity itself acts as a biological signal. This distinction is particularly noteworthy because a clinical study published earlier this year by Marques and her colleagues found that people with high blood pressure tend to have a less acidic gut environment. \"Fiber is cheap, safe and already on the supermarket shelf, and this is one more reason to eat more of it,\" Professor Marques said. \"Longer term, this sensor could become a target for new therapies, especially considering fewer than one in five Australians eat enough fiber in their diet.\" Materials provided by Monash University . Note: Content may be edited for style and length. Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return 30-Year Study Challenges What We Know About Ultra-Processed Foods Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life",
-   "facts": [
-    "Large-scale genetic analyses revealed associations between the acidity-sensing receptor, known as GPR65, and several cardiovascular conditions, including hypertension, heart enlargement, and heart failure.",
-    "Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return 30-Year Study Challenges What We Know About Ultra-Processed Foods Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life"
-   ],
-   "doi": [
-    "10.1038/s44161-026-00914-3"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Liang Xie, Rikeish R. Muralitharan, Evany Dinakis, Simona Antonacci, Kwan Charmaine Leung, Zoe McArdle, Katrina Mirabito Colafella, Michael Nakai, Madeleine Paterson, Alex Peh, Hamdi A. Jama, Ekaterina Salimova, Dovile Anderson, Anastasia Barbaro-Wahl, Adriana Knezic, Caroline Ang, Md Jahangir Alam, Yu-Anne Yap, Darren J. Creek, Remy Robert, Joanne A. O’Donnell, Charles R. Mack",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261220024136.htm"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 CUT",
-    "훅: unexpected"
-   ]
-  },
-  {
-   "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261218221310.htm",
-   "summary": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
-   "date": "2026-12-24",
-   "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-25",
-   "text": "The sight of a delicious plate of lasagna or the smell of a holiday ham can make your stomach rumble before you take your first bite. While most people are familiar with how sensory experiences prepare the body for a meal, much less is understood about how information travels in the opposite direction, from the gut to the brain through a major communication pathway called the vagus nerve. The messages carried by this nerve extend well beyond hunger and fullness. New research in mice from Stanford Medicine and the Arc Institute in Palo Alto, California, has uncovered a crucial connection between intestinal bacteria and the decline in memory and cognitive function that accompanies aging. \"Although memory loss is common with age, it affects people differently and at different ages,\" said Christoph Thaiss, PhD, assistant professor of pathology. \"We wanted to understand why some very old people remain cognitively sharp while other people see significant declines beginning in their 50s or 60s. What we learned is that the timeline of memory decline is not hardwired; it's actively modulated in the body, and the gastrointestinal tract is a critical regulator of this process.\" The researchers discovered that the gut microbiome, the community of bacteria naturally residing in the intestines, undergoes significant changes as mice grow older. Certain bacterial species become more prevalent, prompting immune cells in the gut to launch an inflammatory response. This inflammation interferes with signals traveling through the vagus nerve to the hippocampus, a brain region essential for forming memories and navigating surroundings. Remarkably, activating the vagus nerve in older mice reversed their cognitive difficulties. The animals regained the ability to recognize unfamiliar objects and navigate mazes just as effectively as younger mice. \"The degree of reversibility of age-related cognitive decline in the animals just by altering gut-brain communication was a surprise,\" Thaiss said. \"We tend to think of memory decline as a brain-intrinsic process. But this study indicates that we can enhance memory formation and brain activity by changing the composition of the gastrointestinal tract -- a kind of remote control for the brain.\" The findings were published in the journal Nature . Thaiss, who also serves as a core investigator at the Arc Institute in Palo Alto, is a senior author alongside Maayan Levy, PhD, an assistant professor of pathology and innovation investigator at the Arc Institute. Timothy Cox, a graduate student at the University of Pennsylvania, is the study's lead author. \"Our study emphasizes that processes in the brain can be modulated through peripheral intervention,\" Levy said. \"Since the gastrointestinal tract is easily accessible orally, modulating the abundance of gut microbiome metabolites is a very appealing strategy to control brain function.\" The discovery that hundreds of bacterial species inhabit the human intestine was once considered surprising. Today, the gut microbiome attracts widespread public and scientific attention as evidence continues to reveal its importance for digestion and overall health. More than a decade ago, scientists demonstrated that modifying the gut microbiome of rodents could influence both social behavior and cognitive function. Thaiss and Levy wanted to determine whether similar mechanisms might contribute to memory problems associated with aging. The process through which the brain receives and interprets signals originating within the body is known as interoception. Information transmitted from the intestines through the vagus nerve is one example. Exteroception, by contrast, describes how the brain gathers information about the external environment, primarily through the five senses of taste, touch, smell, vision, and hearing. \"Exteroception is basically how we perceive the outside,\" Thaiss said. \"We have a lot of detailed knowledge about how this works. But we know much less about how the brain senses what is going on inside the body. We don't know how many internal senses there are, or even all of what they are sensing. It's clear that our exteroception capabilities decline with age -- we grow to need eyeglasses and hearing aids, for example. And this study shows that aging also affects interoception.\" To investigate whether intestinal bacteria contribute to the \"senior moments\" commonly associated with aging, the team placed young (2-month-old) mice in the same housing as older (18-month-old) mice. By living (and pooping) in a shared environment, both groups were exposed to each other's intestinal bacteria. One month later, the scientists analyzed the microbial communities in the animals' guts. The intestinal bacteria of the younger mice had shifted to resemble those of their older companions. The behavioral changes were equally striking. Young mice carrying these \"old\" microbiomes performed significantly worse than other young animals on tests of memory and spatial navigation. They showed less interest in unfamiliar objects and struggled to find their way out of mazes, displaying behavior typically seen in older mice. The researchers also examined young and old mice that had been raised under sterile conditions from birth (meaning neither group had gut bacteria). Young animals retained their ability to form memories, but their cognitive performance deteriorated after receiving microbiome transplants from older mice. Meanwhile, older animals that had spent their entire lives without gut bacteria showed no age-related decline in memory or cognition. They performed just as well as 2-month-old mice. Even more remarkably, administering broad-spectrum antibiotics for two weeks to young mice carrying \"old\" microbiomes (and, therefore, faltering cognitive abilities) reversed their cognitive difficulties. Following treatment, the animals explored unfamiliar objects enthusiastically and completed mazes as successfully as mice in the control group. \"The object recognition test is like cognitive recognition tests in humans, where you are shown a series of images, then have to remember which ones you've seen before after some time passes,\" Thaiss said. \"And the maze test is like people trying to recall where they parked their car at a large shopping center. What these tasks have in common, in mice and in people, is that they are very strongly dependent on activity in the hippocampus, because that is where memories are encoded.\" Further investigation revealed distinct shifts in the intestinal microbial communities of aging mice. One bacterial species, Parabacteroides goldsteinii , became increasingly abundant with age and was directly associated with declining cognitive performance. Introducing this bacterium into the intestines of young mice reduced their ability to recognize unfamiliar objects and navigate mazes. These memory problems were accompanied by lower levels of activity in the hippocampus. However, when older mice received a molecule that stimulates the vagus nerve, their performance on cognitive tests improved to levels that were indistinguishable from those of younger animals. Additional experiments linked the increasing abundance of Parabacteroides goldsteinii to higher levels of metabolic compounds known as medium-chain fatty acids. These compounds prompted intestinal immune cells called myeloid cells to trigger inflammation. The resulting inflammatory response suppressed vagus nerve signaling, reduced hippocampal activity, and interfered with the formation of lasting memories. \"The GI tract is arguably the first organ system to evolve during human evolutionary history, so the evolution of cognitive processes in the brain has undoubtedly been shaped by signals coming from the intestine,\" Levy said. \"It's likely that signals from the GI tract play an important role in contextualizing memory formation.\" Thaiss added, \"Basically, we've identified a three-step pathway toward cognitive decline that starts with ",
-   "facts": [
-    "\"We wanted to understand why some very old people remain cognitively sharp while other people see significant declines beginning in their 50s or 60s.",
-    "And this study shows that aging also affects interoception.\" To investigate whether intestinal bacteria contribute to the \"senior moments\" commonly associated with aging, the team placed young (2-month-old) mice in the same housing as older (18-month-old) mice.",
-    "They performed just as well as 2-month-old mice.",
-    "Funding was provided by the Arc Institute, the National Institutes of Health (grants NIH DK019525, T32AG000255, F30AG081097, T32HG000046, F30AG080958, DP2-AG-067511, DP2-AG-067492, DP1-DK-140021, R01-NS-134976 and R01-DK-129691), the Burroughs Wellcome Fund, the American Cancer Society, the Pew Scholar Award, the Searle Scholar Program, the Edward Mallinckrodt Jr.",
-    "The Faintest Supernova Ever Seen Just Broke a 30-Year Cosmic Rule NASA’s Powerful New Roman Space Telescope Unveils Its First Stunning Images A 20-Year Scientific Assumption Falls as MIT Unlocks New Crystal Structures Dinosaur’s 519-Foot Trail Reveals Secrets Hidden for 110 Million Years"
-   ],
-   "doi": [
-    "10.1038/s41586-026-10191-6"
-   ],
-   "sample": [],
-   "journal_ref": "Journal Reference : Timothy O. Cox, Ashwarya S. Devason, Alan de Araujo, Sydney Mason, Madhav Subramanian, Andrea F. M. Salvador, Hélène C. Descamps, Junwon Kim, Yixuan Zhu, Lev Litichevskiy, Sunhee Jung, Won-Suk Song, Adrián Cortés-Martín, Nathan T. Henderson, Kuei-Pin Huang, Thao Nguyen, Wisath Sae-Lee, Iboro C. Umana, Maria Sacta, Ryan J. Rahman, Stephen Wisser, J. Andrew D. Nelson, Ilona Golyn",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261218221310.htm"
-   ],
-   "format": "CUT",
-   "seen": "2026-12-21",
-   "catch": [
-    "동물 실험"
-   ],
-   "score": 5,
-   "why": [
-    "형식 CUT",
-    "훅: surpris",
-    "생활소재: aging, memory, brain",
-    "이미 본 소재(2026-12-21)"
-   ]
-  },
-  {
-   "title": "An unlikely transformation: Turning plastic waste into food ingredients",
-   "link": "https://phys.org/news/2026-12-plastic-food-ingredients.html",
-   "key": "https://phys.org/news/2026-12-plastic-food-ingredients.html",
-   "summary": "Every year, the United States produces more than 40 million metric tons of plastic waste. A team of MIT engineers wants to turn some of that plastic into something that can be eaten.",
-   "date": "2026-12-24",
-   "source": "Phys.org",
-   "first_seen": "2026-12-25",
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-plastic-food-ingredients.html",
-   "catch_extra": [],
-   "sources": [
-    "Phys.org"
-   ],
-   "links": [
-    "https://phys.org/news/2026-12-plastic-food-ingredients.html"
-   ],
-   "format": "SCALE",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 SCALE"
-   ]
-  },
-  {
    "title": "Using fruit flies to explore how enzymes may regulate sleep",
    "link": "https://medicalxpress.com/news/2026-12-fruit-flies-explore-enzymes.html",
    "key": "https://medicalxpress.com/news/2026-12-fruit-flies-explore-enzymes.html",
@@ -973,6 +720,31 @@
    ]
   },
   {
+   "title": "Burns, vision problems reported with popular LED face masks",
+   "link": "https://medicalxpress.com/news/2026-12-vision-problems-popular-masks.html",
+   "key": "https://medicalxpress.com/news/2026-12-vision-problems-popular-masks.html",
+   "summary": "Popular at-home face masks that use light to treat wrinkles and acne are under federal review after reports of burns and vision problems. The U.S. Food and Drug Administration (FDA) announced Dec. 22 that it is looking into injuries tied to two products: the Shark CryoGlow and the Shark CryoGlow Plus LED face masks.",
+   "date": "2026-12-29",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-29",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-vision-problems-popular-masks.html"
+   ],
+   "format": "DOSE",
+   "catch": [
+    "상관관계"
+   ],
+   "score": 5,
+   "why": [
+    "형식 DOSE",
+    "생활소재: shark"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-vision-problems-popular-masks.html"
+  },
+  {
    "title": "'I'm booorrrred!' How parents can approach this big feeling during school breaks",
    "link": "https://phys.org/news/2026-12-im-booorrrred-parents-approach-big.html",
    "key": "https://phys.org/news/2026-12-im-booorrrred-parents-approach-big.html",
@@ -1092,6 +864,191 @@
    ]
   },
   {
+   "title": "Carbon clues: How we can improve our knowledge of extinct mammal diets",
+   "link": "https://phys.org/news/2026-12-carbon-clues-knowledge-extinct-mammal.html",
+   "key": "https://phys.org/news/2026-12-carbon-clues-knowledge-extinct-mammal.html",
+   "summary": "How can scientists learn what extinct animals ate? Fossilized stomach contents—including the infamous \"fish within a fish\"—offer direct evidence, but such finds are exceptional. Another method is far less intuitive because its clues are invisible to the naked eye: At the molecular level, scientists can determine what a fossil herbivore ate. All you need are teeth that a museum curator is willing to let you turn into powder (oh, and lots of expensive scientific instruments).",
+   "date": "2026-12-29",
+   "source": "Phys.org",
+   "first_seen": "2026-12-30",
+   "sources": [
+    "Phys.org"
+   ],
+   "links": [
+    "https://phys.org/news/2026-12-carbon-clues-knowledge-extinct-mammal.html"
+   ],
+   "format": "CUT",
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 5,
+   "why": [
+    "형식 CUT",
+    "생활소재: diet, fish"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-carbon-clues-knowledge-extinct-mammal.html"
+  },
+  {
+   "title": "Brain proteins provide new clues about alcohol use disorder",
+   "link": "https://medicalxpress.com/news/2026-12-brain-proteins-clues-alcohol-disorder.html",
+   "key": "https://medicalxpress.com/news/2026-12-brain-proteins-clues-alcohol-disorder.html",
+   "summary": "In people with alcohol use disorder, there are differences in how certain proteins are distributed within brain cells. This is shown by a study in which researchers at Karolinska Institutet, Lund University, and Columbia University mapped thousands of proteins in the brain.",
+   "date": "2026-12-30",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-30",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-brain-proteins-clues-alcohol-disorder.html"
+   ],
+   "format": "DOSE",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 DOSE",
+    "생활소재: alcohol, brain"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-brain-proteins-clues-alcohol-disorder.html"
+  },
+  {
+   "title": "Insulin resistance accelerates during the transition into menopause, new study shows",
+   "link": "https://medicalxpress.com/news/2026-12-insulin-resistance-transition-menopause.html",
+   "key": "https://medicalxpress.com/news/2026-12-insulin-resistance-transition-menopause.html",
+   "summary": "Doctors have long known that insulin resistance, a precursor to developing type 2 diabetes, amps up in midlife. A new study led by physician researchers at UCLA Health has found for the first time that the increase actually accelerates during a woman's menopause transition.",
+   "date": "2026-12-29",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-30",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-insulin-resistance-transition-menopause.html"
+   ],
+   "format": "",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "훅: first time, actually"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-insulin-resistance-transition-menopause.html"
+  },
+  {
+   "title": "Cannabis-linked psychosis shows a distinct pattern of symptoms",
+   "link": "https://medicalxpress.com/news/2026-12-cannabis-linked-psychosis-distinct-pattern.html",
+   "key": "https://medicalxpress.com/news/2026-12-cannabis-linked-psychosis-distinct-pattern.html",
+   "summary": "The high that comes with cannabis has made it the most widely used illicit substance globally. An estimated 256 million people ages 15–64, or 4.8% of the global population in that age group, used cannabis in 2024. This widespread use also brings concerns about its effects on mental health. Cannabis-associated psychosis (CAP) is one such concern, since cannabis use is a well-established, dose-dependent risk factor for psychotic disorders.",
+   "date": "2026-12-29",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-30",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-cannabis-linked-psychosis-distinct-pattern.html"
+   ],
+   "format": "DOSE",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 DOSE"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-cannabis-linked-psychosis-distinct-pattern.h"
+  },
+  {
+   "title": "Still tired after 10 hours of sleep? Here's what could be behind it",
+   "link": "https://medicalxpress.com/news/2026-12-hours.html",
+   "key": "https://medicalxpress.com/news/2026-12-hours.html",
+   "summary": "Your eyes close and your mind shuts down the second your head hits the pillow, but you wake up 10 hours later still feeling tired. Many people complain about sleeping too little, but some struggle with the opposite problem: oversleeping.",
+   "date": "2026-12-30",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-30",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-hours.html"
+   ],
+   "format": "DOSE",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 DOSE",
+    "생활소재: sleep"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-hours.html"
+  },
+  {
+   "title": "Women aren't 'small men,' and people come in all sizes. So why does medicine use a 70kg male 'reference body'?",
+   "link": "https://medicalxpress.com/news/2026-12-women-small-men-people-sizes.html",
+   "key": "https://medicalxpress.com/news/2026-12-women-small-men-people-sizes.html",
+   "summary": "Scientists often use \"reference bodies\" to estimate things like medication doses, nutritional requirements and safe levels of radiation exposure. The problem is, the reference person is a 70kg (154-pound) white man. And what began as a mathematical reference point gradually shaped assumptions about what counted as \"normal\" and then as \"healthy\" or \"ideal.\" So how did we get here, and what does this mean for everyone else?",
+   "date": "2026-12-30",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-30",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-women-small-men-people-sizes.html"
+   ],
+   "format": "DOSE",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 DOSE"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-women-small-men-people-sizes.html"
+  },
+  {
+   "title": "Rare 'eye stroke' behind GLP-1 warning linked to common eye trait",
+   "link": "https://medicalxpress.com/news/2026-12-rare-eye-glp-linked-common.html",
+   "key": "https://medicalxpress.com/news/2026-12-rare-eye-glp-linked-common.html",
+   "summary": "A common eye trait may help show who is more likely to have a rare type of sudden vision loss, a new study suggests. The trait is called a crowded optic disk. The disk sits at the front of the optic nerve that connects the eye to the brain, and in about 1 in 10 people, the nerve fibers there have less space than usual.",
+   "date": "2026-12-31",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-31",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-rare-eye-glp-linked-common.html"
+   ],
+   "format": "DOSE",
+   "catch": [
+    "상관관계"
+   ],
+   "score": 5,
+   "why": [
+    "형식 DOSE",
+    "생활소재: brain"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-rare-eye-glp-linked-common.html"
+  },
+  {
+   "title": "Waist circumference decreased among users of a weight management app",
+   "link": "https://medicalxpress.com/news/2026-12-waist-circumference-decreased-users-weight.html",
+   "key": "https://medicalxpress.com/news/2026-12-waist-circumference-decreased-users-weight.html",
+   "summary": "Participants using the Onnikka weight management app in a University of Oulu study published in BMC Medicine lost weight, and some maintained their weight loss through the end of the 18-month follow-up. Weight changes varied widely from person to person, however. By the end of follow-up, participants' waist circumference was smaller on average than at the start of the study, and researchers also observed favorable long-term changes in blood pressure.",
+   "date": "2026-12-30",
+   "source": "MedicalXpress",
+   "first_seen": "2026-12-31",
+   "sources": [
+    "MedicalXpress"
+   ],
+   "links": [
+    "https://medicalxpress.com/news/2026-12-waist-circumference-decreased-users-weight.html"
+   ],
+   "format": "PRESS",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 PRESS",
+    "생활소재: weight loss"
+   ],
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-waist-circumference-decreased-users-weight.h"
+  },
+  {
    "title": "A tiny chip reveals a hidden weakness in a rare kidney cancer",
    "link": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
    "key": "https://sciencedaily.com/releases/2026/12/261230080903.htm",
@@ -1171,41 +1128,39 @@
    ]
   },
   {
-   "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261223070714.htm",
-   "summary": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering treatment earlier in life could offer meaningful heart protection.",
-   "date": "2026-12-24",
+   "title": "A natural compound in green tea may help build muscle and fight fat",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218221248.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261218221248.htm",
+   "summary": "Scientists have discovered that a powerful compound in green tea may activate a hidden gut-brain signaling pathway that regulates metabolism, appetite, and muscle growth. Animal experiments suggest this mechanism could help control blood sugar, limit weight gain, and even mimic certain benefits of exercise.",
+   "date": "2027-01-02",
    "source": "ScienceDaily 전체",
-   "first_seen": "2026-12-24",
-   "text": "Taking statins before the age of 40 may help protect some young adults from serious cardiovascular problems, with potential benefits emerging within just five years. A study of nearly 20,000 young adults at high risk of cardiovascular disease found that those who consistently took statins were less likely to experience major cardiovascular events than those who did not take the medication. The findings, published in Annals of Internal Medicine , raise an important question about how early doctors should consider prescribing these widely used cholesterol medications to prevent heart disease. Statins work by reducing the amount of cholesterol the liver produces. They help lower levels of LDL cholesterol, often called \"bad\" cholesterol, which can accumulate inside arteries and contribute to the formation of fatty deposits known as plaque. Over time, this buildup can narrow arteries and restrict blood flow, increasing the risk of heart attacks and strokes. The resulting condition is known as atherosclerotic cardiovascular disease (ASCVD). Extensive research has established that statins can reduce the risk of these cardiovascular events in middle-aged and older adults. Far less is known about how effectively the drugs protect younger people who have yet to experience a cardiovascular event, an approach known as primary prevention. Researchers from The University of Hong Kong and their colleagues examined electronic health records from Hong Kong covering 19,900 individual adults between the ages of 18 and 39 who were at high risk of cardiovascular disease (contributing 351,994 eligible person-trials between January 2008 and December 2021, with follow-up through December 2022). The team used a research method called target trial emulation, which uses existing health records to recreate key features of a randomized clinical trial. Individual participants could qualify for the analysis at multiple points in time, explaining why the number of eligible trial entries was considerably larger than the number of people studied. Researchers compared the risk of developing ASCVD and dying from any cause among participants who consistently took statins and those who did not. Over five years, participants who continuously took statins had a lower risk of major cardiovascular events. Researchers also observed a trend toward fewer deaths from all causes, although this finding was less conclusive. Statin use was also associated with a modest increase in the risk of myopathy, a condition that affects the muscles and can cause weakness or discomfort. The findings suggest that starting statins earlier in adulthood may offer relatively quick cardiovascular benefits for people who already face an elevated risk of heart disease. However, because the study relied on observational data, it cannot establish that statins directly caused the reduction in cardiovascular events. The results could help doctors decide which younger patients might benefit from statin therapy and inform future clinical guidelines. Longer studies will be needed to determine how the potential benefits and risks of starting treatment at a young age evolve over time. Materials provided by American College of Physicians . Note: Content may be edited for style and length. Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return 30-Year Study Challenges What We Know About Ultra-Processed Foods Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life",
-   "facts": [
-    "Taking statins before the age of 40 may help protect some young adults from serious cardiovascular problems, with potential benefits emerging within just five years.",
-    "A study of nearly 20,000 young adults at high risk of cardiovascular disease found that those who consistently took statins were less likely to experience major cardiovascular events than those who did not take the medication.",
-    "Researchers from The University of Hong Kong and their colleagues examined electronic health records from Hong Kong covering 19,900 individual adults between the ages of 18 and 39 who were at high risk of cardiovascular disease (contributing 351,994 eligible person-trials between January 2008 and December 2021, with follow-up through December 2022).",
-    "Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return 30-Year Study Challenges What We Know About Ultra-Processed Foods Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life"
-   ],
-   "doi": [
-    "10.7326/ANNALS-26-00190",
-    "10.7326/ANNALS-26-04660"
-   ],
-   "sample": [
-    "20,000 adults"
-   ],
-   "journal_ref": "Journal References : Ivy Lynn Mak, Zoey Cho Ting Wong, Jacqueline Jia Wang, Emily Tsui Yee Tse, Kai Hang Yiu, Ian Chi Kei Wong, Cindy Lo Kuen Lam, Eric Yuk Fai Wan. Evaluating the Effectiveness and Safety of Statin Therapy in a Young Population Aged 18 to 39 Years at High Cardiovascular Risk . Annals of Internal Medicine , 2026; DOI: 10.7326/ANNALS-26-00190 Alexander C. Razavi, Roger S. Blumenthal",
-   "catch_extra": [],
+   "first_seen": "2027-01-02",
    "sources": [
     "ScienceDaily 전체"
    ],
    "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
+    "https://www.sciencedaily.com/releases/2026/12/261218221248.htm"
    ],
    "format": "CUT",
    "catch": [],
-   "score": 4,
+   "score": 5,
    "why": [
-    "형식 CUT"
-   ]
+    "형식 CUT",
+    "생활소재: exercise, brain"
+   ],
+   "text": "Green tea contains a variety of natural compounds known as polyphenols that have been extensively studied for their potential health benefits. One of the most prominent is epigallocatechin gallate (EGCG), which previous research has linked to improved blood sugar regulation, healthier body composition, and neurological health. Yet scientists have struggled to explain how EGCG produces such wide-ranging effects when very little of the compound is absorbed into the bloodstream. To investigate this mystery, a Japanese research team led by Professor Naomi Osakabe of the Graduate School of Engineering and Science at Shibaura Institute of Technology (SIT) used a mouse model to explore alternative ways in which EGCG might influence the body. The study, dated December 31, 2026, appears in Volume 13 of Frontiers in Nutrition . The research team also included Yamato Yoshida and Kenshin Iwasa from SIT and Kenta Aso from the Central Research Institute of ITOEN Ltd. in Japan. The researchers proposed that EGCG might exert its effects by activating sensory receptors rather than relying primarily on absorption into the bloodstream. \"Our inspiration stemmed from a classic paradox in nutrition: How does EGCG deliver such profound health benefits when so little of it enters the bloodstream? We hypothesized that instead of relying on systemic absorption, this compound acts locally on sensory receptors in the mouth and gut, triggering a potent gut-brain signaling axis that regulates metabolism throughout the entire body,\" explained Prof. Osakabe, while elaborating on the motivation behind this study. The team began by conducting glucose tolerance tests in mice to determine how quickly EGCG could influence metabolism. In mice with normal bitter taste signaling, the compound improved the body's ability to process glucose, reduced fluctuations in blood sugar, and increased circulating levels of glucagon-like peptide-1 (GLP-1), a hormone that helps regulate appetite and blood sugar. When the researchers repeated the experiments in Skn-1a − / − mice with impaired bitter taste receptor signaling, none of these metabolic benefits occurred. The results indicate that bitter taste receptors play a critical role in mediating the effects of EGCG on metabolism. The researchers next explored the longer-term effects of EGCG by administering the compound orally to rats over a six-week period. The animals received either a standard control diet or a high-fat, sucrose-rich (HFSD) diet. Among rats consuming the HFSD diet, EGCG reduced food intake and limited weight gain. It also helped prevent the excessive enlargement of individual fat cells, a condition known as adipocyte hypertrophy. One of the most striking findings involved skeletal muscle. Rats receiving EGCG experienced an increase in skeletal muscle size regardless of their diet, reproducing some of the beneficial effects typically associated with physical exercise. Together, these results suggest that EGCG may help regulate energy balance and alter body composition through biological pathways that do not depend entirely on the compound entering the bloodstream. The team also investigated whether EGCG could influence inflammatory activity in the brain. The researchers examined markers of activation in microglia, the brain's resident immune cells, within the hippocampus, a region essential for learning and memory. In rats fed the HFSD diet, EGCG reduced certain markers of microglial activation. This observation points to a possible connection between sensory signaling and inflammatory processes in the brain. However, further research is needed to determine exactly how the sensory responses triggered by EGCG produce these neurological changes. The findings support an emerging field known as sensory nutrition, which explores how compounds in food can influence biological processes by activating the body's sensory systems. \"These findings open the door to next-generation functional foods and supplements that leverage the natural sensory properties of green tea catechins,\" says Prof. Osakabe. \"By demonstrating that these astringent and bitter plant compounds can activate autonomic and metabolic pathways, effectively mimicking the benefits of physical exercise without requiring strenuous effort, we show that regular green tea consumption or targeted EGCG supplementation can serve as a highly accessible strategy to manage metabolic health and support daily wellness.\" More broadly, the research provides evidence that sensory receptors may serve as an important pathway through which dietary compounds affect physiological processes throughout the body. While the findings come from animal experiments and their applicability to humans remains to be established, they offer a fresh perspective on how nutritional compounds may produce health benefits despite limited intestinal absorption. By targeting specific sensory receptors, the food and healthcare industries could potentially develop new approaches to addressing major health challenges, including metabolic syndrome, obesity-associated cognitive decline, and age-related muscle loss, also known as sarcopenia. This work was supported by Japan Society for the Promotion of Science (JSPS) KAKENHI (Grant Number: 23KJ1922). Materials provided by Shibaura Institute of Technology . Note: Content may be edited for style and length. Scientists Trick Cancer Cells Into Eating Their Own Survival Protein Regained Weight May Be Biologically Different, Scientists Discover New Research Reveals the Hidden Reason Why All Living Things Produce Heat A Star Racing at 14% the Speed of Light May Explain Mysterious Cosmic Eruptions",
+   "doi": [
+    "10.3389/fnut.2026.1863138"
+   ],
+   "journal_ref": "Journal Reference : Yamato Yoshida, Naoki Iida, Kenshin Iwasa, Akuru Saito, Kenta Aso, Yasuyuki Fujii, Sergio Modafferi, Vittorio Calabrese, Makoto Ohmoto, Keiko Abe, Naomi Osakabe. Sensory signaling mediates the systemic metabolic and neurological effects of epigallocatechin gallate . Frontiers in Nutrition , 2026; 13 DOI: 10.3389/fnut.2026.1863138",
+   "facts": [
+    "The study, dated December 31, 2026, appears in Volume 13 of Frontiers in Nutrition .",
+    "In mice with normal bitter taste signaling, the compound improved the body's ability to process glucose, reduced fluctuations in blood sugar, and increased circulating levels of glucagon-like peptide-1 (GLP-1), a hormone that helps regulate appetite and blood sugar.",
+    "When the researchers repeated the experiments in Skn-1a − / − mice with impaired bitter taste receptor signaling, none of these metabolic benefits occurred.",
+    "This work was supported by Japan Society for the Promotion of Science (JSPS) KAKENHI (Grant Number: 23KJ1922).",
+    "Scientists Trick Cancer Cells Into Eating Their Own Survival Protein Regained Weight May Be Biologically Different, Scientists Discover New Research Reveals the Hidden Reason Why All Living Things Produce Heat A Star Racing at 14% the Speed of Light May Explain Mysterious Cosmic Eruptions"
+   ],
+   "sample": []
   },
   {
    "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
@@ -1239,6 +1194,48 @@
    "score": 4,
    "why": [
     "형식 CUT"
+   ]
+  },
+  {
+   "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261216074035.htm",
+   "summary": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkably preserved 100-million-year-old fossil, officially named Tomlinsoniella pedicellata.",
+   "date": "2026-12-26",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2026-12-27",
+   "text": "A remarkably preserved flower that bloomed when dinosaurs roamed Earth has been discovered hidden inside a rock collected more than 130 years ago. The unexpected find offers a rare glimpse into the early evolution of flowering plants and reveals how surprisingly familiar some prehistoric flowers looked. In a study published in the American Journal of Botany , researchers from the United States and United Kingdom describe the extraordinary fossil, which dates to the mid-Cretaceous period (around 100 million years ago). Named Tomlinsoniella pedicellata , the flower is smaller than a grain of rice. It represents an exceptionally early example of a flower belonging to the monocots, one of the major groups of flowering plants alive today. The fossil was hidden within a rock from the Dakota Formation, a geological formation renowned for the ancient plant remains preserved in its sandstone. Between the 1870s and 1890s, Leo Lesquereux, a pioneer in the study of American fossil plants, collected and published descriptions of specimens from the Dakota Formation in Kansas. These samples have since been housed in the Division of Paleobotany at the Smithsonian National Museum of Natural History in Washington, D.C. The discovery occurred entirely by chance. Professor Steven Manchester, a paleobotanist at the Florida Museum of Natural History, had borrowed one of Lesquereux's specimens to investigate a different fossil flower known as Dakotanthus . Manchester examined the rock using micro-CT scanning, an advanced X-ray imaging technique that produces detailed images of successive layers within an object. These images can be combined to create a three-dimensional reconstruction, allowing scientists to investigate structures hidden deep inside solid rock without damaging the specimen. During the examination, Manchester spotted an unexpected flower-shaped structure completely enclosed within the rock. Its arrangement of parts immediately reminded him of a typical monocot flower. Remarkably, the fossil contained no actual flower tissue. When the ancient flower fell into clay-rich sand, sediment accumulated around it and eventually hardened. The organic material subsequently decomposed, leaving behind a tiny cavity that captured the flower's external features in extraordinary detail. Manchester presented the scans during a weekly virtual meeting dedicated to unusual fossil plants with botanist Walter Judd of the University of Minnesota and paleobotanist Bruce Tiffney of the University of California, Santa Barbara. The researchers quickly recognized similarities to monocots, particularly palms, and contacted palm specialists Dr. John Dransfield and Professor William J. Baker at the Royal Botanic Gardens, Kew. Dr. Bruce H. Tiffney, study co-author and Professor Emeritus of Earth Science and of Biology at the University of California, Santa Barbara, says: \"This fossil was a void in the rock, left behind after its organic remains decayed, which faithfully replicated the external shape of the flower in negative. Such \"negative\" fossils have previously been hard to interpret, but the advent of micro-computed tomography has allowed us to image them and then invert the image to create a positive matching the original organ. With this insight, we were able to assess its most likely affinities, establishing the oldest record of the classic monocot flower morphology of five concentric rings of three organs each.\" Monocots make up approximately 20% of all known flowering plants. Their name refers to a defining characteristic: their seeds contain a single embryonic leaf, known as a cotyledon. This diverse group includes many plants that are essential to human life, such as cereal crops, bananas, and yams, as well as ornamental plants like orchids. Genetic evidence suggests that monocots first appeared during the Early Cretaceous. However, relatively few monocot fossils have been discovered in rocks dating to the middle of the Cretaceous or earlier. This limited fossil record has made it difficult for scientists to determine what role these plants played in the early diversification of flowering plants. One of the most recognizable characteristics of monocot flowers is that their components are typically arranged in multiples of three. The newly identified fossil displays precisely this pattern, with three sepals, three petals, six stamens (male parts) arranged in two groups of three, and three carpels (female parts). The carpels, which are the reproductive structures that contain the developing ovules, were shaped like small flasks. They were also apocarpous, a botanical term describing carpels that remain separate rather than being fused together. Despite its remarkable complexity, the entire flower measured no more than 1.5 millimeters tall and just 1.2 millimeters across. Even more striking is how closely the prehistoric specimen resembles flowers growing today. A cross-sectional image of the fossil looks so familiar that it could almost pass for an illustration of a monocot flower in a modern botany textbook. The basic structural pattern seen in the fossil remains widespread in gardens and floral arrangements today. Familiar flowers such as lilies, tulips, and daffodils all share this characteristic monocot arrangement. However, the presence of separate, unfused carpels distinguishes the ancient flower from most living monocots. This unusual feature is found in only a small number of modern evolutionary lineages. After evaluating the possible relationships between the fossil and living plants, the researchers concluded that Tomlinsoniella most closely resembles an extinct palm, probably belonging to the fan palm subfamily. If this interpretation is correct, the discovery represents the oldest known fossil evidence of this group of palms. It could provide valuable insights into the early history of palm evolution, a subject that researchers at the Royal Botanic Gardens, Kew, have investigated for many years. The discovery has even broader implications for understanding the evolution of flowering plants. It provides by far the oldest known evidence of the classic monocot flower arrangement, a structural pattern that may have helped this group become so evolutionarily successful. Monocots now encompass approximately 70,000 living species. Professor William J. Baker, study co-author and Senior Research Leader in Plant Systematics at the Royal Botanic Gardens, Kew, says: \"To find a fossil flower as perfect as this one emerging unexpectedly from this rock is an incredible thrill. This ancient flower seems so familiar and modern to us that we would not be surprised to see this plant alive today. The timing of the origins of flowering plants remains one of biology's unsolved mysteries, a fossil like this brings us a step closer to the answer.\" Modern Technology Unlocks Secrets of Historic Museum Collections Further research will be necessary to establish exactly where T. pedicellata belongs within the evolutionary tree of plants. Nevertheless, the fossil provides an important new clue to how flowering plants developed and diversified during the age of the dinosaurs. The unexpected discovery also demonstrates the enduring scientific importance of museum collections. Specimens gathered generations or even centuries ago can contain previously undetectable evidence that becomes accessible as new imaging and analytical technologies emerge. This potential is highlighted in Kew's State of the World's Plants and Fungi 2026 report, which examines how technological advances are revolutionizing centuries-old methods of studying plants and fungi at a critical moment for the survival of Earth's biodiversity. Materials provided by Royal Botanic Gardens, Kew . Note: Content may be edited for style and length. This Ancient Seaweed Survived 500 Million Years. Climate Change May Be Its Greatest Test The Last Great Cosmic Firework of the Milky Way May Have Left Behind a Stunning Secret",
+   "facts": [
+    "A remarkably preserved flower that bloomed when dinosaurs roamed Earth has been discovered hidden inside a rock collected more than 130 years ago.",
+    "In a study published in the American Journal of Botany , researchers from the United States and United Kingdom describe the extraordinary fossil, which dates to the mid-Cretaceous period (around 100 million years ago).",
+    "Between the 1870s and 1890s, Leo Lesquereux, a pioneer in the study of American fossil plants, collected and published descriptions of specimens from the Dakota Formation in Kansas.",
+    "With this insight, we were able to assess its most likely affinities, establishing the oldest record of the classic monocot flower morphology of five concentric rings of three organs each.\" Monocots make up approximately 20% of all known flowering plants.",
+    "Despite its remarkable complexity, the entire flower measured no more than 1.5 millimeters tall and just 1.2 millimeters across.",
+    "Monocots now encompass approximately 70,000 living species.",
+    "This potential is highlighted in Kew's State of the World's Plants and Fungi 2026 report, which examines how technological advances are revolutionizing centuries-old methods of studying plants and fungi at a critical moment for the survival of Earth's biodiversity.",
+    "This Ancient Seaweed Survived 500 Million Years."
+   ],
+   "doi": [
+    "10.1002/ajb2.70286"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Bruce H. Tiffney, Walter S. Judd, William J. Baker, John Dransfield, Steven R. Manchester. A mid‐Cretaceous monocot flower from the Dakota Sandstone of Kansas and its potential implications for the fossil record of palms . American Journal of Botany , 2026; 113 (11) DOI: 10.1002/ajb2.70286",
+   "catch_extra": [],
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261216074035.htm"
+   ],
+   "format": "CUT",
+   "seen": "2026-12-21",
+   "catch": [],
+   "score": 4,
+   "why": [
+    "형식 CUT",
+    "훅: accidental",
+    "생활소재: dinosaur",
+    "이미 본 소재(2026-12-21)"
    ]
   },
   {
