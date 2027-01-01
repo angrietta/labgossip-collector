@@ -536,6 +536,18 @@
    "date": "2026-12-31",
    "source": "ScienceDaily 동식물",
    "first_seen": "2027-01-01",
+   "text": "Scientists have uncovered the inner workings of a giant molecular machine that some of the world's most dangerous parasites depend on to survive, solving a biological mystery that has persisted for nearly 40 years. A collaboration between the University of Liège and Rockefeller University has revealed the three-dimensional structure of this machinery at near-atomic resolution, showing how it operates and identifying distinctive features that could be exploited to develop new treatments. The machinery is essential to a group of parasites known as trypanosomatids, which cause serious diseases in humans, animals, and plants. Among the human illnesses they cause are leishmaniasis, sleeping sickness, and Chagas disease, which collectively affect several million people worldwide. Existing treatments have significant limitations, including insufficient effectiveness, toxicity, and the emergence of drug resistance. The impact of these parasites extends well beyond human health. Some trypanosomatids infect livestock, resulting in substantial economic losses, while others attack agricultural crops and considerably reduce yields. An Unusual Molecular Mechanism Essential for Parasite Survival One of the most distinctive features of these parasites is the way they process genetic information. In human cells, genetic instructions are initially copied into RNA, which must undergo several modifications before it can direct the production of proteins. One of these steps, called RNA splicing, involves removing sections of the RNA known as introns. \"Trypanosomatids use a very specific form of this process, known as Spliced Leader (SL) RNA trans-splicing,\" explains Arnaud Vanden Broeck, a biologist who leads the Laboratory of RNA Structural Biology and Biochemistry at the University of Liège. \"In these organisms, conventional intron splicing is extremely rare. Instead, virtually all of their messenger RNAs receive the same short RNA sequence, known as the SL RNA, at their 5' end. This step is essential for the maturation of their RNAs and therefore for the functioning of their cells.\" This unusual process presents an attractive opportunity for drug development for two important reasons. The parasites cannot survive without it, and humans do not use this particular form of RNA processing. A treatment capable of interfering with the mechanism could potentially disable the parasites while allowing human cells to function normally. A complex molecular assembly called the trans-spliceosome carries out this essential task. Despite its discovery nearly four decades ago, scientists have struggled to understand how its individual components interact to perform this vital biological reaction. \"We didn't know precisely how its various components were organized or how they worked together to carry out this reaction,\" the researcher continues. \"To obtain high-resolution snapshots of this machine in action, we used cryogenic electron microscopy (cryo-EM), a technique that involves freezing molecules very rapidly and then reconstructing their three-dimensional structure from hundreds of thousands of images.\" The approach allowed researchers to visualize the molecular machinery at two consecutive stages of its operation. One structure captures the attachment of the SL RNA sequence to the messenger RNA, while the other shows the machine immediately after the reaction has finished. The resulting images provide an exceptionally detailed view of how the central components are arranged, how different RNA molecules are positioned throughout the reaction, and how several proteins found exclusively in trypanosomatids contribute to the process. These proteins are absent in humans. \"Despite some similarities with the splicing machinery found in our own cells, the trans-spliceosome has numerous distinctive adaptations.\" The discovery illustrates how evolution has extensively modified an ancient molecular machine, allowing it to take on a different biological function. It also provides valuable insights into the evolutionary history of RNA-processing machinery in eukaryotic organisms. Determining the structure of the trans-spliceosome at near-atomic resolution marks the achievement of a scientific objective that researchers have pursued for decades. Beyond resolving fundamental questions about parasite biology, the findings provide a structural foundation for developing drugs that selectively interfere with this essential machinery. \"Beyond advancing our fundamental understanding of the evolution of life, our study provides a concrete basis for designing molecules capable of specifically disrupting this machinery in parasites, whilst sparing human cells,\" concludes Arnaud Vanden Broeck. The breakthrough offers a promising direction for developing more targeted treatments against parasitic diseases that remain difficult to combat. Materials provided by University of Liège . Note: Content may be edited for style and length. A 30-Year-Old Idea Could Bring Practical Quantum Computers Much Closer Promising Parkinson’s Supplement Fails in Major Clinical Trial",
+   "facts": [
+    "Scientists have uncovered the inner workings of a giant molecular machine that some of the world's most dangerous parasites depend on to survive, solving a biological mystery that has persisted for nearly 40 years.",
+    "Instead, virtually all of their messenger RNAs receive the same short RNA sequence, known as the SL RNA, at their 5' end.",
+    "A 30-Year-Old Idea Could Bring Practical Quantum Computers Much Closer Promising Parkinson’s Supplement Fails in Major Clinical Trial"
+   ],
+   "doi": [
+    "10.1038/s41467-026-77480-6"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Théo Nadenoen, Franco Agustín Biglione, Marylène Vandevenne, Arnaud Vanden Broeck. Structural basis of step II spliced leader RNA trans-splicing in trypanosomatid parasites . Nature Communications , 2026; 17 (1) DOI: 10.1038/s41467-026-77480-6",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 동식물"
    ],
@@ -548,18 +560,7 @@
    "why": [
     "형식 DOSE",
     "훅: mystery"
-   ],
-   "text": "Scientists have uncovered the inner workings of a giant molecular machine that some of the world's most dangerous parasites depend on to survive, solving a biological mystery that has persisted for nearly 40 years. A collaboration between the University of Liège and Rockefeller University has revealed the three-dimensional structure of this machinery at near-atomic resolution, showing how it operates and identifying distinctive features that could be exploited to develop new treatments. The machinery is essential to a group of parasites known as trypanosomatids, which cause serious diseases in humans, animals, and plants. Among the human illnesses they cause are leishmaniasis, sleeping sickness, and Chagas disease, which collectively affect several million people worldwide. Existing treatments have significant limitations, including insufficient effectiveness, toxicity, and the emergence of drug resistance. The impact of these parasites extends well beyond human health. Some trypanosomatids infect livestock, resulting in substantial economic losses, while others attack agricultural crops and considerably reduce yields. An Unusual Molecular Mechanism Essential for Parasite Survival One of the most distinctive features of these parasites is the way they process genetic information. In human cells, genetic instructions are initially copied into RNA, which must undergo several modifications before it can direct the production of proteins. One of these steps, called RNA splicing, involves removing sections of the RNA known as introns. \"Trypanosomatids use a very specific form of this process, known as Spliced Leader (SL) RNA trans-splicing,\" explains Arnaud Vanden Broeck, a biologist who leads the Laboratory of RNA Structural Biology and Biochemistry at the University of Liège. \"In these organisms, conventional intron splicing is extremely rare. Instead, virtually all of their messenger RNAs receive the same short RNA sequence, known as the SL RNA, at their 5' end. This step is essential for the maturation of their RNAs and therefore for the functioning of their cells.\" This unusual process presents an attractive opportunity for drug development for two important reasons. The parasites cannot survive without it, and humans do not use this particular form of RNA processing. A treatment capable of interfering with the mechanism could potentially disable the parasites while allowing human cells to function normally. A complex molecular assembly called the trans-spliceosome carries out this essential task. Despite its discovery nearly four decades ago, scientists have struggled to understand how its individual components interact to perform this vital biological reaction. \"We didn't know precisely how its various components were organized or how they worked together to carry out this reaction,\" the researcher continues. \"To obtain high-resolution snapshots of this machine in action, we used cryogenic electron microscopy (cryo-EM), a technique that involves freezing molecules very rapidly and then reconstructing their three-dimensional structure from hundreds of thousands of images.\" The approach allowed researchers to visualize the molecular machinery at two consecutive stages of its operation. One structure captures the attachment of the SL RNA sequence to the messenger RNA, while the other shows the machine immediately after the reaction has finished. The resulting images provide an exceptionally detailed view of how the central components are arranged, how different RNA molecules are positioned throughout the reaction, and how several proteins found exclusively in trypanosomatids contribute to the process. These proteins are absent in humans. \"Despite some similarities with the splicing machinery found in our own cells, the trans-spliceosome has numerous distinctive adaptations.\" The discovery illustrates how evolution has extensively modified an ancient molecular machine, allowing it to take on a different biological function. It also provides valuable insights into the evolutionary history of RNA-processing machinery in eukaryotic organisms. Determining the structure of the trans-spliceosome at near-atomic resolution marks the achievement of a scientific objective that researchers have pursued for decades. Beyond resolving fundamental questions about parasite biology, the findings provide a structural foundation for developing drugs that selectively interfere with this essential machinery. \"Beyond advancing our fundamental understanding of the evolution of life, our study provides a concrete basis for designing molecules capable of specifically disrupting this machinery in parasites, whilst sparing human cells,\" concludes Arnaud Vanden Broeck. The breakthrough offers a promising direction for developing more targeted treatments against parasitic diseases that remain difficult to combat. Materials provided by University of Liège . Note: Content may be edited for style and length. A 30-Year-Old Idea Could Bring Practical Quantum Computers Much Closer Promising Parkinson’s Supplement Fails in Major Clinical Trial",
-   "doi": [
-    "10.1038/s41467-026-77480-6"
-   ],
-   "journal_ref": "Journal Reference : Théo Nadenoen, Franco Agustín Biglione, Marylène Vandevenne, Arnaud Vanden Broeck. Structural basis of step II spliced leader RNA trans-splicing in trypanosomatid parasites . Nature Communications , 2026; 17 (1) DOI: 10.1038/s41467-026-77480-6",
-   "facts": [
-    "Scientists have uncovered the inner workings of a giant molecular machine that some of the world's most dangerous parasites depend on to survive, solving a biological mystery that has persisted for nearly 40 years.",
-    "Instead, virtually all of their messenger RNAs receive the same short RNA sequence, known as the SL RNA, at their 5' end.",
-    "A 30-Year-Old Idea Could Bring Practical Quantum Computers Much Closer Promising Parkinson’s Supplement Fails in Major Clinical Trial"
-   ],
-   "sample": []
+   ]
   },
   {
    "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
@@ -569,6 +570,8 @@
    "date": "2026-12-31",
    "source": "Phys.org",
    "first_seen": "2027-01-01",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -581,8 +584,7 @@
    "why": [
     "형식 WEIGH",
     "훅: unexpected"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html"
+   ]
   },
   {
    "title": "Secreted protein biomarkers enable early, noninvasive monitoring of dopaminergic differentiation",
@@ -640,6 +642,8 @@
    "date": "2026-12-24",
    "source": "MedicalXpress",
    "first_seen": "2026-12-24",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-doesnt-lung-cancer-mutations-tumors.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -651,8 +655,7 @@
    "score": 5,
    "why": [
     "형식 CUT"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-doesnt-lung-cancer-mutations-tumors.html"
+   ]
   },
   {
    "title": "GLP-1 use linked to lower cardiovascular risk among adults with liver disease",
@@ -662,6 +665,8 @@
    "date": "2026-12-24",
    "source": "MedicalXpress",
    "first_seen": "2026-12-24",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-glp-linked-cardiovascular-adults-liver.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -675,8 +680,7 @@
    "score": 5,
    "why": [
     "형식 CUT"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-glp-linked-cardiovascular-adults-liver.html"
+   ]
   },
   {
    "title": "National trial finds free mobile app improves teen recovery after spine surgery",
@@ -686,6 +690,8 @@
    "date": "2026-12-24",
    "source": "MedicalXpress",
    "first_seen": "2026-12-24",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -698,8 +704,7 @@
    "why": [
     "형식 SCALE",
     "생활소재: children, teen"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html"
+   ]
   },
   {
    "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
@@ -806,6 +811,8 @@
    "date": "2026-12-25",
    "source": "MedicalXpress",
    "first_seen": "2026-12-25",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-fruit-flies-explore-enzymes.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -820,8 +827,7 @@
    "why": [
     "형식 DOSE",
     "생활소재: sleep, brain"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-fruit-flies-explore-enzymes.html"
+   ]
   },
   {
    "title": "A common dietary fat may be fueling chronic itching",
@@ -898,6 +904,8 @@
    "date": "2026-12-26",
    "source": "MedicalXpress",
    "first_seen": "2026-12-27",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-parents-children.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -910,8 +918,7 @@
    "why": [
     "형식 PRESS",
     "생활소재: sleep, children"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-parents-children.html"
+   ]
   },
   {
    "title": "Leisure-time exercise linked to lower risk of depression, anxiety and PTSD",
@@ -921,6 +928,8 @@
    "date": "2026-12-27",
    "source": "MedicalXpress",
    "first_seen": "2026-12-28",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-leisure-linked-depression-anxiety-ptsd.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -935,8 +944,7 @@
    "why": [
     "형식 CUT",
     "생활소재: exercise"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-leisure-linked-depression-anxiety-ptsd.html"
+   ]
   },
   {
    "title": "New technology enables gut bacteria to record environmental changes in their DNA",
@@ -1020,6 +1028,8 @@
    "date": "2026-12-30",
    "source": "Phys.org",
    "first_seen": "2026-12-30",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-day-science-track-christmas-year.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -1032,8 +1042,7 @@
    "why": [
     "형식 SCALE",
     "생활소재: cheese"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-day-science-track-christmas-year.html"
+   ]
   },
   {
    "title": "The history of eating humble pie: Nothing got thrown away after a medieval Christmas feast",
@@ -1043,6 +1052,8 @@
    "date": "2026-12-29",
    "source": "Phys.org",
    "first_seen": "2026-12-30",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-history-humble-pie-thrown-medieval.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -1054,8 +1065,7 @@
    "score": 5,
    "why": [
     "형식 SCALE"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-history-humble-pie-thrown-medieval.html"
+   ]
   },
   {
    "title": "Stressed adults are turning to toys—here's the type of play that actually helps, according to research",
@@ -1065,6 +1075,8 @@
    "date": "2026-12-29",
    "source": "Phys.org",
    "first_seen": "2026-12-30",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-stressed-adults-toys-play.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -1077,8 +1089,7 @@
    "why": [
     "훅: unexpected, actually",
     "생활소재: stress"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-stressed-adults-toys-play.html"
+   ]
   },
   {
    "title": "A tiny chip reveals a hidden weakness in a rare kidney cancer",
@@ -1088,24 +1099,7 @@
    "date": "2026-12-31",
    "source": "ScienceDaily 전체",
    "first_seen": "2027-01-01",
-   "sources": [
-    "ScienceDaily 전체"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261230080903.htm"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 5,
-   "why": [
-    "형식 CUT",
-    "훅: surpris"
-   ],
    "text": "Two rare cancers that share striking genetic similarities have surprisingly different ways of building the blood supply they need to grow. By recreating key features of both cancers on tiny chips, researchers at Kyoto University discovered that one relies heavily on help from neighboring cells, while the other can stimulate blood vessel growth without them. The discovery offers fresh insight into how tumors secure the resources they need to thrive and could help researchers develop and test new cancer treatments. Growing tumors depend on a steady supply of oxygen and nutrients delivered through blood vessels. A biological process known as angiogenesis , in which new blood vessels sprout from existing ones, can fuel further tumor growth. The extent of this process varies considerably among cancers, but it is particularly important in tumors that develop extensive networks of blood vessels. Two cancers known for their dense networks of blood vessels are TFE3-rearranged renal cell carcinoma , or TFE3-RCC , a rare form of kidney cancer, and alveolar soft part sarcoma , or ASPS , an exceptionally rare cancer that begins in soft tissues. These cancers have similar tumor structures and patterns of gene activity. Until now, however, researchers did not know whether they used the same biological mechanisms to stimulate blood vessel formation. Their rarity has made that question particularly difficult to answer because relatively few patient tissue samples are available for research. To overcome this obstacle, the Kyoto University team developed a miniature model of TFE3-RCC on a chip. The researchers could then compare it with an ASPS model they had previously created that successfully mimics the formation of blood vessels around tumors. To build the kidney cancer model, the researchers placed tumor cells from mice alongside two types of human cells in a miniature device containing tiny fluid channels. The human cells included endothelial cells , which line the inside of blood vessels, and pericytes , which surround and support them. After nine days of growing the three cell types together, the researchers found that the new model successfully reproduced the blood vessel formation associated with TFE3-RCC, much like their earlier ASPS model. It also captured important interactions between tumor cells and blood vessels. When the team compared the two models, an unexpected difference emerged. \"We observed that, despite their genetic similarities, TFE3-RCC required pericytes for robust angiogenesis whereas ASPS could induce angiogenesis independently,\" says first author Atsuya Kitada. To understand why the kidney cancer depended so heavily on pericytes, the researchers examined publicly available data comparing gene activity in TFE3-RCC and healthy kidney tissue. They also measured the levels of proteins involved in the formation of blood vessels. The analysis revealed that a gene called TGFB2 was more active in the kidney cancer than in normal kidney tissue. The researchers also found that the presence of pericytes lowered the concentration of the TGFβ2 protein in the liquid surrounding the cells in the laboratory model. A further experiment helped explain why that mattered. When the researchers used neutralizing antibodies to block the activity of TGFβ, more blood vessels formed. Together, the results show that TGFβ acts as a natural brake on blood vessel formation in the TFE3-RCC model. Pericytes appear to help release that brake by reducing the levels of substances in the tumor's immediate surroundings that would otherwise inhibit the growth of new blood vessels. The new kidney cancer model gives scientists a way to investigate how blood vessels develop in rare cancers, even when patient samples are difficult to obtain. Its first comparison with the ASPS model has already revealed important differences in how the two cancers stimulate blood vessel growth. The technology could also help researchers develop and evaluate potential treatments for a range of other cancers. \"Our model successfully reproduces the highly vascularized microenvironment of TFE3-RCC using only three cell types,\" says first author Atsuya Kitada. \"By reconstructing complex biological tissues in a simplified manner, we are able to identify key factors involved in tumor growth and angiogenesis.\" Materials provided by Kyoto University . Note: Content may be edited for style and length. A 30-Year-Old Idea Could Bring Practical Quantum Computers Much Closer Promising Parkinson’s Supplement Fails in Major Clinical Trial",
-   "doi": [
-    "10.1002/advs.78944"
-   ],
-   "journal_ref": "Journal Reference : Atsuya Kitada, Miwa Tanaka, Masaya Baba, Satomi Matsumoto, Kazuya Fujimoto, Takuro Nakamura, Ryuji Yokokawa. Reconstitution of Vascularized TFE3‐Rearranged Renal Cell Carcinoma‐on‐a‐Chip via Pericyte Integration and TGFβ Neutralization . Advanced Science , 2026; DOI: 10.1002/advs.78944",
    "facts": [
     "Two cancers known for their dense networks of blood vessels are TFE3-rearranged renal cell carcinoma , or TFE3-RCC , a rare form of kidney cancer, and alveolar soft part sarcoma , or ASPS , an exceptionally rare cancer that begins in soft tissues.",
     "To overcome this obstacle, the Kyoto University team developed a miniature model of TFE3-RCC on a chip.",
@@ -1118,7 +1112,25 @@
     "\"Our model successfully reproduces the highly vascularized microenvironment of TFE3-RCC using only three cell types,\" says first author Atsuya Kitada.",
     "A 30-Year-Old Idea Could Bring Practical Quantum Computers Much Closer Promising Parkinson’s Supplement Fails in Major Clinical Trial"
    ],
-   "sample": []
+   "doi": [
+    "10.1002/advs.78944"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Atsuya Kitada, Miwa Tanaka, Masaya Baba, Satomi Matsumoto, Kazuya Fujimoto, Takuro Nakamura, Ryuji Yokokawa. Reconstitution of Vascularized TFE3‐Rearranged Renal Cell Carcinoma‐on‐a‐Chip via Pericyte Integration and TGFβ Neutralization . Advanced Science , 2026; DOI: 10.1002/advs.78944",
+   "catch_extra": [],
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261230080903.htm"
+   ],
+   "format": "CUT",
+   "catch": [],
+   "score": 5,
+   "why": [
+    "형식 CUT",
+    "훅: surpris"
+   ]
   },
   {
    "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
@@ -1128,6 +1140,22 @@
    "date": "2026-12-31",
    "source": "ScienceDaily 전체",
    "first_seen": "2027-01-01",
+   "text": "The sight of a saltwater crocodile basking on a mudbank is one of the most iconic and intimidating images of northern Australia. Yet the crocodiles that inhabit the region today are just the survivors of a much richer and stranger lost world. Until recently, Australasia was home not just to the familiar crocodiles found in tropical waterways, but also to a unique cast of crocs unlike any living species. Our recent review of evidence from the past 129,000 years reveals a dramatic story of extinctions, human encounters, and survival against the odds. Modern crocodiles are members of the genus Crocodyls , but an entirely different group of crocodylians known as mekosuchines once dominated the region. For more than 50 million years, mekosuchines were the apex predators of Australasia. Some even survived to meet humans. These remarkable animals came in an astonishing variety of shapes and sizes, inhabiting many different environments. Some were giant semi-aquatic ambush predators, much like the saltwater crocodiles that still patrol northern rivers today. Others were much smaller “dwarf” species that inhabited islands such as New Caledonia. Most terrifyingly, some species possessed blade-like serrated teeth and probably hunted their prey on land. We pieced together a record of crocodylians over the past 129,000 years from scattered and highly fragmentary remains recovered from more than 20 archaeological and palaeontological sites. Most are located in Australia, though some are found in New Guinea, and a handful more across the southwest Pacific. At archaeological sites on the Australian mainland, as well as in the Torres Strait and New Guinea, researchers have uncovered the broken bones and teeth of modern crocodile species, showing that these formidable reptiles have shared landscapes with people for thousands of years. Ancient rock art, some dating back around 20,000 years, reveals that Indigenous Australians were closely observing and depicting these animals for millennia. The distribution of archaeological remains and rock art closely mirrors the modern ranges of crocodiles today. This points to a long and relatively stable coexistence between humans and these powerful predators. Archaeological evidence shows that humans did occasionally eat crocodiles, and sometimes even crafted pendants from their teeth. Yet such discoveries are quite rare. When ancient archaeological sites do yield crocodile bones, there are usually only a handful of them. The evidence suggests crocodiles were hunted only rarely. This is not surprising. Adult saltwater crocodiles are enormous, immensely powerful, and highly lethal to humans. For ancient communities, engaging with these apex predators would have been a hazardous undertaking, and something mostly avoided. But modern crocodiles weren’t alone in these ancient landscapes. Fossils show they shared them with the mekosuchines. On mainland Australia, mekosuchines are currently only known from fossils. Most remains date from more than 40,000 years ago. We currently have no evidence of these extinct crocs from archaeological sites or in ancient rock art. We don’t know if humans and mekosuchines ever directly interacted in Australia. Their disappearance occurred around the same time as the extinction of other Australian megafauna , potentially after a long period of coexistence with humans. The exact cause of their demise in Australia remains a mystery. However, the story is different on the islands of New Caledonia, Vanuatu and Fiji. There, some mekosuchine species managed to survive into much more recent times. And humans almost certainly encountered them directly. The extinct crocs of New Caledonia and Vanuatu were small, reaching less than two meters in length as adults. They also likely lived more on land than today’s semi-aquatic crocodiles. Their small statures and terrestrial lives would have made them far more accessible for human hunters. Tragically, the known record of these island mekosuchines ends within a few centuries of human settlement. In several cases, their remains were found in association with human artifacts and middens. In one example from Vanuatu, a mekosuchine limb bone appears to bear the gnaw marks of a rat, an invasive species introduced to the island by humans. While definitive proof is elusive, it seems likely that direct or indirect human involvement may be the reason for the disappearance of these “dwarf” island crocodylians. We are now living through the Anthropocene, an age when humans are profoundly influencing the planet and extinctions are accelerating, as is particularly evident in Australia. The prehistoric past is not just a record of vanished worlds, but a warning for the future. Understanding how apex predators like crocodiles responded to past climatic changes, environmental upheaval, and human impacts provides important clues for their conservation in the future. To truly unravel these questions will take the combined work of palontologists, archaeologists, ecologists and conservationists. Just as crucial will be deep engagement with Indigenous knowledge and land managers, whose long histories of observing and living alongside these animals offer clues for protecting the world’s remaining crocodiles, and the threatened ecosystems they inhabit. Materials provided by The Conversation . Original written by Jorgo Ristevski, Julien Louys, and Nicole Boivin. Note: Content may be edited for style and length. A 30-Year-Old Idea Could Bring Practical Quantum Computers Much Closer Promising Parkinson’s Supplement Fails in Major Clinical Trial",
+   "facts": [
+    "Our recent review of evidence from the past 129,000 years reveals a dramatic story of extinctions, human encounters, and survival against the odds.",
+    "For more than 50 million years, mekosuchines were the apex predators of Australasia.",
+    "We pieced together a record of crocodylians over the past 129,000 years from scattered and highly fragmentary remains recovered from more than 20 archaeological and palaeontological sites.",
+    "Ancient rock art, some dating back around 20,000 years, reveals that Indigenous Australians were closely observing and depicting these animals for millennia.",
+    "Most remains date from more than 40,000 years ago.",
+    "There, some mekosuchine species managed to survive into much more recent times.",
+    "A 30-Year-Old Idea Could Bring Practical Quantum Computers Much Closer Promising Parkinson’s Supplement Fails in Major Clinical Trial"
+   ],
+   "doi": [
+    "10.1093/zoolinnean/zlag065"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Jorgo Ristevski, Julien Louys, Sue O’Connor, Adam M Yates, Molly Husdell, Gilbert J Price, Sean Ulm, Ian J McNiven, Steven W Salisbury, Nicole Boivin. The late Quaternary crocodylian record from Australasia . Zoological Journal of the Linnean Society , 2026; 207 (1) DOI: 10.1093/zoolinnean/zlag065",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -1140,22 +1168,7 @@
    "why": [
     "형식 CUT",
     "훅: bizarre"
-   ],
-   "text": "The sight of a saltwater crocodile basking on a mudbank is one of the most iconic and intimidating images of northern Australia. Yet the crocodiles that inhabit the region today are just the survivors of a much richer and stranger lost world. Until recently, Australasia was home not just to the familiar crocodiles found in tropical waterways, but also to a unique cast of crocs unlike any living species. Our recent review of evidence from the past 129,000 years reveals a dramatic story of extinctions, human encounters, and survival against the odds. Modern crocodiles are members of the genus Crocodyls , but an entirely different group of crocodylians known as mekosuchines once dominated the region. For more than 50 million years, mekosuchines were the apex predators of Australasia. Some even survived to meet humans. These remarkable animals came in an astonishing variety of shapes and sizes, inhabiting many different environments. Some were giant semi-aquatic ambush predators, much like the saltwater crocodiles that still patrol northern rivers today. Others were much smaller “dwarf” species that inhabited islands such as New Caledonia. Most terrifyingly, some species possessed blade-like serrated teeth and probably hunted their prey on land. We pieced together a record of crocodylians over the past 129,000 years from scattered and highly fragmentary remains recovered from more than 20 archaeological and palaeontological sites. Most are located in Australia, though some are found in New Guinea, and a handful more across the southwest Pacific. At archaeological sites on the Australian mainland, as well as in the Torres Strait and New Guinea, researchers have uncovered the broken bones and teeth of modern crocodile species, showing that these formidable reptiles have shared landscapes with people for thousands of years. Ancient rock art, some dating back around 20,000 years, reveals that Indigenous Australians were closely observing and depicting these animals for millennia. The distribution of archaeological remains and rock art closely mirrors the modern ranges of crocodiles today. This points to a long and relatively stable coexistence between humans and these powerful predators. Archaeological evidence shows that humans did occasionally eat crocodiles, and sometimes even crafted pendants from their teeth. Yet such discoveries are quite rare. When ancient archaeological sites do yield crocodile bones, there are usually only a handful of them. The evidence suggests crocodiles were hunted only rarely. This is not surprising. Adult saltwater crocodiles are enormous, immensely powerful, and highly lethal to humans. For ancient communities, engaging with these apex predators would have been a hazardous undertaking, and something mostly avoided. But modern crocodiles weren’t alone in these ancient landscapes. Fossils show they shared them with the mekosuchines. On mainland Australia, mekosuchines are currently only known from fossils. Most remains date from more than 40,000 years ago. We currently have no evidence of these extinct crocs from archaeological sites or in ancient rock art. We don’t know if humans and mekosuchines ever directly interacted in Australia. Their disappearance occurred around the same time as the extinction of other Australian megafauna , potentially after a long period of coexistence with humans. The exact cause of their demise in Australia remains a mystery. However, the story is different on the islands of New Caledonia, Vanuatu and Fiji. There, some mekosuchine species managed to survive into much more recent times. And humans almost certainly encountered them directly. The extinct crocs of New Caledonia and Vanuatu were small, reaching less than two meters in length as adults. They also likely lived more on land than today’s semi-aquatic crocodiles. Their small statures and terrestrial lives would have made them far more accessible for human hunters. Tragically, the known record of these island mekosuchines ends within a few centuries of human settlement. In several cases, their remains were found in association with human artifacts and middens. In one example from Vanuatu, a mekosuchine limb bone appears to bear the gnaw marks of a rat, an invasive species introduced to the island by humans. While definitive proof is elusive, it seems likely that direct or indirect human involvement may be the reason for the disappearance of these “dwarf” island crocodylians. We are now living through the Anthropocene, an age when humans are profoundly influencing the planet and extinctions are accelerating, as is particularly evident in Australia. The prehistoric past is not just a record of vanished worlds, but a warning for the future. Understanding how apex predators like crocodiles responded to past climatic changes, environmental upheaval, and human impacts provides important clues for their conservation in the future. To truly unravel these questions will take the combined work of palontologists, archaeologists, ecologists and conservationists. Just as crucial will be deep engagement with Indigenous knowledge and land managers, whose long histories of observing and living alongside these animals offer clues for protecting the world’s remaining crocodiles, and the threatened ecosystems they inhabit. Materials provided by The Conversation . Original written by Jorgo Ristevski, Julien Louys, and Nicole Boivin. Note: Content may be edited for style and length. A 30-Year-Old Idea Could Bring Practical Quantum Computers Much Closer Promising Parkinson’s Supplement Fails in Major Clinical Trial",
-   "doi": [
-    "10.1093/zoolinnean/zlag065"
-   ],
-   "journal_ref": "Journal Reference : Jorgo Ristevski, Julien Louys, Sue O’Connor, Adam M Yates, Molly Husdell, Gilbert J Price, Sean Ulm, Ian J McNiven, Steven W Salisbury, Nicole Boivin. The late Quaternary crocodylian record from Australasia . Zoological Journal of the Linnean Society , 2026; 207 (1) DOI: 10.1093/zoolinnean/zlag065",
-   "facts": [
-    "Our recent review of evidence from the past 129,000 years reveals a dramatic story of extinctions, human encounters, and survival against the odds.",
-    "For more than 50 million years, mekosuchines were the apex predators of Australasia.",
-    "We pieced together a record of crocodylians over the past 129,000 years from scattered and highly fragmentary remains recovered from more than 20 archaeological and palaeontological sites.",
-    "Ancient rock art, some dating back around 20,000 years, reveals that Indigenous Australians were closely observing and depicting these animals for millennia.",
-    "Most remains date from more than 40,000 years ago.",
-    "There, some mekosuchine species managed to survive into much more recent times.",
-    "A 30-Year-Old Idea Could Bring Practical Quantum Computers Much Closer Promising Parkinson’s Supplement Fails in Major Clinical Trial"
-   ],
-   "sample": []
+   ]
   },
   {
    "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
