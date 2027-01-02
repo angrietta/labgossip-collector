@@ -49,7 +49,7 @@
    "url": "https://medicalxpress.com/rss-feed/",
    "ok": true,
    "items": 30,
-   "span_days": 3
+   "span_days": 4
   },
   {
    "feed": "The Conversation",
@@ -173,6 +173,25 @@
    "date": "2027-01-01",
    "source": "ScienceDaily 동식물",
    "first_seen": "2027-01-02",
+   "text": "Climate change could soon affect one of the most familiar pleasures of everyday life: the taste of a morning cup of coffee. Climate scientists generally agree that keeping human-caused global warming within 1.5°C is no longer feasible, at least in the short term. As temperatures rise, the consequences could reach into unexpected areas of daily life, including the quality of coffee, according to research published in Frontiers in Plant Science . \"Here we projected coffee quality over the next 30 years under a 'low-end' (warming by 2°C) and 'high-end' (by 4°C) climate scenario for the Antigua region of Guatemala. We showed that quality declined under both,\" said first author Dr. Emily Pappo, a postdoctoral fellow at the Smithsonian's National Zoo and Conservation Biology Institute, who conducted the research while at the University of Florida in Gainesville. \"Specialty coffee prices depend on sensory quality, so our models predict average prices would fall by more than 15% under the high-end scenario.\" Unlike many agricultural products, coffee derives much of its market value from its sensory qualities, including its flavor and aroma, rather than simply how much farmers produce. Pappo and her colleagues chose coffee to explore how climate change could affect crops whose economic value depends heavily on quality. Throughout the coffee supply chain, certified specialists known as 'Q arabica graders' evaluate these characteristics. Pappo is herself a certified grader and previously worked as a coffee roaster and green coffee buyer before pursuing a career in research. The researchers examined coffee quality records collected between 2015 and 2021 from 17 farms near Antigua in Guatemala's central mountains. Coffee production supports approximately 125,000 farmers across more than 3,000 farms in the region. Its rich volcanic soils and favorable local climate create ideal growing conditions, allowing Antigua coffee to command prices that are, on average, 88% higher than those in other parts of Guatemala. The participating farms cultivated three categories of coffee varieties: 'Bourbon-Typica', 'Ethiopian landrace', and 'introgressed'. The latter refers to varieties with some genetic ancestry from arabica coffee plants crossed with another coffee species, C. canephora . To ensure consistent results, coffee cherries from the farms underwent identical processing at a single mill. A team of Q arabica graders then assessed the sensory characteristics of the coffee using a 100-point scoring system. The researchers estimated the market value associated with each score using the 'Specialty Coffee Transaction Guide', a database containing historical coffee prices from Mexico and Central America. Because historical daily weather measurements were unavailable for the individual farms, the team reconstructed monthly climate conditions from 2015 through 2021 using the TerraClimate global climate dataset. The estimates accounted for each farm's elevation, latitude, and longitude and included temperature extremes, precipitation, water loss through evaporation and plant transpiration, and the severity of summer droughts. The researchers then built a statistical model to determine how annual changes in weather conditions corresponded with changes in coffee quality at each farm. Importantly, the model accounted for the different stages of coffee plant development throughout the year. In Antigua, coffee plants form flower buds between April and May, undergo pollination from May to June, and develop berries from June through November. Harvesting takes place from November through April. \"Our analyses showed that coffee quality was most sensitive to rising nighttime temperatures and drought stress. But timing of stress events was also critical, as the same conditions could help or hurt quality depending on the stage of fruit development. That means climate change could threaten coffee quality not only by making growing regions hotter or drier, but by shifting when stress hits,\" said Pappo. The historical records already revealed a decline in coffee quality across the participating farms. Between 2015 and 2021, the average sensory score fell from 85.1 to 84.2. Based on historical market data, this relatively small change in quality corresponded to a 13.6% reduction in estimated coffee prices, from $2.50 to $2.16 per pound. To investigate what might happen in the coming decades, the team applied its model to each farm and category of coffee variety under two future climate scenarios. One assumed global temperatures would reach 2°C above preindustrial levels, while the other assumed warming of 4°C. The model projected average coffee quality scores of 85.0 and 83.6 under the +2°C and +4°C scenarios, respectively. The associated estimated market price fell to $2.40 per pound (−3.6%) under the +2°C scenario and $2.10 per pound (−15.6%) under the +4°C scenario. \"Under both high-end and low-end forecasted climate change scenarios, coffee is likely to experience a significant decrease in quality and associated quality-based price premiums,\" concluded the authors. The researchers cautioned that studies examining the agricultural consequences of climate change may underestimate the financial risks facing coffee producers if they concentrate solely on crop yields. Even when farmers maintain production levels, a decline in flavor and other desirable sensory characteristics could significantly reduce the value of their harvests. However, specialty coffee growers may have several ways to protect their incomes and preserve the quality of their beans as growing conditions change. \"They have two main levers: protecting cup quality through harvest and post-harvest processing, or capturing economic value beyond the sensory quality alone, for example through direct relationships with buyers, origin designations, and certifications. In our study, Ethiopian landrace cultivars like Gesha kept their high quality, so cultivar choice could also be an important buffer,\" Pappo recommended. Materials provided by Frontiers . Note: Content may be edited for style and length. Scientists Trick Cancer Cells Into Eating Their Own Survival Protein Regained Weight May Be Biologically Different, Scientists Discover New Research Reveals the Hidden Reason Why All Living Things Produce Heat A Star Racing at 14% the Speed of Light May Explain Mysterious Cosmic Eruptions",
+   "facts": [
+    "Climate scientists generally agree that keeping human-caused global warming within 1.5°C is no longer feasible, at least in the short term.",
+    "\"Here we projected coffee quality over the next 30 years under a 'low-end' (warming by 2°C) and 'high-end' (by 4°C) climate scenario for the Antigua region of Guatemala.",
+    "\"Specialty coffee prices depend on sensory quality, so our models predict average prices would fall by more than 15% under the high-end scenario.\" Unlike many agricultural products, coffee derives much of its market value from its sensory qualities, including its flavor and aroma, rather than simply how much farmers produce.",
+    "The researchers examined coffee quality records collected between 2015 and 2021 from 17 farms near Antigua in Guatemala's central mountains.",
+    "Coffee production supports approximately 125,000 farmers across more than 3,000 farms in the region.",
+    "Its rich volcanic soils and favorable local climate create ideal growing conditions, allowing Antigua coffee to command prices that are, on average, 88% higher than those in other parts of Guatemala.",
+    "A team of Q arabica graders then assessed the sensory characteristics of the coffee using a 100-point scoring system.",
+    "Because historical daily weather measurements were unavailable for the individual farms, the team reconstructed monthly climate conditions from 2015 through 2021 using the TerraClimate global climate dataset.",
+    "Between 2015 and 2021, the average sensory score fell from 85.1 to 84.2.",
+    "Based on historical market data, this relatively small change in quality corresponded to a 13.6% reduction in estimated coffee prices, from $2.50 to $2.16 per pound."
+   ],
+   "doi": [
+    "10.3389/fpls.2026.1994800"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Emily Pappo, Melania Walleska Herrera Moreira, Luis Pedro Zelaya Zamora, S. Luke Flory, Chris H. Wilson. Climate change may reduce coffee quality and economic value . Frontiers in Plant Science , 2026; 17 DOI: 10.3389/fpls.2026.1994800",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 동식물"
    ],
@@ -186,25 +205,7 @@
     "형식 SCALE",
     "훅: surpris",
     "생활소재: coffee, love, stress"
-   ],
-   "text": "Climate change could soon affect one of the most familiar pleasures of everyday life: the taste of a morning cup of coffee. Climate scientists generally agree that keeping human-caused global warming within 1.5°C is no longer feasible, at least in the short term. As temperatures rise, the consequences could reach into unexpected areas of daily life, including the quality of coffee, according to research published in Frontiers in Plant Science . \"Here we projected coffee quality over the next 30 years under a 'low-end' (warming by 2°C) and 'high-end' (by 4°C) climate scenario for the Antigua region of Guatemala. We showed that quality declined under both,\" said first author Dr. Emily Pappo, a postdoctoral fellow at the Smithsonian's National Zoo and Conservation Biology Institute, who conducted the research while at the University of Florida in Gainesville. \"Specialty coffee prices depend on sensory quality, so our models predict average prices would fall by more than 15% under the high-end scenario.\" Unlike many agricultural products, coffee derives much of its market value from its sensory qualities, including its flavor and aroma, rather than simply how much farmers produce. Pappo and her colleagues chose coffee to explore how climate change could affect crops whose economic value depends heavily on quality. Throughout the coffee supply chain, certified specialists known as 'Q arabica graders' evaluate these characteristics. Pappo is herself a certified grader and previously worked as a coffee roaster and green coffee buyer before pursuing a career in research. The researchers examined coffee quality records collected between 2015 and 2021 from 17 farms near Antigua in Guatemala's central mountains. Coffee production supports approximately 125,000 farmers across more than 3,000 farms in the region. Its rich volcanic soils and favorable local climate create ideal growing conditions, allowing Antigua coffee to command prices that are, on average, 88% higher than those in other parts of Guatemala. The participating farms cultivated three categories of coffee varieties: 'Bourbon-Typica', 'Ethiopian landrace', and 'introgressed'. The latter refers to varieties with some genetic ancestry from arabica coffee plants crossed with another coffee species, C. canephora . To ensure consistent results, coffee cherries from the farms underwent identical processing at a single mill. A team of Q arabica graders then assessed the sensory characteristics of the coffee using a 100-point scoring system. The researchers estimated the market value associated with each score using the 'Specialty Coffee Transaction Guide', a database containing historical coffee prices from Mexico and Central America. Because historical daily weather measurements were unavailable for the individual farms, the team reconstructed monthly climate conditions from 2015 through 2021 using the TerraClimate global climate dataset. The estimates accounted for each farm's elevation, latitude, and longitude and included temperature extremes, precipitation, water loss through evaporation and plant transpiration, and the severity of summer droughts. The researchers then built a statistical model to determine how annual changes in weather conditions corresponded with changes in coffee quality at each farm. Importantly, the model accounted for the different stages of coffee plant development throughout the year. In Antigua, coffee plants form flower buds between April and May, undergo pollination from May to June, and develop berries from June through November. Harvesting takes place from November through April. \"Our analyses showed that coffee quality was most sensitive to rising nighttime temperatures and drought stress. But timing of stress events was also critical, as the same conditions could help or hurt quality depending on the stage of fruit development. That means climate change could threaten coffee quality not only by making growing regions hotter or drier, but by shifting when stress hits,\" said Pappo. The historical records already revealed a decline in coffee quality across the participating farms. Between 2015 and 2021, the average sensory score fell from 85.1 to 84.2. Based on historical market data, this relatively small change in quality corresponded to a 13.6% reduction in estimated coffee prices, from $2.50 to $2.16 per pound. To investigate what might happen in the coming decades, the team applied its model to each farm and category of coffee variety under two future climate scenarios. One assumed global temperatures would reach 2°C above preindustrial levels, while the other assumed warming of 4°C. The model projected average coffee quality scores of 85.0 and 83.6 under the +2°C and +4°C scenarios, respectively. The associated estimated market price fell to $2.40 per pound (−3.6%) under the +2°C scenario and $2.10 per pound (−15.6%) under the +4°C scenario. \"Under both high-end and low-end forecasted climate change scenarios, coffee is likely to experience a significant decrease in quality and associated quality-based price premiums,\" concluded the authors. The researchers cautioned that studies examining the agricultural consequences of climate change may underestimate the financial risks facing coffee producers if they concentrate solely on crop yields. Even when farmers maintain production levels, a decline in flavor and other desirable sensory characteristics could significantly reduce the value of their harvests. However, specialty coffee growers may have several ways to protect their incomes and preserve the quality of their beans as growing conditions change. \"They have two main levers: protecting cup quality through harvest and post-harvest processing, or capturing economic value beyond the sensory quality alone, for example through direct relationships with buyers, origin designations, and certifications. In our study, Ethiopian landrace cultivars like Gesha kept their high quality, so cultivar choice could also be an important buffer,\" Pappo recommended. Materials provided by Frontiers . Note: Content may be edited for style and length. Scientists Trick Cancer Cells Into Eating Their Own Survival Protein Regained Weight May Be Biologically Different, Scientists Discover New Research Reveals the Hidden Reason Why All Living Things Produce Heat A Star Racing at 14% the Speed of Light May Explain Mysterious Cosmic Eruptions",
-   "doi": [
-    "10.3389/fpls.2026.1994800"
-   ],
-   "journal_ref": "Journal Reference : Emily Pappo, Melania Walleska Herrera Moreira, Luis Pedro Zelaya Zamora, S. Luke Flory, Chris H. Wilson. Climate change may reduce coffee quality and economic value . Frontiers in Plant Science , 2026; 17 DOI: 10.3389/fpls.2026.1994800",
-   "facts": [
-    "Climate scientists generally agree that keeping human-caused global warming within 1.5°C is no longer feasible, at least in the short term.",
-    "\"Here we projected coffee quality over the next 30 years under a 'low-end' (warming by 2°C) and 'high-end' (by 4°C) climate scenario for the Antigua region of Guatemala.",
-    "\"Specialty coffee prices depend on sensory quality, so our models predict average prices would fall by more than 15% under the high-end scenario.\" Unlike many agricultural products, coffee derives much of its market value from its sensory qualities, including its flavor and aroma, rather than simply how much farmers produce.",
-    "The researchers examined coffee quality records collected between 2015 and 2021 from 17 farms near Antigua in Guatemala's central mountains.",
-    "Coffee production supports approximately 125,000 farmers across more than 3,000 farms in the region.",
-    "Its rich volcanic soils and favorable local climate create ideal growing conditions, allowing Antigua coffee to command prices that are, on average, 88% higher than those in other parts of Guatemala.",
-    "A team of Q arabica graders then assessed the sensory characteristics of the coffee using a 100-point scoring system.",
-    "Because historical daily weather measurements were unavailable for the individual farms, the team reconstructed monthly climate conditions from 2015 through 2021 using the TerraClimate global climate dataset.",
-    "Between 2015 and 2021, the average sensory score fell from 85.1 to 84.2.",
-    "Based on historical market data, this relatively small change in quality corresponded to a 13.6% reduction in estimated coffee prices, from $2.50 to $2.16 per pound."
-   ],
-   "sample": []
+   ]
   },
   {
    "title": "I’m a weight loss doctor, and here are 5 myths I wish my patients would ignore – and 1 thing I always recommend",
@@ -245,6 +246,48 @@
     "훅: myth",
     "생활소재: weight loss"
    ]
+  },
+  {
+   "title": "A natural molecule could help you lose weight without losing the joy of eating",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218221253.htm",
+   "key": "https://sciencedaily.com/releases/2026/12/261218221253.htm",
+   "summary": "Researchers have uncovered a previously unknown appetite-regulating system that could lead to weight-loss drugs with fewer side effects than Ozempic and Wegovy. A naturally occurring peptide called BRP3 helped obese mice lose 10% of their body weight in just two weeks without making food appear less rewarding.",
+   "date": "2027-01-02",
+   "source": "ScienceDaily 전체",
+   "first_seen": "2027-01-02",
+   "sources": [
+    "ScienceDaily 전체"
+   ],
+   "links": [
+    "https://www.sciencedaily.com/releases/2026/12/261218221253.htm"
+   ],
+   "format": "DOSE",
+   "catch": [
+    "동물 실험"
+   ],
+   "score": 7,
+   "why": [
+    "형식 DOSE",
+    "생활소재: ozempic, mice"
+   ],
+   "text": "Popular weight-loss medications such as Ozempic and Wegovy help people shed pounds by reducing appetite. However, some users experience unpleasant side effects, including nausea, constipation, and a diminished enjoyment of food. These effects are thought to be a major reason why some people stop taking the medications, often leading to weight regain. Both drugs contain the same active ingredient, semaglutide. Researchers at the University of Copenhagen and Stanford University have now uncovered a different biological pathway that reduces food intake and promotes weight loss in mice. At the center of the discovery is a previously unidentified peptide, a small protein fragment that occurs naturally in both humans and mice. The findings were recently published in the prestigious scientific journal Cell . \"We have identified a new peptide, BRP3, in humans, and when we administer it to mice, we see that they eat less. In our studies, BRP3 reduced food intake without evidence that the mice found food less rewarding. This suggests it may act differently from some current treatments,\" says Mahbuba Akter Lubna, a PhD student in the Department of Biology and co-first author of the study. After just two weeks of BRP3 treatment, mice with obesity had lost approximately 10 percent of their body weight. BRP3 stimulates regions of the brain that help control appetite. The findings point to the existence of a previously unknown appetite-regulating system that operates independently of the biological signaling pathway targeted by several popular weight-loss medications. \"We can see that it does not act through the same cells as semaglutide. That is interesting because specific nerve cells in the brain influence appetite. This gives us different ways of suppressing appetite,\" says senior author Niels Banhos Danneskiold-Samsøe, who until recently served as an assistant professor in the Department of Biology. Although the initial results are encouraging, research into BRP3 remains in its early stages. The peptide has been tested as a treatment only in mice, and scientists have yet to fully understand the biological processes responsible for its weight-loss effects. \"Unlike the drugs currently on the market, we do not yet know the specific receptor through which BRP3 exerts its effect. Identifying that receptor will be essential if we are to develop the peptide into a medicine,\" says Niels Banhos Danneskiold-Samsøe, highlighting a key priority for future research. Nevertheless, the researchers have identified several clues suggesting that BRP3 could have similar effects in humans. Both humans and mice rely on the brain to regulate appetite, and genetic evidence suggests that the peptide may play an important role in body weight regulation. \"Large-scale genetic studies in humans have shown that the gene from which BRP3 is derived is associated with BMI. We have also observed that mice lacking this gene eat more and gain more weight when fed a high-calorie diet,\" says Mahbuba Akter Lubna. Together, these findings raise the possibility of developing new weight-loss medications that avoid some of the unwanted effects associated with existing treatments. However, considerable research is still needed to establish whether the benefits observed in mice can be replicated in humans. Scientists worldwide are exploring alternative biological approaches to treating obesity. Bringing a discovery like BRP3 from the laboratory to patients is a lengthy process that requires extensive animal testing before progressing to human clinical trials. The research team is continuing to investigate exactly how BRP3 regulates appetite and whether its biological activity can be harnessed for medical use. The discovery has already been patented. \"Finding BRP3 gives us new biology to understand and a starting point for developing a potential treatment. The next step is to work out how it acts and whether we can turn that activity into a safe and effective medicine,\" says Katrin Svensson, associate professor of pathology at Stanford Medicine. The study was the result of close collaboration between Stanford University and the University of Copenhagen. A total of 52 authors contributed to the research, including one from the University of Southern Denmark. Several members of the research team are named on the patent for BRP3. Materials provided by University of Copenhagen . Note: Content may be edited for style and length. Scientists Find a Compelling Reason To Consider Statins Before 40 L.A. Wildfires Left Behind Alarmingly High Levels of Forever Chemicals Scientists Studied 34,000 Amazon Trees and Uncovered a Surprising Pattern Biologists Find a New Way To Decode DNA’s Most Elusive Secrets",
+   "doi": [
+    "10.1016/j.cell.2026.11.004"
+   ],
+   "journal_ref": "Journal Reference : Jameel Lone, Mahbuba Akter Lubna, Michelle To, Amanda Wiggenhorn, Vinicius Miessler de Andrade Carvalho, Fuu-Jiun Hwang, Laetitia Coassolo, Saranya C. Reghupaty, Zeyuan Zhang, Ramya Lakshminarasimhan, Sakura Tanaka, Quennie Nguyen, Jakob Sture Madsen, Ying Shao, Han Sun, Casper Møller Sigvardsen, Alberte Wollesen Breum, Laura Rose, Birgitte Rahbek Kornum, Kathrine Louise Jensen",
+   "facts": [
+    "\"We have identified a new peptide, BRP3, in humans, and when we administer it to mice, we see that they eat less.",
+    "In our studies, BRP3 reduced food intake without evidence that the mice found food less rewarding.",
+    "After just two weeks of BRP3 treatment, mice with obesity had lost approximately 10 percent of their body weight.",
+    "BRP3 stimulates regions of the brain that help control appetite.",
+    "Although the initial results are encouraging, research into BRP3 remains in its early stages.",
+    "\"Unlike the drugs currently on the market, we do not yet know the specific receptor through which BRP3 exerts its effect.",
+    "Nevertheless, the researchers have identified several clues suggesting that BRP3 could have similar effects in humans.",
+    "\"Large-scale genetic studies in humans have shown that the gene from which BRP3 is derived is associated with BMI.",
+    "Bringing a discovery like BRP3 from the laboratory to patients is a lengthy process that requires extensive animal testing before progressing to human clinical trials.",
+    "The research team is continuing to investigate exactly how BRP3 regulates appetite and whether its biological activity can be harnessed for medical use."
+   ],
+   "sample": []
   },
   {
    "title": "Brain cell map points to obesity drugs with fewer nausea-related side effects",
@@ -727,6 +770,8 @@
    "date": "2026-12-29",
    "source": "MedicalXpress",
    "first_seen": "2026-12-29",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-vision-problems-popular-masks.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -741,8 +786,7 @@
    "why": [
     "형식 DOSE",
     "생활소재: shark"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-vision-problems-popular-masks.html"
+   ]
   },
   {
    "title": "'I'm booorrrred!' How parents can approach this big feeling during school breaks",
@@ -871,6 +915,8 @@
    "date": "2026-12-29",
    "source": "Phys.org",
    "first_seen": "2026-12-30",
+   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-carbon-clues-knowledge-extinct-mammal.html",
+   "catch_extra": [],
    "sources": [
     "Phys.org"
    ],
@@ -885,8 +931,7 @@
    "why": [
     "형식 CUT",
     "생활소재: diet, fish"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-12-carbon-clues-knowledge-extinct-mammal.html"
+   ]
   },
   {
    "title": "Brain proteins provide new clues about alcohol use disorder",
@@ -896,6 +941,8 @@
    "date": "2026-12-30",
    "source": "MedicalXpress",
    "first_seen": "2026-12-30",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-brain-proteins-clues-alcohol-disorder.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -908,8 +955,7 @@
    "why": [
     "형식 DOSE",
     "생활소재: alcohol, brain"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-brain-proteins-clues-alcohol-disorder.html"
+   ]
   },
   {
    "title": "Insulin resistance accelerates during the transition into menopause, new study shows",
@@ -919,6 +965,8 @@
    "date": "2026-12-29",
    "source": "MedicalXpress",
    "first_seen": "2026-12-30",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-insulin-resistance-transition-menopause.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -930,8 +978,7 @@
    "score": 5,
    "why": [
     "훅: first time, actually"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-insulin-resistance-transition-menopause.html"
+   ]
   },
   {
    "title": "Cannabis-linked psychosis shows a distinct pattern of symptoms",
@@ -941,6 +988,8 @@
    "date": "2026-12-29",
    "source": "MedicalXpress",
    "first_seen": "2026-12-30",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-cannabis-linked-psychosis-distinct-pattern.h",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -952,8 +1001,7 @@
    "score": 5,
    "why": [
     "형식 DOSE"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-cannabis-linked-psychosis-distinct-pattern.h"
+   ]
   },
   {
    "title": "Still tired after 10 hours of sleep? Here's what could be behind it",
@@ -963,6 +1011,8 @@
    "date": "2026-12-30",
    "source": "MedicalXpress",
    "first_seen": "2026-12-30",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-hours.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -975,8 +1025,7 @@
    "why": [
     "형식 DOSE",
     "생활소재: sleep"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-hours.html"
+   ]
   },
   {
    "title": "Women aren't 'small men,' and people come in all sizes. So why does medicine use a 70kg male 'reference body'?",
@@ -986,6 +1035,8 @@
    "date": "2026-12-30",
    "source": "MedicalXpress",
    "first_seen": "2026-12-30",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-women-small-men-people-sizes.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -997,8 +1048,7 @@
    "score": 5,
    "why": [
     "형식 DOSE"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-women-small-men-people-sizes.html"
+   ]
   },
   {
    "title": "Rare 'eye stroke' behind GLP-1 warning linked to common eye trait",
@@ -1008,6 +1058,8 @@
    "date": "2026-12-31",
    "source": "MedicalXpress",
    "first_seen": "2026-12-31",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-rare-eye-glp-linked-common.html",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -1022,8 +1074,7 @@
    "why": [
     "형식 DOSE",
     "생활소재: brain"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-rare-eye-glp-linked-common.html"
+   ]
   },
   {
    "title": "Waist circumference decreased among users of a weight management app",
@@ -1033,6 +1084,8 @@
    "date": "2026-12-30",
    "source": "MedicalXpress",
    "first_seen": "2026-12-31",
+   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-waist-circumference-decreased-users-weight.h",
+   "catch_extra": [],
    "sources": [
     "MedicalXpress"
    ],
@@ -1045,8 +1098,7 @@
    "why": [
     "형식 PRESS",
     "생활소재: weight loss"
-   ],
-   "fetch_error": "403 Client Error: Forbidden for url: https://medicalxpress.com/news/2026-12-waist-circumference-decreased-users-weight.h"
+   ]
   },
   {
    "title": "A tiny chip reveals a hidden weakness in a rare kidney cancer",
@@ -1135,6 +1187,20 @@
    "date": "2027-01-02",
    "source": "ScienceDaily 전체",
    "first_seen": "2027-01-02",
+   "text": "Green tea contains a variety of natural compounds known as polyphenols that have been extensively studied for their potential health benefits. One of the most prominent is epigallocatechin gallate (EGCG), which previous research has linked to improved blood sugar regulation, healthier body composition, and neurological health. Yet scientists have struggled to explain how EGCG produces such wide-ranging effects when very little of the compound is absorbed into the bloodstream. To investigate this mystery, a Japanese research team led by Professor Naomi Osakabe of the Graduate School of Engineering and Science at Shibaura Institute of Technology (SIT) used a mouse model to explore alternative ways in which EGCG might influence the body. The study, dated December 31, 2026, appears in Volume 13 of Frontiers in Nutrition . The research team also included Yamato Yoshida and Kenshin Iwasa from SIT and Kenta Aso from the Central Research Institute of ITOEN Ltd. in Japan. The researchers proposed that EGCG might exert its effects by activating sensory receptors rather than relying primarily on absorption into the bloodstream. \"Our inspiration stemmed from a classic paradox in nutrition: How does EGCG deliver such profound health benefits when so little of it enters the bloodstream? We hypothesized that instead of relying on systemic absorption, this compound acts locally on sensory receptors in the mouth and gut, triggering a potent gut-brain signaling axis that regulates metabolism throughout the entire body,\" explained Prof. Osakabe, while elaborating on the motivation behind this study. The team began by conducting glucose tolerance tests in mice to determine how quickly EGCG could influence metabolism. In mice with normal bitter taste signaling, the compound improved the body's ability to process glucose, reduced fluctuations in blood sugar, and increased circulating levels of glucagon-like peptide-1 (GLP-1), a hormone that helps regulate appetite and blood sugar. When the researchers repeated the experiments in Skn-1a − / − mice with impaired bitter taste receptor signaling, none of these metabolic benefits occurred. The results indicate that bitter taste receptors play a critical role in mediating the effects of EGCG on metabolism. The researchers next explored the longer-term effects of EGCG by administering the compound orally to rats over a six-week period. The animals received either a standard control diet or a high-fat, sucrose-rich (HFSD) diet. Among rats consuming the HFSD diet, EGCG reduced food intake and limited weight gain. It also helped prevent the excessive enlargement of individual fat cells, a condition known as adipocyte hypertrophy. One of the most striking findings involved skeletal muscle. Rats receiving EGCG experienced an increase in skeletal muscle size regardless of their diet, reproducing some of the beneficial effects typically associated with physical exercise. Together, these results suggest that EGCG may help regulate energy balance and alter body composition through biological pathways that do not depend entirely on the compound entering the bloodstream. The team also investigated whether EGCG could influence inflammatory activity in the brain. The researchers examined markers of activation in microglia, the brain's resident immune cells, within the hippocampus, a region essential for learning and memory. In rats fed the HFSD diet, EGCG reduced certain markers of microglial activation. This observation points to a possible connection between sensory signaling and inflammatory processes in the brain. However, further research is needed to determine exactly how the sensory responses triggered by EGCG produce these neurological changes. The findings support an emerging field known as sensory nutrition, which explores how compounds in food can influence biological processes by activating the body's sensory systems. \"These findings open the door to next-generation functional foods and supplements that leverage the natural sensory properties of green tea catechins,\" says Prof. Osakabe. \"By demonstrating that these astringent and bitter plant compounds can activate autonomic and metabolic pathways, effectively mimicking the benefits of physical exercise without requiring strenuous effort, we show that regular green tea consumption or targeted EGCG supplementation can serve as a highly accessible strategy to manage metabolic health and support daily wellness.\" More broadly, the research provides evidence that sensory receptors may serve as an important pathway through which dietary compounds affect physiological processes throughout the body. While the findings come from animal experiments and their applicability to humans remains to be established, they offer a fresh perspective on how nutritional compounds may produce health benefits despite limited intestinal absorption. By targeting specific sensory receptors, the food and healthcare industries could potentially develop new approaches to addressing major health challenges, including metabolic syndrome, obesity-associated cognitive decline, and age-related muscle loss, also known as sarcopenia. This work was supported by Japan Society for the Promotion of Science (JSPS) KAKENHI (Grant Number: 23KJ1922). Materials provided by Shibaura Institute of Technology . Note: Content may be edited for style and length. Scientists Trick Cancer Cells Into Eating Their Own Survival Protein Regained Weight May Be Biologically Different, Scientists Discover New Research Reveals the Hidden Reason Why All Living Things Produce Heat A Star Racing at 14% the Speed of Light May Explain Mysterious Cosmic Eruptions",
+   "facts": [
+    "The study, dated December 31, 2026, appears in Volume 13 of Frontiers in Nutrition .",
+    "In mice with normal bitter taste signaling, the compound improved the body's ability to process glucose, reduced fluctuations in blood sugar, and increased circulating levels of glucagon-like peptide-1 (GLP-1), a hormone that helps regulate appetite and blood sugar.",
+    "When the researchers repeated the experiments in Skn-1a − / − mice with impaired bitter taste receptor signaling, none of these metabolic benefits occurred.",
+    "This work was supported by Japan Society for the Promotion of Science (JSPS) KAKENHI (Grant Number: 23KJ1922).",
+    "Scientists Trick Cancer Cells Into Eating Their Own Survival Protein Regained Weight May Be Biologically Different, Scientists Discover New Research Reveals the Hidden Reason Why All Living Things Produce Heat A Star Racing at 14% the Speed of Light May Explain Mysterious Cosmic Eruptions"
+   ],
+   "doi": [
+    "10.3389/fnut.2026.1863138"
+   ],
+   "sample": [],
+   "journal_ref": "Journal Reference : Yamato Yoshida, Naoki Iida, Kenshin Iwasa, Akuru Saito, Kenta Aso, Yasuyuki Fujii, Sergio Modafferi, Vittorio Calabrese, Makoto Ohmoto, Keiko Abe, Naomi Osakabe. Sensory signaling mediates the systemic metabolic and neurological effects of epigallocatechin gallate . Frontiers in Nutrition , 2026; 13 DOI: 10.3389/fnut.2026.1863138",
+   "catch_extra": [],
    "sources": [
     "ScienceDaily 전체"
    ],
@@ -1147,20 +1213,7 @@
    "why": [
     "형식 CUT",
     "생활소재: exercise, brain"
-   ],
-   "text": "Green tea contains a variety of natural compounds known as polyphenols that have been extensively studied for their potential health benefits. One of the most prominent is epigallocatechin gallate (EGCG), which previous research has linked to improved blood sugar regulation, healthier body composition, and neurological health. Yet scientists have struggled to explain how EGCG produces such wide-ranging effects when very little of the compound is absorbed into the bloodstream. To investigate this mystery, a Japanese research team led by Professor Naomi Osakabe of the Graduate School of Engineering and Science at Shibaura Institute of Technology (SIT) used a mouse model to explore alternative ways in which EGCG might influence the body. The study, dated December 31, 2026, appears in Volume 13 of Frontiers in Nutrition . The research team also included Yamato Yoshida and Kenshin Iwasa from SIT and Kenta Aso from the Central Research Institute of ITOEN Ltd. in Japan. The researchers proposed that EGCG might exert its effects by activating sensory receptors rather than relying primarily on absorption into the bloodstream. \"Our inspiration stemmed from a classic paradox in nutrition: How does EGCG deliver such profound health benefits when so little of it enters the bloodstream? We hypothesized that instead of relying on systemic absorption, this compound acts locally on sensory receptors in the mouth and gut, triggering a potent gut-brain signaling axis that regulates metabolism throughout the entire body,\" explained Prof. Osakabe, while elaborating on the motivation behind this study. The team began by conducting glucose tolerance tests in mice to determine how quickly EGCG could influence metabolism. In mice with normal bitter taste signaling, the compound improved the body's ability to process glucose, reduced fluctuations in blood sugar, and increased circulating levels of glucagon-like peptide-1 (GLP-1), a hormone that helps regulate appetite and blood sugar. When the researchers repeated the experiments in Skn-1a − / − mice with impaired bitter taste receptor signaling, none of these metabolic benefits occurred. The results indicate that bitter taste receptors play a critical role in mediating the effects of EGCG on metabolism. The researchers next explored the longer-term effects of EGCG by administering the compound orally to rats over a six-week period. The animals received either a standard control diet or a high-fat, sucrose-rich (HFSD) diet. Among rats consuming the HFSD diet, EGCG reduced food intake and limited weight gain. It also helped prevent the excessive enlargement of individual fat cells, a condition known as adipocyte hypertrophy. One of the most striking findings involved skeletal muscle. Rats receiving EGCG experienced an increase in skeletal muscle size regardless of their diet, reproducing some of the beneficial effects typically associated with physical exercise. Together, these results suggest that EGCG may help regulate energy balance and alter body composition through biological pathways that do not depend entirely on the compound entering the bloodstream. The team also investigated whether EGCG could influence inflammatory activity in the brain. The researchers examined markers of activation in microglia, the brain's resident immune cells, within the hippocampus, a region essential for learning and memory. In rats fed the HFSD diet, EGCG reduced certain markers of microglial activation. This observation points to a possible connection between sensory signaling and inflammatory processes in the brain. However, further research is needed to determine exactly how the sensory responses triggered by EGCG produce these neurological changes. The findings support an emerging field known as sensory nutrition, which explores how compounds in food can influence biological processes by activating the body's sensory systems. \"These findings open the door to next-generation functional foods and supplements that leverage the natural sensory properties of green tea catechins,\" says Prof. Osakabe. \"By demonstrating that these astringent and bitter plant compounds can activate autonomic and metabolic pathways, effectively mimicking the benefits of physical exercise without requiring strenuous effort, we show that regular green tea consumption or targeted EGCG supplementation can serve as a highly accessible strategy to manage metabolic health and support daily wellness.\" More broadly, the research provides evidence that sensory receptors may serve as an important pathway through which dietary compounds affect physiological processes throughout the body. While the findings come from animal experiments and their applicability to humans remains to be established, they offer a fresh perspective on how nutritional compounds may produce health benefits despite limited intestinal absorption. By targeting specific sensory receptors, the food and healthcare industries could potentially develop new approaches to addressing major health challenges, including metabolic syndrome, obesity-associated cognitive decline, and age-related muscle loss, also known as sarcopenia. This work was supported by Japan Society for the Promotion of Science (JSPS) KAKENHI (Grant Number: 23KJ1922). Materials provided by Shibaura Institute of Technology . Note: Content may be edited for style and length. Scientists Trick Cancer Cells Into Eating Their Own Survival Protein Regained Weight May Be Biologically Different, Scientists Discover New Research Reveals the Hidden Reason Why All Living Things Produce Heat A Star Racing at 14% the Speed of Light May Explain Mysterious Cosmic Eruptions",
-   "doi": [
-    "10.3389/fnut.2026.1863138"
-   ],
-   "journal_ref": "Journal Reference : Yamato Yoshida, Naoki Iida, Kenshin Iwasa, Akuru Saito, Kenta Aso, Yasuyuki Fujii, Sergio Modafferi, Vittorio Calabrese, Makoto Ohmoto, Keiko Abe, Naomi Osakabe. Sensory signaling mediates the systemic metabolic and neurological effects of epigallocatechin gallate . Frontiers in Nutrition , 2026; 13 DOI: 10.3389/fnut.2026.1863138",
-   "facts": [
-    "The study, dated December 31, 2026, appears in Volume 13 of Frontiers in Nutrition .",
-    "In mice with normal bitter taste signaling, the compound improved the body's ability to process glucose, reduced fluctuations in blood sugar, and increased circulating levels of glucagon-like peptide-1 (GLP-1), a hormone that helps regulate appetite and blood sugar.",
-    "When the researchers repeated the experiments in Skn-1a − / − mice with impaired bitter taste receptor signaling, none of these metabolic benefits occurred.",
-    "This work was supported by Japan Society for the Promotion of Science (JSPS) KAKENHI (Grant Number: 23KJ1922).",
-    "Scientists Trick Cancer Cells Into Eating Their Own Survival Protein Regained Weight May Be Biologically Different, Scientists Discover New Research Reveals the Hidden Reason Why All Living Things Produce Heat A Star Racing at 14% the Speed of Light May Explain Mysterious Cosmic Eruptions"
-   ],
-   "sample": []
+   ]
   },
   {
    "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
@@ -1236,45 +1289,6 @@
     "훅: accidental",
     "생활소재: dinosaur",
     "이미 본 소재(2026-12-21)"
-   ]
-  },
-  {
-   "title": "Scientists develop $60 blood test that detects lung cancer with remarkable accuracy",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261213035452.htm",
-   "key": "https://sciencedaily.com/releases/2026/12/261213035452.htm",
-   "summary": "A simple $60 blood test can identify lung cancer with remarkable accuracy by detecting the chemical fingerprints that tumors leave in the bloodstream. The technology eliminates the need for costly DNA sequencing and could also help doctors monitor treatment effectiveness.",
-   "date": "2026-12-26",
-   "source": "ScienceDaily 건강",
-   "first_seen": "2026-12-27",
-   "text": "A simple blood test developed by researchers at Tel Aviv University could offer a faster and more affordable way to detect lung cancer without the need for DNA sequencing. The technology works by identifying a distinctive chemical fingerprint in fragments of DNA released by cancer cells into the bloodstream. In patients with stages 2 through 4 lung cancer, the test achieved a sensitivity of 93.1% and a specificity of 90.3% when distinguishing between people with the disease and healthy individuals. The research was led by Prof. Yuval Ebenstein of the School of Chemistry at the Faculty of Exact Sciences, the Department of Biomedical Engineering, and the Zimin Institute at Tel Aviv University. Scientists from JaxBio Technologies, Bnai Zion Medical Center, and Sheba Medical Center also contributed to the study, which was published in the journal Nature Precision Oncology . Lung cancer remains the leading cause of cancer-related deaths worldwide. Although CT scans are currently the primary tool for detecting the disease early, they frequently identify suspicious abnormalities that turn out to be harmless. These findings can sometimes result in unnecessary biopsies or even surgery. Meanwhile, most existing liquid biopsy technologies rely on DNA sequencing, an expensive and complicated process that requires sophisticated computing infrastructure. The newly developed technique takes a different approach. Instead of sequencing DNA, researchers extract cell-free DNA from a blood sample, attach a fluorescent marker to it, and bind it to a specially designed DNA chip. An optical scanner then captures the patterns of light emitted from the chip. By analyzing these patterns, researchers can quickly recognize the distinctive biological signature associated with lung cancer. The study involved 103 participants, including 51 people with lung cancer and 52 healthy individuals. After training their analytical model, the researchers identified a characteristic signature spanning 170 regions of the genome. They then evaluated the method in a separate group of participants using blinded analysis, demonstrating high diagnostic accuracy. The technology also proved capable of differentiating between adenocarcinoma and squamous cell carcinoma, the two main subtypes of lung cancer. Each produced a distinct DNA signature that researchers could identify using the test. In addition to detecting lung cancer, the blood test may eventually help physicians assess how well patients are responding to treatment. The researchers found that changes in the chemical patterns of DNA closely reflected findings from medical imaging among the patients evaluated. When patients responded to treatment, their DNA fingerprints became more similar to those of healthy individuals. In contrast, patients who did not respond showed no significant changes in their chemical signatures. The research team cautions that these results are preliminary and that larger studies will be necessary to establish the reliability of the test for monitoring treatment outcomes. One of the most promising aspects of the technology is its combination of affordability, speed, and simplicity. The test currently takes two to three days to complete and costs approximately $60 per sample. The researchers envision the technology eventually being used alongside medical imaging to support earlier lung cancer detection and help physicians evaluate the effectiveness of treatment more efficiently. Prof. Ebenstein concludes: \"Our goal is to make blood tests for cancer diagnosis more accessible, simpler, and less expensive without compromising accuracy. We have developed a new approach that does not require genetic sequencing but instead identifies the tumor's chemical 'fingerprint' with light, using a technology that can be implemented in standard clinical laboratories. This is a significant step toward developing a tool that can complement imaging tests and help physicians diagnose lung cancer and monitor treatment effectiveness.\" Materials provided by Tel-Aviv University . Note: Content may be edited for style and length. Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return 30-Year Study Challenges What We Know About Ultra-Processed Foods Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life",
-   "facts": [
-    "In patients with stages 2 through 4 lung cancer, the test achieved a sensitivity of 93.1% and a specificity of 90.3% when distinguishing between people with the disease and healthy individuals.",
-    "The study involved 103 participants, including 51 people with lung cancer and 52 healthy individuals.",
-    "After training their analytical model, the researchers identified a characteristic signature spanning 170 regions of the genome.",
-    "The test currently takes two to three days to complete and costs approximately $60 per sample.",
-    "Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return 30-Year Study Challenges What We Know About Ultra-Processed Foods Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life"
-   ],
-   "doi": [
-    "10.1038/s41698-026-01547-2"
-   ],
-   "sample": [
-    "103 participants",
-    "51 people",
-    "52 individuals"
-   ],
-   "journal_ref": "Journal Reference : Abed Agbarya, Noa Gilat, Yael Michaeli, Jasline Deek, Assaf Grunwald, Sivan Yogev, Lynne Itelson, Suheil Artul, Rasha Khoury, Michael Peled, Yuval Ebenstein. Sequencing-free On-chip detection of lung cancer by fluorescent enzymatic profiling of cfDNA methylation . npj Precision Oncology , 2026; 10 (1) DOI: 10.1038/s41698-026-01547-2",
-   "catch_extra": [],
-   "sources": [
-    "ScienceDaily 건강"
-   ],
-   "links": [
-    "https://www.sciencedaily.com/releases/2026/12/261213035452.htm"
-   ],
-   "format": "CUT",
-   "catch": [],
-   "score": 4,
-   "why": [
-    "형식 CUT"
    ]
   }
  ]

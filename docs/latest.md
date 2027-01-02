@@ -1,6 +1,6 @@
 # LAB GOSSIP 후보 2026-12-28
 
-최근 8일 누적 283건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
+최근 8일 누적 289건 → 상위 40건 (AI 없이 키워드 점수). 숫자 문장은 원문에서 글자 그대로 가져온 것.
 
 ## 1. Rare 140,000-year-old bone reveals new secrets of a mysterious human relative
 - 점수 8 · CUT · ScienceDaily 전체 · 2026-12-28
@@ -53,13 +53,25 @@
   - "In other words, if you order a 6-inch sub sandwich and finish the entire sandwich, you’re likely to experience as much or greater satisfaction than someone who orders a 12-inch sandwich and eats only half – even though the actual amount of food is the same."
   - "I frequently recommend that when eating out, people ask restaurant staff to box up half their entrée before bringing it to the table."
 
-## 6. Brain cell map points to obesity drugs with fewer nausea-related side effects
+## 6. A natural molecule could help you lose weight without losing the joy of eating
+- 점수 7 · DOSE · ScienceDaily 전체 · 2027-01-02
+- https://www.sciencedaily.com/releases/2026/12/261218221253.htm
+- DOI: 10.1016/j.cell.2026.11.004
+- 주의: 동물 실험
+- 요약: Researchers have uncovered a previously unknown appetite-regulating system that could lead to weight-loss drugs with fewer side effects than Ozempic and Wegovy. A naturally occurring peptide called BRP3 helped obese mice lose 10% of their body weight in just two weeks without making food appear less
+  - ""We have identified a new peptide, BRP3, in humans, and when we administer it to mice, we see that they eat less."
+  - "In our studies, BRP3 reduced food intake without evidence that the mice found food less rewarding."
+  - "After just two weeks of BRP3 treatment, mice with obesity had lost approximately 10 percent of their body weight."
+  - "BRP3 stimulates regions of the brain that help control appetite."
+  - "Although the initial results are encouraging, research into BRP3 remains in its early stages."
+
+## 7. Brain cell map points to obesity drugs with fewer nausea-related side effects
 - 점수 6 · WEIGH · MedicalXpress · 2026-12-25
 - https://medicalxpress.com/news/2026-12-brain-cell-obesity-drugs-nausea.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A new atlas of cell populations in the human hindbrain, a region critical for regulating appetite and food intake, identifies the neurons that carry the receptors targeted by modern obesity drugs. The findings, published recently in Molecular Metabolism, suggest opportunities for developing obesity 
 
-## 7. 16,000 whales have found an unexpected feeding paradise in the Arctic
+## 8. 16,000 whales have found an unexpected feeding paradise in the Arctic
 - 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-26
 - https://www.sciencedaily.com/releases/2026/12/261215225731.htm
 - DOI: 10.3389/fmars.2026.1839547
@@ -72,13 +84,13 @@
   - "In August 2015 and again in 2024, researchers carried out the first systematic aerial surveys of baleen whales in waters extending up to 50 kilometers from the East Greenland coast."
   - "They supplemented these findings with additional aerial observations from the summer of 2022, accounts from Inuit hunters collected between 2023 and 2025, and records from vessels participating in North Atlantic Sighting Surveys dating back to 1987."
 
-## 8. Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins
+## 9. Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins
 - 점수 6 · PRESS · Phys.org · 2026-12-29
 - https://phys.org/news/2026-12-blending-storm-motion-deep-short.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: When intense rain falls on steep mountain terrain, the water reaches the river fast, and a rain forecast that misplaces or mistimes a storm can soon become a wrong flood forecast. South Korea knows this problem well. The 2020 summer monsoon lasted a record 54 days, and severe flooding during the 202
 
-## 9. Is it possible to slow or reverse aging? When it comes to your heart, the answer is yes
+## 10. Is it possible to slow or reverse aging? When it comes to your heart, the answer is yes
 - 점수 6 · CUT · The Conversation / MedicalXpress · 2026-12-29
 - https://theconversation.com/is-it-possible-to-slow-or-reverse-aging-when-it-comes-to-your-heart-the-answer-is-yes-296117
 - 대상: 5,600 adults
@@ -90,7 +102,7 @@
   - "Accelerated organ aging was linked to a 20% to 50% higher risk of death ."
   - "Those with accelerated heart aging had a 250% increased risk of heart failure, and those with accelerated brain and arterial aging were more likely to develop Alzheimer’s disease."
 
-## 10. Popular sugar substitute linked to brain cell damage and increased stroke risk
+## 11. Popular sugar substitute linked to brain cell damage and increased stroke risk
 - 점수 6 · SCALE · ScienceDaily 전체 · 2026-12-30
 - https://www.sciencedaily.com/releases/2026/12/261220230338.htm
 - DOI: 10.1038/s41591-023-02223-9, 10.1152/japplphysiol.00276.2025
@@ -103,7 +115,7 @@
   - "At the same time, it increased levels of endothelin-1, a protein that causes blood vessels to narrow."
   - "A 115-Year Study Reveals a Surprising Answer Scientists Develop a Surprisingly Simple Approach That Could Treat Type 1 Diabetes Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure Scientists Just Found a Clever New Way To Make Things Glow in the Dark"
 
-## 11. The secret to exercise’s brain-protecting power may be hiding in your blood
+## 12. The secret to exercise’s brain-protecting power may be hiding in your blood
 - 점수 6 · 형식? · ScienceDaily 전체 · 2026-12-31
 - https://www.sciencedaily.com/releases/2026/12/261219225148.htm
 - DOI: 10.1038/s43587-026-01261-5
@@ -115,13 +127,13 @@
   - "Researchers also examined cerebrospinal fluid samples from 11 cynomolgus monkeys and detected irisin packaged inside extracellular vesicles."
   - "As part of the study, researchers conducted a clinical trial with 14 young adults who participated in six weeks of high-intensity interval training (HIIT)."
 
-## 12. A nearly century-old museum skin confirms Kenya's legendary spotted marozi was a lion
+## 13. A nearly century-old museum skin confirms Kenya's legendary spotted marozi was a lion
 - 점수 6 · 형식? · Phys.org · 2026-12-30
 - https://phys.org/news/2026-12-century-museum-skin-kenya-legendary.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The marozi, a mythical creature from East Africa with a tawny hide and short mane like a lion's and dense spots on its legs and flanks like a leopard's, has been a scientific puzzle ever since it was first spotted in the early 1900s. Even after a specimen was obtained in 1931, this big cat left rese
 
-## 13. Scientists solve a 40-year mystery behind the molecular machine that keeps deadly parasites alive
+## 14. Scientists solve a 40-year mystery behind the molecular machine that keeps deadly parasites alive
 - 점수 6 · DOSE · ScienceDaily 동식물 · 2026-12-31
 - https://www.sciencedaily.com/releases/2026/12/261212075354.htm
 - DOI: 10.1038/s41467-026-77480-6
@@ -130,20 +142,20 @@
   - "Instead, virtually all of their messenger RNAs receive the same short RNA sequence, known as the SL RNA, at their 5' end."
   - "A 30-Year-Old Idea Could Bring Practical Quantum Computers Much Closer Promising Parkinson’s Supplement Fails in Major Clinical Trial"
 
-## 14. Giant galaxy at cosmic dawn is building stars in an unexpected ring
+## 15. Giant galaxy at cosmic dawn is building stars in an unexpected ring
 - 점수 6 · WEIGH · Phys.org · 2026-12-31
 - https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that although most of the galaxy's mass is concentrated toward its center, nearly half of its
 
-## 15. Using fruit flies to explore how enzymes may regulate sleep
+## 16. Using fruit flies to explore how enzymes may regulate sleep
 - 점수 5 · DOSE · MedicalXpress · 2026-12-25
 - https://medicalxpress.com/news/2026-12-fruit-flies-explore-enzymes.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Sleep is a fundamental biological process that helps maintain normal brain function and overall health. Although its regulation involves complex interactions between the brain, hormones and other physiological systems, growing evidence suggests that cellular metabolism also plays an important role. 
 
-## 16. A common dietary fat may be fueling chronic itching
+## 17. A common dietary fat may be fueling chronic itching
 - 점수 5 · SCALE · ScienceDaily 전체 · 2026-12-25
 - https://www.sciencedaily.com/releases/2026/12/261214215235.htm
 - DOI: 10.1038/s42003-026-11087-x
@@ -155,120 +167,120 @@
   - "The team also confirmed the presence of the GPR35 receptor on "TRPV1" and "TRPA1" sensory neurons in both rodents and humans."
   - "They compared the responses to EKODE in mice that possessed the GPR35 receptor with those in mice genetically modified to lack it."
 
-## 17. Honeybees maintain cooling behavior even when some workers are impaired
+## 18. Honeybees maintain cooling behavior even when some workers are impaired
 - 점수 5 · CUT · Phys.org · 2026-12-26
 - https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Honeybees are social, highly organized insects that work together to complete shared tasks. Like other social animals, they need to rapidly adapt to unexpected changes to ensure that the collective needs of their colony are met.
 
-## 18. How long parents sleep predicts how long their children later sleep, study finds
+## 19. How long parents sleep predicts how long their children later sleep, study finds
 - 점수 5 · PRESS · MedicalXpress · 2026-12-26
 - https://medicalxpress.com/news/2026-12-parents-children.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Sleep problems, anxiety and depression often emerge together, in some cases affecting more than one member of the same family. Understanding how sleep and mental health symptoms are connected and why related people sometimes share these difficulties may help to develop better initiatives for support
 
-## 19. Leisure-time exercise linked to lower risk of depression, anxiety and PTSD
+## 20. Leisure-time exercise linked to lower risk of depression, anxiety and PTSD
 - 점수 5 · CUT · MedicalXpress · 2026-12-27
 - https://medicalxpress.com/news/2026-12-leisure-linked-depression-anxiety-ptsd.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The various health benefits of physical activity are widely known and well-documented. In addition to helping with weight management and improving the function of the heart, lungs, muscles and bones, exercise can improve people's mood and contribute to their mental health.
 
-## 20. New technology enables gut bacteria to record environmental changes in their DNA
+## 21. New technology enables gut bacteria to record environmental changes in their DNA
 - 점수 5 · CUT · Phys.org · 2026-12-29
 - https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A KAIST-led research team has developed a technology that enables gut bacteria to record their responses to dietary components and changes over time directly in their DNA, allowing researchers to track bacterial responses and evolution over time. In experiments with mice, the researchers successfull
 
-## 21. Burns, vision problems reported with popular LED face masks
+## 22. Burns, vision problems reported with popular LED face masks
 - 점수 5 · DOSE · MedicalXpress · 2026-12-29
 - https://medicalxpress.com/news/2026-12-vision-problems-popular-masks.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Popular at-home face masks that use light to treat wrinkles and acne are under federal review after reports of burns and vision problems. The U.S. Food and Drug Administration (FDA) announced Dec. 22 that it is looking into injuries tied to two products: the Shark CryoGlow and the Shark CryoGlow Plu
 
-## 22. 'I'm booorrrred!' How parents can approach this big feeling during school breaks
+## 23. 'I'm booorrrred!' How parents can approach this big feeling during school breaks
 - 점수 5 · CUT · Phys.org · 2026-12-30
 - https://phys.org/news/2026-12-im-booorrrred-parents-approach-big.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: School breaks mean lots of time away from usual routines. As the days stretch on, parents may hear a familiar phrase: "I'm booorrrred!" Parents may feel pressure to find something entertaining for their children to do. It can be tempting to suggest an activity, organize an outing or hand over a scre
 
-## 23. Don't give up—New Year's resolutions are more successful than you might think
+## 24. Don't give up—New Year's resolutions are more successful than you might think
 - 점수 5 · 형식? · Phys.org · 2026-12-30
 - https://phys.org/news/2026-12-dont-year-resolutions-successful.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Want to start exercising, save money or spend less time scrolling on your phone? A new research study led by Stockholm University shows that the secret to keeping a New Year's resolution is not to try harder, but to take a long-term approach. The study is published in PLOS One and follows up on the 
 
-## 24. What day is it? The science of losing track of time between Christmas and New Year's
+## 25. What day is it? The science of losing track of time between Christmas and New Year's
 - 점수 5 · SCALE · Phys.org · 2026-12-30
 - https://phys.org/news/2026-12-day-science-track-christmas-year.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: There's a peculiar period between Christmas and New Year's, often dubbed "Twixmas," when the normal rhythm of life has been all but lost. Instead of waking up before the sun has even risen to get ready for work, you may find yourself eating leftover cheese in your pajamas at 11 a.m.—wondering what d
 
-## 25. The history of eating humble pie: Nothing got thrown away after a medieval Christmas feast
+## 26. The history of eating humble pie: Nothing got thrown away after a medieval Christmas feast
 - 점수 5 · SCALE · Phys.org · 2026-12-29
 - https://phys.org/news/2026-12-history-humble-pie-thrown-medieval.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: In the U.K., the equivalent of 7.5 million mince pies, 17.2 million Brussels sprouts and 11.3 million roasted potatoes is thrown away over the Christmas period each year. Wasted food amounts to some 4.2 million Christmas dinners.
 
-## 26. Stressed adults are turning to toys—here's the type of play that actually helps, according to research
+## 27. Stressed adults are turning to toys—here's the type of play that actually helps, according to research
 - 점수 5 · 형식? · Phys.org · 2026-12-29
 - https://phys.org/news/2026-12-stressed-adults-toys-play.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: As the news feels more relentless—from conflict to a warming climate—many adults are reaching for something unexpected: toys.
 
-## 27. Carbon clues: How we can improve our knowledge of extinct mammal diets
+## 28. Carbon clues: How we can improve our knowledge of extinct mammal diets
 - 점수 5 · CUT · Phys.org · 2026-12-29
 - https://phys.org/news/2026-12-carbon-clues-knowledge-extinct-mammal.html
 - 주의: 동물 실험
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: How can scientists learn what extinct animals ate? Fossilized stomach contents—including the infamous "fish within a fish"—offer direct evidence, but such finds are exceptional. Another method is far less intuitive because its clues are invisible to the naked eye: At the molecular level, scientists 
 
-## 28. Brain proteins provide new clues about alcohol use disorder
+## 29. Brain proteins provide new clues about alcohol use disorder
 - 점수 5 · DOSE · MedicalXpress · 2026-12-30
 - https://medicalxpress.com/news/2026-12-brain-proteins-clues-alcohol-disorder.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: In people with alcohol use disorder, there are differences in how certain proteins are distributed within brain cells. This is shown by a study in which researchers at Karolinska Institutet, Lund University, and Columbia University mapped thousands of proteins in the brain.
 
-## 29. Insulin resistance accelerates during the transition into menopause, new study shows
+## 30. Insulin resistance accelerates during the transition into menopause, new study shows
 - 점수 5 · 형식? · MedicalXpress · 2026-12-29
 - https://medicalxpress.com/news/2026-12-insulin-resistance-transition-menopause.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Doctors have long known that insulin resistance, a precursor to developing type 2 diabetes, amps up in midlife. A new study led by physician researchers at UCLA Health has found for the first time that the increase actually accelerates during a woman's menopause transition.
 
-## 30. Cannabis-linked psychosis shows a distinct pattern of symptoms
+## 31. Cannabis-linked psychosis shows a distinct pattern of symptoms
 - 점수 5 · DOSE · MedicalXpress · 2026-12-29
 - https://medicalxpress.com/news/2026-12-cannabis-linked-psychosis-distinct-pattern.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: The high that comes with cannabis has made it the most widely used illicit substance globally. An estimated 256 million people ages 15–64, or 4.8% of the global population in that age group, used cannabis in 2024. This widespread use also brings concerns about its effects on mental health. Cannabis-
 
-## 31. Still tired after 10 hours of sleep? Here's what could be behind it
+## 32. Still tired after 10 hours of sleep? Here's what could be behind it
 - 점수 5 · DOSE · MedicalXpress · 2026-12-30
 - https://medicalxpress.com/news/2026-12-hours.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Your eyes close and your mind shuts down the second your head hits the pillow, but you wake up 10 hours later still feeling tired. Many people complain about sleeping too little, but some struggle with the opposite problem: oversleeping.
 
-## 32. Women aren't 'small men,' and people come in all sizes. So why does medicine use a 70kg male 'reference body'?
+## 33. Women aren't 'small men,' and people come in all sizes. So why does medicine use a 70kg male 'reference body'?
 - 점수 5 · DOSE · MedicalXpress · 2026-12-30
 - https://medicalxpress.com/news/2026-12-women-small-men-people-sizes.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Scientists often use "reference bodies" to estimate things like medication doses, nutritional requirements and safe levels of radiation exposure. The problem is, the reference person is a 70kg (154-pound) white man. And what began as a mathematical reference point gradually shaped assumptions about 
 
-## 33. Rare 'eye stroke' behind GLP-1 warning linked to common eye trait
+## 34. Rare 'eye stroke' behind GLP-1 warning linked to common eye trait
 - 점수 5 · DOSE · MedicalXpress · 2026-12-31
 - https://medicalxpress.com/news/2026-12-rare-eye-glp-linked-common.html
 - 주의: 상관관계
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: A common eye trait may help show who is more likely to have a rare type of sudden vision loss, a new study suggests. The trait is called a crowded optic disk. The disk sits at the front of the optic nerve that connects the eye to the brain, and in about 1 in 10 people, the nerve fibers there have le
 
-## 34. Waist circumference decreased among users of a weight management app
+## 35. Waist circumference decreased among users of a weight management app
 - 점수 5 · PRESS · MedicalXpress · 2026-12-30
 - https://medicalxpress.com/news/2026-12-waist-circumference-decreased-users-weight.html
 - 원문 페이지를 못 받음 (요약만 있음)
 - 요약: Participants using the Onnikka weight management app in a University of Oulu study published in BMC Medicine lost weight, and some maintained their weight loss through the end of the 18-month follow-up. Weight changes varied widely from person to person, however. By the end of follow-up, participant
 
-## 35. A tiny chip reveals a hidden weakness in a rare kidney cancer
+## 36. A tiny chip reveals a hidden weakness in a rare kidney cancer
 - 점수 5 · CUT · ScienceDaily 전체 · 2026-12-31
 - https://www.sciencedaily.com/releases/2026/12/261230080903.htm
 - DOI: 10.1002/advs.78944
@@ -279,7 +291,7 @@
   - ""We observed that, despite their genetic similarities, TFE3-RCC required pericytes for robust angiogenesis whereas ASPS could induce angiogenesis independently," says first author Atsuya Kitada."
   - "To understand why the kidney cancer depended so heavily on pericytes, the researchers examined publicly available data comparing gene activity in TFE3-RCC and healthy kidney tissue."
 
-## 36. Bizarre crocodiles ruled Australia for 50 million years. What happened to them?
+## 37. Bizarre crocodiles ruled Australia for 50 million years. What happened to them?
 - 점수 5 · CUT · ScienceDaily 전체 · 2026-12-31
 - https://www.sciencedaily.com/releases/2026/12/261222065132.htm
 - DOI: 10.1093/zoolinnean/zlag065
@@ -290,7 +302,7 @@
   - "Ancient rock art, some dating back around 20,000 years, reveals that Indigenous Australians were closely observing and depicting these animals for millennia."
   - "Most remains date from more than 40,000 years ago."
 
-## 37. A natural compound in green tea may help build muscle and fight fat
+## 38. A natural compound in green tea may help build muscle and fight fat
 - 점수 5 · CUT · ScienceDaily 전체 · 2027-01-02
 - https://www.sciencedaily.com/releases/2026/12/261218221248.htm
 - DOI: 10.3389/fnut.2026.1863138
@@ -301,7 +313,7 @@
   - "This work was supported by Japan Society for the Promotion of Science (JSPS) KAKENHI (Grant Number: 23KJ1922)."
   - "Scientists Trick Cancer Cells Into Eating Their Own Survival Protein Regained Weight May Be Biologically Different, Scientists Discover New Research Reveals the Hidden Reason Why All Living Things Produce Heat A Star Racing at 14% the Speed of Light May Explain Mysterious Cosmic Eruptions"
 
-## 38. No colonoscopy needed? New stool test detects 90% of colorectal cancer cases
+## 39. No colonoscopy needed? New stool test detects 90% of colorectal cancer cases
 - 점수 4 · CUT · ScienceDaily 전체 · 2026-12-26
 - https://www.sciencedaily.com/releases/2026/12/261220230524.htm
 - DOI: 10.1016/j.chom.2025.07.015
@@ -310,7 +322,7 @@
   - ""Our method detected 90% of cancer cases, a result very close to the 94% detection rate achieved by colonoscopies and better than all current non-invasive detection methods." The researchers believe that incorporating additional clinical data could further improve the model's performance, potentially bringing its detection rate in line with that of colonoscopy."
   - "Scientists Tested 500 People To Find Out What Makes You a “Mosquito Magnet” Real-Life “Dune” Sandworms Hold 540 Million Years of Evolutionary Secrets Magnetic Atoms Reveal Hidden Loop Currents in Quantum Material Scientists Are Harnessing the Quantum Fluctuations of Empty Space"
 
-## 39. Scientists accidentally discover a 100-million-year-old flower hidden inside a rock
+## 40. Scientists accidentally discover a 100-million-year-old flower hidden inside a rock
 - 점수 4 · CUT · ScienceDaily 전체 · 2026-12-26
 - https://www.sciencedaily.com/releases/2026/12/261216074035.htm
 - DOI: 10.1002/ajb2.70286
@@ -321,15 +333,3 @@
   - "Between the 1870s and 1890s, Leo Lesquereux, a pioneer in the study of American fossil plants, collected and published descriptions of specimens from the Dakota Formation in Kansas."
   - "With this insight, we were able to assess its most likely affinities, establishing the oldest record of the classic monocot flower morphology of five concentric rings of three organs each." Monocots make up approximately 20% of all known flowering plants."
   - "Despite its remarkable complexity, the entire flower measured no more than 1.5 millimeters tall and just 1.2 millimeters across."
-
-## 40. Scientists develop $60 blood test that detects lung cancer with remarkable accuracy
-- 점수 4 · CUT · ScienceDaily 건강 · 2026-12-26
-- https://www.sciencedaily.com/releases/2026/12/261213035452.htm
-- DOI: 10.1038/s41698-026-01547-2
-- 대상: 103 participants, 51 people, 52 individuals
-- 요약: A simple $60 blood test can identify lung cancer with remarkable accuracy by detecting the chemical fingerprints that tumors leave in the bloodstream. The technology eliminates the need for costly DNA sequencing and could also help doctors monitor treatment effectiveness.
-  - "In patients with stages 2 through 4 lung cancer, the test achieved a sensitivity of 93.1% and a specificity of 90.3% when distinguishing between people with the disease and healthy individuals."
-  - "The study involved 103 participants, including 51 people with lung cancer and 52 healthy individuals."
-  - "After training their analytical model, the researchers identified a characteristic signature spanning 170 regions of the genome."
-  - "The test currently takes two to three days to complete and costs approximately $60 per sample."
-  - "Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return 30-Year Study Challenges What We Know About Ultra-Processed Foods Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life"
